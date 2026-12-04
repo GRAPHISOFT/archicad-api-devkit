@@ -1,12 +1,11 @@
 ---
-title: Graphical Editing Using Hotspots
-old_url: https://gdl.graphisoft.com/reference-guide/graphical-editing-using-hotspots/
-wp_id: 862
+title: "Graphical Editing Using Hotspots"
+docbook_id: GraphicalEditingUsingHotspots_chapter
 ---
 
 # Graphical Editing Using Hotspots
 
-<a id="GraphicalEditingUsingHotspots_chapter"></a>Hotspot-based interactive graphical editing of length and angle type GDL parameters.
+Hotspot-based interactive graphical editing of length and angle type GDL parameters.
 
 ```
 HOTSPOT x, y, z [, unID [, paramReference [, flags [, displayParam [, "customDescription"]]]]]
@@ -20,14 +19,14 @@ HOTSPOT2 x, y [, unID [, paramReference [, flags [, displayParam [, "customDescr
 
 `paramReference:`parameter that can be edited by this hotspot using the graphical hotspot based parameter editing method.
 
-`displayParam:`  
-parameter to display in the information palette when editing the paramRefrence parameter.  
+`displayParam:`
+parameter to display in the information palette when editing the paramRefrence parameter.
 Members of arrays can be passed as well.
 
-`customDescription:`  
-custom description string for the displayed parameter in the information palette.  
-When using this option, displayParam must be set as well (use paramReference for default).  
-The value set for the moving type hotspot will be displayed only.  
+`customDescription:`
+custom description string for the displayed parameter in the information palette.
+When using this option, displayParam must be set as well (use paramReference for default).
+The value set for the moving type hotspot will be displayed only.
 It is recommended to set the same description for all moving hotspots having the same base hotspot.
 
 Examples of valid arguments:
@@ -64,48 +63,45 @@ D, Arr[5], Arr[2*I+3][D+1], etc.
 
 `j<sub>10</sub>:`reverse the angle in 2D (for type 6),
 
-`j<sub>11</sub>:`the value of paramReference is used as meters in paper space, the editable hotspot’s distance from the base hotspot is scaled to view scale (for type 1).
+`j<sub>11</sub>:`the value of paramReference is used as meters in paper space, the editable hotspot's distance from the base hotspot is scaled to view scale (for type 1).
 
-To edit a length type parameter, three hotspots must be defined with types 1, 2 and 3.  
-The positive direction of the editing line is given by the vector from the reference hotspot to the base hotspot.  
+To edit a length type parameter, three hotspots must be defined with types 1, 2 and 3.
+The positive direction of the editing line is given by the vector from the reference hotspot to the base hotspot.
 The moving hotspot must be placed along this line at a distance determined by the associated parameter’s value, measured from the base hotspot.
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/GraphEd_hotspotLength.png](../../assets/img/ac19-gdl/GraphEd_hotspotLength.png)
+![](../../assets/gdl-img/GraphEd_hotspotLength.svg)
 
-To edit an angle type parameter, in 3D four hotspots must be defined with types 4, 5, 6 and 7.  
-The plane of the angle is perpendicular to the vector that goes from the center hotspot to the reference hotspot.  
-The positive direction in measuring the angle is counter-clockwise if we look at the plane from the reference hotspot.  
-In 2D the plane is already given, so the reference hotspot is ignored, and the positive direction of measuring the angle is by default counter-clockwise.  
-This can be changed to clockwise by setting the 512 attribute flag for the center hotspot (type 6).  
-To be consistent, the vectors from the center hotspot to the moving  
-and the base hotspots must be perpendicular to the vector from the center to the reference hotspot.  
+To edit an angle type parameter, in 3D four hotspots must be defined with types 4, 5, 6 and 7.
+The plane of the angle is perpendicular to the vector that goes from the center hotspot to the reference hotspot.
+The positive direction in measuring the angle is counter-clockwise if we look at the plane from the reference hotspot.
+In 2D the plane is already given, so the reference hotspot is ignored, and the positive direction of measuring the angle is by default counter-clockwise.
+This can be changed to clockwise by setting the 512 attribute flag for the center hotspot (type 6).
+To be consistent, the vectors from the center hotspot to the moving
+and the base hotspots must be perpendicular to the vector from the center to the reference hotspot.
 The moving hotspot must be placed at an angle determined by the associated parameter measured from the base hotspot around the center hotspot.
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/GraphEd_hotspotAngle.png](../../assets/img/ac19-gdl/GraphEd_hotspotAngle.png)
+![](../../assets/gdl-img/GraphEd_hotspotAngle.svg)
 
-If several sets of hotspots are defined to edit the same parameter, hotspots are grouped together in the order of the execution of the hotspot commands.  
-If the editable attribute is set for a base hotspot, the user can also edit the parameter by dragging the base hotspot.  
-Since the base hotspot is supposed to be fixed in the object’s coordinate frame  
-(i.e. its location must be independent of the parameter that is attached to it), the whole object is dragged or rotated along with the base point.  
+If several sets of hotspots are defined to edit the same parameter, hotspots are grouped together in the order of the execution of the hotspot commands.
+If the editable attribute is set for a base hotspot, the user can also edit the parameter by dragging the base hotspot.
+Since the base hotspot is supposed to be fixed in the object’s coordinate frame
+(i.e. its location must be independent of the parameter that is attached to it), the whole object is dragged or rotated along with the base point.
 (As the parameter’s value is changing, the moving hotspot will not change its location.)
 
-Two length type sets of hotspots can be combined to allow editing of two parameters with only one dragging.  
-If two are combined, the motion of the hotspot is no longer constrained to a line  
-but to the plane determined by the two lines of each set of length editing hotspots.  
-In 3D, the combination of three sets of length editing hotspots allows the hotspot to be placed anywhere in space.  
-The two lines must not be parallel to each other, and the three lines must not be on the same plane.  
-A combined parameter editing operation is started if,  
-at the location of the picked point, there are two editable hotspots (moving or editable base) with different associated parameters.  
-If parameters are designed for combined editing, the base and reference hotspots are not fixed in the object’s coordinate frame,  
+Two length type sets of hotspots can be combined to allow editing of two parameters with only one dragging.
+If two are combined, the motion of the hotspot is no longer constrained to a line
+but to the plane determined by the two lines of each set of length editing hotspots.
+In 3D, the combination of three sets of length editing hotspots allows the hotspot to be placed anywhere in space.
+The two lines must not be parallel to each other, and the three lines must not be on the same plane.
+A combined parameter editing operation is started if,
+at the location of the picked point, there are two editable hotspots (moving or editable base) with different associated parameters.
+If parameters are designed for combined editing, the base and reference hotspots are not fixed in the object’s coordinate frame,
 but must move as the other parameter’s value changes.
 
 See illustration and example 2.
 
-<a id="idm7977604784"></a>
-
-**Example 1:**
-
-Angle editing in 2D
+**Example 1:
+Angle editing in 2D**
 
 ```
 LINE2 0, 0, A, 0
@@ -117,27 +113,14 @@ HOTSPOT2 0.9*A*COS(angle), 0.9*A*SIN(angle), 3,
 angle, 5
 ```
 
-<a id="idm7977603616"></a>
+**Example 2:
+Combined length type editing with 2 parameters in 2D**
 
-**Example 2:**
-
-Combined length type editing with 2 parameters in 2D
-
-<table>
-<colgroup>
-<col/>
-<col/></colgroup>
-<tbody>
-<tr>
-<td>
-<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/GraphEd_hotspot2_ex2_1.png" src="../../assets/img/ac19-gdl/GraphEd_hotspot2_ex2_1.png"/></div>
-</td>
-<td>
-<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/GraphEd_hotspot2_ex2_2.png" src="../../assets/img/ac19-gdl/GraphEd_hotspot2_ex2_2.png"/></div>
-</td>
-</tr>
-</tbody>
-</table>
+<table><colgroup><col/><col/></colgroup><tbody><tr><td>
+<div><img alt="" src="../../../assets/gdl-img/GraphEd_hotspot2_ex2_1.svg"/></div>
+</td><td>
+<div><img alt="" src="../../../assets/gdl-img/GraphEd_hotspot2_ex2_2.svg"/></div>
+</td></tr></tbody></table>
 
 ```
 ! sideX, sideY parameters
@@ -151,13 +134,10 @@ HOTSPOT2 -0.1, sideY, 5, sideX, 3
 HOTSPOT2 sideX, sideY, 6, sideX, 2
 ```
 
-<a id="idm7977597840"></a>
+**Example 3:
+Simple length type editing with 1 parameter**
 
-**Example 3:**
-
-Simple length type editing with 1 parameter
-
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/GraphEd_hotspot2_ex3.png](../../assets/img/ac19-gdl/GraphEd_hotspot2_ex3.png)
+![](../../assets/gdl-img/GraphEd_hotspot2_ex3.svg)
 
 ```
 !2D SCRIPT:
@@ -191,13 +171,10 @@ PRISM_ 4, 0.5,
     -1, 0, -1
 ```
 
-<a id="idm7977594304"></a>
+**Example 4:
+Combined length type editing with 2 parameters:**
 
-**Example 4:**
-
-Combined length type editing with 2 parameters:
-
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/GraphEd_hotspot2_ex4.png](../../assets/img/ac19-gdl/GraphEd_hotspot2_ex4.png)
+![](../../assets/gdl-img/GraphEd_hotspot2_ex4.svg)
 
 ```
 !2D SCRIPT:
@@ -239,11 +216,8 @@ PRISM_ 4, 0.5,
     -1, 0, -1
 ```
 
-<a id="idm7977594304"></a>
-
-**Example 5:**
-
-Paper space length editing:
+**Example 5:
+Paper space length editing:**
 
 ```
 hotspot2 0,  0,                         1, textHeight, 1 + 1024
@@ -259,7 +233,3 @@ add2 0, textHeight * GLOB_SCALE / 2
 mul2 1000 / GLOB_SCALE, 1000 / GLOB_SCALE              ! scale to paper size
 text2 0,0, "Text height: " + str(textHeight, 5, 4) + " m"
 ```
-
----
-
-<a id="idm7977594304"></a>

@@ -8,7 +8,7 @@ wp_id: 1232
 
 ## File extension
 
-Most GDL Library Objects are saved with the *.gsm extension and they are distinguished by their subtype in Archicad. There is a special extension, *.gdl (GDL Script Files) for the MASTER_GDL/MASTEREND_GDL files. Archicad handles any GDL Script File starting with the string “MASTER_GDL…” or “MASTEREND_GDL…” in their file name in a special way. These files can be used to load attribute definitions, define line types, materials, etc. (more information in [**The GDL Script Analysis**](../reference-guide/interpreting-and-analyzing-scripts.md#GDLScriptAnalysis)).
+Most GDL Library Objects are saved with the *.gsm extension and they are distinguished by their subtype in Archicad. There is a special extension, *.gdl (GDL Script Files) for the MASTER_GDL/MASTEREND_GDL files. Archicad handles any GDL Script File starting with the string “MASTER_GDL…” or “MASTEREND_GDL…” in their file name in a special way. These files can be used to load attribute definitions, define line types, materials, etc. (more information in [**The GDL Script Analysis**](../reference-guide/3d-generation.md#GDLScriptAnalysis)).
 
 ## Identification
 

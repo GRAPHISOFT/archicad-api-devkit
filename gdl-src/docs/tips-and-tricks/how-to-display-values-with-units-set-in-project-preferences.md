@@ -336,7 +336,7 @@ return
 
 Command and function pool:  
 [RECT2](../docs/reference-guide/drawing-elements.md#RECT2_gdlcommand)  
-[GLOB_SCALE](../docs/reference-guide/global-variables.md#GLOB_SCALE_gdlglobal)  
+[GLOB_SCALE](../docs/reference-guide/general-environment-information.md#GLOB_SCALE_gdlglobal)  
 [DEFINE STYLE](../docs/reference-guide/inline-attribute-definition.md#DEFINESTYLE_gdlcommand)  
 [DEFINE STYLE{2}](../docs/reference-guide/inline-attribute-definition.md#DEFINESTYLE2_gdlcommand)  
 [[SET] STYLE](../docs/reference-guide/directives.md#SETSTYLE_gdlcommand)  

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   width="116"
+   height="120"
+   version="1.1">
+	<use xlink:href="defs_coord_sys.svg#_2D" transform="translate(2,112)" />
+	<circle cx="72" cy="42" r="41" class="bold" />
+	<path d="m72,42 h41 l-5,-2 m5,2 -5,2" transform="rotate(-30,72,42)" />
+	<text>
+		<tspan x="86" y="29">r</tspan>
+		<tspan x="66" y="48">(x, y)</tspan>
+	</text>
+</svg>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   width="320"
+   height="150"
+   version="1.1">
+	<style type="text/css">
+		path.dim { marker-start:url(defs_arrows.svg#dimStart); marker-end:url(defs_arrows.svg#dimEnd); }
+	</style>
+	<g style="stroke-dasharray:29,10,9,10" class="bold">
+		<path d="m 101.4,96.6 36,-102" />
+		<path d="m 164.4,96.6 36,-102" />
+		<path d="m 227.4,96.6 36,-102" />
+	</g>
+	<path d="m 50,74 v41 h50"
+		style="marker-start:url(defs_arrows.svg#coordSysStart); marker-end:url(defs_arrows.svg#coordSysEnd)" />
+	<text x="94" y="125">X</text>
+	<text x="41" y="78">Y</text>
+
+	<path d="m 225.2,140 7.3,2.8" />
+	<g id="directional_offseti">
+		<path d="m 228.8,141 7.3,-19.2" class="dim" />
+		<text x="236" y="136">directional_offset<tspan class="sub">i</tspan></text>
+		<path d="m 232.6,119.9 7.3,2.8" />
+	</g>
+	<use xlink:href="#directional_offseti" transform="translate(7.3,-19.2)" />
+
+	<path d="m 68.2,82.7 8.85,-24.9" class="dim" />
+	<path d="m 77.6,45.4 7.3,2.8" />
+	<path d="m 73.7,56 7.3,2.8" />
+	<path d="m 64.1,81.8 7.3,2.8" />
+	<path d="m 77.4,56.9 3.7,-9.6"  class="dim" />
+	<path d="m 81.3,46.7 2.1,-5.8" />
+	<path d="m 83.6,40.2 2.9,-8.5" class="dim" />
+	<path d="m 79.8,39.4 7.3,2.8" />
+	<path d="m 83.4,29.7 7.3,2.8" />
+	<text x="40.1" y="69.3">length<tspan class="sub">i1</tspan></text>
+	<text x="47.6" y="52.2">length<tspan class="sub">i2</tspan></text>
+	<text x="50.5" y="36.3">length<tspan class="sub">im</tspan></text>
+	<text x="64.4" y="41.6">...</text>
+
+	<path d="m 98.1,103.3 -2.8,7.3" />
+	<g id="frequencyi">
+		<path d="m 97.6,107.2 53.3,19.3" class="dim" />
+		<path d="m 153.2,123.5 -2.8,7.3" />
+		<text transform="translate(126,113)rotate(20)"
+			class="center">frequency<tspan class="sub">i</tspan></text>
+	</g>
+	<use xlink:href="#frequencyi" transform="translate(55.6,20.2)"/>
+
+	<path d="m 42,115 0,-18" class="dim" />
+	<path d="m 38,97 8,0" />
+	<path d="m 38,115 8,0" />
+	<path d="m 50,131 49,0" class="dim" />
+	<path d="m 99.76982,127 0,8" />
+	<path d="m 50,127 0,8" />
+	<text x="1" y="109">offset_y<tspan class="sub">i</tspan></text>
+	<text x="75" y="143" class="center">offset_x<tspan class="sub">i</tspan></text>
+
+	<path d="m 128.4,96.6 h-26" class="driver" />
+	<path d="m 120,96.6 a18,18 0,0,0 -12,-16.8" />
+	<text x="111" y="91">direction<tspan class="sub">i</tspan></text>
+
+	<path d="m 125,66.7 -14.2,7.9" />
+	<path d="m 125,62.7 -9.5,-3.3" />
+	<path d="M 126.8,61.7 122.1,43.2" />
+	<text x="126.3" y="68.5"><tspan style="font-weight:bold">m</tspan> line parts</text>
+</svg>

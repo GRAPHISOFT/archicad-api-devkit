@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   version="1.1"
+   width="200"
+   height="57">
+	<style type="text/css">
+		.hatched { fill:url(defs_patterns.svg#Strips-45_h_3); }
+	</style>
+	<g transform="matrix(1,0,0,-1,0,78)">
+		<path d="m 28,25 m1.9,6.5 a48,48 0,0,0 -21.5,12.7 l-4.8,-4.8 a56,56 0,0,1 24.4,-14.4 z"
+		  class="bold hatched" />
+		<path d="m 79,44 m4.81,-4.81 a56,56 0,0,0 -24.4,-14.4 l-1.9,6.5 a48,48 0,0,1 21.5,12.7 z"
+		  class="bold hatched" />
+		<path d="m 28,25 14.7,51 m2,0 14.7,-51" class="imaginary" />
+		<path d="m 143,24.7 m0,7 a48,48 0,0,0 -21.5,12.7 l-4.8,-4.8 a56,56 0,0,1 26.3,-14.9 z"
+		  class="bold hatched" />
+		<path d="m 192.1,44 m4.81,-4.81 a56,56 0,0,0 -26.3,-14.9 l0,7 a48,48 0,0,1 21.5,12.7 z"
+		  class="bold hatched" />
+		<path d="m 143,24.7 v27 m 27.8,0 v-27" class="imaginary" />
+		<g id="wall">
+			<path d="m 28,25 a56,56 0,0,1 32,0 m0,7.2 a48,48 0,0,0 -32,0" />
+			<path d="m 9.5,45.5 31.77,31.77 m4.5,0 31.77,-31.77" class="imaginary" />
+		</g>
+		<use xlink:href="#wall" transform="translate(113,0)" />
+	</g>
+</svg>

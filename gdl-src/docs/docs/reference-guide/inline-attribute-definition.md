@@ -1,66 +1,72 @@
 ---
-title: Inline Attribute Definition
-old_url: https://gdl.graphisoft.com/reference-guide/inline-attribute-definition/
-wp_id: 868
+title: "Inline Attribute Definition"
+docbook_id: InlineAttributeDefinition_section
 ---
 
 # Inline Attribute Definition
 
-<a id="InlineAttributeDefinition_section"></a>  
-Attributes in can be created using the surface, fill and line type dialog boxes. These floor plan attributes can be referenced from any GDL script. Attributes can also be defined in GDL scripts. There are two different cases:
+Attributes in can be created using the material, fill and line type dialog boxes.
+These floor plan attributes can be referenced from any GDL script. Attributes can also be defined in GDL scripts. There are two different cases:
 
-- Attribute definition in the MASTER_GDL script.  
-  The MASTER_GDL script is interpreted when the library that contains it is loaded in the memory. The MASTER_GDL attributes are merged into the floor plan attributes; attributes with the same names are not replaced. Once the MASTER_GDL is loaded, the attributes defined in it can be referenced from any script.
-- Attribute definition in library parts.  
-  The surfaces and textures defined this way can be used in the script and its second generation scripts. Fills and line types defined and used in the master or 2D script have the same behavior as if they were defined in the MASTER_GDL script, but only if used by name or index (not through a parameter). Fills and line types defined in the master or 3D script can’t be accessed in the 3D script.
+- Attribute definition in the MASTER_GDL script. The MASTER_GDL script is interpreted when the library that contains it is loaded in the memory.
+  The MASTER_GDL attributes are merged into the floor plan attributes; attributes with the same names are not replaced.
+  Once the MASTER_GDL is loaded, the attributes defined in it can be referenced from any script.
+- Attribute definition in library parts. The materials and textures defined this way can be used in the script and its second generation scripts.
+  Fills and line types defined and used in the master or 2D script have the same behavior as if they were defined in the MASTER_GDL script, but only if used by name or index (not through a parameter).
+  Fills and line types defined in the master or 3D script cannot be accessed in the 3D script.
 
-The Check GDL Script command in the script window helps to verify whether the surface, fill, line type or style parameters are correct.
+The Check GDL Script command in the script window helps to verify whether the material, fill, line type or style parameters are correct.
 
-When a surface, fill, line type or style is different in the 3D interpretation of the library part from the intended one, but there is no error message, this probably means that one or more of the parameter values are incorrect. The Check GDL Scripts command will help you with detailed messages to find these parameters.
-
-### <a id="Materials_section"></a>Surfaces
-
-### <a id="Materials_section"></a>DEFINE MATERIAL
+When a material, fill, line type or style is different in the 3D interpretation of the library part from the intended one,
+but there is no error message, this probably means that one or more of the parameter values are incorrect.
+The Check GDL Scripts command will help you with detailed messages to find these parameters.
 
 <a id="Materials_section"></a>
+
+## Materials
+
+<a id="DEFINEMATERIAL_gdlcommand"></a>
+
+### DEFINE MATERIAL
 
 ```
 DEFINE MATERIAL name type,
         surface_red, surface_green, surface_blue
         [, ambient_ce, diffuse_ce, specular_ce, transparent_ce,
-        shining, transparency_attenuation
-        [, specular_red, specular_green, specular_blue,
-        emission_red, emission_green, emission_blue, emission_att]]
+         shining, transparency_attenuation
+         [, specular_red, specular_green, specular_blue,
+          emission_red, emission_green, emission_blue, emission_att]]
         [, fill_index [, fillcolor_index, texture_index]]
 ```
 
-### Note
+> **Note**
+>
+> This command can contain additional data definition.
 
-This command can contain additional data definition.
+See [the section called “Additional Data”](#AdditionalData_section) for details.
 
-<a id="Materials_section"></a>  
-See [the section called “Additional Data”](inline-attribute-definition.md#AdditionalData_section "Additional Data") for details.
+Any GDL script can include material definitions prior to the first reference to that material name.
+This material can only be used for 3D elements in its own script and its second generation scripts.
 
-Any GDL script can include surface definitions prior to the first reference to that surface name.  
-This surface can only be used for 3D elements in its own script and its second generation scripts.
+`name:`name of the material.
 
-`name:`name of the surface.
-
-`type:`type of the surface. The actual number (n) of parameters that define the surface is different, depending on the type.  
+`type:`
+type of the material. The actual number (n) of parameters that define the material is different, depending on the type.
 The meaning of the parameters and their limits are explained in the examples’ comments.
 
 `0:`general definition, n=16,
 
 `1:`simple definition, n=9 (extra parameters are constants or calculated from given values),
 
-`2-7:`predefined surface types, n=3.  
+`2-7:`
+predefined material types, n=3.
 The three values are the RGB components of the surface color. Other parameters are constants or calculated from the color.
 
 `2:`matte,
 
 `3:`metal,
 
-`4:`plastic
+`4:`plastic,
 
 `5:`glass,
 
@@ -72,21 +78,20 @@ The three values are the RGB components of the surface color. Other parameters a
 
 `11:`simple definition with fill parameter, n=10,
 
-`12-17:`predefined surface types with fill parameter, n=4,
+`12-17:`predefined material types with fill parameter, n=4,
 
 `20:`general definition with fill, color index of fill and index of texture parameters, n=19,
 
 `21:`simple definition with fill, color index of fill and index of texture parameters, n=12,
 
-`22-27:`predefined surface types with fill, color index of fill and index of texture parameters, n=6.
+`22-27:`predefined material types with fill, color index of fill and index of texture parameters, n=6.
 
-`20-27:`Special meanings for types 20-27: If the pen number is zero, vectorial hatches will be generated with the active pen.  
-Zero value for a texture or fill index allows you to define surfaces without a vectorial hatch or texture.
+`20-27:`
+Special meanings for types 20-27: If the pen number is zero, vectorial hatches will be generated with the active pen.
+Zero value for a texture or fill index allows you to define materials without a vectorial hatch or texture.
 
-<a id="idm7977318448"></a>
-
-**Example 1:  
-Surfaces with solid colors**
+**Example 1:
+Materials with solid colors**
 
 ```
 DEFINE MATERIAL "water" 0,
@@ -117,12 +122,8 @@ DEFINE MATERIAL "matte red" 2,
         1.0, 0.0, 0.0    ! surface RGB [0.0..1.0]
 ```
 
-<a id="idm7977318448"></a>
-
-<a id="idm7977318448"></a><a id="idm7977315360"></a>
-
-**Example 2:  
-Surface with fill**
+**Example 2:
+Material with fill**
 
 ```
 DEFINE MATERIAL "Brick-Red" 10,
@@ -136,12 +137,8 @@ DEFINE MATERIAL "Brick-Red" 10,
         IND(FILL, "common brick")    ! fill index
 ```
 
-<a id="idm7977315360"></a>
-
-<a id="idm7977315360"></a><a id="idm7977314064"></a>
-
-**Example 3:  
-Surface with fill and texture**
+**Example 3:
+Material with fill and texture**
 
 ```
 DEFINE MATERIAL "Yellow Brick+*" 20,
@@ -159,7 +156,7 @@ DEFINE MATERIAL "Yellow Brick+*" 20,
         !      Fill index, color index, texture index
 ```
 
-<a id="idm7977314064"></a>
+<a id="DEFINEMATERIALBASED_ON_gdlcommand"></a>
 
 ### DEFINE MATERIAL BASED_ON
 
@@ -168,14 +165,14 @@ DEFINE MATERIAL name [,] BASED_ON orig_name [,] PARAMETERS name1 = expr1 [, ...]
         [[,] ADDITIONAL_DATA name1 = expr1 [, ...]]
 ```
 
-Surface definition based on an existing surface.  
-Specified parameters of the original surface will be overwritten by the new values, other parameters remain untouched.  
-Using the command without actual parameters results in a surface exactly the same as the original, but with a different name.  
-Parameter values of a surface can be obtained using the REQUEST{2} (“Material_info”, …) function.
+Material definition based on an existing material.
+Specified parameters of the original material will be overwritten by the new values, other parameters remain untouched.
+Using the command without actual parameters results in a material exactly the same as the original, but with a different name.
+Parameter values of a material can be obtained using [the "MATERIAL_INFO" REQUEST](request-options.md#MATERIAL_INFO_gdlrequest).
 
-`orig_name:`name of the original surface (name of an existing, previously defined GDL or floor plan surface).
+`orig_name:`name of the original material (name of an existing, previously defined GDL or floor plan material).
 
-`namei:`surface parameter name to be overwritten by a new value. Names corresponding to parameters of surface definition:
+`namei:`material parameter name to be overwritten by a new value. Names corresponding to parameters of material definition:
 
 `gs_mat_surface_r, gs_mat_surface_g, gs_mat_surface_b:`(surface RGB [0.0..1.0])
 
@@ -203,19 +200,17 @@ Parameter values of a surface can be obtained using the REQUEST{2} (“Material_
 
 `gs_mat_texture_ind:`(texture index)
 
-`expri:`new value to overwrite the specified parameter of the surface. Value ranges are the same as at the surface definition.
-
-<a id="idm7977314064"></a><a id="idm7977278544"></a>
+`expri:`new value to overwrite the specified parameter of the material. Value ranges are the same as at the material definition.
 
 **Example:**
 
 ```
-n = REQUEST{2} ("Material_info", "Brick-Face", "gs_mat_emission_rgb",
+n = REQUEST{2} ("MATERIAL_INFO", "Brick-Face", "gs_mat_emission_rgb",
         em_r, em_g, em_b)
 em_r = em_r + (1 - em_r) / 3
 em_g = em_g + (1 - em_g) / 3
 em_b = em_b + (1 - em_b) / 3
-DEFINE MATERIAL "Brick-Face light" [,] BASED_ON "Brick-Face" 
+DEFINE MATERIAL "Brick-Face light" [,] BASED_ON "Brick-Face" \
         PARAMETERS gs_mat_emission_r = em_r,
         gs_mat_emission_g = em_g, gs_mat_emission_b = em_b
 SET MATERIAL "Brick-Face"
@@ -225,7 +220,7 @@ SET MATERIAL "Brick-Face light"
 BRICK a, b, zzyzx
 ```
 
-<a id="idm7977278544"></a>
+<a id="DEFINETEXTURE_gdlcommand"></a>
 
 ### DEFINE TEXTURE
 
@@ -233,14 +228,14 @@ BRICK a, b, zzyzx
 DEFINE TEXTURE name expression, x, y, mask, angle
 ```
 
-Any GDL script can include texture definition prior to the first reference to that texture name.  
+Any GDL script can include texture definition prior to the first reference to that texture name.
 The texture can be used only in the script in which it was defined and its subsequent second generation scripts.
 
 `name:`name of the texture.
 
-`expression:`  
-picture associated with the texture.  
-A string expression means a file name, a numerical expression an index of a picture stored in the library part.  
+`expression:`
+picture associated with the texture.
+A string expression means a file name, a numerical expression an index of a picture stored in the library part.
 A 0 index is a special value which refers to the preview picture of the library part.
 
 `x:`logical width of the texture.
@@ -251,12 +246,12 @@ A 0 index is a special value which refers to the preview picture of the library 
 
 `mask = j<sub>1</sub> + 2*j<sub>2</sub> + 4*j<sub>3</sub> + 8*j<sub>4</sub> + 16*j<sub>5</sub> + 32*j<sub>6</sub> + 64*j<sub>7</sub> + 128*j<sub>8</sub> + 256*j<sub>9</sub>`, where each j can be 0 or 1.
 
-Alpha channel controls (j1… j6):
+Alpha channel controls (j1... j6):
 
 `j<sub>1</sub>:`alpha channel changes the transparency of texture,
 
-`j<sub>2</sub>:`  
-Bump mapping or surface normal perturbation.  
+`j<sub>2</sub>:`
+Bump mapping or surface normal perturbation.
 Bump mapping uses the alpha channel to determine the amplitude of the surface normal,
 
 `j<sub>3</sub>:`alpha channel changes the diffuse color of texture,
@@ -267,25 +262,23 @@ Bump mapping uses the alpha channel to determine the amplitude of the surface no
 
 `j<sub>6</sub>:`alpha channel changes the surface color of texture,
 
-Connection controls (j7… j9): (If the value is zero, normal mode is selected.)
+Connection controls (j7... j9): (If the value is zero, normal mode is selected.)
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/Attributes_defineTexture_connectContZero.png](../../assets/img/ac19-gdl/Attributes_defineTexture_connectContZero.png)
+![](../../assets/gdl-img/Attributes_defineTexture_connectContZero.svg)
 
 `j<sub>7</sub>:`the texture will be shifted randomly,
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/Attributes_defineTexture_connectContj7.png](../../assets/img/ac19-gdl/Attributes_defineTexture_connectContj7.png)
+![](../../assets/gdl-img/Attributes_defineTexture_connectContj7.svg)
 
 `j<sub>8</sub>:`mirroring in x direction,
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/Attributes_defineTexture_connectContj8.png](../../assets/img/ac19-gdl/Attributes_defineTexture_connectContj8.png)
+![](../../assets/gdl-img/Attributes_defineTexture_connectContj8.svg)
 
 `j<sub>9</sub>:`mirroring in y direction.
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/Attributes_defineTexture_connectContj9.png](../../assets/img/ac19-gdl/Attributes_defineTexture_connectContj9.png)
+![](../../assets/gdl-img/Attributes_defineTexture_connectContj9.svg)
 
 `angle:`angle of the rotation.
-
-<a id="idm7977278544"></a><a id="idm7977256304"></a>
 
 **Example:**
 
@@ -293,13 +286,11 @@ Connection controls (j7… j9): (If the value is zero, normal mode is selected.)
 DEFINE TEXTURE "Brick" "Brick.PICT", 1.35, 0.3, 256+128, 35.0
 ```
 
-<a id="idm7977256304"></a>
+## Fills
 
-### <a id="Fills_section"></a>Fills
+<a id="DEFINEFILL_gdlcommand"></a>
 
-### <a id="Fills_section"></a>DEFINE FILL
-
-<a id="Fills_section"></a>
+### DEFINE FILL
 
 ```
 DEFINE FILL name [[,] FILLTYPES_MASK fill_types,]
@@ -313,17 +304,16 @@ DEFINE FILL name [[,] FILLTYPES_MASK fill_types,]
         lengthn1, ..., lengthnm
 ```
 
-### Note
+> **Note**
+>
+> This command can contain additional data definition.
 
-This command can contain additional data definition.
+See [the section called “Additional Data”](#AdditionalData_section) for details.
 
-<a id="Fills_section"></a>  
-See [the section called “Additional Data”](inline-attribute-definition.md#AdditionalData_section "Additional Data") for details.
-
-Any GDL script may include fill definitions prior to the first reference to that fill name.  
+Any GDL script may include fill definitions prior to the first reference to that fill name.
 The fill defined this way can be used only for 2D elements in the script in which it was defined and its subsequent second generation-scripts.
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/Attributes_defineFill_params1.png](../../assets/img/ac19-gdl/Attributes_defineFill_params1.png)
+![](../../assets/gdl-img/Attributes_defineFill_params1.svg)
 
 `name:`name of the fill.
 
@@ -339,13 +329,13 @@ The fill defined this way can be used only for 2D elements in the script in whic
 
 If the j bit is set, the defined fill can be used corresponding to its specified type. Default is all fills (0).
 
-`pattern definition: pattern1, pattern2, pattern3, pattern4, pattern5, pattern6, pattern7, pattern8:`  
+`pattern definition: pattern1, pattern2, pattern3, pattern4, pattern5, pattern6, pattern7, pattern8:`
 8 numbers between 0 and 255 representing binary values. Defines the bitmap pattern of the fill.
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/Attributes_defineFill_params2.png](../../assets/img/ac19-gdl/Attributes_defineFill_params2.png)
+![](../../assets/gdl-img/Attributes_defineFill_params2.svg)
 
-`spacing:`  
-hatch spacing – defines a global scaling factor for the whole fill.  
+`spacing:`
+hatch spacing - defines a global scaling factor for the whole fill.
 All values will be multiplied by this number in both the x and y direction.
 
 `angle:`global rotation angle in degrees.
@@ -360,24 +350,22 @@ All values will be multiplied by this number in both the x and y direction.
 
 `mi:`number of line parts.
 
-`lengthij:`  
-length of the line parts (the real length is spacing * lengthij). Line parts are segments and spaces following each other.  
+`lengthij:`
+length of the line parts (the real length is spacing * lengthij). Line parts are segments and spaces following each other.
 First line part is a segment, zero length means a dot.
 
-The bitmap pattern is only defined by the pattern1… pattern8 parameters and is used when the display options for Polygon Fills are set  
-to “Bitmap Pattern”. To define it, choose the smallest unit of the fill, and represent it as dots and empty spaces using a rectangular grid with 8×8 locations.  
+The bitmap pattern is only defined by the pattern1... pattern8 parameters and is used when the display options for Polygon Fills are set
+to "Bitmap Pattern". To define it, choose the smallest unit of the fill, and represent it as dots and empty spaces using a rectangular grid with 8x8 locations.
 The 8 pattern parameters are decimal representations of the binary values in the lines of the grid (a dot is 1, an empty space is 0).
 
-The vectorial hatch is defined by the second part of the fill definition as a collection of dashed lines repeated with a given frequency (frequencyi).  
-Each line of the collection is described by its direction (directioni), its offset from the origin (offset_xi, offset_yi)  
+The vectorial hatch is defined by the second part of the fill definition as a collection of dashed lines repeated with a given frequency (frequencyi).
+Each line of the collection is described by its direction (directioni), its offset from the origin (offset_xi, offset_yi)
 and the dashed line definition which contains segments and spaces with the given length (lengthij) following each other.
 
-### Note
-
-Only simple fills can be defined with the DEFINE FILL command.  
-There is no possibility to define symbol fills with this command.
-
-<a id="idm7977229424"></a>
+> **Note**
+>
+> Only simple fills can be defined with the DEFINE FILL command.
+> There is no possibility to define symbol fills with this command.
 
 **Example:**
 
@@ -408,27 +396,17 @@ pattern7 = 136   10001000 •   •
 pattern8 = 255   11111111 ••••••••
 ```
 
-<table>
-<colgroup>
-<col/>
-<col/></colgroup>
-<tbody>
-<tr>
-<td>View:</td>
-<td>Vectorial hatch:</td>
-</tr>
-<tr>
-<td>
-<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/Attributes_defineFill_ex1.png" src="../../assets/img/ac19-gdl/Attributes_defineFill_ex1.png"/></div>
-</td>
-<td>
-<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/Attributes_defineFill_ex2.png" src="../../assets/img/ac19-gdl/Attributes_defineFill_ex2.png"/></div>
-</td>
-</tr>
-</tbody>
-</table>
+<table><colgroup><col/><col/></colgroup><tbody><tr><td>
+<p>View:</p>
+</td><td>
+<p>Vectorial hatch:</p>
+</td></tr><tr><td>
+<div><img alt="" src="../../../assets/gdl-img/Attributes_defineFill_ex1.svg"/></div>
+</td><td>
+<div><img alt="" src="../../../assets/gdl-img/Attributes_defineFill_ex2.svg"/></div>
+</td></tr></tbody></table>
 
-<a id="idm7977229424"></a>
+<a id="DEFINEFILLA_gdlcommand"></a>
 
 ### DEFINE FILLA
 
@@ -446,30 +424,27 @@ DEFINE FILLA name [,] [FILLTYPES_MASK fill_types,]
         lengthn1, ..., lengthnm
 ```
 
-### Note
+> **Note**
+>
+> This command can contain additional data definition.
 
-This command can contain additional data definition.
+See [the section called “Additional Data”](#AdditionalData_section) for details.
 
-<a id="idm7977229424"></a>  
-See [the section called “Additional Data”](inline-attribute-definition.md#AdditionalData_section "Additional Data") for details.
-
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/Attributes_defineFilla_params1.png](../../assets/img/ac19-gdl/Attributes_defineFilla_params1.png)
+![](../../assets/gdl-img/Attributes_defineFilla_params1.svg)
 
 An extended DEFINE FILL statement.
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/Attributes_defineFilla_params2.png](../../assets/img/ac19-gdl/Attributes_defineFilla_params2.png)
+![](../../assets/gdl-img/Attributes_defineFilla_params2.svg)
 
-`spacing_x, spacing_y:`  
-spacing factor in the x and y direction, respectively.  
-These two parameters define a global scaling factor for the whole fill.  
+`spacing_x, spacing_y:`
+spacing factor in the x and y direction, respectively.
+These two parameters define a global scaling factor for the whole fill.
 All values in the x direction will be multiplied by spacing_x and all values in the y direction will be multiplied by spacing_y.
 
-`directional_offseti:`  
-the offset of the beginning of the next similar hatch line, measured along the line’s direction.  
-Each line of the series will be drawn at a distance defined by frequencyi with an offset defined by directional_offseti.  
+`directional_offseti:`
+the offset of the beginning of the next similar hatch line, measured along the line’s direction.
+Each line of the series will be drawn at a distance defined by frequencyi with an offset defined by directional_offseti.
 The real length of the offset will be modulated by the defined spacing.
-
-<a id="idm7977209104"></a>
 
 **Example:**
 
@@ -501,27 +476,17 @@ pat7 = 128    10000000  •
 pat8 = 232    11101000  ••• •
 ```
 
-<table>
-<colgroup>
-<col/>
-<col/></colgroup>
-<tbody>
-<tr>
-<td>View:</td>
-<td>Vectorial hatch:</td>
-</tr>
-<tr>
-<td>
-<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/Attributes_defineFilla_ex1.png" src="../../assets/img/ac19-gdl/Attributes_defineFilla_ex1.png"/></div>
-</td>
-<td>
-<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/Attributes_defineFilla_ex2.png" src="../../assets/img/ac19-gdl/Attributes_defineFilla_ex2.png"/></div>
-</td>
-</tr>
-</tbody>
-</table>
+<table><colgroup><col/><col/></colgroup><tbody><tr><td>
+<p>View:</p>
+</td><td>
+<p>Vectorial hatch:</p>
+</td></tr><tr><td>
+<div><img alt="" src="../../../assets/gdl-img/Attributes_defineFilla_ex1.svg"/></div>
+</td><td>
+<div><img alt="" src="../../../assets/gdl-img/Attributes_defineFilla_ex2.svg"/></div>
+</td></tr></tbody></table>
 
-<a id="idm7977209104"></a>
+<a id="DEFINESYMBOL_FILL_gdlcommand"></a>
 
 ### DEFINE SYMBOL_FILL
 
@@ -533,16 +498,15 @@ DEFINE SYMBOL_FILL name [,][FILLTYPES_MASK fill_types,]
         = value1, ..., namen = valuen]
 ```
 
-### Note
+> **Note**
+>
+> This command can contain additional data definition.
 
-This command can contain additional data definition.
+See [the section called “Additional Data”](#AdditionalData_section) for details.
 
-<a id="idm7977209104"></a>  
-See [the section called “Additional Data”](inline-attribute-definition.md#AdditionalData_section "Additional Data") for details.
+![](../../assets/gdl-img/Attributes_defineSymbolFill_params.svg)
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/Attributes_defineSymbolFill_params.png](../../assets/img/ac19-gdl/Attributes_defineSymbolFill_params.png)
-
-An extended DEFINE FILL statement, which allows you to include a library part drawing in a fill definition.  
+An extended DEFINE FILL statement, which allows you to include a library part drawing in a fill definition.
 The usage of macro_name and the parameters are the same as for [the CALL command](macro-objects.md#CALL_gdlcommand).
 
 `spacingx1, spacingx2:`horizontal spacings.
@@ -555,6 +519,8 @@ The usage of macro_name and the parameters are the same as for [the CALL command
 
 `macro_name:`the name of the library part.
 
+<a id="DEFINESOLID_FILL_gdlcommand"></a>
+
 ### DEFINE SOLID_FILL
 
 ```
@@ -563,11 +529,13 @@ DEFINE SOLID_FILL name [[,] FILLTYPES_MASK fill_types]
 
 Defines a solid fill.
 
-### Note
+> **Note**
+>
+> This command can contain additional data definition.
 
-This command can contain additional data definition.
+See [the section called “Additional Data”](#AdditionalData_section) for details.
 
-See [the section called “Additional Data”](inline-attribute-definition.md#AdditionalData_section "Additional Data") for details.
+<a id="DEFINEEMPTY_FILL_gdlcommand"></a>
 
 ### DEFINE EMPTY_FILL
 
@@ -577,11 +545,13 @@ DEFINE EMPTY_FILL name [[,] FILLTYPES_MASK fill_types]
 
 Defines an empty fill.
 
-### Note
+> **Note**
+>
+> This command can contain additional data definition.
 
-This command can contain additional data definition.
+See [the section called “Additional Data”](#AdditionalData_section) for details.
 
-See [the section called “Additional Data”](inline-attribute-definition.md#AdditionalData_section "Additional Data") for details.
+<a id="DEFINELINEAR_GRADIENT_FILL_gdlcommand"></a>
 
 ### DEFINE LINEAR_GRADIENT_FILL
 
@@ -591,6 +561,8 @@ DEFINE LINEAR_GRADIENT_FILL name [[,] FILLTYPES_MASK fill_types]
 
 Define linear gradient fill.
 
+<a id="DEFINERADIAL_GRADIENT_FILL_gdlcommand"></a>
+
 ### DEFINE RADIAL_GRADIENT_FILL
 
 ```
@@ -598,6 +570,8 @@ DEFINE RADIAL_GRADIENT_FILL name [[,] FILLTYPES_MASK fill_types]
 ```
 
 Define radial gradient fill.
+
+<a id="DEFINETRANSLUCENT_FILL_gdlcommand"></a>
 
 ### DEFINE TRANSLUCENT_FILL
 
@@ -609,9 +583,11 @@ DEFINE TRANSLUCENT_FILL name [[,] FILLTYPES_MASK fill_types]
 
 Define a fill, which shows the background and foreground colors in mixture defined by the given percentage value.
 
-`percentage:`  
-percentage of foreground color opacity;  
+`percentage:`
+percentage of foreground color opacity;
 0 displays background color only (like empty fill), 100 displays the foreground color only (like solid fill).
+
+<a id="DEFINEIMAGE_FILL_gdlcommand"></a>
 
 ### DEFINE IMAGE_FILL
 
@@ -631,7 +607,7 @@ Define a fill based on an image pattern.
 
 `image_mask = 1024*j<sub>11</sub> + 2048*j<sub>12</sub>`, where each j can be 0 or 1.
 
-For more information about laying out images on a surface see [the DEFINE TEXTURE command](inline-attribute-definition.md#DEFINETEXTURE_gdlcommand).
+For more information about laying out images on a surface see [the DEFINE TEXTURE command](#DEFINETEXTURE_gdlcommand).
 
 `j<sub>11</sub>:`mirroring in x direction
 
@@ -639,25 +615,24 @@ For more information about laying out images on a surface see [the DEFINE TEXTUR
 
 `image_rotangle:`rotation angle of the pattern from the normal coordinate system.
 
-### <a id="LineTypes_section"></a>Line Types
+## Line Types
 
-### <a id="LineTypes_section"></a>DEFINE LINE_TYPE
+<a id="DEFINELINE_TYPE_gdlcommand"></a>
 
-<a id="LineTypes_section"></a>
+### DEFINE LINE_TYPE
 
 ```
 DEFINE LINE_TYPE name spacing, n,
         length1, ..., lengthn
 ```
 
-### Note
+> **Note**
+>
+> This command can contain additional data definition.
 
-This command can contain additional data definition.
+See [the section called “Additional Data”](#AdditionalData_section) for details.
 
-<a id="LineTypes_section"></a>  
-See [the section called “Additional Data”](inline-attribute-definition.md#AdditionalData_section "Additional Data") for details.
-
-Any GDL script may include line type definitions prior to the first reference to that line-type name.  
+Any GDL script may include line type definitions prior to the first reference to that line-type name.
 The line type defined this way can be used only for 2D elements in the script in which it was defined and its subsequent second generation scripts.
 
 `name:`name of the line type.
@@ -666,16 +641,14 @@ The line type defined this way can be used only for 2D elements in the script in
 
 `n:`number of the line parts.
 
-`lengthi:`  
-length of the line parts (the real length is spacing * lengthi). Line parts consist of segments and spaces.  
+`lengthi:`
+length of the line parts (the real length is spacing * lengthi). Line parts consist of segments and spaces.
 First line part is a segment, zero length means a dot.
 
-### Note
-
-Only simple line types – i.e. consisting only of segments and spaces – can be defined  
-with this command, defining symbol line types can be done with [the DEFINE SYMBOL_LINE command](inline-attribute-definition.md#DEFINESYMBOL_LINE_gdlcommand).
-
-<a id="idm7977138160"></a>
+> **Note**
+>
+> Only simple line types - i.e. consisting only of segments and spaces - can be defined
+> with this command, defining symbol line types can be done with [the DEFINE SYMBOL_LINE command](#DEFINESYMBOL_LINE_gdlcommand).
 
 **Example:**
 
@@ -684,7 +657,7 @@ DEFINE LINE_TYPE "line - - ." 1,
         6, 0.005, 0.002, 0.001, 0.002, 0.0, 0.002
 ```
 
-<a id="idm7977138160"></a>
+<a id="DEFINESYMBOL_LINE_gdlcommand"></a>
 
 ### DEFINE SYMBOL_LINE
 
@@ -694,50 +667,49 @@ DEFINE SYMBOL_LINE name dash, gap, macro_name PARAMETERS [name1 = value1,
         namen = valuen]
 ```
 
-### Note
+> **Note**
+>
+> This command can contain additional data definition.
 
-This command can contain additional data definition.
+See [the section called “Additional Data”](#AdditionalData_section) for details.
 
-<a id="idm7977138160"></a>  
-See [the section called “Additional Data”](inline-attribute-definition.md#AdditionalData_section "Additional Data") for details.
-
-An extended DEFINE LINE statement, which allows you to include a library part drawing in a line definition.  
+An extended DEFINE LINE statement, which allows you to include a library part drawing in a line definition.
 The usage of macro_name and the parameters are the same as for [the CALL command](macro-objects.md#CALL_gdlcommand).
 
 `dash:`scale of both line components.
 
 `gap:`gap between each component.
 
-### <a id="TextStylesandTextBlocks_section"></a>Text Styles and Text Blocks
+## Text Styles and Text Blocks
 
-### <a id="TextStylesandTextBlocks_section"></a>DEFINE STYLE
+<a id="DEFINESTYLE_gdlcommand"></a>
 
-<a id="TextStylesandTextBlocks_section"></a>
+### DEFINE STYLE
 
 ```
 DEFINE STYLE name font_family, size, anchor, face_code
 ```
 
-<a id="TextStylesandTextBlocks_section"></a>Recommended to be used with the [`TEXT2`](text-element.md#TEXT2_gdlcommand) and [`TEXT`](3d-text-elements.md#TEXT_gdlcommand) commands.
+Recommended to be used with the [`TEXT2`](text-element.md#TEXT2_gdlcommand) and [`TEXT`](3d-text-elements.md#TEXT_gdlcommand) commands.
 
-GDL scripts may include style definitions prior to the first reference to that style name.  
+GDL scripts may include style definitions prior to the first reference to that style name.
 The style defined this way can be used only in the script in which it was defined and its subsequent second generation scripts.
 
 `name:`name of the style.
 
 `font_family:`name of the used font family (e.g., Garamond).
 
-`size:`height of the “l” character in millimeters in paper space or meters in model space.
+`size:`height of the "l" character in millimeters in paper space or meters in model space.
 
 If the defined style is used with the TEXT2 and TEXT commands, size means character heights in millimeters.
 
-If used with PARAGRAPH strings in the RICHTEXT2 and RICHTEXT commands,  
-size meaning millimeters or meters depends on the fixed_height parameter of the TEXTBLOCK definition,  
+If used with PARAGRAPH strings in the RICHTEXT2 and RICHTEXT commands,
+size meaning millimeters or meters depends on the fixed_height parameter of the TEXTBLOCK definition,
 while the outline and shadow face_code values and the anchor values are not effective.
 
 `anchor:`code of the position point in the text.
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/Attributes_anchor.png](../../assets/img/ac19-gdl/Attributes_anchor.png)
+![](../../assets/gdl-img/Attributes_anchor.svg)
 
 `face_code:`a combination of the following values:
 
@@ -751,13 +723,15 @@ while the outline and shadow face_code values and the anchor values are not effe
 
 If face_code = 0, then style is normal.
 
+<a id="DEFINESTYLE2_gdlcommand"></a>
+
 ### DEFINE STYLE{2}
 
 ```
 DEFINE STYLE{2} name font_family, size, face_code
 ```
 
-New version of style definition, recommended to be used with [`PARAGRAPH`](inline-attribute-definition.md#PARAGRAPH_gdlcommand) definitions.
+New version of style definition, recommended to be used with [`PARAGRAPH`](#PARAGRAPH_gdlcommand) definitions.
 
 `name:`name of the style.
 
@@ -783,10 +757,12 @@ New version of style definition, recommended to be used with [`PARAGRAPH`](inlin
 
 If face_code = 0, then style is normal.
 
-If the defined style is used with [the TEXT2 command](text-element.md#TEXT2_gdlcommand), size means character heights in millimeters,  
-while the superscript, subscript and strikethrough face_code values are not effective.  
-If used with PARAGRAPH strings in the RICHTEXT2 and RICHTEXT commands,  
+If the defined style is used with [the TEXT2 command](text-element.md#TEXT2_gdlcommand), size means character heights in millimeters,
+while the superscript, subscript and strikethrough face_code values are not effective.
+If used with PARAGRAPH strings in the RICHTEXT2 and RICHTEXT commands,
 size meaning millimeters or meters depends on the fixed_height parameter of the TEXTBLOCK definition.
+
+<a id="PARAGRAPH_gdlcommand"></a>
 
 ### PARAGRAPH
 
@@ -812,20 +788,20 @@ PARAGRAPH name alignment, firstline_indent,
 ENDPARAGRAPH
 ```
 
-GDL scripts may include paragraph definitions prior to the first reference to that paragraph name.  
-The paragraph defined this way can be used only in the script in which it was defined and its subsequent second generation scripts.  
-A paragraph is defined to be a sequence of an arbitrary number of strings (max 256 characters long each) with different attributes:  
-style, pen and surface (3D).  
-If no attributes are specified inside the paragraph definition, actual (or default) attributes are used.  
-The new lines included in a paragraph string (using the special character ‘n’) will automatically split the string  
-into identical paragraphs, each containing one line.  
-Paragraph definitions can be referenced by name in [the TEXTBLOCK command](inline-attribute-definition.md#TEXTBLOCK_gdlcommand).  
-All length type parameters (firstline_indent, left_indent, right_indent, tab_position) meaning millimeters or meters  
+GDL scripts may include paragraph definitions prior to the first reference to that paragraph name.
+The paragraph defined this way can be used only in the script in which it was defined and its subsequent second generation scripts.
+A paragraph is defined to be a sequence of an arbitrary number of strings (max 256 characters long each) with different attributes:
+style, pen and material (3D).
+If no attributes are specified inside the paragraph definition, actual (or default) attributes are used.
+The new lines included in a paragraph string (using the special character '\n') will automatically split the string
+into identical paragraphs, each containing one line.
+Paragraph definitions can be referenced by name in [the TEXTBLOCK command](#TEXTBLOCK_gdlcommand).
+All length type parameters (firstline_indent, left_indent, right_indent, tab_position) meaning millimeters or meters
 depends on the fixed_height parameter of the TEXTBLOCK definition.
 
-`name:`  
-name of the paragraph. Can be either string or integer.  
-Integer identifiers works only with [the TEXTBLOCK_ command](inline-attribute-definition.md#TEXTBLOCK__gdlcommand)
+`name:`
+name of the paragraph. Can be either string or integer.
+Integer identifiers works only with [the TEXTBLOCK_ command](#TEXTBLOCK__gdlcommand)
 
 `alignment:`alignment of the paragraph strings. Possible values:
 
@@ -843,18 +819,20 @@ Integer identifiers works only with [the TEXTBLOCK_ command](inline-attribute-de
 
 `right_indent:`right indentation, in mm or m in model space.
 
-`line_spacing:`  
-line spacing factor. The default distance between the lines (character size + distance to the next line)  
+`line_spacing:`
+line spacing factor. The default distance between the lines (character size + distance to the next line)
 defined by the actual style will be multiplied by this number.
 
-`tab_positioni:`  
-consecutive tabulator positions (each relative to the beginning of the paragraph), in mm or m in model space.  
-Tabulators in the paragraph strings will snap to these positions.  
-If no tabulator positions are specified, default values are used (12.7 mm).  
-Works only with ‘t’ special character.
+`tab_positioni:`
+consecutive tabulator positions (each relative to the beginning of the paragraph), in mm or m in model space.
+Tabulators in the paragraph strings will snap to these positions.
+If no tabulator positions are specified, default values are used (12.7 mm).
+Works only with '\t' special character.
 
-`stringi:`  
+`stringi:`
 part of the text. Can be either constant string or string type parameter.
+
+<a id="TEXTBLOCK_gdlcommand"></a>
 
 ### TEXTBLOCK
 
@@ -863,11 +841,11 @@ TEXTBLOCK name width, anchor, angle, width_factor, charspace_factor, fixed_heigh
         'string_expr1' [, 'string_expr2', ...]
 ```
 
-Textblock definition. GDL scripts may include textblock definitions prior to the first reference to that textblock name.  
-The textblock defined this way can be used only in the script in which it was defined and its subsequent second generation scripts.  
-A textblock is defined to be a sequence of an arbitrary number of strings or paragraphs which can be placed  
-using [the RICHTEXT2 command](text-element.md#RICHTEXT2_gdlcommand) and [the RICHTEXT command](3d-text-elements.md#RICHTEXT_gdlcommand).  
-Use the REQUEST (“TEXTBLOCK_INFO”, …) function to obtain information on the calculated width and height of a textblock.
+Textblock definition. GDL scripts may include textblock definitions prior to the first reference to that textblock name.
+The textblock defined this way can be used only in the script in which it was defined and its subsequent second generation scripts.
+A textblock is defined to be a sequence of an arbitrary number of strings or paragraphs which can be placed
+using [the RICHTEXT2 command](text-element.md#RICHTEXT2_gdlcommand) and [the RICHTEXT command](3d-text-elements.md#RICHTEXT_gdlcommand).
+Use [the "TEXTBLOCK_INFO" REQUEST](request-options.md#TEXTBLOCK_INFO_gdlrequest) to obtain information on the calculated width and height of a textblock.
 
 `name:`name of the textblock, string type value.
 
@@ -875,7 +853,7 @@ Use the REQUEST (“TEXTBLOCK_INFO”, …) function to obtain information on th
 
 `anchor:`code of the position point in the text.
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/Attributes_anchor.png](../../assets/img/ac19-gdl/Attributes_anchor.png)
+![](../../assets/gdl-img/Attributes_anchor.svg)
 
 `angle:`rotation angle of the textblock in degrees.
 
@@ -891,6 +869,8 @@ Use the REQUEST (“TEXTBLOCK_INFO”, …) function to obtain information on th
 
 `string_expri:`means paragraph name if it was previously defined, simple string otherwise (with default paragraph parameters).
 
+<a id="TEXTBLOCK__gdlcommand"></a>
+
 ### TEXTBLOCK_
 
 ```
@@ -898,23 +878,22 @@ TEXTBLOCK_ name width, anchor, angle, width_factor, charspace_factor, fixed_heig
         'expr_1' [, 'expr_2', ..., 'expr_n']
 ```
 
-Similar to [the TEXTBLOCK command](inline-attribute-definition.md#TEXTBLOCK_gdlcommand).  
+Similar to [the TEXTBLOCK command](#TEXTBLOCK_gdlcommand).
 The meaning of all the parameters are the same, with the following additions:
 
 `expr_i:`paragraph names can be either string or integer types within one textblock.
 
 `n:`number of listed expr_i names
 
-### <a id="AdditionalData_section"></a>Additional Data
-
-<a id="AdditionalData_section"></a>  
-Attribute definitions can contain optional additional data definitions after the ADDITIONAL_DATA keyword.  
-The additional data must be entered after the previously defined parameters of the attribute command.  
-An additional data has a name (namei) and a value (valuei), which can be an expression of any type, even an array.  
-If a string parameter name ends with the substring “_file”, its value is considered to be a file name and will be included in the archive project.  
-Different meanings of additional data can be defined and used by the executing application.
-
 <a id="AdditionalData_section"></a>
+
+## Additional Data
+
+Attribute definitions can contain optional additional data definitions after the ADDITIONAL_DATA keyword.
+The additional data must be entered after the previously defined parameters of the attribute command.
+An additional data has a name (namei) and a value (valuei), which can be an expression of any type, even an array.
+If a string parameter name ends with the substring "_file", its value is considered to be a file name and will be included in the archive project.
+Different meanings of additional data can be defined and used by the executing application.
 
 Additional data definition is available in the following commands:
 

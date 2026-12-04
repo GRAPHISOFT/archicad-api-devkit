@@ -109,7 +109,7 @@ Available simple shaders:
 <tr>
 <td>Gradient</td>
 <td>Color</td>
-<td><a href="data-structures-for-parameters.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -216,7 +216,7 @@ Available simple shaders:
 <tr>
 <td>Space</td>
 <td>Space</td>
-<td><a href="possible-values-for-predefined-types.md#ArtSpaceEnum">ArtSpaceEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#ArtSpaceEnum">ArtSpaceEnum</a></td>
 <td>World</td>
 <td>Click on type…</td>
 </tr>
@@ -295,7 +295,7 @@ Available simple shaders:
 <tr>
 <td>Algorithm</td>
 <td>Algorithm</td>
-<td><a href="possible-values-for-predefined-types.md#BacklightAlgorithmEnum">BacklightAlgorithmEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#BacklightAlgorithmEnum">BacklightAlgorithmEnum</a></td>
 <td>Internal</td>
 <td>Click on type…</td>
 </tr>
@@ -416,7 +416,7 @@ Available simple shaders:
 <tr>
 <td>BrickColor</td>
 <td>Brick Color</td>
-<td><a href="data-structures-for-parameters.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -430,14 +430,14 @@ Available simple shaders:
 <tr>
 <td>BrickTextureDet</td>
 <td>Brick Texture Details</td>
-<td><a href="data-structures-for-parameters.md#BrTexDet">BrTexDet</a></td>
+<td><a href="../data-structures-for-parameters/#BrTexDet">BrTexDet</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
 <tr>
 <td>AltBrickColor</td>
 <td>Alt. Brick Color</td>
-<td><a href="data-structures-for-parameters.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -451,7 +451,7 @@ Available simple shaders:
 <tr>
 <td>AltBrickTextureDet</td>
 <td>Alt. Texture Details</td>
-<td><a href="data-structures-for-parameters.md#AltTexDet">AltTexDet</a></td>
+<td><a href="../data-structures-for-parameters/#AltTexDet">AltTexDet</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -493,7 +493,7 @@ Available simple shaders:
 <tr>
 <td>GapColor</td>
 <td>Gap Color</td>
-<td><a href="data-structures-for-parameters.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -507,7 +507,7 @@ Available simple shaders:
 <tr>
 <td>GapTextureDet</td>
 <td>Gap Texture Details</td>
-<td><a href="data-structures-for-parameters.md#GapTexDet">GapTexDet</a></td>
+<td><a href="../data-structures-for-parameters/#GapTexDet">GapTexDet</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -598,7 +598,7 @@ Available simple shaders:
 <tr>
 <td>DirtColor</td>
 <td>Dirt Color</td>
-<td><a href="data-structures-for-parameters.md#GradientRGBA">GradientRGBA</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGBA">GradientRGBA</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -647,7 +647,7 @@ Available simple shaders:
 <tr>
 <td>DirtColTextDet</td>
 <td>Dirt Texture Details</td>
-<td><a href="data-structures-for-parameters.md#DirtTexDet">DirtTexDet</a></td>
+<td><a href="../data-structures-for-parameters/#DirtTexDet">DirtTexDet</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -691,28 +691,28 @@ Available simple shaders:
 <tr>
 <td>Shadow</td>
 <td>Shadow</td>
-<td><a href="data-structures-for-parameters.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
 <tr>
 <td>Diffuse</td>
 <td>Diffuse</td>
-<td><a href="data-structures-for-parameters.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
 <tr>
 <td>Specular</td>
 <td>Specular</td>
-<td><a href="data-structures-for-parameters.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
 <tr>
 <td>Illumination</td>
 <td>Illumination</td>
-<td><a href="data-structures-for-parameters.md#GradientGS">GradientGS</a></td>
+<td><a href="../data-structures-for-parameters/#GradientGS">GradientGS</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -775,14 +775,14 @@ Available simple shaders:
 <tr>
 <td>ShadowType</td>
 <td>Shadows Type</td>
-<td><a href="possible-values-for-predefined-types.md#CelShadowTypeEnum">CelShadowTypeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#CelShadowTypeEnum">CelShadowTypeEnum</a></td>
 <td>Multiply</td>
 <td>Click on type…</td>
 </tr>
 <tr>
 <td>ShadowMode</td>
 <td>Shadows Mode</td>
-<td><a href="possible-values-for-predefined-types.md#CelShadowModeEnum">CelShadowModeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#CelShadowModeEnum">CelShadowModeEnum</a></td>
 <td>Normal</td>
 <td>Click on type…</td>
 </tr>
@@ -833,7 +833,7 @@ Available simple shaders:
 <tr>
 <td>SampleType</td>
 <td>Sample Type</td>
-<td><a href="possible-values-for-predefined-types.md#ChanLumSampleTypeEnum">ChanLumSampleTypeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#ChanLumSampleTypeEnum">ChanLumSampleTypeEnum</a></td>
 <td>Area</td>
 <td>Click on type…</td>
 </tr>
@@ -928,7 +928,7 @@ Available simple shaders:
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="data-structures-for-parameters.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -1002,7 +1002,7 @@ Available simple shaders:
 <tr>
 <td>Input</td>
 <td>Input</td>
-<td><a href="possible-values-for-predefined-types.md#ColorizerInputEnum">ColorizerInputEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#ColorizerInputEnum">ColorizerInputEnum</a></td>
 <td>Luminance</td>
 <td>Click on type…</td>
 </tr>
@@ -1023,7 +1023,7 @@ Available simple shaders:
 <tr>
 <td>Gradient</td>
 <td>Gradient</td>
-<td><a href="data-structures-for-parameters.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -1046,7 +1046,7 @@ Available simple shaders:
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="data-structures-for-parameters.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -1090,14 +1090,14 @@ Available simple shaders:
 <tr>
 <td>Type</td>
 <td>Type</td>
-<td><a href="possible-values-for-predefined-types.md#DisorterTypeEnum">DisorterTypeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#DisorterTypeEnum">DisorterTypeEnum</a></td>
 <td>Directional</td>
 <td>Click on type…</td>
 </tr>
 <tr>
 <td>Wrap</td>
 <td>Wrap</td>
-<td><a href="possible-values-for-predefined-types.md#DisorterWrapEnum">DisorterWrapEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#DisorterWrapEnum">DisorterWrapEnum</a></td>
 <td>Cycle</td>
 <td>Click on type…</td>
 </tr>
@@ -1234,7 +1234,7 @@ Available simple shaders:
 <tr>
 <td>Space</td>
 <td>Space</td>
-<td><a href="possible-values-for-predefined-types.md#FalloffSpaceEnum">FalloffSpaceEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#FalloffSpaceEnum">FalloffSpaceEnum</a></td>
 <td>Object</td>
 <td>Click on type…</td>
 </tr>
@@ -1248,7 +1248,7 @@ Available simple shaders:
 <tr>
 <td>Gradient</td>
 <td>Gradient</td>
-<td><a href="data-structures-for-parameters.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -1364,7 +1364,7 @@ Available simple shaders:
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="data-structures-for-parameters.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -1417,7 +1417,7 @@ TFrequencyT FrequencyFloat1.0
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="data-structures-for-parameters.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -1454,14 +1454,14 @@ TFrequencyT FrequencyFloat1.0
 <tr>
 <td>Render</td>
 <td>Render</td>
-<td><a href="possible-values-for-predefined-types.md#FresnelRenderEnum">FresnelRenderEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#FresnelRenderEnum">FresnelRenderEnum</a></td>
 <td>FrontAndBlack</td>
 <td>Click on type…</td>
 </tr>
 <tr>
 <td>Gradient</td>
 <td>Gradient</td>
-<td><a href="data-structures-for-parameters.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -1475,7 +1475,7 @@ TFrequencyT FrequencyFloat1.0
 <tr>
 <td>Preset</td>
 <td>Preset</td>
-<td><a href="possible-values-for-predefined-types.md#PhysicalFresnelPresetEnum">PhysicalFresnelPresetEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#PhysicalFresnelPresetEnum">PhysicalFresnelPresetEnum</a></td>
 <td>Water</td>
 <td>Click on type…</td>
 </tr>
@@ -1512,7 +1512,7 @@ TFrequencyT FrequencyFloat1.0
 <tr>
 <td>Mode</td>
 <td>Mode</td>
-<td><a href="possible-values-for-predefined-types.md#FusionModeEnum">FusionModeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#FusionModeEnum">FusionModeEnum</a></td>
 <td>Normal</td>
 <td>Click on type…</td>
 </tr>
@@ -1584,7 +1584,7 @@ TFrequencyT FrequencyFloat1.0
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="data-structures-for-parameters.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -1621,14 +1621,14 @@ TFrequencyT FrequencyFloat1.0
 <tr>
 <td>Gradient</td>
 <td>Gradient</td>
-<td><a href="data-structures-for-parameters.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
 <tr>
 <td>Type</td>
 <td>Type</td>
-<td><a href="possible-values-for-predefined-types.md#GradientTypeEnum">GradientTypeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientTypeEnum">GradientTypeEnum</a></td>
 <td>2D_U</td>
 <td>Click on type…</td>
 </tr>
@@ -1712,7 +1712,7 @@ TFrequencyT FrequencyFloat1.0
 <tr>
 <td>Space</td>
 <td>Space</td>
-<td><a href="possible-values-for-predefined-types.md#GradientSpaceEnum">GradientSpaceEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientSpaceEnum">GradientSpaceEnum</a></td>
 <td>Object</td>
 <td>Click on type…</td>
 </tr>
@@ -1945,28 +1945,28 @@ TFrequencyT FrequencyFloat1.0
 <tr>
 <td>Shadow</td>
 <td>Shadow</td>
-<td><a href="data-structures-for-parameters.md#GradientGS">GradientGS</a></td>
+<td><a href="../data-structures-for-parameters/#GradientGS">GradientGS</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
 <tr>
 <td>Diffuse</td>
 <td>Diffuse</td>
-<td><a href="data-structures-for-parameters.md#GradientGS">GradientGS</a></td>
+<td><a href="../data-structures-for-parameters/#GradientGS">GradientGS</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
 <tr>
 <td>Specular</td>
 <td>Specular</td>
-<td><a href="data-structures-for-parameters.md#GradientGS">GradientGS</a></td>
+<td><a href="../data-structures-for-parameters/#GradientGS">GradientGS</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
 <tr>
 <td>Illumination</td>
 <td>Illumination</td>
-<td><a href="data-structures-for-parameters.md#GradientGS">GradientGS</a></td>
+<td><a href="../data-structures-for-parameters/#GradientGS">GradientGS</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -2045,7 +2045,7 @@ TFrequencyT FrequencyFloat1.0
 <tr>
 <td>Sampling</td>
 <td>Sampling</td>
-<td><a href="possible-values-for-predefined-types.md#SamplingEnum">SamplingEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#SamplingEnum">SamplingEnum</a></td>
 <td>MIP</td>
 <td>Click on type…</td>
 </tr>
@@ -2154,7 +2154,7 @@ TFrequencyT FrequencyFloat1.0
 <tr>
 <td>DiffAlgorithm</td>
 <td>Diffuse Algorithm</td>
-<td><a href="possible-values-for-predefined-types.md#LumasAlgorithmEnum">LumasAlgorithmEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#LumasAlgorithmEnum">LumasAlgorithmEnum</a></td>
 <td>Internal</td>
 <td>Click on type…</td>
 </tr>
@@ -2336,7 +2336,7 @@ TFrequencyT FrequencyFloat1.0
 <tr>
 <td>Projection</td>
 <td>Projection</td>
-<td><a href="possible-values-for-predefined-types.md#LumasAlgorithmEnum">LumasAlgorithmEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#LumasAlgorithmEnum">LumasAlgorithmEnum</a></td>
 <td>ShrinkWrap</td>
 <td>Click on type…</td>
 </tr>
@@ -2450,7 +2450,7 @@ TFrequencyT FrequencyFloat1.0
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="data-structures-for-parameters.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -2487,7 +2487,7 @@ TFrequencyT FrequencyFloat1.0
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="data-structures-for-parameters.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -2538,7 +2538,7 @@ TFrequencyT FrequencyFloat1.0
 <tr>
 <td>Noise</td>
 <td>Noise</td>
-<td><a href="possible-values-for-predefined-types.md#NoiseShaderNoisesEnum">NoiseShaderNoisesEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#NoiseShaderNoisesEnum">NoiseShaderNoisesEnum</a></td>
 <td>Noise</td>
 <td>Click on type…</td>
 </tr>
@@ -2552,7 +2552,7 @@ TFrequencyT FrequencyFloat1.0
 <tr>
 <td>Space</td>
 <td>Space</td>
-<td><a href="possible-values-for-predefined-types.md#NoiseSpaceEnum">NoiseSpaceEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#NoiseSpaceEnum">NoiseSpaceEnum</a></td>
 <td>Texture</td>
 <td>-100000…100000</td>
 </tr>
@@ -2689,7 +2689,7 @@ TFrequencyT FrequencyFloat1.0
 <tr>
 <td>Filter</td>
 <td>Filter</td>
-<td><a href="possible-values-for-predefined-types.md#NormFilterEnum">NormFilterEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#NormFilterEnum">NormFilterEnum</a></td>
 <td>Condensed</td>
 <td>Click on type…</td>
 </tr>
@@ -2775,7 +2775,7 @@ TFrequencyT FrequencyFloat1.0
 <tr>
 <td>StoneColor</td>
 <td>Stone Color</td>
-<td><a href="data-structures-for-parameters.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -2796,7 +2796,7 @@ TFrequencyT FrequencyFloat1.0
 <tr>
 <td>GapColor</td>
 <td>Gap Color</td>
-<td><a href="data-structures-for-parameters.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -2817,7 +2817,7 @@ TFrequencyT FrequencyFloat1.0
 <tr>
 <td>SmudgyColor</td>
 <td>Smudgy Color</td>
-<td><a href="data-structures-for-parameters.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -2898,7 +2898,7 @@ TFrequencyT FrequencyFloat1.0
 <tr>
 <td>Type</td>
 <td>Type</td>
-<td><a href="possible-values-for-predefined-types.md#PlanetTypeEnum">PlanetTypeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#PlanetTypeEnum">PlanetTypeEnum</a></td>
 <td>Saturn</td>
 <td>Click on type…</td>
 </tr>
@@ -2965,7 +2965,7 @@ TFrequencyT FrequencyFloat1.0
 <tr>
 <td>Projection</td>
 <td>Projection</td>
-<td><a href="possible-values-for-predefined-types.md#ProjectorProjectionEnum">ProjectorProjectionEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#ProjectorProjectionEnum">ProjectorProjectionEnum</a></td>
 <td>Spherical</td>
 <td>Click on type…</td>
 </tr>
@@ -3051,7 +3051,7 @@ TFrequencyT FrequencyFloat1.0
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="data-structures-for-parameters.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -3088,7 +3088,7 @@ TFrequencyT FrequencyFloat1.0
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="data-structures-for-parameters.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -3125,7 +3125,7 @@ TFrequencyT FrequencyFloat1.0
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="data-structures-for-parameters.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -3183,14 +3183,14 @@ TFrequencyT FrequencyFloat1.0
 <tr>
 <td>OutOfRange</td>
 <td>Out Of Range Type</td>
-<td><a href="possible-values-for-predefined-types.md#SpectralOutOfRangeEnum">SpectralOutOfRangeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#SpectralOutOfRangeEnum">SpectralOutOfRangeEnum</a></td>
 <td>Stop</td>
 <td>Click on type…</td>
 </tr>
 <tr>
 <td>Spectrum</td>
 <td>Spectrum</td>
-<td><a href="data-structures-for-parameters.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -3232,7 +3232,7 @@ TFrequencyT FrequencyFloat1.0
 <tr>
 <td>FrontSide</td>
 <td>Front Side</td>
-<td><a href="possible-values-for-predefined-types.md#SpectralFrontSideEnum">SpectralFrontSideEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#SpectralFrontSideEnum">SpectralFrontSideEnum</a></td>
 <td>ZX</td>
 <td>Click on type…</td>
 </tr>
@@ -3255,7 +3255,7 @@ TFrequencyT FrequencyFloat1.0
 <tr>
 <td>Shape</td>
 <td>Shape</td>
-<td><a href="possible-values-for-predefined-types.md#SpotShapeEnum">SpotShapeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#SpotShapeEnum">SpotShapeEnum</a></td>
 <td>Circle</td>
 <td>Click on type…</td>
 </tr>
@@ -3311,28 +3311,28 @@ TFrequencyT FrequencyFloat1.0
 <tr>
 <td>Shadow</td>
 <td>Shadow</td>
-<td><a href="data-structures-for-parameters.md#GradientGS">GradientGS</a></td>
+<td><a href="../data-structures-for-parameters/#GradientGS">GradientGS</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
 <tr>
 <td>Diffuse</td>
 <td>Diffuse</td>
-<td><a href="data-structures-for-parameters.md#GradientGS">GradientGS</a></td>
+<td><a href="../data-structures-for-parameters/#GradientGS">GradientGS</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
 <tr>
 <td>Specular</td>
 <td>Specular</td>
-<td><a href="data-structures-for-parameters.md#GradientGS">GradientGS</a></td>
+<td><a href="../data-structures-for-parameters/#GradientGS">GradientGS</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
 <tr>
 <td>Illumination</td>
 <td>Illumination</td>
-<td><a href="data-structures-for-parameters.md#GradientGS">GradientGS</a></td>
+<td><a href="../data-structures-for-parameters/#GradientGS">GradientGS</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -3394,7 +3394,7 @@ No parameters for this type.
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="data-structures-for-parameters.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -3487,7 +3487,7 @@ No parameters for this type.
 <tr>
 <td>Pattern</td>
 <td>Pattern</td>
-<td><a href="possible-values-for-predefined-types.md#TilesPatternEnum">TilesPatternEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#TilesPatternEnum">TilesPatternEnum</a></td>
 <td>Squares</td>
 <td>Click on type…</td>
 </tr>
@@ -3522,7 +3522,7 @@ No parameters for this type.
 <tr>
 <td>Orientation</td>
 <td>Orientation</td>
-<td><a href="possible-values-for-predefined-types.md#TilesOrientationEnum">TilesOrientationEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#TilesOrientationEnum">TilesOrientationEnum</a></td>
 <td>U</td>
 <td>Click on type…</td>
 </tr>
@@ -3587,7 +3587,7 @@ No parameters for this type.
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="data-structures-for-parameters.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -3624,7 +3624,7 @@ No parameters for this type.
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="data-structures-for-parameters.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -3682,7 +3682,7 @@ No parameters for this type.
 <tr>
 <td>Direction</td>
 <td>Direction</td>
-<td><a href="possible-values-for-predefined-types.md#WeathDirEnum">WeathDirEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#WeathDirEnum">WeathDirEnum</a></td>
 <td>PlusU</td>
 <td>Click on type…</td>
 </tr>
@@ -3703,7 +3703,7 @@ No parameters for this type.
 <tr>
 <td>Weighting</td>
 <td>Weighting</td>
-<td><a href="possible-values-for-predefined-types.md#WeathWeighEnum">WeathWeighEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#WeathWeighEnum">WeathWeighEnum</a></td>
 <td>None</td>
 <td></td>
 </tr>
@@ -3747,7 +3747,7 @@ No parameters for this type.
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="data-structures-for-parameters.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>

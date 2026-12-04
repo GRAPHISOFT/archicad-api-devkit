@@ -44,13 +44,13 @@ The new format in which libraries are released to users from Archicad 28 onwards
 <tr>
 <td><span data-id="0b61d150-e1f7-4768-b044-2970bf69e95e" data-mark-annotation-type="inlineComment" data-mark-type="annotation">package.info</span></td>
 <td>mandatory</td>
-<td>As libpartdata.xml is the summary of a library part, the package.info is the summary of a library package. See more on this in <a href="libpack-info-files-2.md"><span><span>Libpack info files</span></span></a></td>
+<td>As libpartdata.xml is the summary of a library part, the package.info is the summary of a library package. See more on this in <a href="../libpack-info-files-2/"><span><span>Libpack info files</span></span></a></td>
 <td rowspan="2">UTF-8 encoding without BOM</td>
 </tr>
 <tr>
 <td>localizationData.info</td>
 <td>optional unless referred to in package.info</td>
-<td>Describes the .libpack’s behavior in different localization settings. Refers to mappingDefinitions.json, pathnametables, and dictionaries, if applicable. See more on this in <em><span><span>Changing libpack language </span></span></em><span><span>section of the <a href="https://graphisoft.com/resources-and-support/downloads/?section=bim-content">User Documentation</a></span></span>. For technical details, visit <a href="libpack-info-files-2.md"><span><span>Libpack info files</span></span></a>.</td>
+<td>Describes the .libpack’s behavior in different localization settings. Refers to mappingDefinitions.json, pathnametables, and dictionaries, if applicable. See more on this in <em><span><span>Changing libpack language </span></span></em><span><span>section of the <a href="https://graphisoft.com/resources-and-support/downloads/?section=bim-content">User Documentation</a></span></span>. For technical details, visit <a href="../libpack-info-files-2/"><span><span>Libpack info files</span></span></a>.</td>
 </tr>
 <tr>
 <td>Localization folder</td>
@@ -85,7 +85,7 @@ The new format in which libraries are released to users from Archicad 28 onwards
 </tr>
 <tr>
 <td><span data-id="0c5d85b7-f7a7-47a5-a03e-18e163f501d8" data-mark-annotation-type="inlineComment" data-mark-type="annotation">mappingDefinitions.json</span></td>
-<td>Needed to change library part parameter defaults (<em><span><span>Setting library part defaults </span></span></em><span><span>section of the <a href="https://graphisoft.com/resources-and-support/downloads/?section=bim-content">User Documentation</a></span></span>). Archicad uses it to communicate between the library parts’ parameters and the MappingValueTable.json loaded into the project. It can be created by hand or automatically during the build process if any library parts have parammapping.xml (<a href="creating-parammapping-xml-and-mappingdefinitions-json.md"><span><span>Creating parammapping.xml and MappingDefinitions.json</span></span></a>).</td>
+<td>Needed to change library part parameter defaults (<em><span><span>Setting library part defaults </span></span></em><span><span>section of the <a href="https://graphisoft.com/resources-and-support/downloads/?section=bim-content">User Documentation</a></span></span>). Archicad uses it to communicate between the library parts’ parameters and the MappingValueTable.json loaded into the project. It can be created by hand or automatically during the build process if any library parts have parammapping.xml (<a href="../creating-parammapping-xml-and-mappingdefinitions-json/"><span><span>Creating parammapping.xml and MappingDefinitions.json</span></span></a>).</td>
 </tr>
 </tbody>
 </table>

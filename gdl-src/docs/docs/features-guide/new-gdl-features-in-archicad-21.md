@@ -27,31 +27,31 @@ Existing commands are extended and new ones are introduced to support this featu
 
 Global variables have been added or enhanced to support building material data.
 
-`WALL_BMAT`: building material index of the wall, see [Wall Globals section](../reference-guide/wall-door-window-and-wall-end-parameters.md)
+`WALL_BMAT`: building material index of the wall, see [Wall Globals section](../reference-guide/window-door-and-wall-end-parameters.md)
 
-`WALL_SKINS_PARAMS`: building material index added to the array, see [Wall Globals section](../reference-guide/wall-door-window-and-wall-end-parameters.md)
+`WALL_SKINS_PARAMS`: building material index added to the array, see [Wall Globals section](../reference-guide/window-door-and-wall-end-parameters.md)
 
-`COLU_CORE_BMAT`: building material index of the column core, see [Column Globals section](../reference-guide/column-beam-and-slab-parameters.md)
+`COLU_CORE_BMAT`: building material index of the column core, see [Column Globals section](../reference-guide/column-parameters-available-for-listing-and-labels-only.md)
 
-`COLU_VENEER_BMAT`: building material index of the column veneer, see [Column Globals section](../reference-guide/column-beam-and-slab-parameters.md)
+`COLU_VENEER_BMAT`: building material index of the column veneer, see [Column Globals section](../reference-guide/column-parameters-available-for-listing-and-labels-only.md)
 
-`BEAM_BMAT`: building material index of the beam, see [Beam Globals section](../reference-guide/column-beam-and-slab-parameters.md)
+`BEAM_BMAT`: building material index of the beam, see [Beam Globals section](../reference-guide/column-parameters-available-for-listing-and-labels-only.md)
 
-`SLAB_BMAT`: building material index of the slab, see [Slab Globals section](../reference-guide/column-beam-and-slab-parameters.md)
+`SLAB_BMAT`: building material index of the slab, see [Slab Globals section](../reference-guide/column-parameters-available-for-listing-and-labels-only.md)
 
-`SLAB_SKINS_PARAMS`: building material index added to the array, see [Slab Globals section](../reference-guide/column-beam-and-slab-parameters.md)
+`SLAB_SKINS_PARAMS`: building material index added to the array, see [Slab Globals section](../reference-guide/column-parameters-available-for-listing-and-labels-only.md)
 
-`ROOF_BMAT`: building material index of the roof, see [Roof Globals section](../reference-guide/roof-shell-skylight-parameters.md)
+`ROOF_BMAT`: building material index of the roof, see [Roof Globals section](../reference-guide/roof-parameters-available-for-listing-and-labels-only.md)
 
-`ROOF_SKINS_PARAMS`: building material index added to the array, see [Roof Globals section](../reference-guide/roof-shell-skylight-parameters.md)
+`ROOF_SKINS_PARAMS`: building material index added to the array, see [Roof Globals section](../reference-guide/roof-parameters-available-for-listing-and-labels-only.md)
 
-`MESH_BMAT`: building material index of the mesh, see [Mesh Globals section](../reference-guide/mesh-parameters.md)
+`MESH_BMAT`: building material index of the mesh, see [Mesh Globals section](../reference-guide/mesh-parameters-available-for-listing-and-labels-only.md)
 
-`SHELLBASE_BMAT`: building material index of the shell, see [Shell Globals section](../reference-guide/roof-shell-skylight-parameters.md)
+`SHELLBASE_BMAT`: building material index of the shell, see [Shell Globals section](../reference-guide/roof-parameters-available-for-listing-and-labels-only.md)
 
-`SHELLBASE_SKINS_PARAMS`: building material index added to the array, see [Shell Globals section](../reference-guide/roof-shell-skylight-parameters.md)
+`SHELLBASE_SKINS_PARAMS`: building material index added to the array, see [Shell Globals section](../reference-guide/roof-parameters-available-for-listing-and-labels-only.md)
 
-`MORPH_BMAT`: building material index of the morph, see [Morph Globals section](../reference-guide/morph-parameters.md)
+`MORPH_BMAT`: building material index of the morph, see [Morph Globals section](../reference-guide/parameters-for-morphs-available-for-listing-and-labels-only.md)
 
 ### Building material – request options
 
@@ -119,23 +119,23 @@ ARCHICAD provides a whole new set of global variables to assist the creation of 
 
 Just a few examples:
 
-`GLOB_ELEM_TYPE`: new values are added to support the new stair and railing object types. See [General element parameters](../reference-guide/general-object-parameters.md#Generalelementparameters_section) for details.
+`GLOB_ELEM_TYPE`: new values are added to support the new stair and railing object types. See [General element parameters](../reference-guide/global-variables.md#Generalelementparameters_section) for details.
 
-`STAIR_AREA`: projected 2D area of the stair. See [General stair variables](../reference-guide/stair-parameters.md#StairGlobalsGeneral_section) for details.
+`STAIR_AREA`: projected 2D area of the stair. See [General stair variables](../reference-guide/stair-component-parameters.md#StairGlobalsGeneral_section) for details.
 
-`TREAD_ELEVATION`: elevation to Project Zero of the selected (current) tread. See [General tread variables](../reference-guide/stair-parameters.md#TreadGlobalsGeneral_section) for details.
+`TREAD_ELEVATION`: elevation to Project Zero of the selected (current) tread. See [General tread variables](../reference-guide/stair-component-parameters.md#TreadGlobalsGeneral_section) for details.
 
-`RISER_FRONT_AREA`: front surface area of the selected (current) riser. See [General riser variables](../reference-guide/stair-parameters.md#RiserGlobalsGeneral_section) for details.
+`RISER_FRONT_AREA`: front surface area of the selected (current) riser. See [General riser variables](../reference-guide/stair-component-parameters.md#RiserGlobalsGeneral_section) for details.
 
-`STRUCTURE_WIDTH`: width of the selected (current) structure component. See [Stair structure variables](../reference-guide/stair-parameters.md#StairStructureGlobalsGeneral_section) for details.
+`STRUCTURE_WIDTH`: width of the selected (current) structure component. See [Stair structure variables](../reference-guide/stair-component-parameters.md#StairStructureGlobalsGeneral_section) for details.
 
-`GLOB_MVO_STAIR_FLOOR_PLAN_COMP`: stair MVO component bitset. See [Stair Model View Options variables](../reference-guide/stair-parameters.md#StairGlobalsMVO_section) for details.
+`GLOB_MVO_STAIR_FLOOR_PLAN_COMP`: stair MVO component bitset. See [Stair Model View Options variables](../reference-guide/stair-component-parameters.md#StairGlobalsMVO_section) for details.
 
-`STAIR2D_FULL_TPOLYGON_GEOM[n][3]`: data triplets of tread 2D polygon nodes. See [General 2D related variables](../reference-guide/stair-parameters.md#Stair2DGlobals_section) for details.
+`STAIR2D_FULL_TPOLYGON_GEOM[n][3]`: data triplets of tread 2D polygon nodes. See [General 2D related variables](../reference-guide/stair-component-parameters.md#Stair2DGlobals_section) for details.
 
-`STAIR_TREAD_GEOMETRY[n][3]`: data triplets of tread 3D polygon nodes. See [Stair 3D variables](../reference-guide/stair-parameters.md#Stair3DGlobals_section) for details.
+`STAIR_TREAD_GEOMETRY[n][3]`: data triplets of tread 3D polygon nodes. See [Stair 3D variables](../reference-guide/stair-component-parameters.md#Stair3DGlobals_section) for details.
 
-See [Stair component parameters](../reference-guide/stair-parameters.md) in general for the new global variables related to stair components.
+See [Stair component parameters](../reference-guide/stair-component-parameters.md) in general for the new global variables related to stair components.
 
 ### Stair – fix named optional parameters
 
@@ -151,15 +151,15 @@ ARCHICAD provides a whole new set of global variables to assist the creation of 
 
 Just a few examples:
 
-`GLOB_ELEM_TYPE`: new values are added to support the new stair and railing object types. See [General element parameters](../reference-guide/general-object-parameters.md#Generalelementparameters_section) for details.
+`GLOB_ELEM_TYPE`: new values are added to support the new stair and railing object types. See [General element parameters](../reference-guide/global-variables.md#Generalelementparameters_section) for details.
 
-`RAILING_HEIGHT`: height of the railing segment (as set in Railing Settings Dialog / Segment Settings). See [Railing component parameters](../reference-guide/stair-parameters.md#RailingGlobalsGeneral_section) for details.
+`RAILING_HEIGHT`: height of the railing segment (as set in Railing Settings Dialog / Segment Settings). See [Railing component parameters](../reference-guide/railing-component-parameters.md#RailingGlobalsGeneral_section) for details.
 
-`RAILING_REFLINE_DISTANCE`: horizontal offsets of rail element from railing reference line. See [Railing 3D variables](../reference-guide/stair-parameters.md#Railing3DGlobalsGeneral_section) for details.
+`RAILING_REFLINE_DISTANCE`: horizontal offsets of rail element from railing reference line. See [Railing 3D variables](../reference-guide/railing-component-parameters.md#Railing3DGlobalsGeneral_section) for details.
 
-`RAIL2D_FULL_POLYLINE_GEOM`: contains geometric data of the railing panel. See [Railing 2D variables](../reference-guide/stair-parameters.md#Railing2DGlobalsGeneral_section) for details.
+`RAIL2D_FULL_POLYLINE_GEOM`: contains geometric data of the railing panel. See [Railing 2D variables](../reference-guide/railing-component-parameters.md#Railing2DGlobalsGeneral_section) for details.
 
-See [Railing component parameters](../reference-guide/stair-parameters.md#RailingGlobals_section)in general for the new global variables related to railing components.
+See [Railing component parameters](../reference-guide/stair-component-parameters.md#RailingGlobals_section)in general for the new global variables related to railing components.
 
 ### Railing – fix named optional parameters
 

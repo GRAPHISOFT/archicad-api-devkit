@@ -17,19 +17,19 @@ In order to create an object with the functionality of a Corner Window, the obje
 <table>
 <tbody>
 <tr>
-<td><a href="../docs/reference-guide/parameters-for-add-ons.md#AC_CW_FUNCTION_gdlglobal">ac_cw_function</a></td>
+<td><a href="../../docs/reference-guide/parameters-for-add-ons/#AC_CW_FUNCTION_gdlglobal">ac_cw_function</a></td>
 <td>Placement type (0: Window, 1: Corner Window) – default value must be set to 0</td>
 </tr>
 <tr>
-<td><a href="../docs/reference-guide/parameters-for-add-ons.md#AC_CORNER_WINDOW_gdlglobal">ac_corner_window</a></td>
+<td><a href="../../docs/reference-guide/parameters-for-add-ons/#AC_CORNER_WINDOW_gdlglobal">ac_corner_window</a></td>
 <td>Enable/disable Corner Window function</td>
 </tr>
 <tr>
-<td><a href="../docs/reference-guide/parameters-for-add-ons.md#AC_CORNER_ANGLE_gdlglobal">ac_corner_angle</a></td>
+<td><a href="../../docs/reference-guide/parameters-for-add-ons/#AC_CORNER_ANGLE_gdlglobal">ac_corner_angle</a></td>
 <td>Angle of the corner</td>
 </tr>
 <tr>
-<td><a href="../docs/reference-guide/parameters-for-add-ons.md#AC_DIFF_CON_WALL_THK_gdlglobal">ac_con_wall_thk</a></td>
+<td><a href="../../docs/reference-guide/parameters-for-add-ons/#AC_DIFF_CON_WALL_THK_gdlglobal">ac_con_wall_thk</a></td>
 <td>Thickness of the connecting wall at the other side of the corner</td>
 </tr>
 </tbody>
@@ -131,9 +131,9 @@ parameters ac_left_oversize = ac_left_oversize
 [![TipsAndTricks_CornerWindow_Ex3](../assets/img/TipsAndTricks_CornerWindow_Ex3.png)](../assets/img/TipsAndTricks_CornerWindow_Ex3.png "TipsAndTricks_CornerWindow_Ex3")
 
 Command and function pool:  
-[WALL_THICKNESS](../docs/reference-guide/wall-door-window-and-wall-end-parameters.md#WALL_THICKNESS_gdlglobal)  
-[WIDO_SILL](../docs/reference-guide/wall-door-window-and-wall-end-parameters.md#WIDO_SILL_gdlglobal)  
-[WIDO_FRAME_THICKNESS](../docs/reference-guide/wall-door-window-and-wall-end-parameters.md#WIDO_FRAME_THICKNESS_gdlglobal)  
+[WALL_THICKNESS](../docs/reference-guide/wall-parameters-available-for-doors-windows-listing-and.md#WALL_THICKNESS_gdlglobal)  
+[WIDO_SILL](../docs/reference-guide/window-door-and-wall-end-parameters.md#WIDO_SILL_gdlglobal)  
+[WIDO_FRAME_THICKNESS](../docs/reference-guide/window-door-and-wall-end-parameters.md#WIDO_FRAME_THICKNESS_gdlglobal)  
 [TAN](../docs/reference-guide/functions.md#TAN_gdlcommand)  
 [ATN](../docs/reference-guide/functions.md#ATN_gdlcommand)  
 [INT](../docs/reference-guide/functions.md#INT_gdlcommand)  

@@ -60,15 +60,15 @@ Here are some examples of the latest warning messages developed, with some expla
 </tr>
 <tr>
 <td>View/Project dependent global “globalName” used in parameter script</td>
-<td>see <a href="../reference-guide/global-variables.md#GlobalVariables_section" title="Global Variables">the section called “Global Variables”</a></td>
+<td>see <a href="../../reference-guide/global-variables/#GlobalVariables_section" title="Global Variables">the section called “Global Variables”</a></td>
 </tr>
 <tr>
 <td>Request “requestName” used in parameter script</td>
-<td>see <a href="../reference-guide/request-options.md#REQUESTOptions_section" title="REQUEST Options">the section called “REQUEST Options”</a></td>
+<td>see <a href="../../reference-guide/request-options/#REQUESTOptions_section" title="REQUEST Options">the section called “REQUEST Options”</a></td>
 </tr>
 <tr>
 <td>Application query “applicationQueryName” used in parameter script</td>
-<td>see <a href="../reference-guide/application-query-options.md#APPQUERYOptions_section" title="Application Query Options">the section called “Application Query Options”</a></td>
+<td>see <a href="../../reference-guide/application-query-options/#APPQUERYOptions_section" title="Application Query Options">the section called “Application Query Options”</a></td>
 </tr>
 <tr>
 <td>Possibly unwanted parameter type change</td>

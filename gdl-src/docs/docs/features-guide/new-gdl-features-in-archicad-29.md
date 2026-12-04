@@ -21,7 +21,7 @@ Libraries can provide UI images to support [dark appearance](../style-guide/wind
 
 - Connection palette parameters
 
-  Allow to quickly edit MEP connection parameters from pet palette using fixed named parameters: see the section called [“Connection parameters”](../reference-guide/mep-related-parameters.md#MEPConnectionFixNamedParams_section)
+  Allow to quickly edit MEP connection parameters from pet palette using fixed named parameters: see the section called [“Connection parameters”](../reference-guide/fix-named-optional-parameters.md#MEPConnectionFixNamedParams_section)
 - Route geometry
 
   New REQUESTs are available to query MEP route geometry, allowing to bypass parameter script run after changes, thus faster rebuild. Allowed by parameter `MEP_RequestBased`, returned by `MEP_ROUTE_INFO`.

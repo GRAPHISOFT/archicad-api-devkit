@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   version="1.1"
+   width="360"
+   height="54">
+  <defs>
+	<rect
+	   width="16" height="16"
+	   id="square-empty" />
+	<rect
+	   width="16" height="16"
+	   id="square-filled"
+	   style="fill:url(defs_patterns.svg#Strips45_h_3)" />
+	<rect
+	   width="16" height="16"
+	   id="square-empty-dashed"
+	   class="imaginary" />
+	<g id="left-arrow" transform="translate(-5,8)">
+		<path d="m 0,0 9,0" />
+		<path d="m 4,-1.5 -4,1.5 4,1.5" />
+	</g>
+  </defs>
+	<use xlink:href="#square-filled" transform="translate(0,36)"/>
+	<use xlink:href="#square-empty" transform="translate(16,36)"/>
+	<use xlink:href="#square-empty" transform="translate(32,36)"/>
+	<use xlink:href="#square-empty" transform="translate(48,36)"/>
+	<use xlink:href="#square-empty" transform="translate(64,36)"/>
+	<use xlink:href="#square-empty" transform="translate(80,36)"/>
+	<use xlink:href="#square-empty" transform="translate(96,36)"/>
+	<text x="128" y="48">GET</text>
+	<use xlink:href="#square-filled" transform="translate(160,0)" />
+	<use xlink:href="#square-empty-dashed" transform="translate(160,36)" />
+	<use xlink:href="#square-empty" transform="translate(176,36)"/>
+	<use xlink:href="#square-empty" transform="translate(192,36)"/>
+	<use xlink:href="#square-empty" transform="translate(208,36)"/>
+	<use xlink:href="#square-empty" transform="translate(224,36)"/>
+	<use xlink:href="#square-empty" transform="translate(240,36)"/>
+	<use xlink:href="#square-empty" transform="translate(256,36)"/>
+	<use xlink:href="#left-arrow" transform="translate(176,36)"/>
+	<use xlink:href="#left-arrow" transform="translate(192,36)"/>
+	<use xlink:href="#left-arrow" transform="translate(208,36)"/>
+	<use xlink:href="#left-arrow" transform="translate(224,36)"/>
+	<use xlink:href="#left-arrow" transform="translate(240,36)"/>
+	<use xlink:href="#left-arrow" transform="translate(256,36)"/>
+	<path d="m 8,16 0,20" />
+	<path d="m 6,21.6 2,-6 2,6" />
+	<text x="280" y="48">NSP = NSP-1</text>
+</svg>

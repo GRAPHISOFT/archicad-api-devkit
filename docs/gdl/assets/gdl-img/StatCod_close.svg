@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   version="1.1"
+   width="140"
+   height="104">
+	<use xlink:href="StatCod_defs.svg#poly" />
+	<path d="M 85.18,26.26 0.89,102.69" class="bold" />
+	<text x="85" y="58" class="big">700</text>
+</svg>

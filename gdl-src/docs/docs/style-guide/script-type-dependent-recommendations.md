@@ -154,10 +154,10 @@ body -1
 </pre>
 </td>
 <td>
-<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/BasicTechStandards_teveLogic1.png" src="../../assets/img/ac19-gdl/BasicTechStandards_teveLogic1.png"/></div>
+<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/BasicTechStandards_teveLogic1.png" src="../../../assets/img/ac19-gdl/BasicTechStandards_teveLogic1.png"/></div>
 </td>
 <td>
-<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/BasicTechStandards_teveResult1.png" src="../../assets/img/ac19-gdl/BasicTechStandards_teveResult1.png"/></div>
+<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/BasicTechStandards_teveResult1.png" src="../../../assets/img/ac19-gdl/BasicTechStandards_teveResult1.png"/></div>
 </td>
 </tr>
 </tbody>
@@ -206,10 +206,10 @@ body -1
 </pre>
 </td>
 <td>
-<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/BasicTechStandards_teveLogic2.png" src="../../assets/img/BasicTechStandards_teveLogic2.png"/></div>
+<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/BasicTechStandards_teveLogic2.png" src="../../../assets/img/BasicTechStandards_teveLogic2.png"/></div>
 </td>
 <td>
-<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/BasicTechStandards_teveResult2.png" src="../../assets/img/ac19-gdl/BasicTechStandards_teveResult2.png"/></div>
+<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/BasicTechStandards_teveResult2.png" src="../../../assets/img/ac19-gdl/BasicTechStandards_teveResult2.png"/></div>
 </td>
 </tr>
 </tbody>
@@ -258,10 +258,10 @@ body -1
 </pre>
 </td>
 <td>
-<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/BasicTechStandards_teveLogic3.png" src="../../assets/img/ac19-gdl/BasicTechStandards_teveLogic3.png"/></div>
+<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/BasicTechStandards_teveLogic3.png" src="../../../assets/img/ac19-gdl/BasicTechStandards_teveLogic3.png"/></div>
 </td>
 <td>
-<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/BasicTechStandards_teveResult3.png" src="../../assets/img/ac19-gdl/BasicTechStandards_teveResult3.png"/></div>
+<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/BasicTechStandards_teveResult3.png" src="../../../assets/img/ac19-gdl/BasicTechStandards_teveResult3.png"/></div>
 </td>
 </tr>
 </tbody>
@@ -309,10 +309,10 @@ The first picture shows a picture on a shiny surface – the undesired side-effe
 <tbody>
 <tr>
 <td>
-<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/BasicTechStandards_Picture1.png" src="../../assets/img/ac19-gdl/BasicTechStandards_Picture1.png"/></div>
+<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/BasicTechStandards_Picture1.png" src="../../../assets/img/ac19-gdl/BasicTechStandards_Picture1.png"/></div>
 </td>
 <td>
-<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/BasicTechStandards_Picture2.png" src="../../assets/img/ac19-gdl/BasicTechStandards_Picture2.png"/></div>
+<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/BasicTechStandards_Picture2.png" src="../../../assets/img/ac19-gdl/BasicTechStandards_Picture2.png"/></div>
 </td>
 </tr>
 </tbody>
@@ -413,10 +413,10 @@ If you use the `ui_infield` command to define a thumbnail view field for value l
 <tbody>
 <tr>
 <td>
-<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/BasicTechStandards_UIPicMatrix.png" src="../../assets/img/ac19-gdl/BasicTechStandards_UIPicMatrix.png"/></div>
+<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/BasicTechStandards_UIPicMatrix.png" src="../../../assets/img/ac19-gdl/BasicTechStandards_UIPicMatrix.png"/></div>
 </td>
 <td>
-<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/BasicTechStandards_UIInfieldOutput.png" src="../../assets/img/ac19-gdl/BasicTechStandards_UIInfieldOutput.png"/></div>
+<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/BasicTechStandards_UIInfieldOutput.png" src="../../../assets/img/ac19-gdl/BasicTechStandards_UIInfieldOutput.png"/></div>
 </td>
 </tr>
 </tbody>

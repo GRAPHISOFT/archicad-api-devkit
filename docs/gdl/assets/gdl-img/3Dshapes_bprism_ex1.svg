@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   version="1.1"
+   width="137"
+   height="101">
+	<defs>
+		<clipPath id="clip" clipPathUnits="userSpaceOnUse">
+			<path d="m0,0 29,-34.5 35,35 -70,70 -60,-60 L-14.5,-28 z" id="a" />
+		</clipPath>
+	</defs>
+	<path d="m30.5,13.2 26.5,-12.7 79,26 0,8.5 -105.5,-13.3 0,-8.5 105.5,13.3" />
+	<ellipse rx="27.8" ry="31.6" transform="translate(30.5,70.5) rotate(-40)" clip-path="url(#clip)" />
+	<ellipse rx="20" ry="22.6" transform="translate(30.5,70.5) rotate(-40)" clip-path="url(#clip)" />
+	<path d="m2,58.5 8.4,3.6 c-2,16 20,30 38.5,21.2" />
+	<path d="m30.5,49 v-8.3 c10,-4 20,-6.5 30.3,-8.5 c22.2,24 10,49 -10,62.5" />
+</svg>

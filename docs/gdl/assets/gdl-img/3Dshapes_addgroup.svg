@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   version="1.1"
+   width="77"
+   height="66">
+	<defs>
+		<clipPath id="bot">
+			<rect width="100" height="30" y="18.9" x="0" transform="rotate(-10,10,0)"/>
+		</clipPath>
+		<clipPath id="rgt">
+			<rect width="100" height="100" y="0" x="26.8" transform="rotate(-1,30,0)" />
+		</clipPath>
+		<clipPath id="frnt">
+			<rect width="100" height="100" y="11" x="-50" transform="rotate(0,0,0)" />
+		</clipPath>
+		<clipPath id="bck">
+			<rect width="100" height="30" y="-30" x="-50" transform="rotate(0,0,0)" />
+		</clipPath>
+	</defs>
+	<ellipse rx="35.3" ry="19.5" transform="translate(38,33) rotate(-51.5)" clip-path="url(#frnt)" />
+	<ellipse rx="31.5" ry="6.2" transform="translate(38,33) rotate(32)" clip-path="url(#bck)" />
+	<ellipse rx="26.8" ry="9.2" transform="translate(38,10.2) rotate(-.05)" id="top" />
+	<ellipse rx="17.6" ry="24.8" transform="translate(19.5,39.6) rotate(-27.0)" id="left" />
+	<use xlink:href="#left" transform="translate(37,-13.3)" clip-path="url(#rgt)" />
+	<use xlink:href="#top" transform="translate(0,45.5)" clip-path="url(#bot)" />
+	<path d="m 11.2,10.2 v6 l-2.5,1.1" />
+	<path d="m 11.2,10.2 m 53.6,0 v7 m 0,31 v7" />
+</svg>

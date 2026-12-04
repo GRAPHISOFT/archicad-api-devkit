@@ -1,21 +1,20 @@
 ---
-title: Output in an Alert Box or Report Window
-old_url: https://gdl.graphisoft.com/reference-guide/output-in-an-alert-box-or-report-window/
-wp_id: 884
+title: "Output in an Alert Box or Report Window"
+docbook_id: OutputinanAlertBox_section
 ---
 
 # Output in an Alert Box or Report Window
 
-### <a id="OutputinanAlertBox_section"></a>PRINT
+<a id="PRINT_gdlcommand"></a>
+
+## PRINT
 
 ```
 PRINT expression [, expression, ...]
 ```
 
-Writes all of its arguments in a dialog box or the Report Window, depending on Work Environment (see [the section called “GDL warnings”](../style-guide/basic-technical-standards.md#GDLWarningSection "GDL warnings")).  
+Writes all of its arguments in a dialog box or the Report Window, depending on Work Environment (see [the section called “GDL warnings”](../style-guide/general-scripting-issues.md)).
 Arguments can be strings or numeric expressions of any number in any sequence, separated by commas.
-
-<a id="idm7976152960"></a>
 
 **Example:**
 

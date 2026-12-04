@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   version="1.1"
+   width="260"
+   height="230">
+	<text x="77" y="15" class="center">invisible surface</text>
+	<text x="192" y="15" class="center">visible surface</text>
+	<text x="40" y="35" class="right">0</text>
+	<text x="40" y="60" class="right">1</text>
+	<text x="40" y="85" class="right">2</text>
+	<text x="40" y="110" class="right">3</text>
+	<text x="40" y="135" class="right">4</text>
+	<text x="40" y="160" class="right">5</text>
+	<text x="40" y="185" class="right">6</text>
+	<text x="40" y="210" class="right">7</text>
+	<text x="155" y="35" class="right">8</text>
+	<text x="155" y="60" class="right">9</text>
+	<text x="155" y="85" class="right">10</text>
+	<text x="155" y="110" class="right">11</text>
+	<text x="155" y="135" class="right">12</text>
+	<text x="155" y="160" class="right">13</text>
+	<text x="155" y="185" class="right">14</text>
+	<text x="155" y="210" class="right">15</text>
+	<g id="two_rects">
+		<rect
+			width="57" height="15"
+			x="50" y="25" />
+		<rect
+			width="57" height="15"
+			x="165" y="25"
+			style="fill:url(defs_patterns.svg#Strips45_h_3)" />
+	</g>
+	<use xlink:href="#two_rects" transform="translate(0,25)" />
+	<use xlink:href="#two_rects" transform="translate(0,50)" />
+	<use xlink:href="#two_rects" transform="translate(0,75)" />
+	<use xlink:href="#two_rects" transform="translate(0,100)" />
+	<use xlink:href="#two_rects" transform="translate(0,125)" />
+	<use xlink:href="#two_rects" transform="translate(0,150)" />
+	<use xlink:href="#two_rects" transform="translate(0,175)" />
+	<g id="strokes" class="bold">
+		<path d="m 50,65 h57" />
+		<path d="m 50,90 v-15" />
+		<path d="m 50,100 v15 h57" />
+		<path d="m 50,125 h57" />
+		<path d="m 50,150 h57 m0,15 h-57" />
+		<path d="m 50,190 v-15 h57" />
+		<path d="m 50,200 h57" />
+		<path d="m 50,200 v15 h57" />
+	</g>
+	<use xlink:href="#strokes" transform="translate(115,0)" />
+</svg>

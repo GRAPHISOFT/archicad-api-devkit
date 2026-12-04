@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   version="1.1"
+   width="140"
+   height="66">
+	<use xlink:href="StatCod_defs.svg#par" transform="translate(72,17)" />
+	<text x="72" y="26">(x1,y1)</text>
+	<text x="110" y="20" class="big">600</text>
+	<path d="m 2,64 0,-64 1.7,6.35 m -1.7,-6.35 -1.7,6.35 m 1.7,57.7 64,0 -6.35,1.7 m 6.35,-1.7 -6.35,-1.7" />
+</svg>

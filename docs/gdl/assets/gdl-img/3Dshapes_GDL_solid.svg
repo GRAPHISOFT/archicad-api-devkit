@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1"
+   width="158" height="136">
+	<g id="big-box">
+		<path d="m 1,77.5 38,23 36,-24 -38,-23 z" />
+		<path d="m 1,112.5 38,23 36,-24" />
+		<path d="m 1,112.5 v-35 m38,23 v35 m36,-24 v-35" />
+		<path d="m 1,112.5 36,-24 38,23 m-38,-23 v-35" style="stroke-dasharray:2,2" />
+	</g>
+	<use xlink:href="#big-box" transform="translate(82,-53)" />
+
+	<g id="small-box" style="stroke-dasharray:2,2">
+		<path d="m 16.5,84 22.6,13.6 21.87,-14.155 -22.6,-13.6 -21.87,14.155" id="small-top" />
+		<use xlink:href="#small-top" transform="translate(0,21)"/>
+		<path d="m 16.5,105 0,-21 m22.6,13.6 v21 m21.87,-14.155 v-21 m-22.6,-13.6 v21" />
+	</g>
+</svg>

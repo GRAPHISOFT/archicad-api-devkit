@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   width="175"
+   height="90"
+   version="1.1">
+	<defs>
+		<pattern id="vedges"
+		   patternUnits="userSpaceOnUse"
+		   width="28.3"
+		   height="15.1">
+			<path d="m1,7.5 v7.5 h7.5" />
+			<path d="m15,0 v7.5 h7.5" />
+		</pattern>
+	</defs>
+	<rect width="300" height="200" style="stroke:none;fill:url(#vedges)" />
+</svg>

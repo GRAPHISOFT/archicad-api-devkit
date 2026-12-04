@@ -9,7 +9,7 @@ wp_id: 1962
 There are two ways for setting the Door-Window Orientation:
 
 - using the settings in the Compatibility Options
-- using the fix named optional parameter [ac_openingside](../docs/reference-guide/dw-params.md).
+- using the fix named optional parameter [ac_openingside](../docs/reference-guide/window-door-and-wall-end-parameters.md).
 
 The main difference between these methods is that the Opening Option set in Compatibility Options can neither be edited from GDL, nor by the user.
 
@@ -21,7 +21,7 @@ The Door-Window Orientation can be set in Compatibility Options to `Default`, `R
 
 [![TipsAndTricks_Compatibility Options IS](../assets/img/TipsAndTricks_Compatibility-Options-IS.png)](../assets/img/TipsAndTricks_Compatibility-Options-IS.png "TipsAndTricks_Compatibility Options IS")
 
-This information cannot be edited from GDL but can be accessed in the [WIDO_ORIENTATION](../docs/reference-guide/wall-door-window-and-wall-end-parameters.md) global.  
+This information cannot be edited from GDL but can be accessed in the [WIDO_ORIENTATION](../docs/reference-guide/window-door-and-wall-end-parameters.md) global.  
 For example in 2D script:
 
 ```

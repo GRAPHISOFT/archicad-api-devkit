@@ -10,7 +10,7 @@ wp_id: 3635
 
 *Example object for this post can be downloaded [here](../../assets/files/Examples/Other-docs/RiserComponentExample_AC21.zip).*
 
-Since the new Stair and Railing tools have been introduced in ARCHICAD 21, Riser library elements can be scripted for the Stair tool in GDL. This post helps getting through the available [Stair riser 3D global variables](../reference-guide/stair-parameters.md) under the Riser Component subtype.
+Since the new Stair and Railing tools have been introduced in ARCHICAD 21, Riser library elements can be scripted for the Stair tool in GDL. This post helps getting through the available [Stair riser 3D global variables](../reference-guide/stair-component-parameters.md) under the Riser Component subtype.
 
 ### Origo of the Riser
 
@@ -99,7 +99,7 @@ del 2
 In the Stair tool the relative position of the Riser and the Tread can be defined:  
 ![](../../assets/img/TipsAndTricksRiserPositionAC.png)
 
-The global variable values are filled according to this checkbox, but this information could be still needed. The [ac_RiserPosition](../reference-guide/parameters-read-by-archicad.md#AC_RISERPOSITION_gdlglobal) Fix named optional parameter stores the value 0 if the Riser on Tread checkbox is checked, otherwise its value is 1.
+The global variable values are filled according to this checkbox, but this information could be still needed. The [ac_RiserPosition](../reference-guide/parameters-set-by-archicad.md#AC_RISERPOSITION_gdlglobal) Fix named optional parameter stores the value 0 if the Riser on Tread checkbox is checked, otherwise its value is 1.
 
 ![](../../assets/img/TipsAndTricksRiserPositionOnTread.png)  
 ![](../../assets/img/TipsAndTricksRiserPositionNotOnTread.png)

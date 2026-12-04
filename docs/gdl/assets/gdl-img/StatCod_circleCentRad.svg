@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   version="1.1"
+   width="172"
+   height="100">
+	<use xlink:href="StatCod_defs.svg#o" transform="translate(49,49)" />
+	<circle cx="49" cy="49" r="48" class="bold" />
+	<circle cx="49" cy="49" r="23" />
+	<use xlink:href="StatCod_defs.svg#par" transform="translate(72,49)" />
+	<use xlink:href="StatCod_defs.svg#par" transform="translate(67.7,27)" />
+	<path d="m49,49 31,-36" style="marker-end:url(StatCod_defs.svg#ptrEnd)" />
+	<text x="67.7" y="23">r</text>
+	<text x="104.83" y="52.7" class="big">4000</text>
+</svg>

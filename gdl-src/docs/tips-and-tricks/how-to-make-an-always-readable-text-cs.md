@@ -135,7 +135,7 @@ Command and function pool:
 [MOD](../docs/reference-guide/operators.md)  
 [ROT2](../docs/reference-guide/2d-transformations.md#ROT2_gdlcommand)  
 [SYMB_MIRRORED](../docs/reference-guide/global-variables.md#SYMB_MIRRORED_gdlglobal)  
-[GLOB_SCALE](../docs/reference-guide/global-variables.md#GLOB_SCALE_gdlglobal)  
+[GLOB_SCALE](../docs/reference-guide/general-environment-information.md#GLOB_SCALE_gdlglobal)  
 [[SET] STYLE](../docs/reference-guide/directives.md#SETSTYLE_gdlcommand)  
 [TEXT2](../docs/reference-guide/text-element.md#TEXT2_gdlcommand)  
 [DEL](../docs/reference-guide/managing-the-transformation-stack.md#DEL_gdlcommand)

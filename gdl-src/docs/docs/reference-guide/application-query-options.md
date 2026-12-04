@@ -1,484 +1,370 @@
 ---
-title: Application Query Options
-old_url: https://gdl.graphisoft.com/reference-guide/application-query-options/
-wp_id: 891
+title: "Application Query Options"
+docbook_id: APPQUERYOptions_section
 ---
 
 # Application Query Options
 
 ```
-<a id="APPQUERYOptions_section"></a>n = APPLICATION_QUERY (extension_name, parameter_string, variable1, variable2, ...)
+n = APPLICATION_QUERY (extension_name, parameter_string, variable1, variable2, ...)
 ```
 
-Below is a list of request functions can provide with the help of the APPLICATION_QUERY command.  
-These request options are given in the `extension_name` and the `parameter_string` parameter of the command.  
+Below is a list of request functions Archicad can provide with the help of the APPLICATION_QUERY command.
+These request options are given in the `extension_name` and the `parameter_string` parameter of the command.
 Note, that the query options and return values of an APPLICATION_QUERY may vary according to the execution context.
 
-***Compatibility up to ARCHICAD 19**: the use of the listed application queries in parameter scripts (or master scripts run as parameter script) could result in unreliable returned values, and causes GDL warnings.*  
-***Compatibility starting from ARCHICAD 20**: the listed queries cause warnings in parameter scripts, and the return value is either 0 or empty string, according to variable type.*
+The use of the following application query types in parameter script is not supported.
+These queries cause GDL warnings starting from Archicad 19, and will return either 0 or empty string starting from the next versions.
+The restriction applies to:
 
-The above restriction applies to:
+- "document_feature"
 
-- “document_feature”
+## Document feature
 
-### <a id="idm7974321296"></a>Document feature
-
-<a id="idm7974321296"></a>  
-This command can return features of the active document/view.  
-Currently there is only one feature it can return – the view direction of the document.  
+This command can return features of the active document/view.
+Currently there is only one feature it can return - the view direction of the document.
 These type of queries are restricted from the parameter script and cause GDL warnings.
 
-#### <a id="idm7974320352"></a>View direction
+#### View direction
 
 ```
-<a id="idm7974320352"></a>n = APPLICATION_QUERY ("document_feature", "view_direction", type)
+n = APPLICATION_QUERY ("document_feature", "view_direction", type)
 ```
 
-<a id="idm7974320352"></a>  
-This command returns the viewing direction of the current document type in which the object is being visualized.  
+This command returns the viewing direction of the current document type in which the object is being visualized.
 This command has no additional parameters.
 
-<a id="idm7974320352"></a>
+`type:`Returned type values:
 
-`type:` Returned type values:
+`"vertical_only":`for floor plan
 
-`"vertical_only":` for floor plan
+`"horizontal_only":`for section and elevation generated from 3D (not when the object is placed into a S/E)
 
-`"horizontal_only":` for section and elevation generated from 3D (not when the object is placed into a S/E)
-
-`"free":` for 3D and 3D document
+`"free":`for 3D and 3D document
 
 `"none"`
 
 `"unset"`
 
-### <a id="idm7974314096"></a>MEP System
+## MEP System
 
-<a id="idm7974314096"></a>  
-This command returns MEP system types and information about MEP systems.  
+This command returns MEP system types and information about MEP systems.
 It has more functions which can be addressed via the `parameter_string` parameter:
 
-#### <a id="idm7974312848"></a>Get MEP Systems
+#### Get MEP Systems
 
 ```
-<a id="idm7974312848"></a>DIM d[2][]
+DIM d[2][]
 ```
 
 ```
-<a id="idm7974312848"></a>n = APPLICATION_QUERY ("MEPSYSTEM", "GetMEPSystems(domain)", d)
+n = APPLICATION_QUERY ("MEPSYSTEM", "GetMEPSystems(domain)", d)
 ```
 
-<a id="idm7974312848"></a>
+`domain:`MEP classification index (DuctWork – 1, PipeWork – 2) (GDL defines the MEP classifications based on connector class)
 
-`domain:` MEP classification index (DuctWork – 1, PipeWork – 2) (GDL defines the MEP classifications based on connector class)
+`d:`Array of values:
 
-<a id="idm7974312848"></a>
+`[2*k-1]:`MEP system index
 
-`d:` Array of values:
+`[2*k]:`MEP system name
 
-`[2*k-1]:` MEP system index
+`n:`Number of MEP systems multiplied by 2.
 
-`[2*k]:` MEP system name
-
-<a id="idm7974312848"></a>
-
-`n:` Number of MEP systems multiplied by 2.
-
-#### <a id="idm7974306448"></a>Get Domain
+#### Get Domain
 
 ```
-<a id="idm7974306448"></a>n = APPLICATION_QUERY ("MEPSYSTEM", "GetDomain(idx)", d)
+n = APPLICATION_QUERY ("MEPSYSTEM", "GetDomain(idx)", d)
 ```
 
-<a id="idm7974306448"></a>
+`idx:`MEP system index
 
-`idx:` MEP system index
+`d:`domains (integer)
 
-<a id="idm7974306448"></a>
+`1:`DuctWork
 
-`d:` domains (integer)
+`2:`PipeWork
 
-`1:` DuctWork
+`3:`Duct- and PipeWork
 
-`2:` PipeWork
+`4:`Cabling
 
-`3:` Duct- and PipeWork
+`5:`DuctWork and Cabling
 
-`4:` Cabling
+`6:`PipeWork and Cabling
 
-`5:` DuctWork and Cabling
+`7:`DuctWork, PipeWork and Cabling
 
-`6:` PipeWork and Cabling
+`n:`1 if successful, 0 otherwise
 
-`7:` DuctWork, PipeWork and Cabling
-
-<a id="idm7974306448"></a>
-
-`n:` 1 if successful, 0 otherwise
-
-#### <a id="idm7974297568"></a>Get Contour Pen
+#### Get Contour Pen
 
 ```
-<a id="idm7974297568"></a>n = APPLICATION_QUERY ("MEPSYSTEM", "GetContourPen(idx)", pen)
+n = APPLICATION_QUERY ("MEPSYSTEM", "GetContourPen(idx)", pen)
 ```
 
-<a id="idm7974297568"></a>
+`idx:`MEP system index
 
-`idx:` MEP system index
+`pen:`contour pen index (integer)
 
-<a id="idm7974297568"></a>
+`n:`1 if successful, 0 otherwise
 
-`pen:` contour pen index (integer)
-
-<a id="idm7974297568"></a>
-
-`n:` 1 if successful, 0 otherwise
-
-#### <a id="idm7974293120"></a>Get Fill Pen
+#### Get Fill Pen
 
 ```
-<a id="idm7974293120"></a>n = APPLICATION_QUERY ("MEPSYSTEM", "GetFillPen(idx)", pen)
+n = APPLICATION_QUERY ("MEPSYSTEM", "GetFillPen(idx)", pen)
 ```
 
-<a id="idm7974293120"></a>
+`idx:`MEP system index
 
-`idx:` MEP system index
+`pen:`fill pen index (integer)
 
-<a id="idm7974293120"></a>
+`n:`1 if successful, 0 otherwise
 
-`pen:` fill pen index (integer)
-
-<a id="idm7974293120"></a>
-
-`n:` 1 if successful, 0 otherwise
-
-#### <a id="idm7974288672"></a>Get Background Pen
+#### Get Background Pen
 
 ```
-<a id="idm7974288672"></a>n = APPLICATION_QUERY ("MEPSYSTEM", "GetBackgroundPen(idx)", pen)
+n = APPLICATION_QUERY ("MEPSYSTEM", "GetBgPen(idx)", pen)
 ```
 
-<a id="idm7974288672"></a>
+`idx:`MEP system index
 
-`idx:` MEP system index
+`pen:`background pen index (integer)
 
-<a id="idm7974288672"></a>
+`n:`1 if successful, 0 otherwise
 
-`pen:` background pen index (integer)
-
-<a id="idm7974288672"></a>
-
-`n:` 1 if successful, 0 otherwise
-
-#### <a id="idm7974284208"></a>Get Fill Type
+#### Get Fill Type
 
 ```
-<a id="idm7974284208"></a>n = APPLICATION_QUERY ("MEPSYSTEM", "GetFillType(idx)", filltype)
+n = APPLICATION_QUERY ("MEPSYSTEM", "GetFillType(idx)", filltype)
 ```
 
-<a id="idm7974284208"></a>
+`idx:`MEP system index
 
-`idx:` MEP system index
+`filltype:`fill type index (integer)
 
-<a id="idm7974284208"></a>
+`n:`1 if successful, 0 otherwise
 
-`filltype:` fill type index (integer)
-
-<a id="idm7974284208"></a>
-
-`n:` 1 if successful, 0 otherwise
-
-#### <a id="idm7974279744"></a>Get Center Line Type
+#### Get Center Line Type
 
 ```
-<a id="idm7974279744"></a>n = APPLICATION_QUERY ("MEPSYSTEM", "GetCenterLineType(idx)", line)
+n = APPLICATION_QUERY ("MEPSYSTEM", "GetCenterLineType(idx)", line)
 ```
 
-<a id="idm7974279744"></a>
+`idx:`MEP system index
 
-`idx:` MEP system index
+`line:`center line type index (integer)
 
-<a id="idm7974279744"></a>
+`n:`1 if successful, 0 otherwise
 
-`line:` center line type index (integer)
-
-<a id="idm7974279744"></a>
-
-`n:` 1 if successful, 0 otherwise
-
-#### <a id="idm7974275232"></a>Get Center Line Pen
+#### Get Center Line Pen
 
 ```
-<a id="idm7974275232"></a>n = APPLICATION_QUERY ("MEPSYSTEM", "GetCenterLinePen(idx)", pen)
+n = APPLICATION_QUERY ("MEPSYSTEM", "GetCenterLinePen(idx)", pen)
 ```
 
-<a id="idm7974275232"></a>
+`idx:`MEP system index
 
-`idx:` MEP system index
+`pen:`center line pen index (integer)
 
-<a id="idm7974275232"></a>
+`n:`1 if successful, 0 otherwise
 
-`pen:` center line pen index (integer)
-
-<a id="idm7974275232"></a>
-
-`n:` 1 if successful, 0 otherwise
-
-#### <a id="idm7974270768"></a>Get System Material
+#### Get System Material
 
 ```
-<a id="idm7974270768"></a>n = APPLICATION_QUERY ("MEPSYSTEM", "GetSystemMaterial(idx)", material)
+n = APPLICATION_QUERY ("MEPSYSTEM", "GetSystemMaterial(idx)", material)
 ```
 
-<a id="idm7974270768"></a>
+`idx:`MEP system index
 
-`idx:` MEP system index
+`material:`system material index (integer)
 
-<a id="idm7974270768"></a>
+`n:`1 if successful, 0 otherwise
 
-`material:` system material index (integer)
-
-<a id="idm7974270768"></a>
-
-`n:` 1 if successful, 0 otherwise
-
-#### <a id="idm7974266272"></a>Get Insulation Material
+#### Get Insulation Material
 
 ```
-<a id="idm7974266272"></a>n = APPLICATION_QUERY ("MEPSYSTEM", "GetInsulationMaterial(idx)", material)
+n = APPLICATION_QUERY ("MEPSYSTEM", "GetInsulationMaterial(idx)", material)
 ```
 
-<a id="idm7974266272"></a>
+`idx:`MEP system index
 
-`idx:` MEP system index
+`material:`insulation material index (integer)
 
-<a id="idm7974266272"></a>
+`n:`1 if successful, 0 otherwise
 
-`material:` insulation material index (integer)
+## MEP Modeler
 
-<a id="idm7974266272"></a>
-
-`n:` 1 if successful, 0 otherwise
-
-### <a id="idm7974261760"></a>MEP Modeler
-
-<a id="idm7974261760"></a>  
-This command returns whether MEP modeler is active.  
+This command returns whether MEP modeler is active.
 It has one function which can be addressed via the `parameter_string` parameter:
 
-#### <a id="idm7974260528"></a>Is Available
+#### Is Available
 
 ```
-<a id="idm7974260528"></a>n = APPLICATION_QUERY ("MEPMODELER", "IsAvailable()", isavailable)
+n = APPLICATION_QUERY ("MEPMODELER", "IsAvailable()", isavailable)
 ```
 
-<a id="idm7974260528"></a>
+`isavailable:`MEP Modeler is present (integer)
 
-`isavailable:` MEP Modeler is present (integer)
+`n:`1 if successful, 0 otherwise
 
-<a id="idm7974260528"></a>
+## MEP Connection Type
 
-`n:` 1 if successful, 0 otherwise
-
-### <a id="idm7974256944"></a>MEP Connection Type
-
-<a id="idm7974256944"></a>  
-This command returns the connection types and the styles of connection types.  
+This command returns the connection types and the styles of connection types.
 It has two functions which can be addressed via the `parameter_string` parameter:
 
-#### <a id="idm7974255680"></a>Get Connection Types
+#### Get Connection Types
 
 ```
-<a id="idm7974255680"></a>DIM d[2][]
-```
-
-```
-<a id="idm7974255680"></a>n = APPLICATION_QUERY ("MEPCONNECTIONTYPE", "GetConnectionTypes(connectorClass)", d)
-```
-
-<a id="idm7974255680"></a>
-
-`connectorClass:` connector class (Duct – 1, Pipe – 2, Cable carrier – 3)
-
-<a id="idm7974255680"></a>
-
-`d:` Array of values:
-
-`[2*k-1]:` connection type GUID
-
-`[2*k]:` connection type name
-
-<a id="idm7974255680"></a>
-
-`n:` Number of connection types multiplied by 2.
-
-#### <a id="idm7974249232"></a>Get Connection Type Style
-
-```
-<a id="idm7974249232"></a>DIM d[]
+DIM d[2][]
 ```
 
 ```
-<a id="idm7974249232"></a>n = APPLICATION_QUERY ("MEPCONNECTIONTYPE", "GetConnectionTypeStyle(connectorClass)", d)
+n = APPLICATION_QUERY ("MEPCONNECTIONTYPE", "GetConnectionTypes(connectorClass)", d)
 ```
 
-<a id="idm7974249232"></a>
+`connectorClass:`connector class (Duct – 1, Pipe – 2, Cable carrier – 3)
 
-`connectorClass:` connector class (Duct – 1, Pipe – 2, Cable carrier – 3)
+`d:`Array of values:
 
-<a id="idm7974249232"></a>
+`[2*k-1]:`connection type GUID
 
-`d:` Array of values:
+`[2*k]:`connection type name
 
-`[]:` connection type styles
+`n:`Number of connection types multiplied by 2.
 
-<a id="idm7974249232"></a>
+#### Get Connection Type Style
 
-`n:` Number of connection types.
+```
+DIM d[]
+```
 
-### <a id="idm7974243440"></a>MEP Flexible Segment
+```
+n = APPLICATION_QUERY ("MEPCONNECTIONTYPE", "GetConnectionTypeStyle(connectorClass)", d)
+```
 
-<a id="idm7974243440"></a>  
-This command returns the geometry of flexible segments.  
+`connectorClass:`connector class (Duct – 1, Pipe – 2, Cable carrier – 3)
+
+`d:`Array of values:
+
+`[]:`connection type styles
+
+`n:`Number of connection types.
+
+## MEP Flexible Segment
+
+This command returns the geometry of flexible segments.
 It has four functions which can be addressed via the `parameter_string` parameter:
 
-#### <a id="idm7974242192"></a>Start Sectioning
+#### Start Sectioning
 
 ```
-<a id="idm7974242192"></a>n = APPLICATION_QUERY ("MEPFLEXIBLESEGMENT", "StartSectioning()", r)
+n = APPLICATION_QUERY ("MEPFLEXIBLESEGMENT", "StartSectioning()", r)
 ```
 
-<a id="idm7974242192"></a>  
 Indicates that sectioning has begun.
 
-<a id="idm7974242192"></a>
+`r:`not used
 
-`r:` not used
+`n:`1 if successful, 0 otherwise
 
-<a id="idm7974242192"></a>
-
-`n:` 1 if successful, 0 otherwise
-
-#### <a id="idm7974238272"></a>Add Control Point
+#### Add Control Point
 
 ```
-<a id="idm7974238272"></a>n = APPLICATION_QUERY ("MEPFLEXIBLESEGMENT", "AddControlPoint(x; y; z)", r)
+n = APPLICATION_QUERY ("MEPFLEXIBLESEGMENT", "AddControlPoint(x; y; z)", r)
 ```
 
-<a id="idm7974238272"></a>  
 Provides a control point to the add-on.
-
-<a id="idm7974238272"></a>
 
 `AddControlPoint:`
 
-`x:` X coordinate of the control point
+`x:`X coordinate of the control point
 
-`y:` Y coordinate of the control point
+`y:`Y coordinate of the control point
 
-`z:` Z coordinate of the control point
+`z:`Z coordinate of the control point
 
-<a id="idm7974238272"></a>
+`r:`not used
 
-`r:` not used
+`n:`1 if successful, 0 otherwise
 
-<a id="idm7974238272"></a>
-
-`n:` 1 if successful, 0 otherwise
-
-#### <a id="idm7974231648"></a>Add Direction and Width Vector
+#### Add Direction and Width Vector
 
 ```
-<a id="idm7974231648"></a>n = APPLICATION_QUERY ("MEPFLEXIBLESEGMENT", "AddDirectionAndWidthVector(i; dx; dy; dz; wx; wy; wz)", r)
+n = APPLICATION_QUERY ("MEPFLEXIBLESEGMENT",
+                 "AddDirectionAndWidthVector(i; dx; dy; dz; wx; wy; wz)", r)
 ```
 
-<a id="idm7974231648"></a>  
 Provides the direction and side vectors of the ends of spline to add-on. It is called twice.
-
-<a id="idm7974231648"></a>
 
 `AddDirectionAndWidthVector:`
 
-`i:` id of port (1: 0. port, 2: 1. port etc.)
+`i:`id of port (1: 0. port, 2: 1. port etc.)
 
-`dx:` X component of direction vector of the port
+`dx:`X component of direction vector of the port
 
-`dy:` Y component of direction vector of the port
+`dy:`Y component of direction vector of the port
 
-`dz:` Z component of direction vector of the port
+`dz:`Z component of direction vector of the port
 
-`wx:` X component of side vector of the port
+`wx:`X component of side vector of the port
 
-`wy:` Y component of side vector of the port
+`wy:`Y component of side vector of the port
 
-`wz:` Z component of side vector of the port
+`wz:`Z component of side vector of the port
 
-<a id="idm7974231648"></a>
+`r:`not used
 
-`r:` not used
+`n:`1 if successful, 0 otherwise
 
-<a id="idm7974231648"></a>
-
-`n:` 1 if successful, 0 otherwise
-
-#### <a id="idm7974222240"></a>End Sectioning
+#### End Sectioning
 
 ```
-<a id="idm7974222240"></a>DIM d[]
+DIM d[]
 ```
 
 ```
-<a id="idm7974222240"></a>n = APPLICATION_QUERY ("MEPFLEXIBLESEGMENT", "EndSectioning(res)", d)
+n = APPLICATION_QUERY ("MEPFLEXIBLESEGMENT", "EndSectioning(res)", d)
 ```
 
-<a id="idm7974222240"></a>  
 Getting of the result of sectioning.
 
-<a id="idm7974222240"></a>
+`res:`resolution of sectioning
 
-`res:` resolution of sectioning
+`d:`Array of values:
 
-<a id="idm7974222240"></a>
+`[9*k-8]:`X position of k segment
 
-`d:` Array of values:
+`[9*k-7]:`Y position of k segment
 
-`[9*k-8]:` X position of k segment
+`[9*k-6]:`Z position of k segment
 
-`[9*k-7]:` Y position of k segment
+`[9*k-5]:`X component of tangent vector of k segment
 
-`[9*k-6]:` Z position of k segment
+`[9*k-4]:`Y component of tangent vector of k segment
 
-`[9*k-5]:` X component of tangent vector of k segment
+`[9*k-3]:`Z component of tangent vector of k segment
 
-`[9*k-4]:` Y component of tangent vector of k segment
+`[9*k-2]:`X component of normal vector k segment
 
-`[9*k-3]:` Z component of tangent vector of k segment
+`[9*k-1]:`Y component of normal vector k segment
 
-`[9*k-2]:` X component of normal vector k segment
+`[9*k]:`Z component of normal vector k segment
 
-`[9*k-1]:` Y component of normal vector k segment
+`n:`Number of segments
 
-`[9*k]:` Z component of normal vector k segment
+## MEP Bend
 
-<a id="idm7974222240"></a>
-
-`n:` Number of segments
-
-### <a id="idm7974210912"></a>MEP Bend
-
-<a id="idm7974210912"></a>  
-This command returns the geometry of flexible segment.  
+This command returns the geometry of flexible segment.
 It has four functions which can be addressed via the `parameter_string` parameter:
 
-#### <a id="idm7974209680"></a>Start Sectioning
+#### Start Sectioning
 
 ```
-<a id="idm7974209680"></a>n = APPLICATION_QUERY ("MEPBEND", "GetBendTypeNames()", d)
+n = APPLICATION_QUERY ("MEPBEND", "GetBendTypeNames()", d)
 ```
 
-<a id="idm7974209680"></a>
-
-`d:` Bend Type Names (examples of INT version)
+`d:`Bend Type Names (examples of INT version)
 
 `"Radius"`
 
@@ -502,70 +388,65 @@ It has four functions which can be addressed via the `parameter_string` paramete
 
 `"Segmented Standing Seam"`
 
-<a id="idm7974209680"></a>
+`n:`1 if successful, 0 otherwise
 
-`n:` 1 if successful, 0 otherwise
+## Parameter Script
 
-### <a id="idm7974200448"></a>Parameter Script
+This command can return various conditions of the parameter script.
+Currently there is only one feature it can return - the distinction of the first run.
 
-<a id="idm7974200448"></a>  
-This command can return various conditions of the parameter script.  
-Currently there is only one feature it can return – the distinction of the first run.
-
-#### <a id="idm7974199600"></a>First Occasion in Progress
+#### First Occasion in Progress
 
 ```
-<a id="idm7974199600"></a>n = APPLICATION_QUERY ("parameter_script", "firstoccasion_in_progress", isFirstRun)
+n = APPLICATION_QUERY ("parameter_script", "firstoccasion_in_progress", isFirstRun)
 ```
 
-<a id="idm7974199600"></a>  
-This command returns whether the current run is the first run  
-or a consequence of a previous execution of the parameter script which changed some parameters.  
+This command returns whether the current run is the first run
+or a consequence of a previous execution of the parameter script which changed some parameters.
 This command has no additional parameters.
 
-<a id="idm7974199600"></a>  
-The distinction may be important when a part of the parameter script executes a triggered event  
-– e.g. it handles the pushing of a function button.
+The distinction may be important when a part of the parameter script executes a triggered event
+- e.g. it handles the pushing of a function button.
 
-<a id="idm7974199600"></a>
+`isFirstRun:`The returned value shows whether the current run is the first run
 
-`isFirstRun:` The returned value shows whether the current run is the first run
+## Core & IFC Properties
 
-### Core & IFC Properties
+These commands return the folder names, parameter names and parameter values of core & IFC properties on the "Classification and Properties" tabpage (ID and Categories, Renovation, IFC Properties). No data is returned from 3d script and the expression result is 0.
 
-<a id="idm7974195904"></a>  
-These commands return the folder names, parameter names and parameter values of Core & IFC properties on the “Classification and Properties” tabpage (ID and Categories, Renovation, IFC Properties). No data is returned from 3d script and the expression result is 0.
+Compatibility: up to Archicad 19 the tabpage was called "Tags and Categories". It was renamed "Categories and Properties" in Archicad 20 with adding user-defined properties. These queries do not return user-defined properties.
 
-*Compatibility: up to ARCHICAD 19 the tabpage was called “Tags and Categories”. It was renamed “Categories and Properties” in ARCHICAD 20 with adding user-defined properties. These queries don’t return user-defined properties.*
-
-The order of parameters is the same as on the tabpage.  
+The order of parameters is the same as on the tabpage.
 There are two possible `extension_names` in these commands:
 
-- <a id="idm7974195904"></a>**“OwnCustomParameters”** returns parameters of the object
-- <a id="idm7974195904"></a>**“ParentCustomParameters”** returns parameters of the object’s parent  
-  *Compatibility: in ARCHICAD 20 the data of the parent element (for labels) has been made available with REQUEST [“Properties_Of_Parent”](request-options.md#PROPERTIES_OF_PARENT_request) too. These queries return the properties corresponding to “COREPROPERTY” and “IFCPROPERTY” property types.*
+- **"OwnCustomParameters"** returns parameters of the object
+- **"ParentCustomParameters"** returns parameters of the object's parent
 
-#### <a id="GetParameterFolderNames_section"></a>Get Parameter Folder Names
+  Compatibility: in Archicad 20 the data of the parent element (for labels) has been made available with [the "PROPERTIES_OF_PARENT" REQUEST](request-options.md#PROPERTIES_OF_PARENT_gdlrequest) too. These queries return the properties corresponding to "COREPROPERTY" and "IFCPROPERTY" property types.
+
+#### Get Parameter Folder Names
 
 ```
-<a id="GetParameterFolderNames_section"></a>DIM folderNamesArray[] ! idString1, shortNameString1, longNameString1,
+DIM folderNamesArray[] ! idString1, shortNameString1, longNameString1,
                        ! ...
                        ! idStringi, shortNameStringi, longNameStringi
+
 n = APPLICATION_QUERY (extension_name, "GetParameterFolderNames()", folderNamesArray)
 ```
 
 Returns the folder names of core & IFC properties.
 
-`folderNamesArray:` String array which contains the foldernames of the properties
+`folderNamesArray:`String array which contains the foldernames of the properties
 
-`n / 3:` Number of folders
+`n / 3:`Number of folders
 
-#### <a id="GetParameterNames_section"></a>Get Parameter Names
+#### Get Parameter Names
 
 ```
-<a id="GetParameterNames_section"></a>DIM parNamesArray[] ! idString1, shortNameString1, longNameString1,
+DIM parNamesArray[] ! idString1, shortNameString1, longNameString1,
                     ! ...
                     ! idStringj, shortNameStringj, longNameStringj
+                    
 n = APPLICATION_QUERY (extension_name, "GetParameterNames(folderID)", parNamesArray)
 ```
 
@@ -573,13 +454,13 @@ Returns the names of core & IFC properties.
 
 `GetParameterNames:`
 
-`folderID:`The ID string of the folder returned from [“GetParameterFolderNames”](#GetParameterFolderNames_section "Get Parameter Folder Names").
+`folderID:`The ID string of the folder returned from "GetParameterFolderNames".
 
-`parNamesArray:` String array which contains the names of the properties
+`parNamesArray:`String array which contains the names of the properties
 
-`n / 3:` Number of parameters
+`n / 3:`Number of parameters
 
-#### <a id="idm7974181136"></a>Get Parameter
+#### Get Parameter
 
 ```
 n = APPLICATION_QUERY (extension_name, "GetParameter(parID)", parValue)
@@ -589,13 +470,14 @@ Returns the value of a core or IFC property.
 
 `GetParameter:`
 
-`parID:`The ID string of the parameter returned from [“GetParameterNames”](#GetParameterFolderNames_section "Get Parameter Folder Names").
+`parID:`The ID string of the parameter returned from "GetParameterNames".
 
-`parValue:` String which contains the value of the property
+`parValue:`String which contains the value of the property
 
-`n:` 1 if successful, 0 otherwise
+`n:`1 if successful, 0 otherwise
 
-*Example: Querying all core & IFC property values*
+**Example:
+Querying all core & IFC property values**
 
 ```
 DIM folderNamesArray[]
@@ -606,47 +488,34 @@ for i = 1 to vardim1(folderNamesArray) step 3
     DIM parNamesArray[]
     querystring = "GetParameterNames(" + folderNamesArray[i] + ")"
     n = APPLICATION_QUERY ("OwnCustomParameters", querystring, parNamesArray)
-    text2 0, 0, querystring
-    add2 1, -1
 
-    _nLines = 1
     for j = 1 to vardim1(parNamesArray) step 3
 
         parValue = ""
         querystring = "GetParameter(" + parNamesArray[j] + ")"
         n = APPLICATION_QUERY ("OwnCustomParameters", querystring, parValue)
-        text2 0, 0, querystring + ": " + parValue
-        add2 0, -1
-        _nLines = _nLines + 1
 
     next j
-
-    del _nLines
-    add2 0, -_nLines
-
 next i
 ```
 
-### <a id="idm7974175712"></a>Library manager
+## Library manager
 
-<a id="idm7974175712"></a>  
 This command can return various features of the library manager.
 
-#### <a id="idm7974174976"></a>Ies files
+#### Ies files
 
 ```
-<a id="idm7974174976"></a>n = APPLICATION_QUERY ("LIBRARY_MANAGER", "IES_FILES", ies_files_list)
+n = APPLICATION_QUERY ("LIBRARY_MANAGER", "IES_FILES", ies_files_list)
 ```
 
-<a id="idm7974174976"></a>  
 This command returns the list of file names with .ies extensions loaded with the active libraries.
 
-#### <a id="idm7974172944"></a>User image files
+#### User image files
 
 ```
-<a id="idm7974172944"></a>n = APPLICATION_QUERY ("LIBRARY_MANAGER", "USER_IMAGE_FILES", image_files_list)
+n = APPLICATION_QUERY ("LIBRARY_MANAGER", "USER_IMAGE_FILES", image_files_list)
 ```
 
-<a id="idm7974172944"></a>  
-This command returns the list of user-provided image file names loaded with the active libraries (image files which are not in the dedicated folders with  
+This command returns the list of user-provided image file names loaded with the active libraries (image files which are not in the dedicated folders with
 names containing [TImg]*, [BImg]*, [UImg]*, or [HImg]*)

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   version="1.1"
+   width="72"
+   height="106">
+	<path d="m8,6.7 23.3,-6.33 28.13,3.52 4.82,9.85 -23.3,6.33 -28.13,-3.52 z"/>
+	<path d="m8,6.7 0,85.03 4.82,9.85 28.13,3.52 23.3,-6.33 0,-85.03" />
+</svg>

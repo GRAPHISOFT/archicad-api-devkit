@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   version="1.1"
+   width="144"
+   height="148">
+	<style type="text/css">
+		path.dim { marker-start:url(defs_arrows.svg#dimStart); marker-end:url(defs_arrows.svg#dimEnd); }
+	</style>
+	<use xlink:href="defs_coord_sys.svg#_3D" transform="translate(52,94)" />
+	<circle cx="53" cy="94" r="52" class="bold" />
+	<path d="m53,94 h52" transform="rotate(-155,53,94)" class="dim" />
+	<text x="29" y="80">r</text>
+</svg>

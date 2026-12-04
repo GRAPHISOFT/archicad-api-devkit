@@ -6,7 +6,7 @@ wp_id: 2658
 
 # Revision data in GDL
 
-Revision data is accessible for GDL objects [via global variables assigned specifically for this function](../docs/reference-guide/revisioning-parameters.md).  
+Revision data is accessible for GDL objects [via global variables assigned specifically for this function](../docs/reference-guide/label-parameters.md).  
 These globals are separated into issue and change related pairs, and the issue and change data can be linked by the Revision ID, which is present in all arrays.
 
 ### Issue related pair

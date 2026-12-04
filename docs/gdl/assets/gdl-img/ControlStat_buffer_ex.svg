@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   version="1.1"
+   width="74"
+   height="162">
+	<defs>
+		<clipPath id="frnt">
+			<rect width="100" height="60" y="-60" x="-50" transform="rotate(-47,0,0)" />
+		</clipPath>
+		<clipPath id="bck">
+			<rect width="110" height="37" y="-50" x="-50" transform="rotate(-76,0,0)" />
+		</clipPath>
+	</defs>
+	<path d="m42.5,136.5 c16,1 22,0 31,-9 v-85.3" />
+	<ellipse rx="18.3" ry="53" transform="translate(54.3,58.5)rotate(7)"  clip-path="url(#frnt)"/>
+	<path d="m35,161 v-86.5" />
+	<ellipse rx="18.3" ry="53" transform="translate(20.5,54.3)rotate(7)"  clip-path="url(#bck)"/>
+	<path d="m26.5,1.5 34,4.4" />
+	<path d="m1.2,68 v88.8 l34,4.4 6,-5.5 1.4,-1.8 v-85.8 c0,-10 3,-28 8,-33" />
+</svg>

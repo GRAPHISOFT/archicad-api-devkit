@@ -20,10 +20,10 @@ If you do not need the built-in reveal, create an integer parameter with this na
 The built-in reveal function comes with the direct acces to global variables (red) and another fix named parameter (green):  
 [![RevealOptionsPage](../assets/img/RevealOptionsPage.png)](../assets/img/RevealOptionsPage.png "RevealOptionsPage")
 
-- [WIDO_HEAD_DEPTH](../docs/reference-guide/wall-door-window-and-wall-end-parameters.md#WIDO_HEAD_DEPTH_gdlglobal): the upper size of the reveal
-- [WIDO_THRES_DEPTH](../docs/reference-guide/wall-door-window-and-wall-end-parameters.md#WIDO_THRES_DEPTH_gdlglobal): the bottom size of the reveal
-- [WIDO_RIGHT_JAMB](../docs/reference-guide/wall-door-window-and-wall-end-parameters.md#WIDO_RIGHT_JAMB_gdlglobal): the right-side size of the reveal
-- [WIDO_LEFT_JAMB](../docs/reference-guide/wall-door-window-and-wall-end-parameters.md#WIDO_LEFT_JAMB_gdlglobal): the left-side size of the reveal
+- [WIDO_HEAD_DEPTH](../docs/reference-guide/window-door-and-wall-end-parameters.md#WIDO_HEAD_DEPTH_gdlglobal): the upper size of the reveal
+- [WIDO_THRES_DEPTH](../docs/reference-guide/window-door-and-wall-end-parameters.md#WIDO_THRES_DEPTH_gdlglobal): the bottom size of the reveal
+- [WIDO_RIGHT_JAMB](../docs/reference-guide/window-door-and-wall-end-parameters.md#WIDO_RIGHT_JAMB_gdlglobal): the right-side size of the reveal
+- [WIDO_LEFT_JAMB](../docs/reference-guide/window-door-and-wall-end-parameters.md#WIDO_LEFT_JAMB_gdlglobal): the left-side size of the reveal
 - [ac_wido_sill](../docs/reference-guide/parameters-read-by-archicad.md#AC_WIDO_SILL_gdlglobal): the generic sill depth, calculated always from the face of the wall. If it’s added to the object’s parameter list, values and ranges can be assigned to it. The value in the purple rectangle is calculated from it, regarding the set basepoint for the calculated reveal dimension (wall face-wall core).
 
 If you set these values on the Reveal page, the door/window object automatically displays the reveals in 2D and 3D. The built-in reveal doesn’t support profiled walls with partial structure display.  

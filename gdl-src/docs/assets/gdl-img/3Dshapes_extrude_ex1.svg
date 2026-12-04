@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   version="1.1"
+   width="160"
+   height="150">
+	<path d="m32,21 -3,23 29,-4 6,17 37,-12 13,10 45,-19 -31,-35.5 z" />
+	<path d="m32,21 -29,90 -3,23 29,-4 6,17 37,-12 13,10 45,-19 29,-90" />
+	<path d="m32,21 m-3,23 -29,90 m29,-4 m6,17 29,-90 m37,-12 m13,10 -29,90" />
+	<path d="m111.5,14.5 5,17 -37,11 -5,-17 37,-11 -6.5,20.4" />
+</svg>

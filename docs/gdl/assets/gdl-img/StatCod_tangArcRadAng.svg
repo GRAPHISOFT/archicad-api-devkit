@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   version="1.1"
+   width="165"
+   height="135">
+	<use xlink:href="StatCod_defs.svg#poly" transform="translate(0,31.5)" />
+	<path d="m 85.07,57.44 a34.8,34.8 0,0,0 61,-20" class="bold" />
+	<path d="m 93.5,50.5 a23.7,23.7 0,0,0 41.5,-14" />
+	<path d="m 85.07,57.44 26.4,-23 34.6,3" />
+	<use xlink:href="StatCod_defs.svg#par" transform="translate(117,58)" />
+	<use xlink:href="StatCod_defs.svg#par" transform="translate(102,43)" />
+	<use xlink:href="StatCod_defs.svg#pt" transform="translate(146.07,37.44)" />
+	<text x="128" y="34" class="center">r</text>
+	<text x="117" y="54" class="center">a</text>
+	<text x="32" y="90" class="big">2000</text>
+	<path d="m 146.07,37.44 3,-37" style="marker-end:url(StatCod_defs.svg#ptrEnd)" />
+</svg>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   version="1.1"
+   width="117"
+   height="118">
+	<style type="text/css">
+		path.dim { marker-start:url(defs_arrows.svg#dimStart); marker-end:url(defs_arrows.svg#dimEnd); }
+	</style>
+	<use xlink:href="defs_coord_sys.svg#_2D_X_Z" transform="translate(19,94)" />
+	<path d="m1,94 36,0 4,-18 17,-15 23,-1 10,-34 -46,2 -34,30 z" class="bold" />
+	<path d="m41,76 -30,-19 m34,-30 13,34" class="bold" />
+	<path d="m71,94 10,-34" class="driver" />
+	<path d="m54,94 a17,17 0,0,1 22,-16" class="dim" />
+	<text transform="translate(50,85) rotate(-35)">alpha</text>
+	<path d="m19,94 a53.5,53.5 0,0,1 98,-29" class="driver" />
+	<path d="m71,94 38,-38" class="dim" />
+	<text transform="translate(86,76) rotate(-45)">r1</text>
+	<path d="m19,99 v18 m-18,0 v-18" class="driver" />
+	<path d="m1,114 h18" class="dim" />
+	<text x="10" y="111" class="center">r2</text>
+	<path d="m0,94 a72.5,72.5 0,0,1 91,-69" class="imaginary" />
+</svg>

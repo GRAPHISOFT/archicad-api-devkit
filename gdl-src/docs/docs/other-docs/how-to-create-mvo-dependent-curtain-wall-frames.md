@@ -12,25 +12,25 @@ From ARCHICAD 22 new curtain wall representation options has been introduced to 
 
 ### MVO Curtain Wall Frame Options
 
-At Model View Options / Curtain Wall Options a checkbox can turn off each component’s visibility, which method is handled by ARCHICAD. The detail level of the curtain wall components should be handled by the library parts based on the values of the provided [Curtain Wall Component global variables](../reference-guide/curtain-wall-parameters.md).
+At Model View Options / Curtain Wall Options a checkbox can turn off each component’s visibility, which method is handled by ARCHICAD. The detail level of the curtain wall components should be handled by the library parts based on the values of the provided [Curtain Wall Component global variables](../reference-guide/curtain-wall-parameters-available-for-listing-and-labels.md).
 
 ![](../../assets/img/TippsnTricksCWFrame_MVOvalues.png)
 
 ### Using AC_AutoSchematicModel fix named optional parameter
 
-The [AC_AutoSchematicModel](../reference-guide/parameters-for-curtain-wall.md#AC_AutoSchematicModel_gdlglobal) boolean parameter can control the handling method in case of *Axis Only* MVO detail level. If it is set to 1, ARCHICAD will create the frame model: a 3D line on the Curtain Wall Grid with the pen set at Curtain Wall System / Floor Plan and Section / Outlines / Uncut Line Pen.
+The [AC_AutoSchematicModel](../reference-guide/fix-named-optional-parameters.md#AC_AutoSchematicModel_gdlglobal) boolean parameter can control the handling method in case of *Axis Only* MVO detail level. If it is set to 1, ARCHICAD will create the frame model: a 3D line on the Curtain Wall Grid with the pen set at Curtain Wall System / Floor Plan and Section / Outlines / Uncut Line Pen.
 
-Otherwise the library part should draw the *Axis Only* model using its own attribute set. In the following examples the [AC_AutoSchematicModel](../reference-guide/parameters-for-curtain-wall.md#AC_AutoSchematicModel_gdlglobal) parameter is turned off in order to provide a comprehensive overview about the MVO sensitivity.
+Otherwise the library part should draw the *Axis Only* model using its own attribute set. In the following examples the [AC_AutoSchematicModel](../reference-guide/fix-named-optional-parameters.md#AC_AutoSchematicModel_gdlglobal) parameter is turned off in order to provide a comprehensive overview about the MVO sensitivity.
 
 ### Scripting a model for every detail level
 
-Based on the value of [GLOB_MVO_CWFRAME_DETLEVEL](../reference-guide/curtain-wall-parameters.md#GLOB_MVO_CWFRAME_DETLEVEL_gdlglobal) global variable different models can be scripted for each detail level. The 3D script below results the following models for the MVO detail level settings:
+Based on the value of [GLOB_MVO_CWFRAME_DETLEVEL](../reference-guide/curtain-wall-component-parameters.md#GLOB_MVO_CWFRAME_DETLEVEL_gdlglobal) global variable different models can be scripted for each detail level. The 3D script below results the following models for the MVO detail level settings:
 
 ![](../../assets/img/TippsnTricksCWFrame_Detail_levels-e1520587183617.png)
 
 For the Detailed frame representation the geometry of the Create a curtain wall frame library part post example is used. The Simple representation is a bounding box with the same frame sizes. For Schematic representation a plane, for Axis Only representation a line is created at the frame origin.
 
-In this example named variables are used for the [GLOB_MVO_CWFRAME_DETLEVEL](../reference-guide/curtain-wall-parameters.md#GLOB_MVO_CWFRAME_DETLEVEL_gdlglobal) constant values and for calculated sizes.
+In this example named variables are used for the [GLOB_MVO_CWFRAME_DETLEVEL](../reference-guide/curtain-wall-component-parameters.md#GLOB_MVO_CWFRAME_DETLEVEL_gdlglobal) constant values and for calculated sizes.
 
 ```
 ! ====================================================================
@@ -47,7 +47,7 @@ _negDepthSeg		= ac_frameBackDepth
 _pozDepthSeg		= ac_frameDepth - ac_frameBackDepth
 ```
 
-For the frame attributes the [ac_CWFrameBuildMat](../reference-guide/parameters-for-curtain-wall.md#ac_CWFrameBuildMat_gdlglobal), [ac_CWFrameCutLinePen](../reference-guide/parameters-for-curtain-wall.md#ac_CWFrameCutLinePen_gdlglobal) and [ac_CWFrameCutLineType](../reference-guide/parameters-for-curtain-wall.md#ac_CWFrameCutLineType_gdlglobal) fix named optional parameters are used. See Create a curtain wall frame library part post for details.
+For the frame attributes the [ac_CWFrameBuildMat](../reference-guide/fix-named-optional-parameters.md#ac_CWFrameBuildMat_gdlglobal), [ac_CWFrameCutLinePen](../reference-guide/fix-named-optional-parameters.md#ac_CWFrameCutLinePen_gdlglobal) and [ac_CWFrameCutLineType](../reference-guide/fix-named-optional-parameters.md#ac_CWFrameCutLineType_gdlglobal) fix named optional parameters are used. See Create a curtain wall frame library part post for details.
 
 ```
 ! ====================================================================

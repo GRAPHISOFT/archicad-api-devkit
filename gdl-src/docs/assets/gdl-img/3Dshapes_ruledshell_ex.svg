@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   version="1.1"
+   width="174" height="168">
+	<g transform="translate(-24.3,-72.9) scale(1.05,1.05)"
+	   style="fill:none;stroke:black;stroke-width:0.3;stroke-miterlimit:4">
+		<path d="M 23.5771,202.647 84.6037,100.116 116.758,70.1448 184.777,90.5518 186.326,220.521" />
+		<path d="M 23.5768,202.647 72.1573,162.589 129.641,214.296 186.326,220.521 l-0.963,6.373 L126.012,220.254 72.9034,172.974 29.681,207.611 z" />
+		<path d="M 72.1573,162.589 116.758,70.1448 M 129.641,214.296 155.506,87.3208" />
+	</g>
+</svg>

@@ -1,19 +1,20 @@
 ---
-title: Binary 3D
-old_url: https://gdl.graphisoft.com/reference-guide/binary-3d/
-wp_id: 855
+title: "Binary 3D"
+docbook_id: Binary3D_section
 ---
 
 # Binary 3D
 
-### <a id="Binary3D_section"></a>BINARY
+<a id="BINARY_gdlcommand"></a>
+
+## BINARY
 
 ```
 BINARY mode [, section, elementID]
 ```
 
-Special command to include inline binary objects into a GDL macro.  
-A set of vertices, vectors, edges, polygons, bodies and materials is read from a special section of the library part file.  
+Special command to include inline binary objects into a GDL macro.
+A set of vertices, vectors, edges, polygons, bodies and materials is read from a special section of the library part file.
 These are transformed according to the current transformations and merged into the 3D model.
 
 The data contained in the binary section is not editable by the user.
@@ -22,8 +23,8 @@ The data contained in the binary section is not editable by the user.
 
 `0:`the current PEN and MATERIAL settings are in effect,
 
-`1:`  
-the current PEN and MATERIAL settings have no effect.  
+`1:`
+the current PEN and MATERIAL settings have no effect.
 The library part will be shown with the stored colors and material definitions. Surface appearance is constant,
 
 `2:`the stored PEN and MATERIAL settings are used, non-defined materials are replaced by current settings,

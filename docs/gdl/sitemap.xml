@@ -145,10 +145,6 @@
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/</loc>
-         <lastmod>2026-12-04</lastmod>
-    </url>
-    <url>
          <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/2d-shapes/</loc>
          <lastmod>2026-12-04</lastmod>
     </url>
@@ -197,6 +193,10 @@
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/beam-parameters-available-for-listing-and-labels-only/</loc>
+         <lastmod>2026-12-04</lastmod>
+    </url>
+    <url>
          <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/binary-2d/</loc>
          <lastmod>2026-12-04</lastmod>
     </url>
@@ -209,7 +209,11 @@
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/column-beam-and-slab-parameters/</loc>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/column-parameters-available-for-listing-and-labels-only/</loc>
+         <lastmod>2026-12-04</lastmod>
+    </url>
+    <url>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/common-parameters-for-shells-and-roofs-available-for/</loc>
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
@@ -221,7 +225,23 @@
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/curtain-wall-parameters/</loc>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/curtain-wall-component-parameters/</loc>
+         <lastmod>2026-12-04</lastmod>
+    </url>
+    <url>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/curtain-wall-frame-parameters/</loc>
+         <lastmod>2026-12-04</lastmod>
+    </url>
+    <url>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/curtain-wall-panel-parameters-available-for-listing-and/</loc>
+         <lastmod>2026-12-04</lastmod>
+    </url>
+    <url>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/curtain-wall-panel-variables/</loc>
+         <lastmod>2026-12-04</lastmod>
+    </url>
+    <url>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/curtain-wall-parameters-available-for-listing-and-labels/</loc>
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
@@ -233,14 +253,6 @@
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/deprecated-parameters/</loc>
-         <lastmod>2026-12-04</lastmod>
-    </url>
-    <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/detailworksheet-marker-attributes/</loc>
-         <lastmod>2026-12-04</lastmod>
-    </url>
-    <url>
          <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/directives/</loc>
          <lastmod>2026-12-04</lastmod>
     </url>
@@ -249,15 +261,7 @@
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/doorwindow-parameters-for-markers/</loc>
-         <lastmod>2026-12-04</lastmod>
-    </url>
-    <url>
          <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/drawing-elements/</loc>
-         <lastmod>2026-12-04</lastmod>
-    </url>
-    <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/drawing-title-attributes/</loc>
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
@@ -265,11 +269,11 @@
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/dw-params/</loc>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/elements-for-visualization/</loc>
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/elements-for-visualization/</loc>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/example-usage-of-global-variables/</loc>
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
@@ -289,6 +293,10 @@
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/fill-parameters-available-for-listing-and-labels-only/</loc>
+         <lastmod>2026-12-04</lastmod>
+    </url>
+    <url>
          <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/fix-named-optional-parameters/</loc>
          <lastmod>2026-12-04</lastmod>
     </url>
@@ -297,11 +305,15 @@
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/fly-through-information/</loc>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/free-users-globals/</loc>
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
          <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/functions/</loc>
+         <lastmod>2026-12-04</lastmod>
+    </url>
+    <url>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/gdl-created-from-the-floor-plan/</loc>
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
@@ -333,11 +345,11 @@
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/general-object-parameters/</loc>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/general-environment-information/</loc>
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/general-parameters/</loc>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/general-stair-variables-available-for-listing-and-labels/</loc>
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
@@ -353,15 +365,15 @@
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/interpreting-and-analyzing-scripts/</loc>
-         <lastmod>2026-12-04</lastmod>
-    </url>
-    <url>
          <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/keywords/</loc>
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
          <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/label-parameters/</loc>
+         <lastmod>2026-12-04</lastmod>
+    </url>
+    <url>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/list-of-all-gdl-commands-and-keywords/</loc>
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
@@ -373,19 +385,23 @@
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/marker-parameters/</loc>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/marker-parameters-detail-worksheet-and-change-markers/</loc>
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/mep-related-parameters/</loc>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/mesh-parameters-available-for-listing-and-labels-only/</loc>
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/mesh-parameters/</loc>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/migration-parameters-available-for-migration-scripts-only/</loc>
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/morph-parameters/</loc>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/miscellaneous/</loc>
+         <lastmod>2026-12-04</lastmod>
+    </url>
+    <url>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/new-gdl-features-in-archicad-30/</loc>
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
@@ -393,23 +409,15 @@
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/nurbs-face-trimming/</loc>
-         <lastmod>2026-12-04</lastmod>
-    </url>
-    <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/nurbs-geometry-commands/</loc>
-         <lastmod>2026-12-04</lastmod>
-    </url>
-    <url>
          <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/nurbs-primitive-elements/</loc>
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/nurbs-topology-commands/</loc>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/opening-parameters-available-for-listing-and-labels-only/</loc>
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/opening-parameters/</loc>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/opening-symbol-parameters/</loc>
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
@@ -429,27 +437,11 @@
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/parameters-for-column-beam-and-roof-attributes/</loc>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/parameters-for-markers/</loc>
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/parameters-for-curtain-wall/</loc>
-         <lastmod>2026-12-04</lastmod>
-    </url>
-    <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/parameters-for-labels/</loc>
-         <lastmod>2026-12-04</lastmod>
-    </url>
-    <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/parameters-for-stair/</loc>
-         <lastmod>2026-12-04</lastmod>
-    </url>
-    <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/parameters-for-text-handling/</loc>
-         <lastmod>2026-12-04</lastmod>
-    </url>
-    <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/parameters-for-wall-attributes/</loc>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/parameters-for-morphs-available-for-listing-and-labels-only/</loc>
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
@@ -481,19 +473,19 @@
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/railing-component-parameters/</loc>
+         <lastmod>2026-12-04</lastmod>
+    </url>
+    <url>
          <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/request-options/</loc>
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/revisioning-parameters/</loc>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/roof-parameters-available-for-listing-and-labels-only/</loc>
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/roof-shell-skylight-parameters/</loc>
-         <lastmod>2026-12-04</lastmod>
-    </url>
-    <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/room-parameters/</loc>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/roof-parameters-available-for-skylights-listing-and-labels/</loc>
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
@@ -509,11 +501,27 @@
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/skylight-parameters-available-for-listing-and-labels-only/</loc>
+         <lastmod>2026-12-04</lastmod>
+    </url>
+    <url>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/slab-parameters-available-for-listing-and-labels-only/</loc>
+         <lastmod>2026-12-04</lastmod>
+    </url>
+    <url>
          <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/solid-geometry-commands/</loc>
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/stair-parameters/</loc>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/stair-2d-variables-available-for-floor-plan-representation/</loc>
+         <lastmod>2026-12-04</lastmod>
+    </url>
+    <url>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/stair-3d-variables-available-for-3d-representation-and/</loc>
+         <lastmod>2026-12-04</lastmod>
+    </url>
+    <url>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/stair-component-parameters/</loc>
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
@@ -557,7 +565,15 @@
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>
-         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/wall-door-window-and-wall-end-parameters/</loc>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/wall-parameters-available-for-doors-windows-listing-and/</loc>
+         <lastmod>2026-12-04</lastmod>
+    </url>
+    <url>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/wall-parameters-available-for-listing-and-labels-only/</loc>
+         <lastmod>2026-12-04</lastmod>
+    </url>
+    <url>
+         <loc>https://graphisoft.github.io/archicad-api-devkit/gdl/docs/reference-guide/window-door-and-wall-end-parameters/</loc>
          <lastmod>2026-12-04</lastmod>
     </url>
     <url>

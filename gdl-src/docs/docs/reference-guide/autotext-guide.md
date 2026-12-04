@@ -1,146 +1,136 @@
 ---
-title: Autotext Guide
-old_url: https://gdl.graphisoft.com/reference-guide/autotext-guide/
-wp_id: 905
+title: "Autotext Guide"
+docbook_id: id22496
 ---
 
 # Autotext Guide
 
-<a id="idm7973134336"></a>  
-It’s not part of GDL itself. Archicad will substitute all references to autotext fields in whatever GDL output it finds them.  
-For example, if you write `<PROJECTSTATUS>` in the parameter string of a text2 command, will nicely replace it with the actual value.  
+It’s not part of GDL itself. Archicad will substitute all references to autotext fields in whatever GDL output it finds them.
+For example, if you write `<PROJECTSTATUS>` in the parameter string of a text2 command, Archicad will nicely replace it with the actual value.
 All this is invisible to GDL – consequently the size and other attributes of the text are not measurable.
 
-### <a id="idm7973132176"></a>Project info keywords
+## Project info keywords
 
-<a id="idm7973132176"></a>  
-`PROJECTNAME  
-PROJECTNUMBER  
-PROJECTSTATUS  
-DATEOFISSUE  
-SITEFULLADDRESS`
+`PROJECTNAME`  
+                    `PROJECTNUMBER`  
+                    `PROJECTSTATUS`  
+                    `DATEOFISSUE`  
+                    `SITEFULLADDRESS`
 
-SITEADDRESS1  
-SITEADDRESS2  
-SITEADDRESS3  
-SITECITY  
-SITESTATE
+`SITEADDRESS1`  
+                    `SITEADDRESS2`  
+                    `SITEADDRESS3`  
+                    `SITECITY`  
+                    `SITESTATE`
 
-SITEPOSTCODE  
-SITECOUNTRY  
-KEYWORDS  
-NOTES  
-ARCHITECTNAME
+`SITEPOSTCODE`  
+                    `SITECOUNTRY`  
+                    `KEYWORDS`  
+                    `NOTES`  
+                    `ARCHITECTNAME`
 
-ARCHITECTPOSITION  
-CADTECHNICIAN  
-ARCHITECTCOMPANY  
-ARCHITECTFULLADDRESS  
-ARCHITECTADDRESS1
+`ARCHITECTPOSITION`  
+                    `CADTECHNICIAN`  
+                    `ARCHITECTCOMPANY`  
+                    `ARCHITECTFULLADDRESS`  
+                    `ARCHITECTADDRESS1`
 
-ARCHITECTADDRESS2  
-ARCHITECTADDRESS3  
-ARCHITECTCITY  
-ARCHITECTSTATE  
-ARCHITECTPOSTCODE
+`ARCHITECTADDRESS2`  
+                    `ARCHITECTADDRESS3`  
+                    `ARCHITECTCITY`  
+                    `ARCHITECTSTATE`  
+                    `ARCHITECTPOSTCODE`
 
-ARCHITECTCOUNTRY  
-ARCHITECTEMAIL  
-ARCHITECTPHONE  
-ARCHITECTFAX  
-ARCHITECTWEB
+`ARCHITECTCOUNTRY`  
+                    `ARCHITECTEMAIL`  
+                    `ARCHITECTPHONE`  
+                    `ARCHITECTFAX`  
+                    `ARCHITECTWEB`
 
-CLIENTNAME  
-CLIENTCOMPANY  
-CLIENTFULLADDRESS  
-CLIENTADDRESS1  
-CLIENTADDRESS2
+`CLIENTNAME`  
+                    `CLIENTCOMPANY`  
+                    `CLIENTFULLADDRESS`  
+                    `CLIENTADDRESS1`  
+                    `CLIENTADDRESS2`
 
-CLIENTADDRESS3  
-CLIENTCITY  
-CLIENTSTATE  
-CLIENTPOSTCODE  
-CLIENTCOUNTRY
+`CLIENTADDRESS3`  
+                    `CLIENTCITY`  
+                    `CLIENTSTATE`  
+                    `CLIENTPOSTCODE`  
+                    `CLIENTCOUNTRY`
 
-CLIENTEMAIL  
-CLIENTPHONE  
-CLIENTFAX
+`CLIENTEMAIL`  
+                    `CLIENTPHONE`  
+                    `CLIENTFAX`
 
-### <a id="idm7973129872"></a>General
+## General
 
-<a id="idm7973129872"></a>  
-`SHORTDATE  
-LONGDATE  
-TIME  
-FILENAME  
-FILEPATH  
-LASTSAVEDAT  
-LASTSAVEDBY`
+`SHORTDATE`  
+                    `LONGDATE`  
+                    `TIME`  
+                    `FILENAME`  
+                    `FILEPATH`  
+                    `LASTSAVEDAT`  
+                    `LASTSAVEDBY`
 
-### <a id="idm7973128096"></a>Layout autotexts
+## Layout autotexts
 
-<a id="idm7973128096"></a>  
-`LAYOUTNAME  
-LAYOUTID  
-SUBSETNAME  
-SUBSETID  
-LAYOUTNUMBER  
-NUMOFLAYOUTS`
+`LAYOUTNAME`  
+                    `LAYOUTID`  
+                    `SUBSETNAME`  
+                    `SUBSETID`  
+                    `LAYOUTNUMBER`  
+                    `NUMOFLAYOUTS`
 
-### <a id="idm7973126320"></a>Drawing autotexts
+## Drawing autotexts
 
-<a id="idm7973126320"></a>  
-`DRAWINGNAME  
-DRAWINGID  
-DRAWINGSCALE  
-ORIGINALSCALE  
-MAGNIFICATION  
-RENOVATIONFILTER`
+`DRAWINGNAME`  
+                    `DRAWINGID`  
+                    `DRAWINGSCALE`  
+                    `ORIGINALSCALE`  
+                    `MAGNIFICATION`  
+                    `RENOVATIONFILTER`
 
-### <a id="idm7973124544"></a>Reference type autotexts
+## Reference type autotexts
 
-<a id="idm7973124544"></a>  
-`LAYOUTNAME_R  
-LAYOUTID_R  
-SUBSETNAME_R  
-SUBSETID_R  
-DRAWINGNAME_R  
-DRAWINGID_R  
-DRAWINGSCALE_R  
-ORIGINALSCALE_R  
-MAGNIFICATION_R  
-FILENAME_R  
-FILEPATH_R  
-LAYOUTNUMBER_R  
-RENOVATIONFILTER_R`
+`LAYOUTNAME_R`  
+                    `LAYOUTID_R`  
+                    `SUBSETNAME_R`  
+                    `SUBSETID_R`  
+                    `DRAWINGNAME_R`  
+                    `DRAWINGID_R`  
+                    `DRAWINGSCALE_R`  
+                    `ORIGINALSCALE_R`  
+                    `MAGNIFICATION_R`  
+                    `FILENAME_R`  
+                    `FILEPATH_R`  
+                    `LAYOUTNUMBER_R`  
+                    `RENOVATIONFILTER_R`
 
-### <a id="idm7973122656"></a>Marker type autotexts
+## Marker type autotexts
 
-<a id="idm7973122656"></a>  
- `MARKERSHEETNUMBER_R  
-MARKERDRAWINGNUMBER_R  
-MARKERSHEETNUMBER90_R  
-MARKERDRAWINGNUMBER90_R  
-MARKERSHEETNUMBER110_R  
-MARKERDRAWINGNUMBER110_R  
-BACKREFSHEETNUMBER_R`
+`MARKERSHEETNUMBER_R`  
+                    `MARKERDRAWINGNUMBER_R`  
+                    `MARKERSHEETNUMBER90_R`  
+                    `MARKERDRAWINGNUMBER90_R`  
+                    `MARKERSHEETNUMBER110_R`  
+                    `MARKERDRAWINGNUMBER110_R`  
+                    `BACKREFSHEETNUMBER_R`
 
-### <a id="idm7973120800"></a>Change related autotexts
+## Change related autotexts
 
-<a id="idm7973120800"></a>  
-`CHANGEID  
-CHANGEDESCRIPTION  
-REVISIONID  
-ISSUEID  
-ISSUEDESCRIPTION  
-ISSUEDATE  
-ISSUEDBY`
+`CHANGEID`  
+                    `CHANGEDESCRIPTION`  
+                    `REVISIONID`  
+                    `ISSUEID`  
+                    `ISSUEDESCRIPTION`  
+                    `ISSUEDATE`  
+                    `ISSUEDBY`
 
-### <a id="idm7973119008"></a>Layout revision related autotexts
+## Layout revision related autotexts
 
-<a id="idm7973119008"></a>  
-`CURRENTREVISIONID  
-CURRENTISSUEID  
-CURRENTISSUEDESCRIPTION  
-CURRENTISSUEDATE  
-CURRENTISSUEDBY`
+`CURRENTREVISIONID`  
+                    `CURRENTISSUEID`  
+                    `CURRENTISSUEDESCRIPTION`  
+                    `CURRENTISSUEDATE`  
+                    `CURRENTISSUEDBY`

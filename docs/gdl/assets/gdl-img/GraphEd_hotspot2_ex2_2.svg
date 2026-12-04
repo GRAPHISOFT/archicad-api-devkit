@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   width="228"
+   height="195"
+   version="1.1">
+	<style type="text/css">
+		path.pointer { stroke:#0000e0;stroke-width:1;marker-end:url(defs_arrows.svg#pointerEnd); }
+	</style>
+	<g transform="translate(31,-296)">
+		<path d="M 105,319 0,460 h140" />
+		<path d="M 23.5,471 98.2,370 h-45" />
+		<circle cx="0" cy="460" r="3.5" class="bold" />
+		<circle cx="32" cy="460" r="4" class="bold" />
+		<circle cx="98.2" cy="370" r="4" class="bold" />
+		<circle cx="67.75" cy="370" r="4" class="bold" />
+		<circle cx="53" cy="370" r="4" class="bold" />
+		<circle cx="23.75" cy="471" r="4" class="bold" />
+		<circle cx="134" cy="392.5" r="4" class="bold" />
+	</g>
+	<text
+		x="1" y="180">origin</text>
+	<text
+		x="1" y="191">(C=0, D=0)</text>
+	<text
+		x="138" y="70">Moving<tspan class="sub">D</tspan></text>
+	<text
+		x="138" y="85">Moving<tspan class="sub">C</tspan></text>
+	<text
+		x="93" y="25">Base<tspan class="sub">C</tspan></text>
+	<text
+		x="63" y="65">Ref<tspan class="sub">C</tspan></text>
+	<text
+		x="110" y="70"><tspan style="font-size:15px;">C</tspan></text>
+	<text
+		x="105" y="127"><tspan style="font-size:15px;">D</tspan></text>
+	<text
+		x="57" y="191">Ref<tspan class="sub">D</tspan></text>
+	<text
+		x="124" y="191">Base<tspan class="sub">D</tspan></text>
+	<g transform="scale(.5) translate(-538.21429,-592.14789)">
+		<path class="pointer"
+		   d="m 753.94986,653.3158 c 1,10 0,30 -7,35 c -7,5 -11,20 -10,35" />
+		<path class="pointer"
+		   d="m 778.69298,967.40299 c-10,0 -28,0 -40,-20 c-12,-20 -45,-20 -60,-20" />
+		<path class="pointer"
+		   d="m 855,785 c-15,12 -52,0 -57,-30" />
+	</g>
+</svg>

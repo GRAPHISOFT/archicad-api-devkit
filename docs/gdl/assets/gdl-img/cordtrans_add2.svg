@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   version="1.1"
+   width="248.33554"
+   height="125.11618">
+	<g id="cs">
+		<path d="" />
+	</g>
+	<g transform="matrix(1.25,0,0,-1.25,-248.26595,587.42231)">
+		<path
+		   d="m 231.8499,394.8949 90.71,28.35"
+		   style="fill:none;stroke:#000000;stroke-width:1.41989994;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:8, 8"
+			/>
+		<path
+		   d="m 322.5599,423.2449 -9.25,-5.86 m 9.25,5.86 -10.94,-0.45"
+		   style="fill:none;stroke:#000000;stroke-width:1.41989994;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10"
+			/>
+		<text
+		   transform="matrix(1,0,0,-1,302.7199,387.8149)"
+		   id="text3314"><tspan
+			 style="font-size:5.82959986px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial"
+			 x="0"
+			 y="0"
+			 id="tspan3316">X</tspan></text>
+		<text
+		   transform="matrix(1,0,0,-1,234.6899,437.4149)"
+		   id="text3318"><tspan
+			 style="font-size:5.82959986px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial"
+			 x="0"
+			 y="0"
+			 id="tspan3320">Y</tspan></text>
+		<text
+		   transform="matrix(1,0,0,-1,393.4299,416.1549)"
+		   id="text3322"><tspan
+			 style="font-size:5.82959986px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial"
+			 x="0"
+			 y="0"
+			 id="tspan3324">X</tspan></text>
+		<text
+		   transform="matrix(1,0,0,-1,325.3899,465.7649)"
+		   id="text3326"><tspan
+			 style="font-size:5.82959986px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial"
+			 x="0"
+			 y="0"
+			 id="tspan3328">Y</tspan></text>
+		<text
+		   transform="matrix(1,0,0,-1,197.8499,404.6649)"
+		   id="text3330"><tspan
+			 style="font-size:11.65919971px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial"
+			 x="0"
+			 y="0"
+			 id="tspan3332">b</tspan></text>
+		<text
+		   transform="matrix(1,0,0,-1,275.2199,373.6349)"
+		   id="text3334"><tspan
+			 style="font-size:11.65919971px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial"
+			 x="0"
+			 y="0"
+			 id="tspan3336">a</tspan></text>
+		<path
+		   d="m 226.1799,394.8949 -21.31,0 m 112.02,28.35 -112.02,0 m 1.47,-30.35 0,32.35 m 2,-32.35 -4,4.01 m 0,28.34 4,-4 m 23.51,16.17 0,-42.52 m 0,42.52 1.42,-5.29 m -1.42,5.29 -1.42,-5.29 m 72.29,-37.23 -70.87,0 m 70.87,0 -5.29,-1.41 m 5.29,1.41 -5.29,1.42 m 25.13,69.45 0,-42.52 m 0,42.52 1.42,-5.29 m -1.42,5.29 -1.42,-5.29 m 72.29,-37.23 -70.87,0 m 70.87,0 -5.29,-1.42 m 5.29,1.42 -5.29,1.42 m -156.29,-35.44 0,-19.89 m 90.71,48.24 0,-48.24 m -92.71,1.47 94.71,0 m -94.71,-2.01 4.01,4.01 m 90.7,0 -4,-4.01"
+		   style="fill:none;stroke:#000000;stroke-width:0.27990001;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10"
+			/></g>
+</svg>

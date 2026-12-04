@@ -1,0 +1,41 @@
+<?xml version="1.0" ?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   width="230"
+   height="140"
+   version="1.1">
+	<defs>
+		<path id="x_mark"
+		   d="m-2.5,-2.5 5,5 m-5,0 5,-5" />
+	</defs>
+	<style type="text/css">
+		path.dim { marker-start:url(defs_arrows.svg#dimStart); marker-end:url(defs_arrows.svg#dimEnd); }
+	</style>
+	<g transform="translate(0,20)">
+		<use xlink:href="defs_coord_sys.svg#_2D" transform="translate(2,110)" />
+		<path d="m34,50 c15,30 35,58 50,33 s4,-35 16,-51 c12,-16 38,-16 50,0 s5,15 18,34 s40,0 49,-17" class="bold" />
+		<use xlink:href="#x_mark" transform="translate(34,50)" />
+		<use xlink:href="#x_mark" transform="translate(84,83)" />
+		<use xlink:href="#x_mark" transform="translate(100,32)" />
+		<use xlink:href="#x_mark" transform="translate(150,32)" />
+		<use xlink:href="#x_mark" transform="translate(168,66)" />
+		<use xlink:href="#x_mark" transform="translate(217,49)" />
+		<text x="33" y="43">1</text>
+		<text x="90" y="34">i</text>
+		<text x="210" y="45">n</text>
+		<text x="130" y="13">angle<tspan class="sub">i</tspan></text>
+		<text x="100" y="40">(x<tspan class="sub">i</tspan>,y<tspan class="sub">i</tspan>)</text>
+		<g transform="translate(100,32) rotate(-53)">
+			<path d="m-25,0 h62" class="driver" />
+			<path d="m-25,-5 v-12 m25,0 v12 m37,0 v-12" class="driver" />
+			<path d="m-25,-15 h25" class="dim" />
+			<path d="m0,-15 h37" class="dim" />
+			<text x="-40" y="-23">len_prev<tspan class="sub">i</tspan></text>
+			<text x="3" y="-23">len_next<tspan class="sub">i</tspan></text>
+		</g>
+		<path d="m100,32 h36" class="driver" />
+		<path d="m132,32 a32,32 0,0,0 -12,-27" class="dim" />
+	</g>
+</svg>

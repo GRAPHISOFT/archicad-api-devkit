@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   version="1.1"
+   width="140"
+   height="148">
+	<defs>
+		<clipPath id="clipbottom">
+			<rect x="0" y="93" width="100" height="30" />
+		</clipPath>
+		<clipPath id="cliptop">
+			<rect x="0" y="0" width="100" height="93" />
+		</clipPath>
+	</defs>
+	<style type="text/css">
+		path.dim { marker-start:url(defs_arrows.svg#dimStart); marker-end:url(defs_arrows.svg#dimEnd); }
+	</style>
+	<use xlink:href="defs_coord_sys.svg#_3D" transform="translate(46,93)" />
+	<ellipse cx="46" cy="93" rx="28" ry="9" class="hiddenline" />
+	<ellipse cx="46" cy="93" rx="28" ry="9" class="bold" clip-path="url(#clipbottom)" />
+	<ellipse cx="46" cy="93" rx="28" ry="61" class="bold" clip-path="url(#cliptop)" />
+	<path d="m50,32 h55" class="driver" />
+	<path d="m100,32 v61" class="dim" />
+	<text x="103" y="65">h</text>
+	<path d="m46,93 -19,6.5" class="dim" />
+	<text x="34" y="95">r</text>
+</svg>

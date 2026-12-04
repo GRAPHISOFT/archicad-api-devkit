@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   version="1.1"
+   width="184.17506"
+   height="123">
+	<g transform="matrix(1.25,0,0,-1.25,-106.0594,269.29797)">
+		<path
+		   d="m 114,176.41 55.89,-9.68"
+		   style="fill:none;stroke:#000000;stroke-width:0.28;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10"
+			/><path
+		   d="m 86.45,141.21 86.68,-15 m -42.39,49.53 -44.29,-34.53 m 118.11,29.77 -73.82,4.76 m 100.73,-20 -26.91,15.24 m -31.43,-44.77 58.34,29.53"
+		   style="fill:none;stroke:#000000;stroke-width:1.41999996;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10"
+			/><path
+		   d="m 160.81,193.87 17.41,20.59"
+		   style="fill:none;stroke:#000000;stroke-width:0.28;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:0, 1.42"
+			/>
+		<path
+	   d="m 141.95,143.29 0,28.28 m -55.5,-30.36 0,25.48 86.68,-15"
+	   style="fill:none;stroke:#000000;stroke-width:0.28;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10"
+		/><path
+	   d="m 204.56,170.98 0,43.01"
+	   style="fill:none;stroke:#000000;stroke-width:0.28;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:2.83, 2.83"
+		/>
+		<path
+		   d="m 173.13,126.21 0,25.48"
+		   style="fill:none;stroke:#000000;stroke-width:0.28;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10"
+			/><path
+		   d="m 130.74,175.74 0,39.57"
+		   style="fill:none;stroke:#000000;stroke-width:0.28;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:2.83, 2.83"
+			/><path
+		   d="m 173.13,151.69 58.1,42.58 m 0.24,-38.53 0,38.53 m -89.52,-22.7 18.86,22.3"
+		   style="fill:none;stroke:#000000;stroke-width:0.28;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10"
+			/><path
+		   d="M 141.95,171.57 131.26,158.94"
+		   style="fill:none;stroke:#000000;stroke-width:0.28;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:0, 1.42"
+			/><path
+		   d="m 231.23,194.27 -26.67,19.72 -73.82,1.32 -44.29,-48.62"
+		   style="fill:none;stroke:#000000;stroke-width:0.28;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10"
+			/>
+		<path
+	   d="m 114,148.12 52.03,-9"
+	   style="fill:none;stroke:#000000;stroke-width:0.28;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:0, 1.42"
+		/><text
+	   transform="matrix(1,0,0,-1,131.67,177.59)"
+	   id="text6125"><tspan
+		 style="font-size:7.78000021px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial"
+		 x="0"
+		 y="0"
+		 id="tspan6127">n</tspan><tspan
+		 style="font-size:7.78000021px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial"
+		 x="11.700342"
+		 y="17.739956"
+		 id="tspan6129">h</tspan><tspan
+		 style="font-size:7.78000021px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial"
+		 x="-47.669617"
+		 y="46.030369"
+		 id="tspan6131">1</tspan><tspan
+		 style="font-size:7.78000021px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial"
+		 x="40.140133"
+		 y="60.250652"
+		 id="tspan6133">2</tspan><tspan
+		 style="font-size:7.78000021px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial"
+		 x="-21.069796 -18.479055 -14.589056 -12.426216 -10.263376 -6.3733759 -4.210536"
+		 y="25.420372"
+		 id="tspan6135">(x ,y )</tspan></text>
+<text
+	   transform="matrix(1,0,0,-1,116.94,150.56)"
+	   id="text6137"><tspan
+		 style="font-size:4.67000008px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial"
+		 x="0 7.6798148"
+		 y="0"
+		 id="tspan6139">bb</tspan></text>
+<text
+	   transform="matrix(1,0,0,-1,154.23,143.15)"
+	   id="text6141"><tspan
+		 style="font-size:7.78000021px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial"
+		 x="0 2.59074 6.4807401 8.6435804 10.80642 14.69642 16.859261"
+		 y="0"
+		 id="tspan6143">(x ,y )</tspan></text>
+<text
+	   transform="matrix(1,0,0,-1,168.22,141.94)"
+	   id="text6145"><tspan
+		 style="font-size:4.67000008px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial"
+		 x="0 -7.7199769"
+		 y="0"
+		 id="tspan6147">ee</tspan></text>
+<text
+	   transform="matrix(1,0,0,-1,158.46,185.48)"
+	   id="text6149"><tspan
+		 style="font-size:7.78000021px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial"
+		 x="0 4.3256798 8.6513596 12.97704 14.7042"
+		 y="0"
+		 id="tspan6151">angle</tspan></text>
+<path
+	   d="m 141.95,171.57 18.2,12.97 m -5.15,-3.67 -0.02,0.09 -0.05,0.27 -0.23,0.99 -0.18,0.68 -0.22,0.79 -0.27,0.87 -0.31,0.93"
+	   style="fill:none;stroke:#000000;stroke-width:0.28;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10"
+		/>
+	</g>
+</svg>

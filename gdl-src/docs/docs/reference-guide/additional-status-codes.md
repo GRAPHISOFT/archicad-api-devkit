@@ -1,164 +1,26 @@
 ---
-title: Additional Status Codes
-old_url: https://gdl.graphisoft.com/reference-guide/additional-status-codes/
-wp_id: 865
+title: "Additional Status Codes"
+docbook_id: AdditionalStatusCodes_section
 ---
 
 # Additional Status Codes
 
-The following additional status codes allow you to create segments and arcs in the polyline using special constraints. They refer to the next segment or arc. Original status code(s) are only effective where they are specified (a “+s” is included after the additional code).
+The following additional status codes allow you to create segments and arcs in the polyline using special constraints.
+They refer to the next segment or arc.
+Original status code(s) are only effective where they are specified (a "+s" is included after the additional code).
 
-### Note
-
-Resolution of arcs is controlled by directives described in [the section called “Directives for 3D and 2D Scripts”](directives.md#Directivesfor3Dand2DScripts_section "Directives for 3D and 2D Scripts"). In case of [the POLY2_ command](drawing-elements.md#POLY2__gdlcommand), if the resolution is greater than 8, it generates real arcs; otherwise all generated arcs will be segmented.
-
-### Previous part of the polyline: current position and tangent is defined
-
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/StatCod_prevPart.png](../../assets/img/ac19-gdl/StatCod_prevPart.png)
-
-### Segment by absolute endpoint
-
-x, y, s
-
-where 0 < s < 100
-
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/StatCod_absEndpoint.png](../../assets/img/ac19-gdl/StatCod_absEndpoint.png)
-
-### Segment by relative endpoint
-
-dx, dy, 100+s,
-
-where 0 < s < 100
-
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/StatCod_relEndpoint.png](../../assets/img/ac19-gdl/StatCod_relEndpoint.png)
-
-### <a id="idm7977546992"></a>Segment by length and direction
-
-```
-<a id="idm7977546992"></a>l, a, 200+s,
-```
-
-<a id="idm7977546992"></a>where 0 < s < 100
-
-<a id="idm7977546992"></a>![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/StatCod_lengthDirection.png](../../assets/img/ac19-gdl/StatCod_lengthDirection.png)
-
-### <a id="idm7977544912"></a>Tangential segment by length
-
-```
-<a id="idm7977544912"></a>l, 0, 300+s,
-```
-
-<a id="idm7977544912"></a>where 0 < s < 100
-
-<a id="idm7977544912"></a>![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/StatCod_tangLength.png](../../assets/img/ac19-gdl/StatCod_tangLength.png)
-
-### <a id="idm7977542832"></a>Set start point
-
-```
-<a id="idm7977542832"></a>x1, y1, 600,
-```
-
-<a id="idm7977542832"></a>![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/StatCod_startPoint.png](../../assets/img/ac19-gdl/StatCod_startPoint.png)
-
-### <a id="idm7977541056"></a>Close polyline
-
-```
-<a id="idm7977541056"></a>0, 0, 700,
-```
-
-<a id="idm7977541056"></a>![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/StatCod_close.png](../../assets/img/ac19-gdl/StatCod_close.png)
-
-### <a id="idm7977539280"></a>Set tangent
-
-```
-<a id="idm7977539280"></a>ex, ey, 800,
-```
-
-<a id="idm7977539280"></a>![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/StatCod_tangent.png](../../assets/img/ac19-gdl/StatCod_tangent.png)
-
-### <a id="idm7977537504"></a>Set centerpoint
-
-```
-<a id="idm7977537504"></a>x0, y0, 900,
-```
-
-<a id="idm7977537504"></a>![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/StatCod_centerPoint.png](../../assets/img/ac19-gdl/StatCod_centerPoint.png)
-
-### <a id="idm7977535728"></a>Tangential arc to endpoint
-
-```
-<a id="idm7977535728"></a>x, y, 1000+s,
-```
-
-<a id="idm7977535728"></a>where 0 < s < 100
-
-<a id="idm7977535728"></a>![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/StatCod_tangArcEnd.png](../../assets/img/ac19-gdl/StatCod_tangArcEnd.png)
-
-### <a id="idm7977533648"></a>Tangential arc by radius and angle
-
-```
-<a id="idm7977533648"></a>r, a, 2000+s,
-```
-
-<a id="idm7977533648"></a>where 0 < s < 100
-
-<a id="idm7977533648"></a>![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/StatCod_tangArcRadAng.png](../../assets/img/ac19-gdl/StatCod_tangArcRadAng.png)
-
-### <a id="idm7977531552"></a>Arc using centerpoint and point on the final radius
-
-```
-<a id="idm7977531552"></a>x, y, 3000+s,
-```
-
-<a id="idm7977531552"></a>where 0 < s < 100
-
-<a id="idm7977531552"></a>![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/StatCod_arcCentRad.png](../../assets/img/ac19-gdl/StatCod_arcCentRad.png)
-
-### <a id="idm7977529440"></a>Arc using centerpoint and angle
-
-```
-<a id="idm7977529440"></a>0, a, 4000+s,
-```
-
-<a id="idm7977529440"></a>where 0 < s < 100
-
-<a id="idm7977529440"></a>![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/StatCod_arcCentAng.png](../../assets/img/ac19-gdl/StatCod_arcCentAng.png)
-
-### <a id="idm7977527360"></a>Full circle using centerpoint and radius
-
-```
-<a id="idm7977527360"></a>r, 360, 4000+s,
-```
-
-<a id="idm7977527360"></a>where 0 < s < 100
-
-<a id="idm7977527360"></a>![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/StatCod_circleCentRad.png](../../assets/img/ac19-gdl/StatCod_circleCentRad.png)
-
-<a id="idm7977527360"></a>In this case the s status refers to the whole circle.
-
-<a id="idm7977527360"></a>  
-All angle values are in degrees. Omitted coordinates marked by 0  
-(for codes 300, 700, 4000) can have any value.
-
-<a id="idm7977524560"></a>
+> **Note**
+>
+> Resolution of arcs is controlled by directives described in [the section called “Directives for 3D and 2D Scripts”](directives.md#Directivesfor3Dand2DScripts_section).
+> In case of [the POLY2_ command](drawing-elements.md#POLY2__gdlcommand), if the resolution is greater than 8, it generates real arcs; otherwise all generated arcs will be segmented.
 
 **Example 1:**
 
-<table>
-<colgroup>
-<col/>
-<col/></colgroup>
-<tbody>
-<tr>
-<td>
-<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/StatCod_addStatCod_ex1_1.png" src="../../assets/img/ac19-gdl/StatCod_addStatCod_ex1_1.png"/></div>
-</td>
-<td>
-<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/StatCod_addStatCod_ex1_2.png" src="../../assets/img/ac19-gdl/StatCod_addStatCod_ex1_2.png"/></div>
-</td>
-</tr>
-</tbody>
-</table>
+<table><colgroup><col/><col/></colgroup><tbody><tr><td>
+<div><img alt="" src="../../../assets/gdl-img/StatCod_addStatCod_ex1_1.svg"/></div>
+</td><td>
+<div><img alt="" src="../../../assets/gdl-img/StatCod_addStatCod_ex1_2.svg"/></div>
+</td></tr></tbody></table>
 
 ```
 EXTRUDE 21, 0, 0, 3, 1+2+4+16+32,
@@ -185,20 +47,10 @@ EXTRUDE 21, 0, 0, 3, 1+2+4+16+32,
         1, 360, 4001     ! full circle by centerpoint and radius
 ```
 
-<a id="idm7977519312"></a>
-
 **Example 2:**
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/StatCod_addStatCod_ex2.png](../../assets/img/ac19-gdl/StatCod_addStatCod_ex2.png)
-
-<table>
-<colgroup>
-<col/>
-<col/></colgroup>
-<tbody>
-<tr>
-<td>
-<pre data-enlighter-language="generic">EXTRUDE 2+5+10+10+2, 0, 0, 3, 1+2+4+16+32,
+<table><colgroup><col/><col/></colgroup><tbody><tr><td>
+<pre>EXTRUDE 2+5+10+10+2, 0, 0, 3, 1+2+4+16+32,
         0,    0,   900,
         3, 360, 4001,
         2.5,  -1,  0,
@@ -228,16 +80,13 @@ EXTRUDE 21, 0, 0, 3, 1+2+4+16+32,
         -2.5, 0,   700,
         0,    -1.5, 900,
         1, 360, 4000</pre>
-</td>
-</tr>
-</tbody>
-</table>
-
-<a id="idm7977514192"></a>
+</td><td>
+<div><img alt="" src="../../../assets/gdl-img/StatCod_addStatCod_ex2.svg"/></div>
+</td></tr></tbody></table>
 
 **Example 3:**
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/StatCod_addStatCod_ex3.png](../../assets/img/ac19-gdl/StatCod_addStatCod_ex3.png)
+![](../../assets/gdl-img/StatCod_addStatCod_ex3.svg)
 
 ```
 EXTRUDE 3, 1, 1, 3, 1+2+4+16+32,
@@ -248,10 +97,9 @@ EXTRUDE 3, 1, 1, 3, 1+2+4+16+32,
 
 **Example 4:**
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/StatCod_addStatCod_ex4.png](../../assets/img/ac19-gdl/StatCod_addStatCod_ex4.png)
+![](../../assets/gdl-img/StatCod_addStatCod_ex4.svg)
 
 ```
-
 ROTY-90
 REVOLVE 9, 180, 16+32,
         7, 1, 0,
@@ -264,3 +112,134 @@ REVOLVE 9, 180, 16+32,
         2, 1, 0,
         1, 1, 0
 ```
+
+## Previous part of the polyline: current position and tangent is defined
+
+![](../../assets/gdl-img/StatCod_prevPart.svg)
+
+## Segment by absolute endpoint
+
+```
+x, y, s
+```
+
+where 0 < s < 100
+
+![](../../assets/gdl-img/StatCod_absEndpoint.svg)
+
+## Segment by relative endpoint
+
+```
+dx, dy, 100+s,
+```
+
+where 0 < s < 100
+
+![](../../assets/gdl-img/StatCod_relEndpoint.svg)
+
+## Segment by length and direction
+
+```
+l, a, 200+s,
+```
+
+where 0 < s < 100
+
+![](../../assets/gdl-img/StatCod_lengthDirection.svg)
+
+## Tangential segment by length
+
+```
+l, 0, 300+s,
+```
+
+where 0 < s < 100
+
+![](../../assets/gdl-img/StatCod_tangLength.svg)
+
+## Set start point
+
+```
+x1, y1, 600,
+```
+
+![](../../assets/gdl-img/StatCod_startPoint.svg)
+
+## Close polyline
+
+```
+0, 0, 700,
+```
+
+![](../../assets/gdl-img/StatCod_close.svg)
+
+## Set tangent
+
+```
+ex, ey, 800,
+```
+
+![](../../assets/gdl-img/StatCod_tangent.svg)
+
+## Set centerpoint
+
+```
+x0, y0, 900,
+```
+
+![](../../assets/gdl-img/StatCod_centerPoint.svg)
+
+## Tangential arc to endpoint
+
+```
+x, y, 1000+s,
+```
+
+where 0 < s < 100
+
+![](../../assets/gdl-img/StatCod_tangArcEnd.svg)
+
+## Tangential arc by radius and angle
+
+```
+r, a, 2000+s,
+```
+
+where 0 < s < 100
+
+![](../../assets/gdl-img/StatCod_tangArcRadAng.svg)
+
+## Arc using centerpoint and point on the final radius
+
+```
+x, y, 3000+s,
+```
+
+where 0 < s < 100
+
+![](../../assets/gdl-img/StatCod_arcCentRad.svg)
+
+## Arc using centerpoint and angle
+
+```
+0, a, 4000+s,
+```
+
+where 0 < s < 100
+
+![](../../assets/gdl-img/StatCod_arcCentAng.svg)
+
+## Full circle using centerpoint and radius
+
+```
+r, 360, 4000+s,
+```
+
+where 0 < s < 100
+
+![](../../assets/gdl-img/StatCod_circleCentRad.svg)
+
+In this case the s status refers to the whole circle.
+
+All angle values are in degrees. Omitted coordinates marked by 0
+(for codes 300, 700, 4000) can have any value.

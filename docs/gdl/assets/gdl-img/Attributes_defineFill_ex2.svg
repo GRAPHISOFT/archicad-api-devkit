@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   width="175"
+   height="100"
+   version="1.1">
+	<defs>
+		<pattern id="bricks"
+		   patternUnits="userSpaceOnUse"
+		   width="48"
+		   height="90">
+			<path d="m-1,1 h85 m0,15 h-85 m0,15 h85 m0,15 h-85 m0,15 h85 m0,15 h-85" />
+			<path d="m13,1 v15 m24,0 v-15" />
+			<path d="m1,16 v15" />
+			<path d="m25,31 v15" />
+			<path d="m1,46 v15" />
+			<path d="m25,61 v15" />
+			<path d="m1,76 v15" />
+		</pattern>
+	</defs>
+	<rect width="300" height="200" style="stroke:none;fill:url(#bricks)" />
+</svg>

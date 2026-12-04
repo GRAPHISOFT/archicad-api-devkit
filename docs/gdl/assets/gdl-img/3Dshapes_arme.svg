@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   version="1.1"
+   width="168"
+   height="117">
+	<defs>
+		<clipPath id="bot">
+			<rect width="140" height="94" y="0" x="0" transform="rotate(0,10,0)"/>
+		</clipPath>
+	</defs>
+	<style type="text/css">
+		path.dim { marker-start:url(defs_arrows.svg#dimStart); marker-end:url(defs_arrows.svg#dimEnd); }
+	</style>
+	<use xlink:href="defs_coord_sys.svg#_2D_Y_Z" transform="translate(75,94)" />
+	<ellipse cx="75" cy="94" rx="53" ry="35.5" clip-path="url(#bot)" />
+	<path d="m 92.5,23 h29 v54 c-8,-9 -15,-13 -29,-16.5 z" class="bold" />
+	<path d="m 107,15 v64" class="axis" />
+	<text x="1" y="79">h</text>
+	<path d="m 6,58.5 h60 m 0,35.5 h-60" class="driver" />
+	<path d="m 8,58.5 v35.5" class="dim" />
+	<text x="91" y="14" class="center">d</text>
+	<text x="114.25" y="7" class="center">r2</text>
+	<path d="m 107,7 v20 m 14.5,0 v-20" class="driver" />
+	<path d="m 75,16 h32" class="dim" />
+	<path d="m 107,9 h14.5" class="dim" />
+	<text x="101.5" y="113" class="center">r1</text>
+	<path d="m 75,100 v20 m 53,0 v-20" class="driver" />
+	<path d="m 75,115 h53" class="dim" />
+	<text x="148" y="62">l</text>
+	<path d="m 125,23 h20" class="driver" />
+	<path d="m 143,23 v71" class="dim" />
+</svg>

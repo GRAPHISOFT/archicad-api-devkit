@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   version="1.1"
+   width="220"
+   height="109">
+	<circle cx="91" cy="85" r="10.5" />
+	<circle cx="144" cy="75" r="21" />
+	<path d="m40,30 a38.7,38.7 0 1,0 8,76.5 h170 v-64 a10.5,10.5 0,0,0 -21,0 a10.5,10.5 0,0,1 -21,0 a21,21 0,0,0 -21,-21 a54,54 0,0,0 -43,21 a21,21 0,0,1 -21,21 a10.5,10.5 0,0,1 0,-21 a21,21 0,0,0 0,-42 h-21 z" />
+</svg>

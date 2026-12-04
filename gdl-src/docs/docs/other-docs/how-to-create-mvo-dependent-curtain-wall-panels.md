@@ -13,21 +13,21 @@ From ARCHICAD 22 new curtain wall representation options has been introduced to 
 
 ### MVO Curtain Wall Panel Options
 
-At Model View Options / Curtain Wall Options a checkbox can turn off each component’s visibility, which method is handled by ARCHICAD. The detail level of the curtain wall components should be handled by the library parts, based on the values of the provided [Curtain Wall Component global variables](../reference-guide/curtain-wall-parameters.md).
+At Model View Options / Curtain Wall Options a checkbox can turn off each component’s visibility, which method is handled by ARCHICAD. The detail level of the curtain wall components should be handled by the library parts, based on the values of the provided [Curtain Wall Component global variables](../reference-guide/curtain-wall-parameters-available-for-listing-and-labels.md).
 
 ![](../../assets/img/MVO-Curtain-Wall.png)
 
-To use this options, you have to work with the [GLOB_MVO_CWPANEL_DETLEVEL](../reference-guide/curtain-wall-parameters.md#GLOB_MVO_CWPANEL_DETLEVEL_gdlglobal) global variable which values are detailed (4), simplified (3) and schematic (2).
+To use this options, you have to work with the [GLOB_MVO_CWPANEL_DETLEVEL](../reference-guide/curtain-wall-component-parameters.md#GLOB_MVO_CWPANEL_DETLEVEL_gdlglobal) global variable which values are detailed (4), simplified (3) and schematic (2).
 
 ### The 3D schematic model
 
-The schematic model can be drawn automatically by ARCHICAD, or can be defined by the panel’s 3D script. You can control this function, by using the [AC_AutoSchematicModel](../reference-guide/parameters-for-curtain-wall.md#AC_AutoSchematicModel_gdlglobal) boolean parameter. If it is set to 1, ARCHICAD will create the model. This model covers the area defined by the neighbouring frames axis’ and the 3D outline on the curtain wall grid and the surface pen of plane is controlled by the pen set at Curtain Wall System / Floor Plan and Section / Outlines menu as Uncut Line Pen.
+The schematic model can be drawn automatically by ARCHICAD, or can be defined by the panel’s 3D script. You can control this function, by using the [AC_AutoSchematicModel](../reference-guide/fix-named-optional-parameters.md#AC_AutoSchematicModel_gdlglobal) boolean parameter. If it is set to 1, ARCHICAD will create the model. This model covers the area defined by the neighbouring frames axis’ and the 3D outline on the curtain wall grid and the surface pen of plane is controlled by the pen set at Curtain Wall System / Floor Plan and Section / Outlines menu as Uncut Line Pen.
 
 If you want to create your own schematic model, set the parameter value to 0. In this case, the library part should draw the *Schematic* model using its own attribute set. In the following examples this control parameter is turned off in order to provide a comprehensive overview about the MVO sensitivity.
 
 ### Example for the detail levels
 
-Based on the value of [GLOB_MVO_CWPANEL_DETLEVEL](../reference-guide/curtain-wall-parameters.md#GLOB_MVO_CWPANEL_DETLEVEL_gdlglobal), different models should be created for each detail level. This 3D script below results the following models for the MVO detail level settings:
+Based on the value of [GLOB_MVO_CWPANEL_DETLEVEL](../reference-guide/curtain-wall-component-parameters.md#GLOB_MVO_CWPANEL_DETLEVEL_gdlglobal), different models should be created for each detail level. This 3D script below results the following models for the MVO detail level settings:
 
 [![](../../assets/img/MVO_AllLevel-1024x827.png)](https://gdl.graphisoft.com/beta-docs/creating-mvo-sensitive-curtain-wall-panel/mvo_alllevel)
 

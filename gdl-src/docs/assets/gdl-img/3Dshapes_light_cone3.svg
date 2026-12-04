@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   version="1.1"
+   width="200"
+   height="100">
+	<path d="M 37,2 170,2" />
+	<path d="M 37,98 170,98" />
+	<ellipse cx="37" cy="50" rx="19" ry="48" />
+	<ellipse cx="170" cy="50" rx="19" ry="48" />
+	<path d="m 0,50 200,0" class="axis" />
+</svg>

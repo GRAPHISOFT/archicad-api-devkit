@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   version="1.1"
+   width="150"
+   height="165">
+	<use xlink:href="defs_coord_sys.svg#_3D" transform="translate(52,94)" />
+	<path d="m40,61 22,-27 41,7 31,36" id="bfl" class="bold" />
+	<use xlink:href="#bfl" transform="translate(0,-8)" />
+	<path d="m40,61 v-8 m22,-27 v8 m41,7 v-8 m31,36 v8" class="bold" />
+	<path d="m40,61 28,16 66,0" class="bold" />
+	<path d="m40,53 28,16 66,0 m-66,0 v8" class="hiddenline" />
+	<path d="m40,131 22,32 41,0 31,-39 -66,-18 z" />
+	<path d="m40,61 v70 m22,32 v-129 m41,7 v122 m31,-39 v-47 m-66,0 v29" class="imaginary" />
+</svg>

@@ -381,5 +381,5 @@ Command and function pool:
 [UI_PICT_BUTTON](../docs/reference-guide/the-user-interface-script.md#UI_PICT_BUTTON_gdlcommand)  
 [UI_INFIELD](../docs/reference-guide/the-user-interface-script.md#UI_INFIELD_gdlcommand)  
 [MEP Modeler APPLICATION QUERY](../docs/reference-guide/application-query-options.md#MEPMODELER_query)  
-[GLOB_UI_BUTTON_ID](../docs/reference-guide/global-variables.md#GLOB_UI_BUTTON_ID_gdlglobal)  
+[GLOB_UI_BUTTON_ID](../docs/reference-guide/general-environment-information.md#GLOB_UI_BUTTON_ID_gdlglobal)  
 [HIDEPARAMETER](../docs/reference-guide/the-parameter-script.md#HIDEPARAMETER_gdlcommand)

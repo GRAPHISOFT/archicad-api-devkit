@@ -1,626 +1,359 @@
 ---
-title: Deprecated Global Variables
-old_url: https://gdl.graphisoft.com/reference-guide/deprecated-global-variables/
-wp_id: 1676
+title: "Deprecated Global Variables"
+docbook_id: DeprecatedGlobals_section
 ---
 
 # Deprecated Global Variables
 
-These globals are still working in ‘s environment for compatibility reasons, but we recommend avoiding them during new object creation.
+These globals are still working in Archicad's environment for compatibility reasons, but avoiding them is recommended during new object creation.
 
-### GLOB_CONTEXT
-
-Due to compatibility issues with new requirements, GLOB_CONTEXT became deprecated in ARCHICAD 19. Instead of this global variable, please use GLOB_VIEW_TYPE combined with GLOB_PREVIEW_MODE, GLOB_FEEDBACK_MODE and GLOB_SEO_TOOL_MODE.
+<a id="GLOB_CONTEXT_gdlglobal"></a>
 
 <table>
-<tbody>
-<tr>
-<td><b>GLOB_CONTEXT</b></td>
-<td>context of appearance (view dependent, do not use in parameter script)</td>
-</tr>
-</tbody>
+<tr><td><b>GLOB_CONTEXT</b></td><td>context of appearance (view dependent, do not use in parameter/property scripts)</td></tr>
+<tr colspan="2"><td colspan="2"><div><div><div>2D</div><div><img alt="" src="../../../assets/gdl-img/GDL_CheckIcon.svg"/></div><div>3D</div><div><img alt="" src="../../../assets/gdl-img/GDL_CheckIcon.svg"/></div><div>UI</div><div><img alt="" src="../../../assets/gdl-img/GDL_ErrorIcon.svg"/></div><div>Parameter</div><div><img alt="" src="../../../assets/gdl-img/GDL_ErrorIcon.svg"/></div><div>Property</div><div><img alt="" src="../../../assets/gdl-img/GDL_ErrorIcon.svg"/></div><div>Default</div><div>2</div></div></div></td></tr>
+<tr><td colspan="2">
+<p>
+                            1 - library part editor, 2 - floor plan, 3 - 3D view, 4 - section/elevation,
+                            5 - settings dialog, 6 - list, 7 - detail drawing, 8 - layout,
+                            22 - editing feedback mode from the floor plan, 23 - editing feedback mode from a 3D view,
+                            24 - editing feedback mode from a section/elevation, 28 - editing feedback mode from a layout,
+                            43 - generating as an operator from a 3D view, 44 - generating as an operator from a section/elevation, 46 - generating as an operator from a list.
+                            See <a href="../../style-guide/general-scripting-issues/">the section called “GDL execution contexts”</a> for more details.
+                        </p>
+</td></tr>
 </table>
+
+<a id="DeprecatedBeamColumnGlobals_section"></a>
+
+## Deprecated Beam/Column Global Variables - available for listing and labels only
+
+From Archicad 23 these values are available in BEAM_SEGMENT_INFO and COLU_SEGMENT_INFO global variables with uniformized value references. See also [the section called “Deprecated Beam/Column parameters - available for listing and labels only”](fix-named-optional-parameters.md#DeprecatedBeamColumnParameters_section). For compatibility, they are still available on homogeneous, straight or horizontally curved Beams and on homogeneous Columns (GLOB_ELEM_TYPE = 12 or 6).
+
+<a id="COLU_CROSSSECTION_TYPE_gdlglobal"></a>
 
 <table>
-<tbody>
-<tr>
-<td align="center">2D</td>
-<td align="center"><img alt="GDL_CheckIcon" src="../../assets/img/GDL_CheckIcon.png"/></td>
-<td align="center">3D</td>
-<td align="center"><img alt="GDL_CheckIcon" src="../../assets/img/GDL_CheckIcon.png"/></td>
-<td align="center">UI</td>
-<td align="center"><img alt="GDL_ErrorIcon" src="../../assets/img/GDL_ErrorIcon.png"/></td>
-<td align="center">Parameter</td>
-<td align="center"><img alt="GDL_ErrorIcon" src="../../assets/img/GDL_ErrorIcon.png"/></td>
-<td align="center">Property</td>
-<td align="center"><img alt="GDL_ErrorIcon" src="../../assets/img/GDL_ErrorIcon.png"/></td>
-<td align="center">Default</td>
-<td align="center">2</td>
-</tr>
-</tbody>
+<tr><td><b>COLU_CROSSSECTION_TYPE</b></td><td>cross-section type of the column</td></tr>
+<tr><td colspan="2">
+<p>
+</p><div><table><colgroup><col/><col/><col/></colgroup><tbody><tr><td><img alt="" src="../../../assets/gdl-img/GDL_ErrorIcon.svg"/> Column Segment (27)</td><td><img alt="" src="../../../assets/gdl-img/GDL_CheckIcon.svg"/> Single-segment Column (6)</td><td><img alt="" src="../../../assets/gdl-img/GDL_ErrorIcon.svg"/> Multi-segment Column (6)</td></tr></tbody></table></div><p>
+</p>
+<p>
+                                0 - complex profiled, 1 - rectangular, 4 - round
+                            </p>
+</td></tr>
 </table>
+
+<a id="BEAM_CROSSSECTION_TYPE_gdlglobal"></a>
 
 <table>
-<tbody>
-<tr>
-<td colspan="2">1 – library part editor, 2 – floor plan, 3 – 3D view, 4 – section/elevation,<br/>
-5 – settings dialog, 6 – list, 7 – detail drawing, 8 – layout,<br/>
-22 – editing feedback mode from the floor plan, 23 – editing feedback mode from a 3D view,<br/>
-24 – editing feedback mode from a section/elevation, 28 – editing feedback mode from a layout,<br/>
-43 – generating as an operator from a 3D view, 44 – generating as an operator from a section/elevation, 46 – generating as an operator from a list.<br/>
-See <a href="../style-guide/general-scripting-issues.md#GDLExecutionContext_section" title="GDL execution contexts">the section called “GDL execution contexts”</a> for more details.</td>
-</tr>
-</tbody>
+<tr><td><b>BEAM_CROSSSECTION_TYPE</b></td><td>cross-section type of the beam</td></tr>
+<tr><td colspan="2">
+<p>
+</p><div><table><colgroup><col/><col/><col/></colgroup><tbody><tr><td><img alt="" src="../../../assets/gdl-img/GDL_ErrorIcon.svg"/> Beam Segment (28)</td><td><img alt="" src="../../../assets/gdl-img/GDL_CheckIcon.svg"/> Single-segment Beam (12)</td><td><img alt="" src="../../../assets/gdl-img/GDL_ErrorIcon.svg"/> Multi-segment Beam (12)</td></tr></tbody></table></div><p>
+</p>
+<p>
+                                0 - complex profiled, 1 - rectangular
+                            </p>
+</td></tr>
 </table>
 
-### Deprecated Beam/Column Global Variables – available for listing and labels only
+<a id="DeprecatedLabelGlobals_section"></a>
 
-From ARCHICAD 23 these values are available in [BEAM_SEGMENT_INFO](column-beam-and-slab-parameters.md#BEAM_SEGMENT_INFO_gdlglobal) and [COLU_SEGMENT_INFO](column-beam-and-slab-parameters.md#COLU_SEGMENT_INFO_gdlglobal) global variables with uniformized value references. See also [Deprecated Beam Column Parameters section](deprecated-parameters.md#DeprecatedBeamColumnParams_section). For compatibility, they are still available on homogeneous, straight or horizontally curved Beams and on homogeneous Columns ([GLOB_ELEM_TYPE](general-object-parameters.md#GLOB_ELEM_TYPE_gdlglobal) = 12 or 6).
+## Deprecated Label Global Variables
+
+These globals have been replaced by fix named optional parameters starting from Archicad 22 (see section). For compatibility reasons, the global variables are still maintained, so legacy object behaviour should not be affected.
+
+Label text handling group of globals:
+
+<a id="LABEL_ALWAYS_READABLE_gdlglobal"></a>
 
 <table>
-<tbody>
-<tr>
-<td id="COLU_CROSSSECTION_TYPE_gdlglobal"><b>COLU_CROSSSECTION_TYPE</b></td>
-<td>cross-section type of the column</td>
-</tr>
-</tbody>
+<tr><td><b>LABEL_ALWAYS_READABLE</b></td><td>label text is always readable</td></tr>
+<tr><td colspan="2">
+<p>
+                                1 if Always Readable is checked, 0 otherwise
+                            </p>
+</td></tr>
 </table>
+
+<a id="LABEL_TEXT_WRAP_gdlglobal"></a>
 
 <table>
-<tbody>
-<tr>
-<td>0 – complex profiled, 1 – rectangular, 4 – round</td>
-</tr>
-</tbody>
+<tr><td><b>LABEL_TEXT_WRAP</b></td><td>wrap label text</td></tr>
+<tr><td colspan="2">
+<p>
+                                1 if Wrap Text is checked, 0 otherwise
+                            </p>
+</td></tr>
 </table>
+
+<a id="LABEL_TEXT_ALIGN_gdlglobal"></a>
 
 <table>
-<tbody>
-<tr>
-<td align="center"><img alt="GDL_ErrorIcon" src="../../assets/img/GDL_ErrorIcon.png"/></td>
-<td align="center">Column Segment (27)</td>
-<td align="center"><img alt="GDL_CheckIcon" src="../../assets/img/GDL_CheckIcon.png"/></td>
-<td align="center">Single-segment Column (6)</td>
-<td align="center"><img alt="GDL_ErrorIcon" src="../../assets/img/GDL_ErrorIcon.png"/></td>
-<td align="center">Multi-segment Column (6)</td>
-</tr>
-</tbody>
+<tr><td><b>LABEL_TEXT_ALIGN</b></td><td>text alignment</td></tr>
+<tr><td colspan="2">
+<p>
+                                1 - left aligned, 2 - center aligned, 3 - right aligned, 4 - full justified
+                            </p>
+</td></tr>
 </table>
 
-**BEAM_CROSSSECTION_TYPE**cross-section type of the beam
+<a id="LABEL_TEXT_LEADING_gdlglobal"></a>
 
 <table>
-<tbody>
-<tr>
-<td>0 – complex profiled, 1 – rectangular</td>
-</tr>
-</tbody>
+<tr><td><b>LABEL_TEXT_LEADING</b></td><td>line spacing factor</td></tr>
 </table>
+
+<a id="LABEL_TEXT_WIDTH_FACT_gdlglobal"></a>
 
 <table>
-<tbody>
-<tr>
-<td align="center"><img alt="GDL_ErrorIcon" src="../../assets/img/GDL_ErrorIcon.png"/></td>
-<td align="center">Beam Segment (28)</td>
-<td align="center"><img alt="GDL_CheckIcon" src="../../assets/img/GDL_CheckIcon.png"/></td>
-<td align="center">Single-segment Beam (12)</td>
-<td align="center"><img alt="GDL_ErrorIcon" src="../../assets/img/GDL_ErrorIcon.png"/></td>
-<td align="center">Multi-segment Beam (12)</td>
-</tr>
-</tbody>
+<tr><td><b>LABEL_TEXT_WIDTH_FACT</b></td><td>width factor</td></tr>
 </table>
 
-### Deprecated Label Global Variables
-
-These globals have been replaced by fix named optional parameters starting from ARCHICAD 22 (see section).  
-For compatibility reasons, the global variables are still maintained, so legacy object behaviour should not be affected.
-
-#### Label text handling group of globals:
+<a id="LABEL_TEXT_CHARSPACE_FACT_gdlglobal"></a>
 
 <table>
-<tbody>
-<tr>
-<td id="LABEL_ALWAYS_READABLE_gdlglobal"><b>LABEL_ALWAYS_READABLE</b></td>
-<td>label text is always readable</td>
-</tr>
-<tr>
-<td colspan="2">1 if Always Readable is checked, 0 otherwise</td>
-</tr>
-<tr>
-<td id="LABEL_TEXT_WRAP_gdlglobal"><b>LABEL_TEXT_WRAP</b></td>
-<td>wrap label text</td>
-</tr>
-<tr>
-<td colspan="2">1 if Wrap Text is checked, 0 otherwise</td>
-</tr>
-<tr>
-<td id="LABEL_TEXT_ALIGN_gdlglobal"><b>LABEL_TEXT_ALIGN</b></td>
-<td>text alignment</td>
-</tr>
-<tr>
-<td colspan="2">1 – left aligned, 2 – center aligned, 3 – right aligned, 4 – full justified</td>
-</tr>
-<tr>
-<td id="LABEL_TEXT_LEADING_gdlglobal"><b>LABEL_TEXT_LEADING</b></td>
-<td>line spacing factor</td>
-</tr>
-<tr>
-<td id="LABEL_TEXT_WIDTH_FACT_gdlglobal"><b>LABEL_TEXT_WIDTH_FACT</b></td>
-<td>width factor</td>
-</tr>
-<tr>
-<td id="LABEL_TEXT_CHARSPACE_FACT_gdlglobal"><b>LABEL_TEXT_CHARSPACE_FACT</b></td>
-<td>spacing factor</td>
-</tr>
-<tr>
-<td id="LABEL_FONT_NAME_gdlglobal"><b>LABEL_FONT_NAME</b></td>
-<td>font name</td>
-</tr>
-<tr>
-<td id="LABEL_TEXT_SIZE_gdlglobal"><b>LABEL_TEXT_SIZE</b></td>
-<td>text size</td>
-</tr>
-<tr>
-<td id="LABEL_TEXT_PEN_gdlglobal"><b>LABEL_TEXT_PEN</b></td>
-<td>pen of the text</td>
-</tr>
-<tr>
-<td id="LABEL_TEXT_BG_PEN_gdlglobal"><b>LABEL_TEXT_BG_PEN</b></td>
-<td>text box background pen</td>
-</tr>
-<tr>
-<td colspan="2">0 if opaque is off, the background pen otherwise</td>
-</tr>
-<tr>
-<td id="LABEL_FONT_STYLE_gdlglobal"><b>LABEL_FONT_STYLE</b></td>
-<td>font style</td>
-</tr>
-<tr>
-<td colspan="2">0-normal, 1-bold, 2-italic, 4- underline</td>
-</tr>
-<tr>
-<td id="LABEL_FONT_STYLE2_gdlglobal"><b>LABEL_FONT_STYLE2</b></td>
-<td>font style in the settings dialog box</td>
-</tr>
-<tr>
-<td colspan="2">0 – normal, otherwise j1 + 2*j2 + 4*j3 + 32*j6 + 64*j7 + 128*j8, j1 – bold, j2 – italic, j3 – underline, j6 – superscript,<br/>
-j7 – subscript, j8 – strikethrough</td>
-</tr>
-<tr>
-<td>
-<h4>Label pointer/frame handling group of globals:</h4>
-</td>
-</tr>
-<tr>
-<td id="LABEL_CUSTOM_ARROW_gdlglobal"><b>LABEL_CUSTOM_ARROW</b></td>
-<td>use symbol arrow option on/off</td>
-</tr>
-<tr>
-<td colspan="2">0 if the Use symbol arrow checkbox is checked, 1 otherwise</td>
-</tr>
-<tr>
-<td id="LABEL_ARROW_LINETYPE_gdlglobal"><b>LABEL_ARROW_LINETYPE</b></td>
-<td>line type of the line of the arrow</td>
-</tr>
-<tr>
-<td id="LABEL_ARROW_PEN_gdlglobal"><b>LABEL_ARROW_PEN</b></td>
-<td>pen of the arrow</td>
-</tr>
-<tr>
-<td id="LABEL_FRAME_ON_gdlglobal"><b>LABEL_FRAME_ON</b></td>
-<td>label frame on/off</td>
-</tr>
-<tr>
-<td colspan="2">1 if the label frame is checked, 0 otherwise</td>
-</tr>
-<tr>
-<td id="LABEL_FRAME_OFFSET_gdlglobal"><b>LABEL_FRAME_OFFSET</b></td>
-<td>frame offset</td>
-</tr>
-<tr>
-<td id="LABEL_ANCHOR_POS_gdlglobal"><b>LABEL_ANCHOR_POS</b></td>
-<td>label anchor position</td>
-</tr>
-<tr>
-<td colspan="2">0 – middle, 1 – top, 2 – bottom left, 3 – bottom right</td>
-</tr>
-</tbody>
+<tr><td><b>LABEL_TEXT_CHARSPACE_FACT</b></td><td>spacing factor</td></tr>
 </table>
 
-### Deprecated Curtain Wall Global Variables – available for listing and labels only
-
-From ARCHICAD 22 user-defined curtain wall frame and panel classes has been introduced instead of the predefined classes.  
-For compatibility reasons these global variables are still maintained, but their values have changed.
+<a id="LABEL_FONT_NAME_gdlglobal"></a>
 
 <table>
-<tbody>
-<tr>
-<td id="CWFRAME_CLASS"><b>CWFRAME_CLASS</b></td>
-<td>class of the frame</td>
-</tr>
-<tr>
-<td colspan="2">2 – boundary, 3 – other</td>
-</tr>
-<tr>
-<td colspan="2"><span><i><strong>Compatibility</strong>: up to ARCHICAD 21 the values can be 0 – mullion, 1 – transom, 2 – boundary, 3 – custom.</i></span></td>
-</tr>
-</tbody>
+<tr><td><b>LABEL_FONT_NAME</b></td><td>font name</td></tr>
 </table>
+
+<a id="LABEL_TEXT_SIZE_gdlglobal"></a>
 
 <table>
-<tbody>
-<tr>
-<td id="CWPANEL_CLASS"><b>CWPANEL_CLASS</b></td>
-<td>class of the panel</td>
-</tr>
-<tr>
-<td colspan="2">0</td>
-</tr>
-<tr>
-<td colspan="2"><span><i><strong>Compatibility</strong>: up to ARCHICAD 21 the values can be 0 – main, 1 – distinct, 2 – custom.</i></span></td>
-</tr>
-</tbody>
+<tr><td><b>LABEL_TEXT_SIZE</b></td><td>text size</td></tr>
 </table>
+
+<a id="LABEL_TEXT_PEN_gdlglobal"></a>
 
 <table>
-<tbody>
-<tr>
-<td id="CWPANEL_TYPE"><b>CWPANEL_TYPE</b></td>
-<td>type of the panel</td>
-</tr>
-<tr>
-<td colspan="2">The name of the GDL object</td>
-</tr>
-<tr>
-<td colspan="2"><span><i><strong>Compatibility</strong>:  up to ARCHICAD 21 the values can be “Generic” or the name of the GDL object.</i></span></td>
-</tr>
-</tbody>
+<tr><td><b>LABEL_TEXT_PEN</b></td><td>pen of the text</td></tr>
 </table>
 
-From ARCHICAD 22 curtain wall frame and panel objects’ surfaces can’t be overridden. They are completely defined by the GDL object, and  
-should be accessed for listing as parameters. For compatibility reasons these global variables still exist, but contain invalid data.
+<a id="LABEL_TEXT_BG_PEN_gdlglobal"></a>
 
 <table>
-<tbody>
-<tr>
-<td id="CWFRAME_MAT"><b>CWFRAME_MAT</b></td>
-<td>surface attribute index of the frame</td>
-</tr>
-</tbody>
+<tr><td><b>LABEL_TEXT_BG_PEN</b></td><td>text box background pen</td></tr>
+<tr><td colspan="2">
+<p>
+                                0 if opaque is off, the background pen index otherwise
+                            </p>
+</td></tr>
 </table>
+
+<a id="LABEL_FONT_STYLE_gdlglobal"></a>
 
 <table>
-<tbody>
-<tr>
-<td id="CWFRAME_MAT_OUTER"><b>CWFRAME_MAT_OUTER</b></td>
-<td>surface attribute index for the exterior surface of the panel</td>
-</tr>
-</tbody>
+<tr><td><b>LABEL_FONT_STYLE</b></td><td>font style</td></tr>
+<tr><td colspan="2">
+<p>
+                                0-normal, 1-bold, 2-italic, 4- underline
+                            </p>
+</td></tr>
 </table>
+
+<a id="LABEL_FONT_STYLE2_gdlglobal"></a>
 
 <table>
-<tbody>
-<tr>
-<td id="CWPANEL_MAT_INNER"><b>CWPANEL_MAT_INNER</b></td>
-<td>surface attribute index for the interior surface of the panel</td>
-</tr>
-</tbody>
+<tr><td><b>LABEL_FONT_STYLE2</b></td><td>font style in the settings dialog box</td></tr>
+<tr><td colspan="2">
+<p>
+                                0 - normal, otherwise j1 + 2*j2 + 4*j3 + 32*j6 + 64*j7 + 128*j8, j1 - bold, j2 - italic, j3 - underline, j6 - superscript,
+                                j7 - subscript, j8 - strikethrough
+                            </p>
+</td></tr>
 </table>
+
+Label pointer/frame handling group of globals:
+
+<a id="LABEL_CUSTOM_ARROW_gdlglobal"></a>
 
 <table>
-<tbody>
-<tr>
-<td id="CWPANEL_MAT_CUT"><b>CWPANEL_MAT_CUT</b></td>
-<td>surface attribute index for the edge of the panel</td>
-</tr>
-</tbody>
+<tr><td><b>LABEL_CUSTOM_ARROW</b></td><td>use symbol arrow option on/off</td></tr>
+<tr><td colspan="2">
+<p>
+                                1 if the Use symbol arrow checkbox is checked, 0 otherwise
+                            </p>
+</td></tr>
 </table>
 
-### Old global variable names
+<a id="LABEL_ARROW_LINETYPE_gdlglobal"></a>
 
-Old global variable names can be used; however, the use of the new names is recommended.  
+<table>
+<tr><td><b>LABEL_ARROW_LINETYPE</b></td><td>line type of the line of the arrow</td></tr>
+</table>
+
+<a id="LABEL_ARROW_PEN_gdlglobal"></a>
+
+<table>
+<tr><td><b>LABEL_ARROW_PEN</b></td><td>pen of the arrow</td></tr>
+</table>
+
+<a id="LABEL_FRAME_ON_gdlglobal"></a>
+
+<table>
+<tr><td><b>LABEL_FRAME_ON</b></td><td>label frame on/off</td></tr>
+<tr><td colspan="2">
+<p>
+                                1 if the label frame is checked, 0 otherwise
+                            </p>
+</td></tr>
+</table>
+
+<a id="LABEL_FRAME_OFFSET_gdlglobal"></a>
+
+<table>
+<tr><td><b>LABEL_FRAME_OFFSET</b></td><td>frame offset</td></tr>
+</table>
+
+<a id="LABEL_ANCHOR_POS_gdlglobal"></a>
+
+<table>
+<tr><td><b>LABEL_ANCHOR_POS</b></td><td>label anchor position</td></tr>
+<tr><td colspan="2">
+<p>
+                                0 - middle, 1 - top, 2 - bottom, 3 - bottom right
+                            </p>
+</td></tr>
+</table>
+
+## Deprecated Curtain Wall Global Variables - available for listing and labels only
+
+From Archicad 22 user-defined curtain wall frame and panel classes has been introduced instead of the predefined classes. For compatibility reasons these global variables are still maintained, but their values have changed.
+
+<a id="CWFRAME_CLASS_gdlglobal"></a>
+
+<table>
+<tr><td><b>CWFRAME_CLASS</b></td><td>class of the frame</td></tr>
+<tr><td colspan="2">
+<p>
+                                2 - boundary, 3 - other
+                            </p>
+<p>
+<span>Compatibility: up to Archicad 21 the values can be 0 - mullion, 1 - transom, 2 - boundary, 3 - custom</span>
+</p>
+</td></tr>
+</table>
+
+<a id="CWPANEL_CLASS_gdlglobal"></a>
+
+<table>
+<tr><td><b>CWPANEL_CLASS</b></td><td>class of the panel</td></tr>
+<tr><td colspan="2">
+<p>
+                                0
+                            </p>
+<p>
+<span>Compatibility: up to Archicad 21 the values can be 0 - main, 1 - distinct, 2 - custom</span>
+</p>
+</td></tr>
+</table>
+
+<a id="CWPANEL_TYPE_gdlglobal"></a>
+
+<table>
+<tr><td><b>CWPANEL_TYPE</b></td><td>type of the panel</td></tr>
+<tr><td colspan="2">
+<p>
+                                The name of the GDL object
+                            </p>
+<p>
+<span>Compatibility: up to Archicad 21 the values can be "Generic" or the name of the GDL object</span>
+</p>
+</td></tr>
+</table>
+
+From Archicad 22 curtain wall frame and panel objects' surfaces cannot be overridden. They are completely defined by the GDL object, and should be accessed for listing as parameters.
+For compatibility reasons these global variables still exist, but contain invalid data.
+
+<a id="CWFRAME_MAT_gdlglobal"></a>
+
+<table>
+<tr><td><b>CWFRAME_MAT</b></td><td>surface attribute index of the frame</td></tr>
+</table>
+
+<a id="CWPANEL_MAT_OUTER_gdlglobal"></a>
+
+<table>
+<tr><td><b>CWPANEL_MAT_OUTER</b></td><td>surface attribute index for the exterior surface of the panel</td></tr>
+</table>
+
+<a id="CWPANEL_MAT_INNER_gdlglobal"></a>
+
+<table>
+<tr><td><b>CWPANEL_MAT_INNER</b></td><td>surface attribute index for the interior surface of the panel</td></tr>
+</table>
+
+<a id="CWPANEL_MAT_CUT_gdlglobal"></a>
+
+<table>
+<tr><td><b>CWPANEL_MAT_CUT</b></td><td>surface attribute index for the edge of the panel</td></tr>
+</table>
+
+## Old Global Variables
+
+Old global variable names can be used; however, the use of the new names is recommended.
 Each old global corresponds to a new variable with a long name.
 
-<table>
-<thead>
-<tr>
-<th>Old name</th>
-<th>New name</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>A_</td>
-<td>GLOB_SCALE</td>
-</tr>
-<tr>
-<td>B_</td>
-<td>GLOB_HSTORY_ELEV</td>
-</tr>
-<tr>
-<td>C_</td>
-<td>WALL_THICKNESS</td>
-</tr>
-<tr>
-<td>D_</td>
-<td>WALL_HEIGHT</td>
-</tr>
-<tr>
-<td>E_</td>
-<td>WALL_SECT_PEN</td>
-</tr>
-<tr>
-<td>F_</td>
-<td>WALL_FILL_PEN</td>
-</tr>
-<tr>
-<td>G_</td>
-<td>WALL_MAT_A</td>
-</tr>
-<tr>
-<td>H_</td>
-<td>WALL_MAT_B</td>
-</tr>
-<tr>
-<td>I_</td>
-<td>WALL_MAT_EDGE</td>
-</tr>
-<tr>
-<td>J_</td>
-<td>GLOB_ELEVATION</td>
-</tr>
-<tr>
-<td>K_</td>
-<td>WIDO_SILL</td>
-</tr>
-<tr>
-<td>L_</td>
-<td>SYMB_VIEW_PEN</td>
-</tr>
-<tr>
-<td>M_</td>
-<td>SYMB_MAT</td>
-</tr>
-<tr>
-<td>N_</td>
-<td>GLOB_FRAME_NR</td>
-</tr>
-<tr>
-<td>O_</td>
-<td>GLOB_FIRST_FRAME</td>
-</tr>
-<tr>
-<td>P_</td>
-<td>GLOB_LAST_FRAME</td>
-</tr>
-<tr>
-<td>Q_</td>
-<td>GLOB_HSTORY_HEIGHT</td>
-</tr>
-<tr>
-<td>R_</td>
-<td>WIDO_ORIG_DIST</td>
-</tr>
-<tr>
-<td>S_</td>
-<td>GLOB_USER_1</td>
-</tr>
-<tr>
-<td>T_</td>
-<td>GLOB_USER_2</td>
-</tr>
-<tr>
-<td>U_</td>
-<td>GLOB_USER_3</td>
-</tr>
-<tr>
-<td>V_</td>
-<td>GLOB_USER_4</td>
-</tr>
-<tr>
-<td>W_</td>
-<td>GLOB_USER_5</td>
-</tr>
-<tr>
-<td>X_</td>
-<td>GLOB_USER_6</td>
-</tr>
-<tr>
-<td>Y_</td>
-<td>GLOB_USER_7</td>
-</tr>
-<tr>
-<td>Z_</td>
-<td>GLOB_USER_8</td>
-</tr>
-<tr>
-<td>A~</td>
-<td>WALL_FILL</td>
-</tr>
-<tr>
-<td>B~</td>
-<td>WIDO_RIGHT_JAMB</td>
-</tr>
-<tr>
-<td>C~</td>
-<td>WIDO_THRES_DEPTH</td>
-</tr>
-<tr>
-<td>D~</td>
-<td>WIDO_HEAD_DEPTH</td>
-</tr>
-<tr>
-<td>E~</td>
-<td>WIDO_REVEAL_SIDE</td>
-</tr>
-<tr>
-<td>F~</td>
-<td>WIDO_FRAME_THICKNESS</td>
-</tr>
-<tr>
-<td>G~</td>
-<td>GLOB_USER_9</td>
-</tr>
-<tr>
-<td>H~</td>
-<td>WIDO_POSITION</td>
-</tr>
-<tr>
-<td>I~</td>
-<td>GLOB_USER_10</td>
-</tr>
-<tr>
-<td>J~</td>
-<td>WALL_RESOL</td>
-</tr>
-<tr>
-<td>K~</td>
-<td>GLOB_EYEPOS_X</td>
-</tr>
-<tr>
-<td>L~</td>
-<td>GLOB_EYEPOS_Y</td>
-</tr>
-<tr>
-<td>M~</td>
-<td>GLOB_EYEPOS_Z</td>
-</tr>
-<tr>
-<td>N~</td>
-<td>GLOB_TARGPOS_X</td>
-</tr>
-<tr>
-<td>O~</td>
-<td>GLOB_TARGPOS_Y</td>
-</tr>
-<tr>
-<td>P~</td>
-<td>GLOB_TARGPOS_Z</td>
-</tr>
-<tr>
-<td>Q~</td>
-<td>GLOB_CSTORY_ELEV</td>
-</tr>
-<tr>
-<td>R~</td>
-<td>GLOB_CSTORY_HEIGHT</td>
-</tr>
-<tr>
-<td>S~</td>
-<td>GLOB_CH_STORY_DIST</td>
-</tr>
-<tr>
-<td>T~</td>
-<td>GLOB_SCRIPT_TYPE</td>
-</tr>
-<tr>
-<td>U~</td>
-<td>GLOB_NORTH_DIR</td>
-</tr>
-<tr>
-<td>V~</td>
-<td>SYMB_MIRRORED</td>
-</tr>
-<tr>
-<td>W~</td>
-<td>SYMB_ROTANGLE</td>
-</tr>
-<tr>
-<td>X~</td>
-<td>SYMB_POS_X</td>
-</tr>
-<tr>
-<td>Y~</td>
-<td>SYMB_POS_Y</td>
-</tr>
-<tr>
-<td>Z~</td>
-<td>SYMB_POS_Z</td>
-</tr>
-</tbody>
-</table>
+```
+A_      GLOB_SCALE
+B_      GLOB_HSTORY_ELEV
+C_      WALL_THICKNESS
+D_      WALL_HEIGHT
+E_      WALL_SECT_PEN
+F_      WALL_FILL_PEN
+G_      WALL_MAT_A
+H_      WALL_MAT_B
+I_      WALL_MAT_EDGE
+J_      GLOB_ELEVATION
+K_      WIDO_SILL
+L_      SYMB_VIEW_PEN
+M_      SYMB_MAT
+N_      GLOB_FRAME_NR
+O_      GLOB_FIRST_FRAME
+P_      GLOB_LAST_FRAME
+Q_      GLOB_HSTORY_HEIGHT
+R_      WIDO_ORIG_DIST
+S_      GLOB_USER_1
+T_      GLOB_USER_2
+U_      GLOB_USER_3
+V_      GLOB_USER_4
+W_      GLOB_USER_5
+X_      GLOB_USER_6
+Y_      GLOB_USER_7
+Z_      GLOB_USER_8
+```
 
-### Free users’ globals
-
-<table>
-<tbody>
-<tr>
-<td><b>GLOB_USER_1</b></td>
-<td></td>
-</tr>
-<tr>
-<td><b>GLOB_USER_2</b></td>
-<td></td>
-</tr>
-<tr>
-<td><b>GLOB_USER_3</b></td>
-<td></td>
-</tr>
-<tr>
-<td><b>GLOB_USER_4</b></td>
-<td></td>
-</tr>
-<tr>
-<td><b>GLOB_USER_5</b></td>
-<td></td>
-</tr>
-<tr>
-<td><b>GLOB_USER_6</b></td>
-</tr>
-<tr>
-<td><b>GLOB_USER_7</b></td>
-<td></td>
-</tr>
-<tr>
-<td><b>GLOB_USER_8</b></td>
-</tr>
-<tr>
-<td><b>GLOB_USER_9</b></td>
-<td></td>
-</tr>
-<tr>
-<td><b>GLOB_USER_10</b></td>
-<td>free variables 1 to 10 are initialized to number by default</td>
-</tr>
-<tr>
-<td><b>GLOB_USER_11</b></td>
-<td></td>
-</tr>
-<tr>
-<td><b>GLOB_USER_12</b></td>
-<td></td>
-</tr>
-<tr>
-<td><b>GLOB_USER_13</b></td>
-<td></td>
-</tr>
-<tr>
-<td><b>GLOB_USER_14</b></td>
-<td></td>
-</tr>
-<tr>
-<td><b>GLOB_USER_15</b></td>
-<td></td>
-</tr>
-<tr>
-<td><b>GLOB_USER_16</b></td>
-<td></td>
-</tr>
-<tr>
-<td><b>GLOB_USER_17</b></td>
-<td></td>
-</tr>
-<tr>
-<td><b>GLOB_USER_18</b></td>
-<td></td>
-</tr>
-<tr>
-<td><b>GLOB_USER_19</b></td>
-<td></td>
-</tr>
-<tr>
-<td><b>GLOB_USER_20</b></td>
-<td>free variables 11 to 20 are initialized to string by default</td>
-</tr>
-</tbody>
-</table>
+```
+A~      WALL_FILL
+B~      WIDO_RIGHT_JAMB
+C~      WIDO_THRES_DEPTH
+D~      WIDO_HEAD_DEPTH
+E~      WIDO_REVEAL_SIDE
+F~      WIDO_FRAME_THICKNESS
+G~      GLOB_USER_9
+H~      WIDO_POSITION
+I~      GLOB_USER_10
+J~      WALL_RESOL
+K~      GLOB_EYEPOS_X
+L~      GLOB_EYEPOS_Y
+M~      GLOB_EYEPOS_Z
+N~      GLOB_TARGPOS_X
+O~      GLOB_TARGPOS_Y
+P~      GLOB_TARGPOS_Z
+Q~      GLOB_CSTORY_ELEV
+R~      GLOB_CSTORY_HEIGHT
+S~      GLOB_CH_STORY_DIST
+T~      GLOB_SCRIPT_TYPE
+U~      GLOB_NORTH_DIR
+V~      SYMB_MIRRORED
+W~      SYMB_ROTANGLE
+X~      SYMB_POS_X
+Y~      SYMB_POS_Y
+Z~      SYMB_POS_Z
+```

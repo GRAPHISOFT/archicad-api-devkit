@@ -6,7 +6,7 @@ wp_id: 2584
 
 # Creating Custom Label Frame
 
-*Please note, that the contents of this article apply for versions ending with ARCHICAD 21 only. From ARCHICAD 22, the text-framing logic stays the same in labels, but most of the related global variables are replaced by new fix named optional parameters [for text handling](../docs/reference-guide/parameters-for-text-handling.md) and for [label specials](../docs/reference-guide/parameters-for-labels.md).*
+*Please note, that the contents of this article apply for versions ending with ARCHICAD 21 only. From ARCHICAD 22, the text-framing logic stays the same in labels, but most of the related global variables are replaced by new fix named optional parameters [for text handling](../docs/reference-guide/fix-named-optional-parameters.md#TextHandlingACParameters_section) and for [label specials](../docs/reference-guide/fix-named-optional-parameters.md#LabelACParameters_section).*
 
 *[![](../assets/img/GS-download-icon-1.png)](../assets/files/Examples/Tips-Tricks/Custom Label Frame AC20.lcf)  [Example object for this post](../assets/files/Examples/Tips-Tricks/Custom Label Frame AC20.lcf)*
 
@@ -14,9 +14,9 @@ In Label objects when the Pointer and the Frame are both turned ON in the settin
 
 ![TipsAndTricks_CustomLabelFrame_Ex1](../assets/img/TipsAndTricks_CustomLabelFrame_Ex1.png)
 
-From ARCHICAD 20 it is possible to disable the automatic rectangular frame drawn by ARCHICAD allowing the GDL developer to create a custom shaped frame by setting the [`ac_bDisableLabelFrameDisplay`](../docs/reference-guide/parameters-read-by-archicad.md#AC_BDISABLELABELFRAMEDISPLAY_gdlglobal) fix named optional parameter to ON.
+From ARCHICAD 20 it is possible to disable the automatic rectangular frame drawn by ARCHICAD allowing the GDL developer to create a custom shaped frame by setting the [`ac_bDisableLabelFrameDisplay`](../docs/reference-guide/fix-named-optional-parameters.md#AC_BDISABLELABELFRAMEDISPLAY_gdlglobal) fix named optional parameter to ON.
 
-The connection of the built-in Pointer to the Label 2D Symbol can be also customized by setting the [`ac_bCustomPointerConnection`](../docs/reference-guide/parameters-read-by-archicad.md#AC_BCUSTOMPOINTERCONNECTION_gdlglobal) fix named optional parameter and implementing hotspots with fix unique IDs to define the possible connection points for the Pointer. In case you want to use your custom shaped label head with the built-in pointer, this option will work for you.
+The connection of the built-in Pointer to the Label 2D Symbol can be also customized by setting the [`ac_bCustomPointerConnection`](../docs/reference-guide/fix-named-optional-parameters.md#AC_BCUSTOMPOINTERCONNECTION_gdlglobal) fix named optional parameter and implementing hotspots with fix unique IDs to define the possible connection points for the Pointer. In case you want to use your custom shaped label head with the built-in pointer, this option will work for you.
 
 The coordinates of the hotspots have to be symmetrical to the vertical axis of the Label Symbol to support left-right snapping of pointer in case the label head is moved.  
 The unique IDs indicate the following connection points:  
@@ -61,7 +61,7 @@ _width 	= stw(sampleText) * GLOB_SCALE / 1000
 text2 0, 0, sampleText
 ```
 
-If the [`ac_bDisableLabelFrameDisplay`](../docs/reference-guide/parameters-read-by-archicad.md#AC_BDISABLELABELFRAMEDISPLAY_gdlglobal) parameter is set ON, a custom Frame can be drawn acting according the Frame checkbox in the Label Tool. The current value of the Frame checkbox can be accessed through the [`LABEL_FRAME_ON`](../docs/reference-guide/label-parameters.md#LABEL_FRAME_ON_gdlglobal) Global Variable. This way the custom scripted Frame will appear only, while the automatic rectangular frame will be hidden, even if the Pointer is turned on.
+If the [`ac_bDisableLabelFrameDisplay`](../docs/reference-guide/fix-named-optional-parameters.md#AC_BDISABLELABELFRAMEDISPLAY_gdlglobal) parameter is set ON, a custom Frame can be drawn acting according the Frame checkbox in the Label Tool. The current value of the Frame checkbox can be accessed through the [`LABEL_FRAME_ON`](../docs/reference-guide/deprecated-global-variables.md#LABEL_FRAME_ON_gdlglobal) Global Variable. This way the custom scripted Frame will appear only, while the automatic rectangular frame will be hidden, even if the Pointer is turned on.
 
 In this example the sides of the label symbol frame has semicircles instead of the two vertical lines. The center of the circles are set to the ends of the displayed text.
 
@@ -76,8 +76,8 @@ endif
 
 ![TipsAndTricks_CustomLabelFrame_Ex4](../assets/img/TipsAndTricks_CustomLabelFrame_Ex4.png)
 
-If the [`ac_bCustomPointerConnection`](../docs/reference-guide/parameters-read-by-archicad.md#AC_BCUSTOMPOINTERCONNECTION_gdlglobal) parameter is set, hotspots can be set up to indicate the possible connection points of the built-in Pointer.  
-Setting these hotspots defines positions for all the 4 types of connections. To hide these hotspots when the Pointer is not set in the Label Tool, the [`LABEL_CUSTOM_ARROW`](../docs/reference-guide/label-parameters.md#LABEL_CUSTOM_ARROW_gdlglobal) Global Variable can be used.
+If the [`ac_bCustomPointerConnection`](../docs/reference-guide/fix-named-optional-parameters.md#AC_BCUSTOMPOINTERCONNECTION_gdlglobal) parameter is set, hotspots can be set up to indicate the possible connection points of the built-in Pointer.  
+Setting these hotspots defines positions for all the 4 types of connections. To hide these hotspots when the Pointer is not set in the Label Tool, the [`LABEL_CUSTOM_ARROW`](../docs/reference-guide/deprecated-global-variables.md#LABEL_CUSTOM_ARROW_gdlglobal) Global Variable can be used.
 
 In this example the Pointer in the upper and lower position cases will connect to the custom Frame. The hotspots are only displayed when the Pointer is set:
 

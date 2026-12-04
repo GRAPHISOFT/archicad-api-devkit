@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   version="1.1"
+   width="66"
+   height="108">
+	<defs>
+		<clipPath id="half">
+			<rect width="80" height="30" y="96.5" x="0" />
+		</clipPath>
+	</defs>
+	<ellipse cx="33" cy="11.5" rx="30" ry="9.8" />
+	<path d="m3 11.5 v85 m60,0 v-85" />
+	<ellipse cx="33" cy="96.5" rx="30" ry="9.8" clip-path="url(#half)"/>
+</svg>

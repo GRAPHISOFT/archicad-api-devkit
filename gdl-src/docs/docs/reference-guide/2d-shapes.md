@@ -1,7 +1,6 @@
 ---
-title: 2D Shapes Introduction
-old_url: https://gdl.graphisoft.com/reference-guide/2d-shapes/
-wp_id: 856
+title: "2D Shapes Introduction"
+docbook_id: ch05
 ---
 
 # 2D Shapes Introduction

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   version="1.1"
+   width="226"
+   height="176">
+	<style type="text/css">
+		path.dim { marker-start:url(defs_arrows.svg#dimStart); marker-end:url(defs_arrows.svg#dimEnd); }
+	</style>
+	<use xlink:href="defs_coord_sys.svg#_3D" transform="translate(46,92)" />
+	<g transform="translate(-52.50897,298.35154) scale(1.25,-1.25)">
+		<path d="m 122.302,149.16 12.008,-2.259 55.348,35.128 16.669,34.047 -8.81,9.507 -69.46,11.937 -49.437,-51.555 43.682,-36.805 54.851,34.815 20.364,41.608 m -20.364,-41.608 12.505,-1.946" class="bold" />
+
+		<path d="m 128.057,237.52 2.345,-8.384 -1.08,3.879" class="hiddenline" />
+		<path d="m 206.327,216.076 -75.925,13.06 -41.864,-43.668 45.772,-38.567" class="hiddenline" />
+		<path d="m 78.62,185.965 9.918,-0.497 -9.918,0.497" class="hiddenline" />
+
+		<path d="M 174.525,122.744 92.986,190.1 m 96.999,20.093 19.383,-27.042" />
+		<path d="m 116.746,131.682 7.005,3.453 m 89.695,76.224 -46.424,-2.331" />
+		<path d="m 195.2,160.074 c 3,-5 4.505,-8 4.505,-15.361" class="dim" />
+		<path d="m 140.505,112.043 -47.519,39.263 m 81.496,27.199 26.644,54.439" />
+		<path d="m 167.277,128.726 33.622,16.569" />
+		<path d="m 167.277,128.726 29.06,32.627" />
+		<path d="m 140.505,112.043 0,38.794 " class="dim" />
+		<path d="m 197.5,178.5 c 4.186,0.959 8.14,2.74 11.632,5.24" class="dim" />
+		<path d="m 189.985,210.193 7.418,-32.399" />
+	</g>
+	<text transform="translate(120,145) rotate(-90)">height</text>
+	<text x="202" y="80">alpha<tspan class="sub">i</tspan></text>
+	<text x="199" y="107">angle</text>
+	<text x="39" y="106">(x<tspan class="sub">e</tspan>, y<tspan class="sub">e</tspan>)</text>
+	<text x="125" y="160">(x<tspan class="sub">b</tspan>, y<tspan class="sub">b</tspan>)</text>
+</svg>

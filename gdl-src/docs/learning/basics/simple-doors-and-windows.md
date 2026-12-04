@@ -32,7 +32,7 @@ Subtypes to use:
 The object itself has a rotated coordinate system in 3D:  
 [![GDL_Basics_Simple_DW_placing2](../../assets/img/GDL_Basics_Simple_DW_placing2.png)](../../assets/img/GDL_Basics_Simple_DW_placing2.png "GDL_Basics_Simple_DW_placing2")  
 the default position fits the wall, so axes X and Y are parallel to the wall surface, while axis Z is perpendicular to it.  
-Size “A” is measured on axis X, while size “B” is on the Y axis. The object origo is in the bottom center of the wall opening’s A size, moved on Z axis with sill depth ([WIDO_SILL](../../docs/reference-guide/wall-door-window-and-wall-end-parameters.md#WIDO_SILL_gdlglobal) global) value.  
+Size “A” is measured on axis X, while size “B” is on the Y axis. The object origo is in the bottom center of the wall opening’s A size, moved on Z axis with sill depth ([WIDO_SILL](../../docs/reference-guide/window-door-and-wall-end-parameters.md#WIDO_SILL_gdlglobal) global) value.  
 This is all very helping when scripting the D/W structure, but gives us some difficulties when dealing with connected structures (such as sunshades, sills, boards etc.)
 
 To check this, create a new window object (watch out for the correct subtype!), and place the following into its 3D script:
@@ -67,9 +67,9 @@ Check out the GDL Manual section about [Door and Window objects](../../docs/refe
 ### Globals of positioning I.
 
 The following globals contain information about the position of a window/door inside a wall:  
-[WIDO_SILL](../../docs/reference-guide/wall-door-window-and-wall-end-parameters.md#WIDO_SILL_gdlglobal): this is the value set in Reveal Depth parameter.  
-[WIDO_FRAME_THICKNESS](../../docs/reference-guide/wall-door-window-and-wall-end-parameters.md#WIDO_FRAME_THICKNESS_gdlglobal): this is the value set in “*Nominal Frame Thickness*” parameter of the window/door (set in in Details/Compatibility options in GDL Editor).  
-[WALL_THICKNESS](../../docs/reference-guide/wall-door-window-and-wall-end-parameters.md#WALL_THICKNESS_gdlglobal): the global contains the full depth value of the wall the window/door is placed into.  
+[WIDO_SILL](../../docs/reference-guide/window-door-and-wall-end-parameters.md#WIDO_SILL_gdlglobal): this is the value set in Reveal Depth parameter.  
+[WIDO_FRAME_THICKNESS](../../docs/reference-guide/window-door-and-wall-end-parameters.md#WIDO_FRAME_THICKNESS_gdlglobal): this is the value set in “*Nominal Frame Thickness*” parameter of the window/door (set in in Details/Compatibility options in GDL Editor).  
+[WALL_THICKNESS](../../docs/reference-guide/wall-parameters-available-for-doors-windows-listing-and.md#WALL_THICKNESS_gdlglobal): the global contains the full depth value of the wall the window/door is placed into.  
 [![GDL_Basics_Simple_DW_globals](../../assets/img/GDL_Basics_Simple_DW_globals.png)](../../assets/img/GDL_Basics_Simple_DW_globals.png "GDL_Basics_Simple_DW_globals")
 
 ### Globals of positioning II.
@@ -78,7 +78,7 @@ The placing details can be identified by checking the current value of 3 more gl
 
 - SYMB_MIRRORED: shows if the object is mirrored to the Y-Z plane in 3D or to the Y axis in 2D
 - SYMB_ROTANGLE: shows if the object is “mirrored” by the longitudinal axis of the wall (rotation by 180 degrees)
-- [WIDO_REVEAL_SIDE](../../docs/reference-guide/wall-door-window-and-wall-end-parameters.md#WIDO_REVEAL_SIDE_gdlglobal): shows if the object is flipped
+- [WIDO_REVEAL_SIDE](../../docs/reference-guide/window-door-and-wall-end-parameters.md#WIDO_REVEAL_SIDE_gdlglobal): shows if the object is flipped
 
 ### Flipping
 

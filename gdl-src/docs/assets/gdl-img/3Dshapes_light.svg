@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   version="1.1"
+   width="285"
+   height="210">
+	<style type="text/css">
+		path.horizfill { fill:url(defs_patterns.svg#Strips0_h_3) }
+		path.vertfill { fill:url(defs_patterns.svg#Strips90_h_3) }
+		path.dim { marker-start:url(defs_arrows.svg#dimStart); marker-end:url(defs_arrows.svg#dimEnd); }
+		path.dimout { marker-end:url(defs_arrows.svg#dimEnd) }
+	</style>
+	<text x="111" y="12">beta</text>
+	<text x="133" y="22">alpha</text>
+	<path d="m 9,150 h264" />
+	<text x="180" y="142">intensity</text>
+	<path d="m 0,66 h228" class="axis" />
+	<path d="m 42,90 v114" class="driver" />
+	<path d="m 87,30 v150" class="driver" />
+	<path d="m 171,12 v192" class="driver" />
+	<path d="m 246,0  v126" />
+	<path d="m 42,174 h45" class="dim" />
+	<text x="65" y="170" class="center">dist1</text>
+	<path d="m 42,198 h129" class="dim" />
+	<text x="107" y="193" class="center">dist2</text>
+	<path d="m 42,6 v39" class="dimout" />
+	<path d="m 42,45 v21" />
+	<text transform="translate(44,40) rotate(90)" class="right">radius</text>
+	<path d="m108,9 a66,66 0 0,1 9,24" class="dimout" />
+	<path d="m117,33 a66,66 0 0,1 .6,12" />
+	<path d="m116,57 a66,66 0 0,0 1.6,-12" class="dimout" />
+	<path d="m129,15 a84,84 0 0,1 5,22.8" class="dimout" />
+	<path d="m134,37.8 a84,84 0 0,1 .2,8.4" />
+	<path d="m133,57 a84,84 0 0,0 1.2,-12" class="dimout" />
+	<path d="m42,45 h120" />
+
+	<ellipse cx="42" cy="66" rx="10.8" ry="21" />
+	<ellipse cx="202" cy="66" rx="15.6" ry="33" />
+	<ellipse cx="202" cy="66" rx="21.6" ry="42" />
+	<g id="beams">
+		<path d="m 42,45 162,-12 h48" />
+		<path d="m 42,45 162,-21 h48" />
+	</g>
+	<use xlink:href="#beams" transform="scale(1,-1) translate(0,-132)" />
+
+	<path d="m 87,111 c9,12 24,31.2 84,36 v3 h-84 z" class="vertfill" />
+	<path d="m 246,24 v84 c6,-12 6,-12 15,-18 s21,-3 21,-24 s-12,-18 -21,-24 s-9,-6 -15,-18 z" class="horizfill" />
+</svg>

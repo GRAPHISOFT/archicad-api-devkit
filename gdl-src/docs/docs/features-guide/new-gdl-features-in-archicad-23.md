@@ -62,7 +62,7 @@ For more detailed info, see
 
 ### Updated tools: Beam and Column
 
-With the updated Beam and Column tools it is possible to model multi-segmented elements. New labels can be chosen to be placed on the elements or on segments, labels placed on segments receive a new `GLOB_ELEM_TYPE`. Most of the Beam and Column global variables are available for them, for availability details see [Beam and Column global variables](../reference-guide/column-beam-and-slab-parameters.md).
+With the updated Beam and Column tools it is possible to model multi-segmented elements. New labels can be chosen to be placed on the elements or on segments, labels placed on segments receive a new `GLOB_ELEM_TYPE`. Most of the Beam and Column global variables are available for them, for availability details see [Beam and Column global variables](../reference-guide/column-parameters-available-for-listing-and-labels-only.md).
 
 For more detailed info, see:
 

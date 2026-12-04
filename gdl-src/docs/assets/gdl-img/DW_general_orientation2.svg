@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   version="1.1"
+   width="160"
+   height="125">
+	<defs>
+		<marker id="ArrowMend"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<path
+			  d="m 0,0 -18,5 0,-10 z"
+			  style="stroke:black;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter" />
+		</marker>
+		<pattern id="Strips30_2"
+		   patternUnits="userSpaceOnUse"
+		   width="100" height="2"
+		   patternTransform="rotate(-30)">
+			<path d="m -1,.5 h102"/>
+		</pattern>
+	</defs>
+	<style type="text/css">
+		path { fill:none;stroke:black;stroke-width:0.15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10 }
+		.bold path { stroke-width:0.792 }
+		.hidden path { stroke-dasharray:0.792, 2.369 }
+		path.axis { marker-end:url(#ArrowMend) }
+		text { font-size:8px }
+	</style>
+	<text x="151" y="116">x</text>
+	<text x="115" y="65">y</text>
+	<text x="70" y="8">z</text>
+	<g transform="matrix(1.25,0,0,-1.25,-546.75,336.15)">
+		<path style="fill:url(#Strips30_2)" d="m 505.68,181.758 -17.588,10.603 v40.594 h17.588 z" />
+		<path d="m 488.092,192.361 c-8,-3 -10.5,-7 -10.5,-11.5" />
+		<path d="m 470.917,245.593 0,-64.788 -6.322,-6.322" />
+		<path d="m 437.731,255.075 v-80.591 h26.864 v64.788 h44.245 v-64.788 h42.668 v80.591 z" />
+		<path d="m 551.508,255.075 6.322,6.322" />
+		<path d="m 551.508,174.484 6.322,6.322 0,80.591 -113.777,0 -6.322,-6.322" />
+		<path d="m 464.595,174.484 44.245,0 m -37.923,6.321 44.245,0"
+		  style="stroke-dasharray:12.6, 1.6, 1.6, 1.6" />
+		<path d="m 490,174.484 0,91" class="axis" />
+		<path d="m 490,174.484 71,0" class="axis" />
+		<path d="m 490,174.484 39,39" class="axis" />
+		<g class="hidden">
+			<path d="m 557.83,180.805 -42.668,0" />
+			<path d="m 508.84,174.484 6.322,6.321 m -71.109,80.592 0,-80.592" />
+			<path d="m 470.917,245.593 -6.322,-6.322 m -20.542,-58.466 26.864,0 m 37.923,58.466 6.322,6.322" />
+			<path d="m 444.053,180.805 -6.322,-6.321" />
+		</g>
+		<g class="bold">
+			<path d="m 467.756,242.432 3.161,3.161 h44.245 v-64.788 l-3.161,-3.161" />
+			<path d="m 512.001,242.432 3.161,3.161" />
+			<path d="m 474.077,177.644 3.161,3.161 v52.15" />
+			<path d="m 512.001,242.432 0,-64.788" />
+			<path d="m 467.756,177.644 h6.321 v55.311 h31.603 v-55.311 h6.321 v64.788 h-44.245 z" />
+		</g>
+	</g>
+</svg>

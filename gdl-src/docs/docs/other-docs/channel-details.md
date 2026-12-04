@@ -76,7 +76,7 @@ Please consider when you read it.
 <tr>
 <td>Texture</td>
 <td>Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -120,7 +120,7 @@ Please consider when you read it.
 <tr>
 <td>Texture</td>
 <td>Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -164,14 +164,14 @@ Please consider when you read it.
 <tr>
 <td>Texture</td>
 <td>Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
 <tr>
 <td>MixMode</td>
 <td>Mix Mode</td>
-<td><a href="possible-values-for-predefined-types.md#MixModeEnum">MixModeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#MixModeEnum">MixModeEnum</a></td>
 <td>Normal</td>
 <td>Click on type…</td>
 </tr>
@@ -236,14 +236,14 @@ Please consider when you read it.
 <tr>
 <td>Texture</td>
 <td>Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
 <tr>
 <td>MixMode</td>
 <td>Mix Mode</td>
-<td><a href="possible-values-for-predefined-types.md#MixModeEnum">MixModeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#MixModeEnum">MixModeEnum</a></td>
 <td>Normal</td>
 <td>Click on type…</td>
 </tr>
@@ -294,14 +294,14 @@ Please consider when you read it.
 <tr>
 <td>Type</td>
 <td>Type</td>
-<td><a href="possible-values-for-predefined-types.md#DisplacementTypeEnum">DisplacementTypeEnum </a></td>
+<td><a href="../possible-values-for-predefined-types/#DisplacementTypeEnum">DisplacementTypeEnum </a></td>
 <td>IntensityCentered</td>
 <td>Click on type…</td>
 </tr>
 <tr>
 <td>Texture</td>
 <td>Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -401,14 +401,14 @@ Please consider when you read it.
 <tr>
 <td>Texture</td>
 <td>Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
 <tr>
 <td>MixMode</td>
 <td>Mix Mode</td>
-<td><a href="possible-values-for-predefined-types.md#MixModeEnum">MixModeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#MixModeEnum">MixModeEnum</a></td>
 <td>Multiply</td>
 <td>Click on type…</td>
 </tr>
@@ -589,14 +589,14 @@ Please consider when you read it.
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="data-structures-for-parameters.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
 <tr>
 <td>ColTexture</td>
 <td>Color Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -617,7 +617,7 @@ Please consider when you read it.
 <tr>
 <td>DenTexture</td>
 <td>Density Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -773,7 +773,7 @@ Please consider when you read it.
 <tr>
 <td>Model</td>
 <td>Model</td>
-<td><a href="possible-values-for-predefined-types.md#IlluminationModelEnum">IlluminationModelEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#IlluminationModelEnum">IlluminationModelEnum</a></td>
 <td>Blinn</td>
 <td>Click on type…</td>
 </tr>
@@ -838,14 +838,14 @@ Please consider when you read it.
 <tr>
 <td>Texture</td>
 <td>Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
 <tr>
 <td>MixMode</td>
 <td>Mix Mode</td>
-<td><a href="possible-values-for-predefined-types.md#MixModeEnum">MixModeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#MixModeEnum">MixModeEnum</a></td>
 <td>Normal</td>
 <td>Click on type…</td>
 </tr>
@@ -889,7 +889,7 @@ Please consider when you read it.
 <tr>
 <td>Method</td>
 <td>Method</td>
-<td><a href="possible-values-for-predefined-types.md#NormalMethodEnum">NormalMethodEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#NormalMethodEnum">NormalMethodEnum</a></td>
 <td>Tangent</td>
 <td>Click on type…</td>
 </tr>
@@ -924,7 +924,7 @@ Please consider when you read it.
 <tr>
 <td>Texture</td>
 <td>Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -982,14 +982,14 @@ Please consider when you read it.
 <tr>
 <td>Texture</td>
 <td>Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
 <tr>
 <td>MixMode</td>
 <td>Mix Mode</td>
-<td><a href="possible-values-for-predefined-types.md#MixModeEnum">MixModeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#MixModeEnum">MixModeEnum</a></td>
 <td>Normal</td>
 <td>Click on type…</td>
 </tr>
@@ -1126,14 +1126,14 @@ Please consider when you read it.
 <tr>
 <td>Texture</td>
 <td>Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
 <tr>
 <td>MixMode</td>
 <td>Mix Mode</td>
-<td><a href="possible-values-for-predefined-types.md#MixModeEnum">MixModeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#MixModeEnum">MixModeEnum</a></td>
 <td>Normal</td>
 <td>Click on type…</td>
 </tr>
@@ -1147,7 +1147,7 @@ Please consider when you read it.
 <tr>
 <td>Mode</td>
 <td>Mode</td>
-<td><a href="possible-values-for-predefined-types.md#SpecularModeEnum">SpecularModeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#SpecularModeEnum">SpecularModeEnum</a></td>
 <td>Plastic</td>
 <td>Click on type…</td>
 </tr>
@@ -1254,14 +1254,14 @@ Please consider when you read it.
 <tr>
 <td>Texture</td>
 <td>Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
 <tr>
 <td>MixMode</td>
 <td>Mix Mode</td>
-<td><a href="possible-values-for-predefined-types.md#MixModeEnum">MixModeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#MixModeEnum">MixModeEnum</a></td>
 <td>Normal</td>
 <td>Click on type…</td>
 </tr>
@@ -1331,42 +1331,42 @@ Please consider when you read it.
 <tr>
 <td>GEN</td>
 <td>General</td>
-<td><a href="channel-details.md#LightGeneral">LightGeneral</a></td>
+<td><a href="../channel-details/#LightGeneral">LightGeneral</a></td>
 </tr>
 <tr>
 <td>DET</td>
 <td>Detail</td>
-<td><a href="channel-details.md#LightDetail">LightDetail</a></td>
+<td><a href="../channel-details/#LightDetail">LightDetail</a></td>
 </tr>
 <tr>
 <td>VIS</td>
 <td>Visibility</td>
-<td><a href="channel-details.md#LightVisibility">LightVisibility</a></td>
+<td><a href="../channel-details/#LightVisibility">LightVisibility</a></td>
 </tr>
 <tr>
 <td>PHO</td>
 <td>Photometric</td>
-<td><a href="channel-details.md#LightPhotometric">LightPhotometric</a></td>
+<td><a href="../channel-details/#LightPhotometric">LightPhotometric</a></td>
 </tr>
 <tr>
 <td>CAU</td>
 <td>Caustics</td>
-<td><a href="channel-details.md#LightCaustics">LightCaustics</a></td>
+<td><a href="../channel-details/#LightCaustics">LightCaustics</a></td>
 </tr>
 <tr>
 <td>NOI</td>
 <td>Noise</td>
-<td><a href="channel-details.md#LightNoise">LightNoise</a></td>
+<td><a href="../channel-details/#LightNoise">LightNoise</a></td>
 </tr>
 <tr>
 <td>SHA</td>
 <td>Shadow</td>
-<td><a href="channel-details.md#LightShadow">LightShadow</a></td>
+<td><a href="../channel-details/#LightShadow">LightShadow</a></td>
 </tr>
 <tr>
 <td>LEN</td>
 <td>Lens</td>
-<td><a href="channel-details.md#LightLens">LightLens</a></td>
+<td><a href="../channel-details/#LightLens">LightLens</a></td>
 </tr>
 </tbody>
 </table>
@@ -1429,8 +1429,8 @@ Please consider when you read it.
 <tr>
 <td>Falloff</td>
 <td>Falloff</td>
-<td><a href="possible-values-for-predefined-types.md#CausticsFalloffEnum">CausticsFalloffEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#NoneCausticsFalloffEnum">None</a></td>
+<td><a href="../possible-values-for-predefined-types/#CausticsFalloffEnum">CausticsFalloffEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#NoneCausticsFalloffEnum">None</a></td>
 <td></td>
 </tr>
 <tr>
@@ -1508,8 +1508,8 @@ Please consider when you read it.
 <tr>
 <td>AreaShape</td>
 <td>Area Shape</td>
-<td><a href="possible-values-for-predefined-types.md#AreaShapeEnum">AreaShapeEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#RectangleAreaShapeEnum">Rectangle</a></td>
+<td><a href="../possible-values-for-predefined-types/#AreaShapeEnum">AreaShapeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#RectangleAreaShapeEnum">Rectangle</a></td>
 <td></td>
 </tr>
 <tr>
@@ -1571,8 +1571,8 @@ Please consider when you read it.
 <tr>
 <td>Falloff</td>
 <td>Falloff</td>
-<td><a href="possible-values-for-predefined-types.md#FalloffEnum">FalloffEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#NoneFalloffEnum">None</a></td>
+<td><a href="../possible-values-for-predefined-types/#FalloffEnum">FalloffEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#NoneFalloffEnum">None</a></td>
 <td></td>
 </tr>
 <tr>
@@ -1627,7 +1627,7 @@ Please consider when you read it.
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td>LightGRRGB</td>
 <td></td>
 </tr>
@@ -1692,8 +1692,8 @@ Please consider when you read it.
 <tr>
 <td>Type</td>
 <td>Type</td>
-<td><a href="possible-values-for-predefined-types.md#LightTypeEnum">LightTypeEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#OmniLightTypeEnum">Omni</a></td>
+<td><a href="../possible-values-for-predefined-types/#LightTypeEnum">LightTypeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#OmniLightTypeEnum">Omni</a></td>
 <td></td>
 </tr>
 <tr>
@@ -1713,15 +1713,15 @@ Please consider when you read it.
 <tr>
 <td>ShadowType</td>
 <td>Shadow Type</td>
-<td><a href="possible-values-for-predefined-types.md#ShadowTypeEnum">ShadowTypeEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#NoneShadowTypeEnum">None</a></td>
+<td><a href="../possible-values-for-predefined-types/#ShadowTypeEnum">ShadowTypeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#NoneShadowTypeEnum">None</a></td>
 <td></td>
 </tr>
 <tr>
 <td>Visibility</td>
 <td>Visible Light</td>
-<td><a href="possible-values-for-predefined-types.md#VisibleLightEnum">VisibleLightEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#NoneVisibleLightEnum">None</a></td>
+<td><a href="../possible-values-for-predefined-types/#VisibleLightEnum">VisibleLightEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#NoneVisibleLightEnum">None</a></td>
 <td></td>
 </tr>
 <tr>
@@ -1778,8 +1778,8 @@ Please consider when you read it.
 <tr>
 <td>Glow</td>
 <td>Glow</td>
-<td><a href="possible-values-for-predefined-types.md#LightLensGlowEnum">LightLensGlowEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#InactiveLightLensGlowEnum">Inactive</a></td>
+<td><a href="../possible-values-for-predefined-types/#LightLensGlowEnum">LightLensGlowEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#InactiveLightLensGlowEnum">Inactive</a></td>
 <td></td>
 </tr>
 <tr>
@@ -1799,8 +1799,8 @@ Please consider when you read it.
 <tr>
 <td>Reflexes</td>
 <td>Reflexes</td>
-<td><a href="possible-values-for-predefined-types.md#LightLensReflexEnum">LightLensReflexEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#InactiveLightLensReflexEnum">Inactive</a></td>
+<td><a href="../possible-values-for-predefined-types/#LightLensReflexEnum">LightLensReflexEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#InactiveLightLensReflexEnum">Inactive</a></td>
 <td></td>
 </tr>
 <tr>
@@ -1892,15 +1892,15 @@ Please consider when you read it.
 <tr>
 <td>Kind</td>
 <td>Kind</td>
-<td><a href="possible-values-for-predefined-types.md#LightNoiseKindEnum">LightNoiseKindEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#NoneLightNoiseKindEnum">None</a></td>
+<td><a href="../possible-values-for-predefined-types/#LightNoiseKindEnum">LightNoiseKindEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#NoneLightNoiseKindEnum">None</a></td>
 <td></td>
 </tr>
 <tr>
 <td>Type</td>
 <td>Type</td>
-<td><a href="possible-values-for-predefined-types.md#LightNoiseTypeEnum">LightNoiseTypeEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#SoftTurbulenceLightNoiseTypeEnum">SoftTurbulence</a></td>
+<td><a href="../possible-values-for-predefined-types/#LightNoiseTypeEnum">LightNoiseTypeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#SoftTurbulenceLightNoiseTypeEnum">SoftTurbulence</a></td>
 <td></td>
 </tr>
 <tr>
@@ -1992,8 +1992,8 @@ Please consider when you read it.
 <tr>
 <td>Unit</td>
 <td>Unit</td>
-<td><a href="possible-values-for-predefined-types.md#PhotometricUnitEnum">PhotometricUnitEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#cdPhotometricUnitEnum">cd</a></td>
+<td><a href="../possible-values-for-predefined-types/#PhotometricUnitEnum">PhotometricUnitEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#cdPhotometricUnitEnum">cd</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -2043,8 +2043,8 @@ Please consider when you read it.
 <tr>
 <td>ShadowMapSize</td>
 <td>Shadow Map Size</td>
-<td><a href="possible-values-for-predefined-types.md#PhotometricUnitEnum#LightShadowMapSizeEnum">LightShadowMapSizeEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#PhotometricUnitEnum#250LightShadowMapSizeEnum">250</a></td>
+<td><a href="../possible-values-for-predefined-types/#PhotometricUnitEnum#LightShadowMapSizeEnum">LightShadowMapSizeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#PhotometricUnitEnum#250LightShadowMapSizeEnum">250</a></td>
 <td></td>
 </tr>
 <tr>
@@ -2255,7 +2255,7 @@ Please consider when you read it.
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td>LightGRRGB</td>
 <td></td>
 </tr>
@@ -2290,7 +2290,7 @@ Type: [BlendBaseShader](#BlendBaseShader)
 <tr>
 <td>Shaders</td>
 <td>Shaders</td>
-<td><a href="shader-details.md#BaseShader">BaseShader</a></td>
+<td><a href="../shader-details/#BaseShader">BaseShader</a></td>
 </tr>
 </thead>
 </table>
@@ -2313,7 +2313,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Gradient</td>
 <td>Color</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td>GRGBBW</td>
 <td></td>
 </tr>
@@ -2408,7 +2408,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Texture</td>
 <td>Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td></td>
 </tr>
@@ -2422,8 +2422,8 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Space</td>
 <td>Space</td>
-<td><a href="possible-values-for-predefined-types.md#ArtSpaceEnum">ArtSpaceEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#WorldArtSpaceEnum">World</a></td>
+<td><a href="../possible-values-for-predefined-types/#ArtSpaceEnum">ArtSpaceEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#WorldArtSpaceEnum">World</a></td>
 <td></td>
 </tr>
 <tr>
@@ -2464,7 +2464,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>ShadowText</td>
 <td>Shadow Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td></td>
 </tr>
@@ -2478,7 +2478,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>BackfaceText</td>
 <td>Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td></td>
 </tr>
@@ -2503,8 +2503,8 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Algorithm</td>
 <td>Algorithm</td>
-<td><a href="possible-values-for-predefined-types.md#BacklightAlgorithmEnum">BacklightAlgorithmEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#InternalBacklightAlgorithmEnum">Internal</a></td>
+<td><a href="../possible-values-for-predefined-types/#BacklightAlgorithmEnum">BacklightAlgorithmEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#InternalBacklightAlgorithmEnum">Internal</a></td>
 <td></td>
 </tr>
 <tr>
@@ -2626,42 +2626,42 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>BrickColor</td>
 <td>Brick Color</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td>Brick1GRRGB</td>
 <td></td>
 </tr>
 <tr>
 <td>BrickTexture</td>
 <td>Brick Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td></td>
 </tr>
 <tr>
 <td>BrickTextureDet</td>
 <td>Brick Texture Details</td>
-<td><a href="possible-values-for-predefined-types.md#BrTexDet">BrTexDet</a></td>
+<td><a href="../possible-values-for-predefined-types/#BrTexDet">BrTexDet</a></td>
 <td></td>
 <td></td>
 </tr>
 <tr>
 <td>AltBrickCol</td>
 <td>Alt. Brick Color</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td>Brick2GRRGB</td>
 <td></td>
 </tr>
 <tr>
 <td>AltBrickText</td>
 <td>Alt. Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td></td>
 </tr>
 <tr>
 <td>AltBrickTextDet</td>
 <td>Alt. Texture Details</td>
-<td><a href="possible-values-for-predefined-types.md#AltTexDet">AltTexDet</a></td>
+<td><a href="../possible-values-for-predefined-types/#AltTexDet">AltTexDet</a></td>
 <td></td>
 <td></td>
 </tr>
@@ -2703,21 +2703,21 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>GapColor</td>
 <td>Gap Color</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td>Brick3GRRGB</td>
 <td></td>
 </tr>
 <tr>
 <td>GapTexture</td>
 <td>Gap Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td></td>
 </tr>
 <tr>
 <td>GapTextureDet</td>
 <td>Gap Texture Details</td>
-<td><a href="possible-values-for-predefined-types.md#GapTexDet">GapTexDet</a></td>
+<td><a href="../possible-values-for-predefined-types/#GapTexDet">GapTexDet</a></td>
 <td></td>
 <td></td>
 </tr>
@@ -2808,7 +2808,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>DirtColor</td>
 <td>Dirt Color</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGBA">GradientRGBA</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGBA">GradientRGBA</a></td>
 <td>BrickDirtRGBA</td>
 <td></td>
 </tr>
@@ -2843,21 +2843,21 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>DirtTexture</td>
 <td>Dirt Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td></td>
 </tr>
 <tr>
 <td>DirtColText</td>
 <td>Dirt Color Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td></td>
 </tr>
 <tr>
 <td>DirtColTextDet</td>
 <td>Dirt Texture Details</td>
-<td><a href="possible-values-for-predefined-types.md#DirtTexDet">DirtTexDet</a></td>
+<td><a href="../possible-values-for-predefined-types/#DirtTexDet">DirtTexDet</a></td>
 <td></td>
 <td></td>
 </tr>
@@ -2900,25 +2900,25 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Shadow</td>
 <td>Shadow</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td>Cel1GRRGB</td>
 </tr>
 <tr>
 <td>Diffuse</td>
 <td>Diffuse</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td>Cel2GRRGB</td>
 </tr>
 <tr>
 <td>Specular</td>
 <td>Specular</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td>Cel3GRRGB</td>
 </tr>
 <tr>
 <td>Illumination</td>
 <td>Illumination</td>
-<td><a href="shader-details.md#GradientGS">GradientGS</a></td>
+<td><a href="../shader-details/#GradientGS">GradientGS</a></td>
 <td>Cel1GRGS</td>
 </tr>
 <tr>
@@ -2972,14 +2972,14 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>ShadowType</td>
 <td>Shadows Type</td>
-<td><a href="possible-values-for-predefined-types.md#CelShadowTypeEnum">CelShadowTypeEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#MultiplyCelShadowTypeEnum">Multiply</a></td>
+<td><a href="../possible-values-for-predefined-types/#CelShadowTypeEnum">CelShadowTypeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#MultiplyCelShadowTypeEnum">Multiply</a></td>
 </tr>
 <tr>
 <td>ShadowMode</td>
 <td>Shadows Mode</td>
-<td><a href="possible-values-for-predefined-types.md#CelShadowModeEnum">CelShadowModeEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#NormalCelShadowModeEnum">Normal</a></td>
+<td><a href="../possible-values-for-predefined-types/#CelShadowModeEnum">CelShadowModeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#NormalCelShadowModeEnum">Normal</a></td>
 </tr>
 <tr>
 <td>InvertSha</td>
@@ -3029,8 +3029,8 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>SampleType</td>
 <td>Sample Type</td>
-<td><a href="possible-values-for-predefined-types.md#ChanLumSampleTypeEnum">ChanLumSampleTypeEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#AreaChanLumSampleTypeEnum">Area</a></td>
+<td><a href="../possible-values-for-predefined-types/#ChanLumSampleTypeEnum">ChanLumSampleTypeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#AreaChanLumSampleTypeEnum">Area</a></td>
 <td></td>
 </tr>
 <tr>
@@ -3121,7 +3121,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td>CloudGRRGB</td>
 <td></td>
 </tr>
@@ -3196,8 +3196,8 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Input</td>
 <td>Input</td>
-<td><a href="possible-values-for-predefined-types.md#ColorizerInputEnum">ColorizerInputEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#LuminanceColorizerInputEnum">Luminance</a></td>
+<td><a href="../possible-values-for-predefined-types/#ColorizerInputEnum">ColorizerInputEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#LuminanceColorizerInputEnum">Luminance</a></td>
 </tr>
 <tr>
 <td>Cycle</td>
@@ -3208,13 +3208,13 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Texture</td>
 <td>Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 </tr>
 <tr>
 <td>Gradient</td>
 <td>Gradient</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td>ColorizerGRRGB</td>
 </tr>
 </thead>
@@ -3238,7 +3238,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td></td>
 </tr>
@@ -3284,15 +3284,15 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Type</td>
 <td>Type</td>
-<td><a href="possible-values-for-predefined-types.md#DistorterTypeEnum">DistorterTypeEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#DirectionalDistorterTypeEnum">Directional</a></td>
+<td><a href="../possible-values-for-predefined-types/#DistorterTypeEnum">DistorterTypeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#DirectionalDistorterTypeEnum">Directional</a></td>
 <td></td>
 </tr>
 <tr>
 <td>Wrap</td>
 <td>Wrap</td>
-<td><a href="possible-values-for-predefined-types.md#DistorterWrapEnum">DistorterWrapEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#CycleDistorterWrapEnum">Cycle</a></td>
+<td><a href="../possible-values-for-predefined-types/#DistorterWrapEnum">DistorterWrapEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#CycleDistorterWrapEnum">Cycle</a></td>
 <td></td>
 </tr>
 <tr>
@@ -3340,14 +3340,14 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Texture</td>
 <td>Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td></td>
 </tr>
 <tr>
 <td>Distorter</td>
 <td>Distorter</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td></td>
 </tr>
@@ -3428,8 +3428,8 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Space</td>
 <td>Space</td>
-<td><a href="possible-values-for-predefined-types.md#FalloffSpaceEnum">FalloffSpaceEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#ObjectFalloffSpaceEnum">Object</a></td>
+<td><a href="../possible-values-for-predefined-types/#FalloffSpaceEnum">FalloffSpaceEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#ObjectFalloffSpaceEnum">Object</a></td>
 </tr>
 <tr>
 <td>UseBump</td>
@@ -3440,7 +3440,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Gradient</td>
 <td>Gradient</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td>ColorizerGRRGB</td>
 </tr>
 </thead>
@@ -3464,7 +3464,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Texture</td>
 <td>Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td></td>
 </tr>
@@ -3556,7 +3556,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td>FireGRRGB</td>
 </tr>
 <tr>
@@ -3601,7 +3601,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td>FireGRRGB</td>
 </tr>
 <tr>
@@ -3640,13 +3640,13 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Render</td>
 <td>Render</td>
-<td><a href="possible-values-for-predefined-types.md#FresnelRenderEnum">FresnelRenderEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#FrontAndBackFresnelRenderEnum">FrontAndBack</a></td>
+<td><a href="../possible-values-for-predefined-types/#FresnelRenderEnum">FresnelRenderEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#FrontAndBackFresnelRenderEnum">FrontAndBack</a></td>
 </tr>
 <tr>
 <td>Gradient</td>
 <td>Gradient</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td></td>
 </tr>
 <tr>
@@ -3658,8 +3658,8 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Preset</td>
 <td>Preset</td>
-<td><a href="possible-values-for-predefined-types.md#PhysicalFresnelPresetEnum">PhysicalFresnelPresetEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#WaterPhysicalFresnelPresetEnum">Water</a></td>
+<td><a href="../possible-values-for-predefined-types/#PhysicalFresnelPresetEnum">PhysicalFresnelPresetEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#WaterPhysicalFresnelPresetEnum">Water</a></td>
 </tr>
 <tr>
 <td>IOR</td>
@@ -3694,8 +3694,8 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Mode</td>
 <td>Mode</td>
-<td><a href="possible-values-for-predefined-types.md#FusionModeEnum">FusionModeEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#NormalFusionModeEnum">Normal</a></td>
+<td><a href="../possible-values-for-predefined-types/#FusionModeEnum">FusionModeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#NormalFusionModeEnum">Normal</a></td>
 <td></td>
 </tr>
 <tr>
@@ -3729,21 +3729,21 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>BlendTxt</td>
 <td>Blend Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td></td>
 </tr>
 <tr>
 <td>MaskTxt</td>
 <td>Mask Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td></td>
 </tr>
 <tr>
 <td>BaseTxt</td>
 <td>Base Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td></td>
 </tr>
@@ -3765,7 +3765,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td></td>
 </tr>
 <tr>
@@ -3801,15 +3801,15 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Gradient</td>
 <td>Gradient</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td>GRGBBW</td>
 <td></td>
 </tr>
 <tr>
 <td>Type</td>
 <td>Type</td>
-<td><a href="possible-values-for-predefined-types.md#GradientTypeEnum">GradientTypeEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#2D_UGradientTypeEnum">2D_U</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientTypeEnum">GradientTypeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#2D_UGradientTypeEnum">2D_U</a></td>
 <td></td>
 </tr>
 <tr>
@@ -3892,8 +3892,8 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Space</td>
 <td>Space</td>
-<td><a href="possible-values-for-predefined-types.md#GradientSpaceEnum">GradientSpaceEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#ObjectGradientSpaceEnum">Object</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientSpaceEnum">GradientSpaceEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#ObjectGradientSpaceEnum">Object</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -3917,7 +3917,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Texture</td>
 <td>Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td></td>
 </tr>
@@ -4127,28 +4127,28 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Shadow</td>
 <td>Shadow</td>
-<td><a href="shader-details.md#GradientGS">GradientGS</a></td>
+<td><a href="../shader-details/#GradientGS">GradientGS</a></td>
 <td></td>
 <td></td>
 </tr>
 <tr>
 <td>Diffuse</td>
 <td>Diffuse</td>
-<td><a href="shader-details.md#GradientGS">GradientGS</a></td>
+<td><a href="../shader-details/#GradientGS">GradientGS</a></td>
 <td></td>
 <td></td>
 </tr>
 <tr>
 <td>Specular</td>
 <td>Specular</td>
-<td><a href="shader-details.md#GradientGS">GradientGS</a></td>
+<td><a href="../shader-details/#GradientGS">GradientGS</a></td>
 <td></td>
 <td></td>
 </tr>
 <tr>
 <td>Illumination</td>
 <td>Illumination</td>
-<td><a href="shader-details.md#GradientGS">GradientGS</a></td>
+<td><a href="../shader-details/#GradientGS">GradientGS</a></td>
 <td></td>
 <td></td>
 </tr>
@@ -4229,8 +4229,8 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Sampling</td>
 <td>Sampling</td>
-<td><a href="possible-values-for-predefined-types.md#SamplingEnum">SamplingEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#MIPSamplingEnum">MIP</a></td>
+<td><a href="../possible-values-for-predefined-types/#SamplingEnum">SamplingEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#MIPSamplingEnum">MIP</a></td>
 <td></td>
 </tr>
 <tr>
@@ -4299,7 +4299,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Shaders</td>
 <td>Shaders</td>
-<td><a href="shader-details.md#BaseShader">BaseShader</a></td>
+<td><a href="../shader-details/#BaseShader">BaseShader</a></td>
 </tr>
 </thead>
 </table>
@@ -4336,8 +4336,8 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>DiffAlgorithm</td>
 <td>Diffuse Algorithm</td>
-<td><a href="possible-values-for-predefined-types.md#LumasAlgorithmEnum">LumasAlgorithmEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#InternalLumasAlgorithmEnum">Internal</a></td>
+<td><a href="../possible-values-for-predefined-types/#LumasAlgorithmEnum">LumasAlgorithmEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#InternalLumasAlgorithmEnum">Internal</a></td>
 <td></td>
 </tr>
 <tr>
@@ -4518,8 +4518,8 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Projection</td>
 <td>Projection</td>
-<td><a href="possible-values-for-predefined-types.md#LumasProjectionEnum">LumasProjectionEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#ShrinkWarpLumasProjectionEnum">ShrinkWarp</a></td>
+<td><a href="../possible-values-for-predefined-types/#LumasProjectionEnum">LumasProjectionEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#ShrinkWarpLumasProjectionEnum">ShrinkWarp</a></td>
 <td></td>
 </tr>
 <tr>
@@ -4634,7 +4634,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td></td>
 </tr>
@@ -4670,7 +4670,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td>MetalGRGB</td>
 </tr>
 <tr>
@@ -4721,8 +4721,8 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Noise</td>
 <td>Noise</td>
-<td><a href="possible-values-for-predefined-types.md#NoiseShaderNoisesEnum">NoiseShaderNoisesEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#NoiseNoiseShaderNoisesEnum">Noise</a></td>
+<td><a href="../possible-values-for-predefined-types/#NoiseShaderNoisesEnum">NoiseShaderNoisesEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#NoiseNoiseShaderNoisesEnum">Noise</a></td>
 <td></td>
 </tr>
 <tr>
@@ -4735,8 +4735,8 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Space</td>
 <td>Space</td>
-<td><a href="possible-values-for-predefined-types.md#NoiseSpaceEnum">NoiseSpaceEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#TextureNoiseSpaceEnum">Texture</a></td>
+<td><a href="../possible-values-for-predefined-types/#NoiseSpaceEnum">NoiseSpaceEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#TextureNoiseSpaceEnum">Texture</a></td>
 <td>-100000…100000</td>
 </tr>
 <tr>
@@ -4854,7 +4854,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Texture</td>
 <td>Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 </tr>
 <tr>
@@ -4866,8 +4866,8 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Filter</td>
 <td>Filter</td>
-<td><a href="possible-values-for-predefined-types.md#NormFilterEnum">NormFilterEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#CondensedNormFilterEnum">Condensed</a></td>
+<td><a href="../possible-values-for-predefined-types/#NormFilterEnum">NormFilterEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#CondensedNormFilterEnum">Condensed</a></td>
 </tr>
 <tr>
 <td>Invert</td>
@@ -4950,7 +4950,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>StoneColor</td>
 <td>Stone Color</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td>PaveBrown1GRRGB</td>
 <td></td>
 </tr>
@@ -4971,7 +4971,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>GapColor</td>
 <td>Gap Color</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td>PaveBrown2GRRGB</td>
 <td></td>
 </tr>
@@ -4992,7 +4992,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>SmudgyColor</td>
 <td>Smudgy Color</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td>PaveBrown3GRRGB</td>
 <td></td>
 </tr>
@@ -5028,7 +5028,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Texture</td>
 <td>Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 </tr>
 <tr>
@@ -5067,8 +5067,8 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Type</td>
 <td>Type</td>
-<td><a href="possible-values-for-predefined-types.md#PlanetTypeEnum">PlanetTypeEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#SaturnPlanetTypeEnum">Saturn</a></td>
+<td><a href="../possible-values-for-predefined-types/#PlanetTypeEnum">PlanetTypeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#SaturnPlanetTypeEnum">Saturn</a></td>
 </tr>
 </thead>
 </table>
@@ -5091,7 +5091,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Texture</td>
 <td>Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td></td>
 </tr>
@@ -5127,14 +5127,14 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Texture</td>
 <td>Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 </tr>
 <tr>
 <td>Projection</td>
 <td>Projection</td>
-<td><a href="possible-values-for-predefined-types.md#ProjectorProjectionEnum">ProjectorProjectionEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#SphericalProjectorProjectionEnum">Spherical</a></td>
+<td><a href="../possible-values-for-predefined-types/#ProjectorProjectionEnum">ProjectorProjectionEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#SphericalProjectorProjectionEnum">Spherical</a></td>
 </tr>
 <tr>
 <td>OffsetX</td>
@@ -5211,7 +5211,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td>RustGRRGB</td>
 <td></td>
 </tr>
@@ -5247,7 +5247,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td></td>
 </tr>
 <tr>
@@ -5283,7 +5283,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td></td>
 <td></td>
 </tr>
@@ -5338,13 +5338,13 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>OutOfRange</td>
 <td>Out of Range Type</td>
-<td><a href="possible-values-for-predefined-types.md#SpectralOutOfRangeEnum">SpectralOutOfRangeEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#StopSpectralOutOfRangeEnum">Stop</a></td>
+<td><a href="../possible-values-for-predefined-types/#SpectralOutOfRangeEnum">SpectralOutOfRangeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#StopSpectralOutOfRangeEnum">Stop</a></td>
 </tr>
 <tr>
 <td>Spectrum</td>
 <td>Spectrum</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td>SpectGRRGB</td>
 </tr>
 <tr>
@@ -5386,8 +5386,8 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>FrontSide</td>
 <td>Front Side</td>
-<td><a href="possible-values-for-predefined-types.md#SpectralFrontSideEnum">SpectralFrontSideEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#ZXSpectralFrontSideEnum">ZX</a></td>
+<td><a href="../possible-values-for-predefined-types/#SpectralFrontSideEnum">SpectralFrontSideEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#ZXSpectralFrontSideEnum">ZX</a></td>
 </tr>
 </thead>
 </table>
@@ -5410,14 +5410,14 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Shape</td>
 <td>Shape</td>
-<td><a href="possible-values-for-predefined-types.md#SpotShapeEnum">SpotShapeEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#CircleSpotShapeEnum">Circle</a></td>
+<td><a href="../possible-values-for-predefined-types/#SpotShapeEnum">SpotShapeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#CircleSpotShapeEnum">Circle</a></td>
 <td></td>
 </tr>
 <tr>
 <td>Texture</td>
 <td>Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td></td>
 </tr>
@@ -5466,28 +5466,28 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Shadow</td>
 <td>Shadow</td>
-<td><a href="shader-details.md#GradientGS">GradientGS</a></td>
+<td><a href="../shader-details/#GradientGS">GradientGS</a></td>
 <td></td>
 <td></td>
 </tr>
 <tr>
 <td>Diffuse</td>
 <td>Diffuse</td>
-<td><a href="shader-details.md#GradientGS">GradientGS</a></td>
+<td><a href="../shader-details/#GradientGS">GradientGS</a></td>
 <td></td>
 <td></td>
 </tr>
 <tr>
 <td>Specular</td>
 <td>Specular</td>
-<td><a href="shader-details.md#GradientGS">GradientGS</a></td>
+<td><a href="../shader-details/#GradientGS">GradientGS</a></td>
 <td></td>
 <td></td>
 </tr>
 <tr>
 <td>Illumination</td>
 <td>Illumination</td>
-<td><a href="shader-details.md#GradientGS">GradientGS</a></td>
+<td><a href="../shader-details/#GradientGS">GradientGS</a></td>
 <td></td>
 <td></td>
 </tr>
@@ -5551,7 +5551,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td>FireGRRGB</td>
 <td></td>
 </tr>
@@ -5646,8 +5646,8 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Pattern</td>
 <td>Pattern</td>
-<td><a href="possible-values-for-predefined-types.md#TilesPatternEnum">TilesPatternEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#SquaresTilesPatternEnum">Squares</a></td>
+<td><a href="../possible-values-for-predefined-types/#TilesPatternEnum">TilesPatternEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#SquaresTilesPatternEnum">Squares</a></td>
 <td></td>
 </tr>
 <tr>
@@ -5681,8 +5681,8 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Orientation</td>
 <td>Orientation</td>
-<td><a href="possible-values-for-predefined-types.md#TilesOrientationEnum">TilesOrientationEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#UTilesOrientationEnum">U</a></td>
+<td><a href="../possible-values-for-predefined-types/#TilesOrientationEnum">TilesOrientationEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#UTilesOrientationEnum">U</a></td>
 <td></td>
 </tr>
 <tr>
@@ -5745,7 +5745,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td></td>
 </tr>
 <tr>
@@ -5778,7 +5778,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td></td>
 </tr>
 <tr>
@@ -5826,15 +5826,15 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Texture</td>
 <td>Texture</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td></td>
 </tr>
 <tr>
 <td>Direction</td>
 <td>Direction</td>
-<td><a href="possible-values-for-predefined-types.md#WeathDirEnum">WeathDirEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#PlusUWeathDirEnum">PlusU</a></td>
+<td><a href="../possible-values-for-predefined-types/#WeathDirEnum">WeathDirEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#PlusUWeathDirEnum">PlusU</a></td>
 <td></td>
 </tr>
 <tr>
@@ -5854,7 +5854,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Weighting</td>
 <td>Weighting</td>
-<td><a href="possible-values-for-predefined-types.md#WeathWeighEnum">WeathWeighEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#WeathWeighEnum">WeathWeighEnum</a></td>
 <td><a href="#NoneWeathWeighEnum">None</a></td>
 <td></td>
 </tr>
@@ -5868,7 +5868,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>IntShader</td>
 <td>Intensity Shader</td>
-<td><a href="shader-details.md#SimpleShader">SimpleShader</a></td>
+<td><a href="../shader-details/#SimpleShader">SimpleShader</a></td>
 <td></td>
 <td></td>
 </tr>
@@ -5897,7 +5897,7 @@ Type: [SimpleShader](shader-details.md#SimpleShader)
 <tr>
 <td>Color</td>
 <td>Color</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td>WoodGRGB</td>
 </tr>
 <tr>
@@ -6087,13 +6087,13 @@ Type: [EffectsBaseShader](shader-details.md#EffectsBaseShader)
 <tr>
 <td>Input</td>
 <td>Input</td>
-<td><a href="possible-values-for-predefined-types.md#EffectsColorizeInputEnum">EffectsColorizeInputEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#LuminanceEffectsColorizeInputEnum">Luminance</a></td>
+<td><a href="../possible-values-for-predefined-types/#EffectsColorizeInputEnum">EffectsColorizeInputEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#LuminanceEffectsColorizeInputEnum">Luminance</a></td>
 </tr>
 <tr>
 <td>Gradient</td>
 <td>Gradient</td>
-<td><a href="possible-values-for-predefined-types.md#GradientRGB">GradientRGB</a></td>
+<td><a href="../possible-values-for-predefined-types/#GradientRGB">GradientRGB</a></td>
 <td></td>
 </tr>
 <tr>
@@ -6123,8 +6123,8 @@ Type: [EffectsBaseShader](shader-details.md#EffectsBaseShader)
 <tr>
 <td>Noise</td>
 <td>Noise</td>
-<td><a href="possible-values-for-predefined-types.md#NoiseEnum">NoiseEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#NoiseNoiseEnum">Noise</a></td>
+<td><a href="../possible-values-for-predefined-types/#NoiseEnum">NoiseEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#NoiseNoiseEnum">Noise</a></td>
 <td></td>
 </tr>
 <tr>
@@ -6165,8 +6165,8 @@ Type: [EffectsBaseShader](shader-details.md#EffectsBaseShader)
 <tr>
 <td>Wrap</td>
 <td>Wrap</td>
-<td><a href="possible-values-for-predefined-types.md#EffectsDistortWrapEnum">EffectsDistortWrapEnum</a></td>
-<td><a href="possible-values-for-predefined-types.md#SeamlessEffectsDistortWrapEnum">Seamless</a></td>
+<td><a href="../possible-values-for-predefined-types/#EffectsDistortWrapEnum">EffectsDistortWrapEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#SeamlessEffectsDistortWrapEnum">Seamless</a></td>
 <td></td>
 </tr>
 </tbody>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   version="1.1"
+   width="195.77316"
+   height="140.1275">
+	<use xlink:href="defs_coord_sys.svg#_2D" transform="translate(18,94)" />
+	<path d="m18,54 80,-13 -19,53 -42,-11 z" class="bold" />
+	<path d="m18,94 v8 m19,0 v-19 m42,11 v8 m19,0 v-61" class="driver" />
+	<text x="18" y="109" class="center">x1</text>
+	<text x="37" y="109" class="center">x2</text>
+	<text x="79" y="109" class="center">x3</text>
+	<text x="98" y="109" class="center">x4</text>
+	<path d="m18,94 h-8 m0,-11 h27 m-19,-29 h-8 m0,-13 h88" class="driver" />
+	<text x="1" y="96">y3</text>
+	<text x="1" y="85">y2</text>
+	<text x="1" y="56">y1</text>
+	<text x="1" y="43">y4</text>
+</svg>

@@ -127,7 +127,7 @@ For the usage of the **DEFINE STYLE{2}** command see the [Advanced Text Handling
 
 Command and function pool:  
 [DEFINE STYLE](../../docs/reference-guide/inline-attribute-definition.md#DEFINESTYLE_gdlcommand)  
-[GLOB_SCALE](../../docs/reference-guide/global-variables.md#GLOB_SCALE_gdlglobal)  
+[GLOB_SCALE](../../docs/reference-guide/general-environment-information.md#GLOB_SCALE_gdlglobal)  
 [[SET] STYLE](../../docs/reference-guide/directives.md#SETSTYLE_gdlcommand)  
 [TEXT2](../../docs/reference-guide/text-element.md#TEXT2_gdlcommand)  
 [“Height_of_style”](../../docs/reference-guide/request-options.md)

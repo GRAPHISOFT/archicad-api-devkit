@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   version="1.1"
+   width="200"
+   height="120">
+	<path d="m0,79 115,14.5 47.5,-13 36.5,-60 -115,-14.5 -47.5,13z" />
+	<path d="m0,79 m115,14.5 m47.5,-13 m36.5,-60 -47.5,13 -115,-14.5 m115,14.5 -36.5,60" />
+	<path d="m0,79 47.5,-13 36.5,-60 m-36.5,60 115,14.5" class="hiddenline" />
+</svg>

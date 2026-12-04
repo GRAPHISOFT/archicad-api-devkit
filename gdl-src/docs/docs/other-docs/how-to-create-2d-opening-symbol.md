@@ -16,7 +16,7 @@ NOTE: *Openings can be placed in Walls, Slabs, Beams, Meshes. The library part d
 
 ### Bounding box
 
-The general dimension parameters “A” and “B” are not set for an Opening Symbol. Instead the global variable [**OPENING_SYMBOL_GEOMETRY.boundingBox2D**](../reference-guide/opening-parameters.md#OPENING_SYMBOL_GEOMETRY_gdlglobal) can be used. Let’s draw a shrunk boundingbox:
+The general dimension parameters “A” and “B” are not set for an Opening Symbol. Instead the global variable [**OPENING_SYMBOL_GEOMETRY.boundingBox2D**](../reference-guide/opening-symbol-parameters.md#OPENING_SYMBOL_GEOMETRY_gdlglobal) can be used. Let’s draw a shrunk boundingbox:
 
 ```
 margin = 0.05
@@ -29,7 +29,7 @@ line2 bb.xmin + margin, bb.ymin + margin, bb.xmax - margin, bb.ymax - margin
 line2 bb.xmin + margin, bb.ymax - margin, bb.xmax - margin, bb.ymin + margin
 ```
 
-Place an opening into a slab, and select this library part for the uncut symbol. If you move the opening halfway out of the slab, the bounding box will be cut to be within the boundary of the host element. If you rotate the opening, the symbol will rotate with it: the coordinate system is transformed with the opening, with one exception: [**SYMB_MIRRORED**](../reference-guide/general-object-parameters.md#SYMB_MIRRORED_gdlglobal) is 0 even if the opening is mirrored.
+Place an opening into a slab, and select this library part for the uncut symbol. If you move the opening halfway out of the slab, the bounding box will be cut to be within the boundary of the host element. If you rotate the opening, the symbol will rotate with it: the coordinate system is transformed with the opening, with one exception: [**SYMB_MIRRORED**](../reference-guide/global-variables.md#SYMB_MIRRORED_gdlglobal) is 0 even if the opening is mirrored.
 
 ```
 ! continued from above...
@@ -55,9 +55,9 @@ NOTE: *The shrunk corners can be easily dimensioned – however these aren’t a
 
 The solution above is usable only for rectangular openings: change to opening shape to Circular to see what happens. The bounding box will still be a box around the circle, our drawing will be cropped at the edge of the opening. This cropping is an automatic ARCHICAD feature.
 
-NOTE: *For debugging purposes, the drawing outside the contour can be shown: select* Library Part Diagnostic Mode *in the* Library Developer *menu – you might have to add it first to the menubar in* Options / Work Environment*. The state of this option is given in the global variable* [**GLOB_DIAGNOSTICS_MODE**](../reference-guide/general-object-parameters.md#GLOB_DIAGNOSTICS_MODE_gdlglobal)*.*
+NOTE: *For debugging purposes, the drawing outside the contour can be shown: select* Library Part Diagnostic Mode *in the* Library Developer *menu – you might have to add it first to the menubar in* Options / Work Environment*. The state of this option is given in the global variable* [**GLOB_DIAGNOSTICS_MODE**](../reference-guide/general-environment-information.md#GLOB_DIAGNOSTICS_MODE_gdlglobal)*.*
 
-So instead of the bounding box, let’s draw the polygon  using the [**OPENING_SYMBOL_GEOMETRY.polygon2D**](../reference-guide/opening-parameters.md#OPENING_SYMBOL_GEOMETRY_gdlglobal) global variable.
+So instead of the bounding box, let’s draw the polygon  using the [**OPENING_SYMBOL_GEOMETRY.polygon2D**](../reference-guide/opening-symbol-parameters.md#OPENING_SYMBOL_GEOMETRY_gdlglobal) global variable.
 
 This lists the edges of the contour in a format similar to what the [PolyOperations](../reference-guide/polygon-operations-extension.md) add-on uses: each edge defined by the beginning point, and the (signed) central angle of the arc if the edge is arced.
 
@@ -208,7 +208,7 @@ The previous example doesn’t work well with polygonal and concave contours –
 
 We need to use the [PolyOperations](../reference-guide/polygon-operations-extension.md) add-on to properly shrink the contour.
 
-Starting from ARCHICAD23, this is less complex than previously: PolyOperations can handle [polygons/polylines given in a dictionary format](../reference-guide/polygon-operations-extension.md#Dictionary) almost similar to **[OPENING_SYMBOL_GEOMETRY.polygon2D](../reference-guide/opening-parameters.md#OPENING_SYMBOL_GEOMETRY_gdlglobal)**. One pair of function calls and one variable is enough to store and read the geometry: [**“StoreDictPolygon”**](../reference-guide/polygon-operations-extension.md#StoreDictPolygon) and [**“GetDestinationDictPolygon”**](../reference-guide/polygon-operations-extension.md#GetDestinationDictPolygon).
+Starting from ARCHICAD23, this is less complex than previously: PolyOperations can handle [polygons/polylines given in a dictionary format](../reference-guide/polygon-operations-extension.md#Dictionary) almost similar to **[OPENING_SYMBOL_GEOMETRY.polygon2D](../reference-guide/opening-symbol-parameters.md#OPENING_SYMBOL_GEOMETRY_gdlglobal)**. One pair of function calls and one variable is enough to store and read the geometry: [**“StoreDictPolygon”**](../reference-guide/polygon-operations-extension.md#StoreDictPolygon) and [**“GetDestinationDictPolygon”**](../reference-guide/polygon-operations-extension.md#GetDestinationDictPolygon).
 
 Initializing PolyOperations is the same as before:
 
@@ -272,7 +272,7 @@ NOTE: *Even PolyOperations has some limits, some complex polygons with curved ed
 
 ### View-dependency
 
-One more thing to know – [**OPENING_SYMBOL_DISPLAY**](../reference-guide/opening-parameters.md#OPENING_SYMBOL_DISPLAY_gdlglobal) contains the visibility of the symbol:
+One more thing to know – [**OPENING_SYMBOL_DISPLAY**](../reference-guide/opening-symbol-parameters.md#OPENING_SYMBOL_DISPLAY_gdlglobal) contains the visibility of the symbol:
 
 - 1: Visible (cut in walls or viewed from above)
 

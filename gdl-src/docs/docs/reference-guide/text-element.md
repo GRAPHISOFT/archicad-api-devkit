@@ -1,12 +1,13 @@
 ---
-title: Text Element
-old_url: https://gdl.graphisoft.com/reference-guide/text-element/
-wp_id: 858
+title: "Text Element"
+docbook_id: TextElement_section
 ---
 
 # Text Element
 
-### <a id="TextElement_section"></a>TEXT2
+<a id="TEXT2_gdlcommand"></a>
+
+## TEXT2
 
 ```
 TEXT2 x, y, expression
@@ -16,9 +17,11 @@ The value of the calculated numerical or string type expression is written in th
 
 See also [the [SET] STYLE command](directives.md#SETSTYLE_gdlcommand) and [the DEFINE STYLE command](inline-attribute-definition.md#DEFINESTYLE_gdlcommand).
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/2Dshapes_text2.png](../../assets/img/ac19-gdl/2Dshapes_text2.png)
+![](../../assets/gdl-img/2Dshapes_text2.svg)
 
-### RICHTEXT2
+<a id="RICHTEXT2_gdlcommand"></a>
+
+## RICHTEXT2
 
 ```
 RICHTEXT2 x, y, textblock_name

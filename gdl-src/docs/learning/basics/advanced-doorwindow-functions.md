@@ -15,14 +15,14 @@ To be able to handle all placing and dimensioning challenges, one must get famil
 
 The sill-side is always on the perpendicular face of the wall, so not all possible placing combinations are available in this case:  
 [![GDL_Basics_AdvDW_placingIncl](../../assets/img/GDL_Basics_AdvDW_placingIncl.png)](../../assets/img/GDL_Basics_AdvDW_placingIncl.png "GDL_Basics_AdvDW_placingIncl")  
-The [WALL_THICKNESS](../../docs/reference-guide/wall-door-window-and-wall-end-parameters.md#WALL_THICKNESS_gdlglobal) global is measured in the middle line of the wallhole.  
-The angle of inclination can be accessed via [WALL_INCL](../../docs/reference-guide/wall-door-window-and-wall-end-parameters.md#WALL_INCL_gdlglobal) global.  
+The [WALL_THICKNESS](../../docs/reference-guide/wall-parameters-available-for-doors-windows-listing-and.md#WALL_THICKNESS_gdlglobal) global is measured in the middle line of the wallhole.  
+The angle of inclination can be accessed via [WALL_INCL](../../docs/reference-guide/wall-parameters-available-for-doors-windows-listing-and.md#WALL_INCL_gdlglobal) global.  
 [![GDL_Basics_AdvDW_Globals1](../../assets/img/GDL_Basics_AdvDW_Globals1.png)](../../assets/img/GDL_Basics_AdvDW_Globals1.png "GDL_Basics_AdvDW_Globals1")  
 Using the wall angle and wall thickness values all necessary sizes can be calculated to create the window.
 
 ### Curved walls
 
-You need the distance of the wall’s origin for correct geometry calculations. This distance is always measured from the object origin (not wall face!), and can be accessed in [WIDO_ORIG_DIST](../../docs/reference-guide/wall-door-window-and-wall-end-parameters.md#WIDO_ORIG_DIST_gdlglobal) global.  
+You need the distance of the wall’s origin for correct geometry calculations. This distance is always measured from the object origin (not wall face!), and can be accessed in [WIDO_ORIG_DIST](../../docs/reference-guide/window-door-and-wall-end-parameters.md#WIDO_ORIG_DIST_gdlglobal) global.  
 [![GDL_Basics_AdvDW_Globals2](../../assets/img/GDL_Basics_AdvDW_Globals2.png)](../../assets/img/GDL_Basics_AdvDW_Globals2.png "GDL_Basics_AdvDW_Globals2")
 
 The side cut of the opening can be parallel or radial: the automatic cut is always radial, while the [WALLHOLE](../../docs/reference-guide/doors-and-windows.md#WALLHOLE_gdlcommand) and [WALLNICHE](../../docs/reference-guide/doors-and-windows.md#WALLNICHE_gdlcommand) commands can create parallel sides as well.  
@@ -33,15 +33,15 @@ Another thing you need to consider is whether you need a curved object for the c
 Slanted walls can cause problems only if you want to keep the sill and the wallhole cuts horizontal. To be able to calculate with the slant angles, you need a way to access them first.  
 Add the following fix named optional parameters (angle type) to your door/window object, so ARCHICAD can fill out the data:
 
-- **[ac_wall_slant_angle1](../../docs/reference-guide/parameters-for-wall-attributes.md#AC_WALL_SLANT_ANGLE1)**
-- **[ac_wall_slant_angle2](../../docs/reference-guide/parameters-for-wall-attributes.md#AC_WALL_SLANT_ANGLE2)**
+- **[ac_wall_slant_angle1](../../docs/reference-guide/wall-parameters-available-for-listing-and-labels-only.md#AC_WALL_SLANT_ANGLE1)**
+- **[ac_wall_slant_angle2](../../docs/reference-guide/wall-parameters-available-for-listing-and-labels-only.md#AC_WALL_SLANT_ANGLE2)**
 
 The default, vertical value is 90°.  
 If you do not use WALLHOLE or WALLNICHE commands, just rely on the extra subtype function, your object will look like this:  
 [![GDL_Basics_AdvDW_Globals4](../../assets/img/GDL_Basics_AdvDW_Globals4.png)](../../assets/img/GDL_Basics_AdvDW_Globals4.png "GDL_Basics_AdvDW_Globals4")  
 Every door and window object has a setting to decide between the 2 possible cutting types:  
 [![GDL_Basics_AdvDW_holeDirection](../../assets/img/GDL_Basics_AdvDW_holeDirection.png)](../../assets/img/GDL_Basics_AdvDW_holeDirection.png "GDL_Basics_AdvDW_holeDirection")  
-This value can be accessed in GDL via the **[ac_hole_direction_type](../../docs/reference-guide/dw-params.md#AC_HOLE_DIRECTION_TYPE_gdlglobal)** fix named optional parameter (add it to the object’s parameter list).
+This value can be accessed in GDL via the **[ac_hole_direction_type](../../docs/reference-guide/parameters-set-by-archicad.md#AC_HOLE_DIRECTION_TYPE_gdlglobal)** fix named optional parameter (add it to the object’s parameter list).
 
 You can manipulate the wallhole cutting angles using the wall slant angle values, to make the wallhole horizontal:  
 [![GDL_Basics_AdvDW_Globals3](../../assets/img/GDL_Basics_AdvDW_Globals3.png)](../../assets/img/GDL_Basics_AdvDW_Globals3.png "GDL_Basics_AdvDW_Globals3")

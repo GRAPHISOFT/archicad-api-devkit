@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   version="1.1"
+   width="180"
+   height="106">
+	<style type="text/css">
+		path.dim { marker-start:url(defs_arrows.svg#dimStart); marker-end:url(defs_arrows.svg#dimEnd); }
+		path.hatched { fill:url(defs_patterns.svg#Strips45_h_3) }
+	</style>
+	<path d="m23,26 v70.7 h150" style="marker-start:url(defs_arrows.svg#coordSysStart);marker-end:url(defs_arrows.svg#coordSysEnd)" />
+	<text x="15" y="25">y</text>
+	<text x="170" y="105">x</text>
+
+	<path d="m 0.4,89.7 148.7,0 -6.37,7 -138.1,0 z" />
+	<path d="m 50,89.7 v7 m30,0 v-7" />
+
+	<path d="m23,40 42,-37" class="dim" />
+	<text transform="translate(42,21)rotate(-40)">r</text>
+	<circle cx="23" cy="40" r="56.7" class="imaginary" />
+	<path d="m 5.7,94 a56.7,56.7 0,0,0 43,-3.5 l-3,-6.2 a49.5,49.5 0,0,1 -41,2 z" class="hatched" />
+	<path d="m 69.5,72.2 a56.7,56.7 0,0,0 1.7,-62.2 l-8.5,.5 a49.5,49.5 0,0,1 1,57.5 z" class="hatched" />
+	<path d="m 5.7,94 m 43,-3.5 a56.7,56.7 0,0,0 21,-18.5 m-6,-3.7 a49.5,49.5 0,0,1 -18,16" />
+	<path d="m23,40 22.5,44" class="imaginary" />
+	<path d="m23,40 40.5,28" class="imaginary" />
+</svg>

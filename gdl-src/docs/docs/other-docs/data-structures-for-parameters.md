@@ -27,14 +27,14 @@ Please consider when you read it.
 <tr>
 <td>Interpol</td>
 <td>Interpolation</td>
-<td><a href="possible-values-for-predefined-types.md#InterpolationEnum">InterpolationEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#InterpolationEnum">InterpolationEnum</a></td>
 <td>SmoothKnot</td>
 <td>Click on type…</td>
 </tr>
 <tr>
 <td>Knots</td>
 <td>Knot points</td>
-<td><a href="data-structures-for-parameters.md#GKRGB">GKRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GKRGB">GKRGB</a></td>
 <td>GKRGBW, GKRGBBL</td>
 <td>Click on type…</td>
 </tr>
@@ -57,21 +57,21 @@ Please consider when you read it.
 <tr>
 <td>Interpol</td>
 <td>Interpolation</td>
-<td><a href="possible-values-for-predefined-types.md#InterpolationEnum">InterpolationEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#InterpolationEnum">InterpolationEnum</a></td>
 <td>SmoothKnot</td>
 <td>Click on type…</td>
 </tr>
 <tr>
 <td>Knots</td>
 <td>Knot points</td>
-<td><a href="data-structures-for-parameters.md#GKRGB">GKRGB</a></td>
+<td><a href="../data-structures-for-parameters/#GKRGB">GKRGB</a></td>
 <td>GKRGBBL, GKRGBBR</td>
 <td>Click on type…</td>
 </tr>
 <tr>
 <td>Alpha</td>
 <td>Alpha</td>
-<td><a href="data-structures-for-parameters.md#GradientGS">GradientGS</a></td>
+<td><a href="../data-structures-for-parameters/#GradientGS">GradientGS</a></td>
 <td></td>
 <td>Click on type…</td>
 </tr>
@@ -94,14 +94,14 @@ Please consider when you read it.
 <tr>
 <td>Interpol</td>
 <td>Interpolation</td>
-<td><a href="possible-values-for-predefined-types.md#InterpolationEnum">InterpolationEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#InterpolationEnum">InterpolationEnum</a></td>
 <td>SmoothKnot</td>
 <td>Click on type…</td>
 </tr>
 <tr>
 <td>Knots</td>
 <td>Knot points</td>
-<td><a href="data-structures-for-parameters.md#GKGS">GKGS</a></td>
+<td><a href="../data-structures-for-parameters/#GKGS">GKGS</a></td>
 <td>GKGS1, GKGS2</td>
 <td>Click on type…</td>
 </tr>
@@ -240,7 +240,7 @@ Please consider when you read it.
 <tr>
 <td>BlendMode</td>
 <td>Blend Mode</td>
-<td><a href="possible-values-for-predefined-types.md#BrickBlendModeEnum">BrickBlendModeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#BrickBlendModeEnum">BrickBlendModeEnum</a></td>
 <td>Normal</td>
 <td>Click on type…</td>
 </tr>
@@ -291,7 +291,7 @@ Please consider when you read it.
 <tr>
 <td>BlendMode</td>
 <td>Blend Mode</td>
-<td><a href="possible-values-for-predefined-types.md#BrickBlendModeEnum">BrickBlendModeEnum</a></td>
+<td><a href="../possible-values-for-predefined-types/#BrickBlendModeEnum">BrickBlendModeEnum</a></td>
 <td>Normal</td>
 <td>Click on type…</td>
 </tr>

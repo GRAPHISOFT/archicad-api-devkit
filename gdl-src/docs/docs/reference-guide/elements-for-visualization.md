@@ -1,12 +1,13 @@
 ---
-title: Elements for Visualization
-old_url: https://gdl.graphisoft.com/reference-guide/elements-for-visualization/
-wp_id: 849
+title: "Elements for Visualization"
+docbook_id: ElementsforVisualization_section
 ---
 
 # Elements for Visualization
 
-### <a id="ElementsforVisualization_section"></a>LIGHT
+<a id="LIGHT_gdlcommand"></a>
+
+## LIGHT
 
 ```
 LIGHT red, green, blue, shadow,
@@ -16,13 +17,13 @@ LIGHT red, green, blue, shadow,
         name2 = value2, ...]
 ```
 
-A light source radiates [red, green, blue] colored light from the local origin along the local x axis.  
-The light is projected parallel to the x axis from a point or circle source.  
-It has its maximum intensity within the alpha-angle frustum of a cone and falls to zero at the beta-angle frustum of a cone.  
-This falloff is controlled by the angle_falloff parameter.  
-(Zero gives the light a sharp edge, higher values mean that the transition is smoother.)  
-The effect of the light is limited along the axis by the distance1 and distance2 clipping values.  
-The distance_falloff parameter controls the decrease in intensity depending on the distance.  
+A light source radiates [red, green, blue] colored light from the local origin along the local x axis.
+The light is projected parallel to the x axis from a point or circle source.
+It has its maximum intensity within the alpha-angle frustum of a cone and falls to zero at the beta-angle frustum of a cone.
+This falloff is controlled by the angle_falloff parameter.
+(Zero gives the light a sharp edge, higher values mean that the transition is smoother.)
+The effect of the light is limited along the axis by the distance1 and distance2 clipping values.
+The distance_falloff parameter controls the decrease in intensity depending on the distance.
 (Zero value means a constant intensity; bigger values are used for stronger falloff.)
 
 GDL transformations affect only the starting point and the direction of the light.
@@ -33,7 +34,7 @@ GDL transformations affect only the starting point and the direction of the ligh
 
 `1:`light casts shadows.
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_light.png](../../assets/img/ac19-gdl/3Dshapes_light.png)
+![](../../assets/gdl-img/3Dshapes_light.svg)
 
 ```
 alpha <= beta <= 80°
@@ -41,32 +42,31 @@ alpha <= beta <= 80°
 
 The following parameter combinations have special meanings:
 
-`radius = 0, alpha = 0, beta = 0:`   
-A point light, it radiates light in every direction and does not cast any shadows.  
+`radius = 0, alpha = 0, beta = 0:` 
+A point light, it radiates light in every direction and does not cast any shadows.
 The shadow and angle_falloff parameters are ignored, the values shadow = 0, angle_falloff = 0 are supposed.
 
-`radius > 0, alpha = 0, beta = 0:`   
+`radius > 0, alpha = 0, beta = 0:` 
 A directional light with parallel beams.
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_light_cone3.png](../../assets/img/ac19-gdl/3Dshapes_light_cone3.png)
+![](../../assets/gdl-img/3Dshapes_light_cone3.svg)
 
-`r = 0, alpha > 0, beta > 0:`   
+`r = 0, alpha > 0, beta > 0:` 
 A directional light with conic beams.
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_light_cone1.png](../../assets/img/ac19-gdl/3Dshapes_light_cone1.png)
+![](../../assets/gdl-img/3Dshapes_light_cone1.svg)
 
-`r > 0, alpha = 0, beta > 0:`   
+`r > 0, alpha = 0, beta > 0:` 
 A directional light with parallel beam and conic falloff.
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_light_cone2.png](../../assets/img/ac19-gdl/3Dshapes_light_cone2.png)
+![](../../assets/gdl-img/3Dshapes_light_cone2.svg)
 
-Light definitions can contain optional additional data definitions after the ADDITIONAL_DATA keyword.  
-Additional data has a name (namei) and a value (valuei), which can be an expression of any type, even an array.  
-If a string parameter name ends with the substring “_file”, its value is considered to be a file name and will be included in the archive project.
+Light definitions can contain optional additional data definitions after the ADDITIONAL_DATA keyword.
+Additional data has a name (namei) and a value (valuei), which can be an expression of any type, even an array.
+If a string parameter name ends with the substring "_file", its value is considered to be a file name and will be
+included in the archive project.
 
 Different meanings of additional data can be defined and used by the executing application.
-
-<a id="idm7978419904"></a>
 
 **Example 1:**
 
@@ -80,30 +80,26 @@ LIGHT 1.0,0.2,0.3,   ! RGB
         0.2            ! distance_falloff
 ```
 
-<a id="idm7978419904"></a>
-
-<a id="idm7978419904"></a><a id="idm7978418880"></a>
-
 **Example 2:**
 
-The library part dialog box for lights in :
+The library part dialog box for lights in Archicad:
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_light_dialog.PNG](../../assets/img/ac19-gdl/3Dshapes_light_dialog.PNG)
+![](../../assets/gdl-img/3Dshapes_light_dialog.png)
 
 Part of the corresponding GDL script:
 
 ```
 if gs_light_switch > 0 then
-    LIGHT	gs_light_intensity/100*gs_color_red, 
-			gs_light_intensity/100*gs_color_green, 
-			gs_light_intensity/100*gs_color_blue, ! RGB
+    LIGHT   gs_light_intensity/100*gs_color_red, \
+            gs_light_intensity/100*gs_color_green, \
+            gs_light_intensity/100*gs_color_blue, ! RGB
             ...
 endif
 ```
 
-<a id="idm7978418880"></a>
+<a id="PICTURE_gdlcommand"></a>
 
-### PICTURE
+## PICTURE
 
 ```
 PICTURE expression, a, b, mask
@@ -111,13 +107,13 @@ PICTURE expression, a, b, mask
 
 A picture element for photorendering.
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_picture.png](../../assets/img/ac19-gdl/3Dshapes_picture.png)
+![](../../assets/gdl-img/3Dshapes_picture.svg)
 
-A string type expression means a file name, a numeric expression or the index of a picture stored in the library part.  
-A 0 index is a special value that refers to the preview picture of the library part.  
+A string type expression means a file name, a numeric expression or the index of a picture stored in the library part.
+A 0 index is a special value that refers to the preview picture of the library part.
 Other pictures can only be stored in library parts when saving the project or selected elements containing pictures as GDL Objects.
 
-Indexed picture reference cannot be used in the MASTER_GDL script when attributes are merged into the current attribute set.  
+Indexed picture reference cannot be used in the MASTER_GDL script when attributes are merged into the current attribute set.
 The image is fitted on a rectangle treated as a RECT in any other 3D projection method.
 
 `mask:`alpha + distortion
@@ -136,33 +132,16 @@ The image is fitted on a rectangle treated as a RECT in any other 3D projection 
 
 `4:`fill the rectangle with the picture in a central position using natural aspect ratio of the picture.
 
-<table>
-<colgroup>
-<col/>
-<col/>
-<col/></colgroup>
-<tbody>
-<tr>
-<td>
-										distortion=0
-									</td>
-<td>
-										distortion=2
-									</td>
-<td>
-										distortion=4
-									</td>
-</tr>
-<tr>
-<td>
-<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_picture_distortion.png" src="../../assets/img/ac19-gdl/3Dshapes_picture_distortion.png"/></div>
-</td>
-<td>
-<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_picture_fillrect1.png" src="../../assets/img/ac19-gdl/3Dshapes_picture_fillrect1.png"/></div>
-</td>
-<td>
-<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_picture_fillrect2.png" src="../../assets/img/ac19-gdl/3Dshapes_picture_fillrect2.png"/></div>
-</td>
-</tr>
-</tbody>
-</table>
+<table><colgroup><col/><col/><col/></colgroup><tbody><tr><td>
+                                        distortion=0
+                                    </td><td>
+                                        distortion=2
+                                    </td><td>
+                                        distortion=4
+                                    </td></tr><tr><td>
+<div><img alt="" src="../../../assets/gdl-img/3Dshapes_picture_distortion.svg"/></div>
+</td><td>
+<div><img alt="" src="../../../assets/gdl-img/3Dshapes_picture_fillrect1.svg"/></div>
+</td><td>
+<div><img alt="" src="../../../assets/gdl-img/3Dshapes_picture_fillrect2.svg"/></div>
+</td></tr></tbody></table>

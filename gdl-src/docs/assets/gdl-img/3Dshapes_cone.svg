@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   version="1.1"
+   width="316.62869"
+   height="148.68636">
+	<style type="text/css">
+		path.dim { marker-start:url(defs_arrows.svg#dimStart); marker-end:url(defs_arrows.svg#dimEnd); }
+	</style>
+	<defs>
+		<clipPath id="clip1" clipPathUnits="userSpaceOnUse">
+			<path d="m-50,-8 100,9 v50 h-100 z" />
+		</clipPath>
+		<clipPath id="clip2" clipPathUnits="userSpaceOnUse">
+			<rect x="-50" y="-100" width="100" height="100" />
+		</clipPath>
+	</defs>
+	<use xlink:href="defs_coord_sys.svg#_3D_cone" transform="translate(45,95)" />
+	<ellipse rx="44" ry="26" transform="translate(45,95) rotate(-16)" clip-path="url(#clip1)" class="bold" />
+	<ellipse rx="44" ry="26" transform="translate(45,95) rotate(-16)" clip-path="url(#clip2)" />
+	<ellipse rx="27" ry="8.5" transform="translate(45,42.5) rotate(25)" class="bold" />
+	<path d="m1.8,102 18.6,-70 m49.5,20 17.6,32" class="bold" />
+
+	<use xlink:href="defs_coord_sys.svg#_2D_X_Z" transform="translate(222,95)" />
+	<path d="m175,108 90,-24 -16,-29 -52,-24 z" class="bold" />
+	<path d="m222,95 h-42" class="dim" />
+	<text x="201" y="90" class="center">r1</text>
+	<path d="m222,42 h-28" class="dim" />
+	<text x="208" y="53" class="center">r2</text>
+	<path d="m222,42 h75" class="driver" />
+	<path d="m292,42 v53" class="dim" />
+	<text x="296" y="72" class="center">h</text>
+	<path d="m222,25 a17,17 0,0,1 15,25" class="dim" />
+	<text transform="translate(232,20) rotate(54)">alpha2</text>
+	<path d="m222,78 a17,17 0,0,1 16,12" class="dim" />
+	<text transform="translate(225,70) rotate(38)">alpha1</text>
+	<path d="m185,42 h-135" class="imaginary" />
+</svg>

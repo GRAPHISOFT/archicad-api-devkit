@@ -23,110 +23,6 @@ plugins:
 - search
 - redirects:
     redirect_maps:
-      reference-guide/gdl-definition.md: docs/reference-guide/gdl-definition.md
-      reference-guide/starting-out.md: docs/reference-guide/starting-out.md
-      reference-guide/scripting.md: docs/reference-guide/scripting.md
-      reference-guide/3d-generation.md: docs/reference-guide/3d-generation.md
-      reference-guide/interpreting-and-analyzing-scripts.md: docs/reference-guide/interpreting-and-analyzing-scripts.md
-      reference-guide/rules-of-gdl-syntax.md: docs/reference-guide/rules-of-gdl-syntax.md
-      reference-guide/coordinate-transformations.md: docs/reference-guide/coordinate-transformations.md
-      reference-guide/2d-transformations.md: docs/reference-guide/2d-transformations.md
-      reference-guide/3d-transformations.md: docs/reference-guide/3d-transformations.md
-      reference-guide/managing-the-transformation-stack.md: docs/reference-guide/managing-the-transformation-stack.md
-      reference-guide/3d-shapes.md: docs/reference-guide/3d-shapes.md
-      reference-guide/basic-shapes.md: docs/reference-guide/basic-shapes.md
-      reference-guide/planar-shapes-in-3d.md: docs/reference-guide/planar-shapes-in-3d.md
-      reference-guide/shapes-generated-from-polylines.md: docs/reference-guide/shapes-generated-from-polylines.md
-      reference-guide/elements-for-visualization.md: docs/reference-guide/elements-for-visualization.md
-      reference-guide/3d-text-elements.md: docs/reference-guide/3d-text-elements.md
-      reference-guide/point-clouds.md: docs/reference-guide/point-clouds.md
-      reference-guide/cutting-in-3d.md: docs/reference-guide/cutting-in-3d.md
-      reference-guide/solid-geometry-commands.md: docs/reference-guide/solid-geometry-commands.md
-      reference-guide/binary-3d.md: docs/reference-guide/binary-3d.md
-      reference-guide/primitive-elements.md: docs/reference-guide/primitive-elements.md
-      reference-guide/nurbs-primitive-elements.md: docs/reference-guide/nurbs-primitive-elements.md
-      reference-guide/nurbs-face-trimming.md: docs/reference-guide/nurbs-face-trimming.md
-      reference-guide/nurbs-geometry-commands.md: docs/reference-guide/nurbs-geometry-commands.md
-      reference-guide/nurbs-topology-commands.md: docs/reference-guide/nurbs-topology-commands.md
-      reference-guide/2d-shapes.md: docs/reference-guide/2d-shapes.md
-      reference-guide/drawing-elements.md: docs/reference-guide/drawing-elements.md
-      reference-guide/text-element.md: docs/reference-guide/text-element.md
-      reference-guide/binary-2d.md: docs/reference-guide/binary-2d.md
-      reference-guide/3d-projections-in-2d.md: docs/reference-guide/3d-projections-in-2d.md
-      reference-guide/drawings-in-the-list.md: docs/reference-guide/drawings-in-the-list.md
-      reference-guide/graphical-editing-using-hotspots.md: docs/reference-guide/graphical-editing-using-hotspots.md
-      reference-guide/status-codes.md: docs/reference-guide/status-codes.md
-      reference-guide/status-code-syntax.md: docs/reference-guide/status-code-syntax.md
-      reference-guide/additional-status-codes.md: docs/reference-guide/additional-status-codes.md
-      reference-guide/attributes.md: docs/reference-guide/attributes.md
-      reference-guide/directives.md: docs/reference-guide/directives.md
-      reference-guide/inline-attribute-definition.md: docs/reference-guide/inline-attribute-definition.md
-      reference-guide/external-file-dependence.md: docs/reference-guide/external-file-dependence.md
-      reference-guide/non-geometric-scripts.md: docs/reference-guide/non-geometric-scripts.md
-      reference-guide/the-properties-script.md: docs/reference-guide/the-properties-script.md
-      reference-guide/the-parameter-script.md: docs/reference-guide/the-parameter-script.md
-      reference-guide/the-user-interface-script.md: docs/reference-guide/the-user-interface-script.md
-      reference-guide/the-forward-migration-script.md: docs/reference-guide/the-forward-migration-script.md
-      reference-guide/the-backward-migration-script.md: docs/reference-guide/the-backward-migration-script.md
-      reference-guide/expressions-and-functions.md: docs/reference-guide/expressions-and-functions.md
-      reference-guide/expressions.md: docs/reference-guide/expressions.md
-      reference-guide/operators.md: docs/reference-guide/operators.md
-      reference-guide/functions.md: docs/reference-guide/functions.md
-      reference-guide/control-statements.md: docs/reference-guide/control-statements.md
-      reference-guide/flow-control-statements.md: docs/reference-guide/flow-control-statements.md
-      reference-guide/parameter-buffer-manipulation.md: docs/reference-guide/parameter-buffer-manipulation.md
-      reference-guide/macro-objects.md: docs/reference-guide/macro-objects.md
-      reference-guide/output-in-an-alert-box-or-report-window.md: docs/reference-guide/output-in-an-alert-box-or-report-window.md
-      reference-guide/file-operations.md: docs/reference-guide/file-operations.md
-      reference-guide/using-deterministic-add-ons.md: docs/reference-guide/using-deterministic-add-ons.md
-      reference-guide/doors-and-windows.md: docs/reference-guide/doors-and-windows.md
-      reference-guide/autotext-guide.md: docs/reference-guide/autotext-guide.md
-      reference-guide/built-in-property-guide.md: docs/reference-guide/built-in-property-guide.md
-      reference-guide/keywords.md: docs/reference-guide/keywords.md
-      reference-guide/global-variables.md: docs/reference-guide/global-variables.md
-      reference-guide/general-object-parameters.md: docs/reference-guide/general-object-parameters.md
-      reference-guide/column-beam-and-slab-parameters.md: docs/reference-guide/column-beam-and-slab-parameters.md
-      reference-guide/fly-through-information.md: docs/reference-guide/fly-through-information.md
-      reference-guide/opening-parameters.md: docs/reference-guide/opening-parameters.md
-      reference-guide/marker-parameters.md: docs/reference-guide/marker-parameters.md
-      reference-guide/label-parameters.md: docs/reference-guide/label-parameters.md
-      reference-guide/revisioning-parameters.md: docs/reference-guide/revisioning-parameters.md
-      reference-guide/mesh-parameters.md: docs/reference-guide/mesh-parameters.md
-      reference-guide/roof-shell-skylight-parameters.md: docs/reference-guide/roof-shell-skylight-parameters.md
-      reference-guide/curtain-wall-parameters.md: docs/reference-guide/curtain-wall-parameters.md
-      reference-guide/morph-parameters.md: docs/reference-guide/morph-parameters.md
-      reference-guide/deprecated-global-variables.md: docs/reference-guide/deprecated-global-variables.md
-      reference-guide/fix-named-optional-parameters.md: docs/reference-guide/fix-named-optional-parameters.md
-      reference-guide/parameters-set-by-archicad.md: docs/reference-guide/parameters-set-by-archicad.md
-      reference-guide/general-parameters.md: docs/reference-guide/general-parameters.md
-      reference-guide/dw-params.md: docs/reference-guide/dw-params.md
-      reference-guide/parameters-for-wall-attributes.md: docs/reference-guide/parameters-for-wall-attributes.md
-      reference-guide/parameters-for-column-beam-and-roof-attributes.md: docs/reference-guide/parameters-for-column-beam-and-roof-attributes.md
-      reference-guide/doorwindow-parameters-for-markers.md: docs/reference-guide/doorwindow-parameters-for-markers.md
-      reference-guide/detailworksheet-marker-attributes.md: docs/reference-guide/detailworksheet-marker-attributes.md
-      reference-guide/room-parameters.md: docs/reference-guide/room-parameters.md
-      reference-guide/drawing-title-attributes.md: docs/reference-guide/drawing-title-attributes.md
-      reference-guide/parameters-read-by-archicad.md: docs/reference-guide/parameters-read-by-archicad.md
-      reference-guide/parameters-for-stair.md: docs/reference-guide/parameters-for-stair.md
-      reference-guide/mep-related-parameters.md: docs/reference-guide/mep-related-parameters.md
-      reference-guide/parameters-for-curtain-wall.md: docs/reference-guide/parameters-for-curtain-wall.md
-      reference-guide/parameters-for-text-handling.md: docs/reference-guide/parameters-for-text-handling.md
-      reference-guide/parameters-for-labels.md: docs/reference-guide/parameters-for-labels.md
-      reference-guide/parameters-for-add-ons.md: docs/reference-guide/parameters-for-add-ons.md
-      reference-guide/deprecated-parameters.md: docs/reference-guide/deprecated-parameters.md
-      reference-guide/request-options.md: docs/reference-guide/request-options.md
-      reference-guide/application-query-options.md: docs/reference-guide/application-query-options.md
-      reference-guide/gdl-data-io-add-on.md: docs/reference-guide/gdl-data-io-add-on.md
-      reference-guide/gdl-datetime-add-on.md: docs/reference-guide/gdl-datetime-add-on.md
-      reference-guide/gdl-file-manager-io-add-on.md: docs/reference-guide/gdl-file-manager-io-add-on.md
-      reference-guide/gdl-text-io-add-on.md: docs/reference-guide/gdl-text-io-add-on.md
-      reference-guide/property-gdl-add-on.md: docs/reference-guide/property-gdl-add-on.md
-      reference-guide/gdl-xml-extension.md: docs/reference-guide/gdl-xml-extension.md
-      reference-guide/polygon-operations-extension.md: docs/reference-guide/polygon-operations-extension.md
-      reference-guide/index.md: docs/reference-guide/index.md
-      reference-guide/wall-door-window-and-wall-end-parameters.md: docs/reference-guide/wall-door-window-and-wall-end-parameters.md
-      reference-guide/stair-parameters.md: docs/reference-guide/stair-parameters.md
-      reference-guide/gdl-guide.md: docs/reference-guide/gdl-guide.md
       new-features-guide/new-gdl-features-in-archicad-30.md: docs/features-guide/new-gdl-features-in-archicad-30.md
       new-features-guide/new-gdl-features-in-archicad-29.md: docs/features-guide/new-gdl-features-in-archicad-29.md
       new-features-guide/new-gdl-features-in-archicad-28.md: docs/features-guide/new-gdl-features-in-archicad-28.md
@@ -199,124 +95,97 @@ plugins:
       gdl-basics/advanced-text-handling.md: learning/basics/advanced-text-handling.md
       gdl-basics/simple-doors-and-windows.md: learning/basics/simple-doors-and-windows.md
       gdl-basics/advanced-doorwindow-functions.md: learning/basics/advanced-doorwindow-functions.md
-      tips-and-tricks/create-a-new-libpack-from-scratch-upgrade-lcf-to-libpack.md: tips-and-tricks/create-a-new-libpack-from-scratch-upgrade-lcf-to-libpack.md
-      tips-and-tricks/library-file-format-changes-for-library-packages.md: tips-and-tricks/library-file-format-changes-for-library-packages.md
-      tips-and-tricks/libpack-info-files-2.md: tips-and-tricks/libpack-info-files-2.md
-      tips-and-tricks/creating-parammapping-xml-and-mappingdefinitions-json.md: tips-and-tricks/creating-parammapping-xml-and-mappingdefinitions-json.md
-      tips-and-tricks/conversion-between-library-formats.md: tips-and-tricks/conversion-between-library-formats.md
-      tips-and-tricks/creating-symbolstrings-po.md: tips-and-tricks/creating-symbolstrings-po.md
-      tips-and-tricks/creating-pathnametable-json.md: tips-and-tricks/creating-pathnametable-json.md
-      tips-and-tricks/creating-filenames-po-and-foldernames-po.md: tips-and-tricks/creating-filenames-po-and-foldernames-po.md
-      tips-and-tricks/creating-localizedpackagenames-json.md: tips-and-tricks/creating-localizedpackagenames-json.md
-      tips-and-tricks/how-editable-parameter-defaults-work.md: tips-and-tricks/how-editable-parameter-defaults-work.md
-      tips-and-tricks/how-to-create-a-hanging-lamp.md: tips-and-tricks/how-to-create-a-hanging-lamp.md
-      tips-and-tricks/using-basicgeometry-macro.md: tips-and-tricks/using-basicgeometry-macro.md
-      tips-and-tricks/calling-basicgeometriccalc-macro.md: tips-and-tricks/calling-basicgeometriccalc-macro.md
-      tips-and-tricks/xform-the-transformation-matrix-and-applied-vector-geometry.md: tips-and-tricks/xform-the-transformation-matrix-and-applied-vector-geometry.md
-      tips-and-tricks/revision-data-in-gdl.md: tips-and-tricks/revision-data-in-gdl.md
-      tips-and-tricks/new-method-for-popup-infields.md: tips-and-tricks/new-method-for-popup-infields.md
-      tips-and-tricks/explore-the-project23-command.md: tips-and-tricks/explore-the-project23-command.md
-      tips-and-tricks/using-project24-command.md: tips-and-tricks/using-project24-command.md
-      tips-and-tricks/font-names-list-handling-in-ui-script.md: tips-and-tricks/font-names-list-handling-in-ui-script.md
-      tips-and-tricks/new-custom-popup-infield.md: tips-and-tricks/new-custom-popup-infield.md
-      tips-and-tricks/how-to-make-a-light-object.md: tips-and-tricks/how-to-make-a-light-object.md
-      tips-and-tricks/using-ies-file-in-gdl.md: tips-and-tricks/using-ies-file-in-gdl.md
-      tips-and-tricks/light-sources-and-objects-in-archicad-library.md: tips-and-tricks/light-sources-and-objects-in-archicad-library.md
-      tips-and-tricks/how-to-make-a-corner-window.md: tips-and-tricks/how-to-make-a-corner-window.md
-      tips-and-tricks/reveal-options-automatic-or-scripted.md: tips-and-tricks/reveal-options-automatic-or-scripted.md
-      tips-and-tricks/how-to-create-light-controls-on-ui.md: tips-and-tricks/how-to-create-light-controls-on-ui.md
-      tips-and-tricks/linking-openings-to-zone.md: tips-and-tricks/linking-openings-to-zone.md
-      tips-and-tricks/door-window-orientation.md: tips-and-tricks/door-window-orientation.md
-      tips-and-tricks/nominal-sizes-automatic-dimensioning.md: tips-and-tricks/nominal-sizes-automatic-dimensioning.md
-      tips-and-tricks/how-to-replace-characters-in-strings.md: tips-and-tricks/how-to-replace-characters-in-strings.md
-      tips-and-tricks/marker-head-rotation.md: tips-and-tricks/marker-head-rotation.md
-      tips-and-tricks/new-parametrization-of-labels-for-archicad22.md: tips-and-tricks/new-parametrization-of-labels-for-archicad22.md
-      tips-and-tricks/creating-custom-label-frame.md: tips-and-tricks/creating-custom-label-frame.md
-      tips-and-tricks/labels-special-parameters.md: tips-and-tricks/labels-special-parameters.md
-      tips-and-tricks/display-properties-with-labels.md: tips-and-tricks/display-properties-with-labels.md
-      tips-and-tricks/how-to-use-the-gdl-xml-add-on.md: tips-and-tricks/how-to-use-the-gdl-xml-add-on.md
-      tips-and-tricks/evolution-of-string-parameters.md: tips-and-tricks/evolution-of-string-parameters.md
-      tips-and-tricks/tips-tricks.md: tips-and-tricks/tips-tricks.md
-      tips-and-tricks/how-to-summarize-values-as-set-in-project-preferences.md: tips-and-tricks/how-to-summarize-values-as-set-in-project-preferences.md
-      tips-and-tricks/how-to-use-ui_listfield-dinamically-in-ui.md: tips-and-tricks/how-to-use-ui_listfield-dinamically-in-ui.md
-      tips-and-tricks/how-to-use-the-gdl-debugger.md: tips-and-tricks/how-to-use-the-gdl-debugger.md
-      tips-and-tricks/how-to-make-a-mep-equipment-object.md: tips-and-tricks/how-to-make-a-mep-equipment-object.md
-      tips-and-tricks/own-subtype.md: tips-and-tricks/own-subtype.md
-      tips-and-tricks/how-to-use-the-lp_xmlconverter-tool.md: tips-and-tricks/how-to-use-the-lp_xmlconverter-tool.md
-      tips-and-tricks/hsf-source-format.md: tips-and-tricks/hsf-source-format.md
-      tips-and-tricks/how-to-replace-parameter-values-in-xml-format.md: tips-and-tricks/how-to-replace-parameter-values-in-xml-format.md
-      tips-and-tricks/custom-made-model-view-options-object.md: tips-and-tricks/custom-made-model-view-options-object.md
-      tips-and-tricks/model-view-options-in-general.md: tips-and-tricks/model-view-options-in-general.md
-      tips-and-tricks/how-to-read-and-write-text-files.md: tips-and-tricks/how-to-read-and-write-text-files.md
-      tips-and-tricks/how-to-set-up-tabpage-controlling-in-ui.md: tips-and-tricks/how-to-set-up-tabpage-controlling-in-ui.md
-      tips-and-tricks/how-to-create-a-custom-surface-catalog.md: tips-and-tricks/how-to-create-a-custom-surface-catalog.md
-      tips-and-tricks/how-to-use-parameter-buffer-in-polygon-related-commands.md: tips-and-tricks/how-to-use-parameter-buffer-in-polygon-related-commands.md
-      tips-and-tricks/converting-to-status-coded-polygon-format.md: tips-and-tricks/converting-to-status-coded-polygon-format.md
-      tips-and-tricks/how-to-use-custom-components-cs-in-your-library.md: tips-and-tricks/how-to-use-custom-components-cs-in-your-library.md
-      tips-and-tricks/integer-alignment.md: tips-and-tricks/integer-alignment.md
-      tips-and-tricks/how-to-make-an-always-readable-text-cs.md: tips-and-tricks/how-to-make-an-always-readable-text-cs.md
-      tips-and-tricks/how-to-display-values-with-units-set-in-project-preferences.md: tips-and-tricks/how-to-display-values-with-units-set-in-project-preferences.md
-      tips-and-tricks/how-to-create-a-frame-for-texts.md: tips-and-tricks/how-to-create-a-frame-for-texts.md
+      reference-guide/interpreting-and-analyzing-scripts.md: docs/reference-guide/scripting.md
+      reference-guide/nurbs-face-trimming.md: docs/reference-guide/nurbs-primitive-elements.md#NurbsFaceTrim_section
+      reference-guide/nurbs-geometry-commands.md: docs/reference-guide/nurbs-primitive-elements.md#NurbsGeometryCommand_section
+      reference-guide/nurbs-topology-commands.md: docs/reference-guide/nurbs-primitive-elements.md#NurbsTopologyCommand_section
+      reference-guide/general-object-parameters.md: docs/reference-guide/fix-named-optional-parameters.md
+      reference-guide/column-beam-and-slab-parameters.md: docs/reference-guide/column-parameters-available-for-listing-and-labels-only.md
+      reference-guide/fly-through-information.md: docs/reference-guide/global-variables.md#Fly-throughinformation_section
+      reference-guide/opening-parameters.md: docs/reference-guide/opening-parameters-available-for-listing-and-labels-only.md
+      reference-guide/marker-parameters.md: docs/reference-guide/marker-parameters-detail-worksheet-and-change-markers.md
+      reference-guide/revisioning-parameters.md: docs/reference-guide/label-parameters.md
+      reference-guide/mesh-parameters.md: docs/reference-guide/mesh-parameters-available-for-listing-and-labels-only.md
+      reference-guide/roof-shell-skylight-parameters.md: docs/reference-guide/roof-parameters-available-for-listing-and-labels-only.md
+      reference-guide/curtain-wall-parameters.md: docs/reference-guide/curtain-wall-parameters-available-for-listing-and-labels.md
+      reference-guide/morph-parameters.md: docs/reference-guide/parameters-for-morphs-available-for-listing-and-labels-only.md
+      reference-guide/general-parameters.md: docs/reference-guide/fix-named-optional-parameters.md
+      reference-guide/dw-params.md: docs/reference-guide/window-door-and-wall-end-parameters.md
+      reference-guide/parameters-for-wall-attributes.md: docs/reference-guide/wall-parameters-available-for-listing-and-labels-only.md
+      reference-guide/parameters-for-column-beam-and-roof-attributes.md: docs/reference-guide/column-parameters-available-for-listing-and-labels-only.md
+      reference-guide/doorwindow-parameters-for-markers.md: docs/reference-guide/parameters-for-markers.md
+      reference-guide/detailworksheet-marker-attributes.md: docs/reference-guide/marker-parameters-detail-worksheet-and-change-markers.md
+      reference-guide/room-parameters.md: docs/reference-guide/general-environment-information.md
+      reference-guide/drawing-title-attributes.md: docs/reference-guide/parameters-set-by-archicad.md#DrawingTitleAttributes_section
+      reference-guide/parameters-for-stair.md: docs/reference-guide/stair-component-parameters.md
+      reference-guide/mep-related-parameters.md: docs/reference-guide/fix-named-optional-parameters.md#MEPFixNamedParams_section
+      reference-guide/parameters-for-curtain-wall.md: docs/reference-guide/fix-named-optional-parameters.md#CurtainWallParameters_section
+      reference-guide/parameters-for-text-handling.md: docs/reference-guide/fix-named-optional-parameters.md#TextHandlingACParameters_section
+      reference-guide/parameters-for-labels.md: docs/reference-guide/fix-named-optional-parameters.md#LabelACParameters_section
+      reference-guide/deprecated-parameters.md: docs/reference-guide/fix-named-optional-parameters.md#DeprecatedACParameters_section
+      reference-guide/index.md: docs/reference-guide/list-of-all-gdl-commands-and-keywords.md
+      reference-guide/wall-door-window-and-wall-end-parameters.md: docs/reference-guide/window-door-and-wall-end-parameters.md
+      reference-guide/stair-parameters.md: docs/reference-guide/stair-component-parameters.md
 nav:
 - Home: index.md
 - GDL Docs:
   - Reference Guide:
-    - 1. General overview:
+    - GDL Reference Guide: docs/reference-guide/gdl-guide.md
+    - General Overview:
       - GDL and Library Parts Definition: docs/reference-guide/gdl-definition.md
       - Starting Out: docs/reference-guide/starting-out.md
       - Scripting: docs/reference-guide/scripting.md
       - 3D Generation: docs/reference-guide/3d-generation.md
-      - Interpreting and analyzing scripts: docs/reference-guide/interpreting-and-analyzing-scripts.md
-    - 2. GDL Syntax:
+    - GDL Syntax:
       - Rules of GDL Syntax: docs/reference-guide/rules-of-gdl-syntax.md
-    - 3. Coordinate Transformations:
+    - Coordinate Transformations:
       - Coordinate Transformations in General: docs/reference-guide/coordinate-transformations.md
       - 2D Transformations: docs/reference-guide/2d-transformations.md
       - 3D Transformations: docs/reference-guide/3d-transformations.md
       - Managing the Transformation Stack: docs/reference-guide/managing-the-transformation-stack.md
-    - 4. 3D Shapes:
+    - 3D Shapes:
       - 3D Shapes Introduction: docs/reference-guide/3d-shapes.md
       - Basic Shapes: docs/reference-guide/basic-shapes.md
       - Planar Shapes in 3D: docs/reference-guide/planar-shapes-in-3d.md
       - Shapes Generated from Polylines: docs/reference-guide/shapes-generated-from-polylines.md
       - Elements for Visualization: docs/reference-guide/elements-for-visualization.md
       - 3D Text Elements: docs/reference-guide/3d-text-elements.md
+      - Primitive Elements: docs/reference-guide/primitive-elements.md
+      - NURBS Primitive Elements: docs/reference-guide/nurbs-primitive-elements.md
       - Point Clouds: docs/reference-guide/point-clouds.md
       - Cutting in 3D: docs/reference-guide/cutting-in-3d.md
       - Solid Geometry Commands: docs/reference-guide/solid-geometry-commands.md
       - Binary 3D: docs/reference-guide/binary-3d.md
-      - Primitive Elements: docs/reference-guide/primitive-elements.md
-    - 5. 2D Shapes:
+    - 2D Shapes:
       - 2D Shapes Introduction: docs/reference-guide/2d-shapes.md
       - Drawing Elements: docs/reference-guide/drawing-elements.md
       - Text Element: docs/reference-guide/text-element.md
       - Binary 2D: docs/reference-guide/binary-2d.md
       - 3D Projections in 2D: docs/reference-guide/3d-projections-in-2d.md
       - Drawings in the List: docs/reference-guide/drawings-in-the-list.md
-    - 6. Graphical Editing Using Hotspots:
-      - Graphical Editing Using Hotspots: docs/reference-guide/graphical-editing-using-hotspots.md
-    - 7. Status Codes:
+    - Graphical Editing Using Hotspots: docs/reference-guide/graphical-editing-using-hotspots.md
+    - Status Codes:
       - Status Codes in General: docs/reference-guide/status-codes.md
       - Status Code Syntax: docs/reference-guide/status-code-syntax.md
       - Additional Status Codes: docs/reference-guide/additional-status-codes.md
-    - 8. Attributes:
+    - Attributes:
       - Attributes: docs/reference-guide/attributes.md
       - Directives: docs/reference-guide/directives.md
       - Inline Attribute Definition: docs/reference-guide/inline-attribute-definition.md
       - External file dependence: docs/reference-guide/external-file-dependence.md
-    - 9. Non-Geometric Scripts:
+    - Non-Geometric Scripts:
       - Non-Geometric Scripts: docs/reference-guide/non-geometric-scripts.md
       - The Properties Script: docs/reference-guide/the-properties-script.md
       - The Parameter Script: docs/reference-guide/the-parameter-script.md
       - The User Interface Script: docs/reference-guide/the-user-interface-script.md
       - The Forward Migration Script: docs/reference-guide/the-forward-migration-script.md
       - The Backward Migration Script: docs/reference-guide/the-backward-migration-script.md
-    - 10. Expressions and Functions:
+    - Expressions and Functions:
       - Expressions and Functions in GDL: docs/reference-guide/expressions-and-functions.md
       - Expressions: docs/reference-guide/expressions.md
       - Operators: docs/reference-guide/operators.md
       - Functions: docs/reference-guide/functions.md
-    - 11. Control Statements:
+    - Control Statements:
       - Control Statements: docs/reference-guide/control-statements.md
       - Flow Control Statements: docs/reference-guide/flow-control-statements.md
       - Parameter Buffer Manipulation: docs/reference-guide/parameter-buffer-manipulation.md
@@ -324,60 +193,66 @@ nav:
       - Output in an Alert Box or Report Window: docs/reference-guide/output-in-an-alert-box-or-report-window.md
       - File Operations: docs/reference-guide/file-operations.md
       - Using Deterministic Add-Ons: docs/reference-guide/using-deterministic-add-ons.md
-    - 12. Miscellaneous:
+    - Miscellaneous:
+      - Miscellaneous: docs/reference-guide/miscellaneous.md
+      - Global Variables:
+        - Overview: docs/reference-guide/global-variables.md
+        - General environment information: docs/reference-guide/general-environment-information.md
+        - Opening parameters - available for listing and labels only: docs/reference-guide/opening-parameters-available-for-listing-and-labels-only.md
+        - Opening symbol parameters: docs/reference-guide/opening-symbol-parameters.md
+        - Window, Door and Wall End parameters: docs/reference-guide/window-door-and-wall-end-parameters.md
+        - Marker parameters (Detail, Worksheet and Change Markers): docs/reference-guide/marker-parameters-detail-worksheet-and-change-markers.md
+        - Label parameters: docs/reference-guide/label-parameters.md
+        - Wall parameters - available for Doors/Windows, listing and labels: docs/reference-guide/wall-parameters-available-for-doors-windows-listing-and.md
+        - Wall parameters - available for listing and labels only: docs/reference-guide/wall-parameters-available-for-listing-and-labels-only.md
+        - Column parameters - available for listing and labels only: docs/reference-guide/column-parameters-available-for-listing-and-labels-only.md
+        - Beam parameters - available for listing and labels only: docs/reference-guide/beam-parameters-available-for-listing-and-labels-only.md
+        - Slab parameters - available for listing and labels only: docs/reference-guide/slab-parameters-available-for-listing-and-labels-only.md
+        - Stair component parameters:
+          - Overview: docs/reference-guide/stair-component-parameters.md
+          - General stair variables - available for listing and labels: docs/reference-guide/general-stair-variables-available-for-listing-and-labels.md
+          - Stair 2D variables - available for floor plan representation only: docs/reference-guide/stair-2d-variables-available-for-floor-plan-representation.md
+          - Stair 3D variables - available for 3D representation (and connecting viewpoints) only: docs/reference-guide/stair-3d-variables-available-for-3d-representation-and.md
+        - Railing component parameters: docs/reference-guide/railing-component-parameters.md
+        - Roof parameters - available for skylights, listing and labels: docs/reference-guide/roof-parameters-available-for-skylights-listing-and-labels.md
+        - Roof parameters - available for listing and labels only: docs/reference-guide/roof-parameters-available-for-listing-and-labels-only.md
+        - Fill parameters - available for listing and labels only: docs/reference-guide/fill-parameters-available-for-listing-and-labels-only.md
+        - Mesh parameters - available for listing and labels only: docs/reference-guide/mesh-parameters-available-for-listing-and-labels-only.md
+        - Curtain Wall component parameters: docs/reference-guide/curtain-wall-component-parameters.md
+        - Curtain Wall parameters - available for listing and labels only: docs/reference-guide/curtain-wall-parameters-available-for-listing-and-labels.md
+        - Curtain Wall Frame parameters: docs/reference-guide/curtain-wall-frame-parameters.md
+        - Curtain Wall Panel variables: docs/reference-guide/curtain-wall-panel-variables.md
+        - Curtain Wall Panel parameters - available for listing and labels only: docs/reference-guide/curtain-wall-panel-parameters-available-for-listing-and.md
+        - Migration parameters - available for migration scripts only: docs/reference-guide/migration-parameters-available-for-migration-scripts-only.md
+        - Skylight parameters - available for listing and labels only: docs/reference-guide/skylight-parameters-available-for-listing-and-labels-only.md
+        - Common Parameters for Shells and Roofs - available for listing and labels only: docs/reference-guide/common-parameters-for-shells-and-roofs-available-for.md
+        - Parameters for Morphs - available for listing and labels only: docs/reference-guide/parameters-for-morphs-available-for-listing-and-labels-only.md
+        - Free users’ globals: docs/reference-guide/free-users-globals.md
+        - Example usage of global variables: docs/reference-guide/example-usage-of-global-variables.md
+        - Deprecated Global Variables: docs/reference-guide/deprecated-global-variables.md
+      - Fix named optional parameters:
+        - Overview: docs/reference-guide/fix-named-optional-parameters.md
+        - Parameters set by Archicad: docs/reference-guide/parameters-set-by-archicad.md
+        - Parameters read by Archicad: docs/reference-guide/parameters-read-by-archicad.md
+        - Parameters for add-ons: docs/reference-guide/parameters-for-add-ons.md
+        - Parameters for Markers: docs/reference-guide/parameters-for-markers.md
+      - REQUEST Options: docs/reference-guide/request-options.md
+      - Application Query Options: docs/reference-guide/application-query-options.md
       - Doors and Windows: docs/reference-guide/doors-and-windows.md
-      - Autotext Guide: docs/reference-guide/autotext-guide.md
-      - Built-in property guide: docs/reference-guide/built-in-property-guide.md
+      - GDL Created from the Floor Plan: docs/reference-guide/gdl-created-from-the-floor-plan.md
+      - GDL Data I/O Add-On: docs/reference-guide/gdl-data-io-add-on.md
+      - GDL Datetime Add-On: docs/reference-guide/gdl-datetime-add-on.md
+      - GDL File Manager I/O Add-On: docs/reference-guide/gdl-file-manager-io-add-on.md
+      - GDL Text I/O Add-On: docs/reference-guide/gdl-text-io-add-on.md
+      - GDL XML Extension: docs/reference-guide/gdl-xml-extension.md
       - Keywords: docs/reference-guide/keywords.md
-    - 13. Index:
-      - List of all GDL commands and keywords: docs/reference-guide/index.md
-    - Application Query Options: docs/reference-guide/application-query-options.md
-    - Column, Beam and Slab Parameters: docs/reference-guide/column-beam-and-slab-parameters.md
-    - Curtain Wall Parameters: docs/reference-guide/curtain-wall-parameters.md
-    - Deprecated Global Variables: docs/reference-guide/deprecated-global-variables.md
-    - Deprecated parameters: docs/reference-guide/deprecated-parameters.md
-    - Detail and Worksheet Marker Attributes: docs/reference-guide/detailworksheet-marker-attributes.md
-    - Door and Window Parameters for Markers: docs/reference-guide/doorwindow-parameters-for-markers.md
-    - Door-window Parameters: docs/reference-guide/dw-params.md
-    - Drawing Title Attributes: docs/reference-guide/drawing-title-attributes.md
-    - Fix named optional parameters: docs/reference-guide/fix-named-optional-parameters.md
-    - Fly-through Information: docs/reference-guide/fly-through-information.md
-    - GDL Data I/O Add-On: docs/reference-guide/gdl-data-io-add-on.md
-    - GDL Datetime Add-On: docs/reference-guide/gdl-datetime-add-on.md
-    - GDL File Manager I/O Add-On: docs/reference-guide/gdl-file-manager-io-add-on.md
-    - GDL Reference Guide: docs/reference-guide/gdl-guide.md
-    - GDL Text I/O Add-On: docs/reference-guide/gdl-text-io-add-on.md
-    - GDL XML Extension: docs/reference-guide/gdl-xml-extension.md
-    - General Libpart Parameters: docs/reference-guide/general-object-parameters.md
-    - General Parameters: docs/reference-guide/general-parameters.md
-    - Global Variables: docs/reference-guide/global-variables.md
-    - Label Parameters: docs/reference-guide/label-parameters.md
-    - Marker Parameters: docs/reference-guide/marker-parameters.md
-    - MEP related parameters: docs/reference-guide/mep-related-parameters.md
-    - Mesh Parameters: docs/reference-guide/mesh-parameters.md
-    - Morph Parameters: docs/reference-guide/morph-parameters.md
-    - NURBS Face Trimming: docs/reference-guide/nurbs-face-trimming.md
-    - NURBS Geometry commands: docs/reference-guide/nurbs-geometry-commands.md
-    - NURBS Primitive Elements: docs/reference-guide/nurbs-primitive-elements.md
-    - NURBS Topology commands: docs/reference-guide/nurbs-topology-commands.md
-    - Opening parameters: docs/reference-guide/opening-parameters.md
-    - Parameters for add-ons: docs/reference-guide/parameters-for-add-ons.md
-    - Parameters for Column, Beam and Roof Attributes: docs/reference-guide/parameters-for-column-beam-and-roof-attributes.md
-    - Parameters for Curtain Wall: docs/reference-guide/parameters-for-curtain-wall.md
-    - Parameters for Labels: docs/reference-guide/parameters-for-labels.md
-    - Parameters for Stair: docs/reference-guide/parameters-for-stair.md
-    - Parameters for Text Handling: docs/reference-guide/parameters-for-text-handling.md
-    - Parameters for Wall Attributes: docs/reference-guide/parameters-for-wall-attributes.md
-    - Parameters read by ARCHICAD: docs/reference-guide/parameters-read-by-archicad.md
-    - Parameters set by ARCHICAD: docs/reference-guide/parameters-set-by-archicad.md
-    - Polygon Operations Extension: docs/reference-guide/polygon-operations-extension.md
-    - Property GDL Add-On: docs/reference-guide/property-gdl-add-on.md
-    - REQUEST Options: docs/reference-guide/request-options.md
-    - Revision Parameters: docs/reference-guide/revisioning-parameters.md
-    - Roof, Shell and Skylight Parameters: docs/reference-guide/roof-shell-skylight-parameters.md
-    - Room Parameters: docs/reference-guide/room-parameters.md
-    - Stair Parameters: docs/reference-guide/stair-parameters.md
-    - Wall, Door, Window and Wall-end Parameters: docs/reference-guide/wall-door-window-and-wall-end-parameters.md
+      - Polygon Operations Extension: docs/reference-guide/polygon-operations-extension.md
+      - Property GDL Add-On: docs/reference-guide/property-gdl-add-on.md
+      - Built-in Property Guide: docs/reference-guide/built-in-property-guide.md
+      - Autotext Guide: docs/reference-guide/autotext-guide.md
+    - Index:
+      - List of all GDL commands and keywords: docs/reference-guide/list-of-all-gdl-commands-and-keywords.md
+    - New GDL Features in Archicad 30: docs/reference-guide/new-gdl-features-in-archicad-30.md
   - New Features Guide:
     - New Features by AC Versions:
       - New GDL Features in Archicad 30: docs/features-guide/new-gdl-features-in-archicad-30.md

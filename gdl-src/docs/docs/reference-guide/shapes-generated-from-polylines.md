@@ -1,43 +1,40 @@
 ---
-title: Shapes Generated from Polylines
-old_url: https://gdl.graphisoft.com/reference-guide/shapes-generated-from-polylines/
-wp_id: 848
+title: "Shapes Generated from Polylines"
+docbook_id: ShapesGeneratedfromPolylines_section
 ---
 
 # Shapes Generated from Polylines
 
-<a id="ShapesGeneratedfromPolylines_section"></a>  
-These elements let you create complex 3D shapes using a polyline and a built-in rule.  
-You can rotate, project or translate the given polyline.  
-The resulting bodies are a generalization of some previously described elements like  
+These elements let you create complex 3D shapes using a polyline and a built-in rule.
+You can rotate, project or translate the given polyline.
+The resulting bodies are a generalization of some previously described elements like
 [`PRISM_`](basic-shapes.md#PRISM__gdlcommand) and [`CYLIND`](basic-shapes.md#CYLIND_gdlcommand).
 
 Shapes generated from a single polyline:
 
-- [`EXTRUDE`](shapes-generated-from-polylines.md#EXTRUDE_gdlcommand)
-- [`PYRAMID`](shapes-generated-from-polylines.md#PYRAMID_gdlcommand)
-- [`REVOLVE`](shapes-generated-from-polylines.md#REVOLVE_gdlcommand)
+- [`EXTRUDE`](#EXTRUDE_gdlcommand)
+- [`PYRAMID`](#PYRAMID_gdlcommand)
+- [`REVOLVE`](#REVOLVE_gdlcommand)
 
 Shapes generated from two polylines:
 
-- [`RULED`](shapes-generated-from-polylines.md#RULED_gdlcommand)
-- [`SWEEP`](shapes-generated-from-polylines.md#SWEEP_gdlcommand)
-- [`TUBE`](shapes-generated-from-polylines.md#TUBE_gdlcommand)
-- [`TUBE{2}`](shapes-generated-from-polylines.md#TUBE2_gdlcommand)
-- [`TUBEA`](shapes-generated-from-polylines.md#TUBEA_gdlcommand)
+- [`RULED`](#RULED_gdlcommand)
+- [`SWEEP`](#SWEEP_gdlcommand)
+- [`TUBE`](#TUBE_gdlcommand)
+- [`TUBE{2}`](#TUBE2_gdlcommand)
+- [`TUBEA`](#TUBEA_gdlcommand)
 
-The first polyline is always in the x-y plane. Points are determined by two coordinates; the third value is the status (see below).  
+The first polyline is always in the x-y plane. Points are determined by two coordinates; the third value is the status (see below).
 The second polyline (for RULED, SWEEP, TUBE and TUBEA) is a space curve. Apices are determined by three coordinate values.
 
 Shape generated from four polylines:
 
-- [`COONS`](shapes-generated-from-polylines.md#COONS_gdlcommand)
-- [`COONS{2}`](shapes-generated-from-polylines.md#COONS2_gdlcommand)
+- [`COONS`](#COONS_gdlcommand)
+- [`COONS{2}`](#COONS2_gdlcommand)
 
 Shape generated from any number of polylines:
 
-- [`MASS`](shapes-generated-from-polylines.md#MASS_gdlcommand)
-- [`MASS{2}`](shapes-generated-from-polylines.md#MASS2_gdlcommand)
+- [`MASS`](#MASS_gdlcommand)
 
 **General restrictions for polylines**
 
@@ -47,7 +44,7 @@ Shape generated from any number of polylines:
 
 **Masking**
 
-Mask values are used to show or hide characteristic surfaces and/or edges of the 3D shape.  
+Mask values are used to show or hide characteristic surfaces and/or edges of the 3D shape.
 The mask values are specific to each element and you can find a more detailed description in their corresponding sections/chapters.
 
 `mask:`
@@ -82,18 +79,20 @@ Status values are used to state whether a given point of the polyline will leave
 
 1: latitudinal arcs/lateral edges starting from the node are used only for showing the contour.
 
--1: for EXTRUDE only: it marks the end of the enclosing polygon or a hole,  
+-1: for EXTRUDE only: it marks the end of the enclosing polygon or a hole,
 and means that the next node will be the first node of another hole.
 
 Additional status codes allow you to create segments and arcs in the polyline using special constraints.
 
-See [the section called “Additional Status Codes”](additional-status-codes.md#AdditionalStatusCodes_section "Additional Status Codes") for details.
+See [the section called “Additional Status Codes”](additional-status-codes.md) for details.
 
 To create a smooth 3D shape, set all status values to 1. Use status = 0 to create a ridge.
 
 Other values are reserved for future enhancements.
 
-### EXTRUDE
+<a id="EXTRUDE_gdlcommand"></a>
+
+## EXTRUDE
 
 ```
 EXTRUDE n, dx, dy, dz, mask,
@@ -102,18 +101,18 @@ EXTRUDE n, dx, dy, dz, mask,
         xn, yn, sn
 ```
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_extrude.png](../../assets/img/ac19-gdl/3Dshapes_extrude.png)
+![](../../assets/gdl-img/3Dshapes_extrude.svg)
 
 General prism using a polyline base in the x-y plane.
 
-The displacement vector between bases is (dx, dy, dz).  
-This is a generalization of [the PRISM command](basic-shapes.md#PRISM_gdlcommand) and [the SLAB command](basic-shapes.md#SLAB_gdlcommand).  
-The base polyline is not necessarily closed, as the lateral edges are not always perpendicular to the x-y plane.  
+The displacement vector between bases is (dx, dy, dz).
+This is a generalization of [the PRISM command](basic-shapes.md#PRISM_gdlcommand) and [the SLAB command](basic-shapes.md#SLAB_gdlcommand).
+The base polyline is not necessarily closed, as the lateral edges are not always perpendicular to the x-y plane.
 The base polyline may include holes, just like PRISM_. It is possible to control the visibility of the contour edges.
 
 `n:`the number of polyline nodes.
 
-`mask:`  
+`mask:`
 controls the existence of the bottom, top and (in case of an open polyline) side polygon.
 
 `mask = j<sub>1</sub> + 2*j<sub>2</sub> + 4*j<sub>3</sub> + 16*j<sub>5</sub> + 32*j<sub>6</sub> + 64*j<sub>7</sub> + 128*j<sub>8</sub>`, where each j can be 0 or 1.
@@ -132,8 +131,8 @@ controls the existence of the bottom, top and (in case of an open polyline) side
 
 `j<sub>8</sub>:`cross-section edges are sharp, the surface smoothing will stop here in OpenGL and rendering.
 
-`si:`  
-status of the lateral edges or marks the end of the polygon or of a hole.  
+`si:`
+status of the lateral edges or marks the end of the polygon or of a hole.
 You can also define arcs and segments in the polyline using additional status code values:
 
 `0:`lateral edge starting from the node is visible,
@@ -144,26 +143,16 @@ You can also define arcs and segments in the polyline using additional status co
 
 Additional status codes allow you to create segments and arcs in the planar polyline using special constraints.
 
-See [the section called “Additional Status Codes”](additional-status-codes.md#AdditionalStatusCodes_section "Additional Status Codes") for details.
+See [the section called “Additional Status Codes”](additional-status-codes.md) for details.
 
 ```
 n > 2
 ```
 
-<a id="idm7978914912"></a>
-
 **Example 1:**
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_extrude_ex1.png](../../assets/img/ac19-gdl/3Dshapes_extrude_ex1.png)
-
-<table>
-<colgroup>
-<col/>
-<col/></colgroup>
-<tbody>
-<tr>
-<td>
-<pre data-enlighter-language="generic">EXTRUDE 14, 1, 1, 4, 1+2+4+16+32,
+<table><colgroup><col/><col/></colgroup><tbody><tr><td>
+<pre>EXTRUDE 14, 1, 1, 4, 1+2+4+16+32,
         0, 0, 0,
         1, -3, 0,
         2, -2, 1,
@@ -178,33 +167,14 @@ n > 2
         4, 0, 0,
         3, -2, 0,
         2, 0, -1</pre>
-</td>
-</tr>
-</tbody>
-</table>
-
-<a id="idm7978914912"></a>
-
-<a id="idm7978914912"></a><a id="idm7978909392"></a>
+</td><td>
+<div><img alt="" src="../../../assets/gdl-img/3Dshapes_extrude_ex1.svg"/></div>
+</td></tr></tbody></table>
 
 **Example 2:**
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_extrude_ex2.png](../../assets/img/ac19-gdl/3Dshapes_extrude_ex2.png)
-
-<table>
-<colgroup>
-<col/>
-<col/></colgroup>
-<tbody>
-<tr>
-<td>
-<pre data-enlighter-language="generic">A = 5
-B = 5
-R = 2
-S = 1
-C = R - S
-D = A - R
-E = B - R
+<table><colgroup><col/><col/></colgroup><tbody><tr><td>
+<pre>A=5: B=5: R=2: S=1: C=R-S : D=A-R : E=B-R
 EXTRUDE 28, -1, 0, 4, 1+2+4+16+32,
         0, 0, 0,
         D+R*sin(0),  R-R*cos(0), 1,
@@ -234,26 +204,25 @@ EXTRUDE 28, -1, 0, 4, 1+2+4+16+32,
         R-S*cos(15), E+S*sin(15), 1,
         R-S*cos(0),  E+S*sin(0), 1,
         C, C, -1</pre>
-</td>
-</tr>
-</tbody>
-</table>
+</td><td>
+<div><img alt="" src="../../../assets/gdl-img/3Dshapes_extrude_ex2.svg"/></div>
+</td></tr></tbody></table>
 
-<a id="idm7978909392"></a>
+<a id="PYRAMID_gdlcommand"></a>
 
-### PYRAMID
+## PYRAMID
 
 ```
 PYRAMID n, h, mask, x1, y1, s1, ..., xn, yn, sn
 ```
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_pyramid.png](../../assets/img/ac19-gdl/3Dshapes_pyramid.png)
+![](../../assets/gdl-img/3Dshapes_pyramid.svg)
 
 Pyramid based on a polyline in the x-y plane. The peak of the pyramid is located at (0, 0, h).
 
 `n:`number of polyline nodes.
 
-`mask:`  
+`mask:`
 controls the existence of the bottom and (in the case of an open polyline) side polygon.
 
 `mask = j<sub>1</sub> + 4*j<sub>3</sub> + 16*j<sub>5</sub>`, where each j can be 0 or 1.
@@ -272,27 +241,16 @@ controls the existence of the bottom and (in the case of an open polyline) side 
 
 Additional status codes allow you to create segments and arcs in the planar polyline using special constraints.
 
-<a id="idm7978909392"></a>  
-See [the section called “Additional Status Codes”](additional-status-codes.md#AdditionalStatusCodes_section "Additional Status Codes") for details.
+See [the section called “Additional Status Codes”](additional-status-codes.md) for details.
 
 ```
 h > 0 and n > 2
 ```
 
-<a id="idm7978889040"></a>
-
 **Example:**
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_pyramid_ex.png](../../assets/img/ac19-gdl/3Dshapes_pyramid_ex.png)
-
-<table>
-<colgroup>
-<col/>
-<col/></colgroup>
-<tbody>
-<tr>
-<td>
-<pre data-enlighter-language="generic">PYRAMID 4, 1.5, 1+4+16,
+<table><colgroup><col/><col/></colgroup><tbody><tr><td>
+<pre>PYRAMID 4, 1.5, 1+4+16,
         -2, -2, 0,
         -2, 2, 0,
         2, 2, 0,
@@ -313,20 +271,19 @@ for i = 1 to 4        ! four peaks
     ROTZ 90
 next i
 del 4</pre>
-</td>
-</tr>
-</tbody>
-</table>
+</td><td>
+<div><img alt="" src="../../../assets/gdl-img/3Dshapes_pyramid_ex.svg"/></div>
+</td></tr></tbody></table>
 
-<a id="idm7978889040"></a>
+<a id="REVOLVE_gdlcommand"></a>
 
-### REVOLVE
+## REVOLVE
 
 ```
 REVOLVE n, alpha, mask, x1, y1, s1, ..., xn, yn, sn
 ```
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_revolve.png](../../assets/img/ac19-gdl/3Dshapes_revolve.png)
+![](../../assets/gdl-img/3Dshapes_revolve.svg)
 
 Surface generated by rotating a polyline defined in the x-y plane around the x axis. The profile polyline cannot contain holes.
 
@@ -334,7 +291,7 @@ Surface generated by rotating a polyline defined in the x-y plane around the x a
 
 `alpha:`rotation angle in degrees
 
-`mask:`  
+`mask:`
 controls the existence of the bottom, top and (in the case of alpha < 360°) side polygons.
 
 `mask = j<sub>1</sub> + 2*j<sub>2</sub> + 4*j<sub>3</sub> + 8*j<sub>4</sub> + 16*j<sub>5</sub> + 32*j<sub>6</sub> + 64*j<sub>7</sub> + 128*j<sub>8</sub> + 256*j<sub>9</sub>`, where each j can be 0 or 1.
@@ -363,15 +320,14 @@ controls the existence of the bottom, top and (in the case of alpha < 360°) sid
 
 `1:`latitudinal arcs starting from the node are used for showing the contour,
 
-`2:`  
-when using or Z-buffer Rendering Engine and setting Smooth Surfaces,  
-the latitudinal edge belonging to this point defines a break. This solution is equivalent to the definition of additional nodes.  
+`2:`
+when using Archicad or Z-buffer Rendering Engine and setting Smooth Surfaces,
+the latitudinal edge belonging to this point defines a break. This solution is equivalent to the definition of additional nodes.
 The calculation is performed by the compiler. With other rendering methods, it has the same effect as using 0.
 
 Additional status codes allow you to create segments and arcs in the planar polyline using special constraints.
 
-<a id="idm7978889040"></a>  
-See [the section called “Additional Status Codes”](additional-status-codes.md#AdditionalStatusCodes_section "Additional Status Codes") for details.
+See [the section called “Additional Status Codes”](additional-status-codes.md) for details.
 
 ```
 n >= 2
@@ -380,29 +336,15 @@ yi = 0.0 and yi+1 = 0.0 cannot stand at the same time
 (i.e., the y value of two neighboring nodes cannot be zero at the same time).
 ```
 
-<a id="idm7978861392"></a>
-
 **Example 1:**
 
-<table>
-<colgroup>
-<col/>
-<col/>
-<col/></colgroup>
-<tbody>
-<tr>
-<td valign="bottom">
-<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_revolve_ex1.png" src="../../assets/img/ac19-gdl/3Dshapes_revolve_ex1.png"/></div>
-</td>
-<td>
-<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_revolve_ex2.png" src="../../assets/img/ac19-gdl/3Dshapes_revolve_ex2.png"/></div>
-</td>
-<td valign="bottom">
-<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_revolve_ex3.png" src="../../assets/img/ac19-gdl/3Dshapes_revolve_ex3.png"/></div>
-</td>
-</tr>
-</tbody>
-</table>
+<table><colgroup><col/><col/><col/></colgroup><tbody><tr><td>
+<div><img alt="" src="../../../assets/gdl-img/3Dshapes_revolve_ex1.svg"/></div>
+</td><td>
+<div><img alt="" src="../../../assets/gdl-img/3Dshapes_revolve_ex2.svg"/></div>
+</td><td>
+<div><img alt="" src="../../../assets/gdl-img/3Dshapes_revolve_ex3.svg"/></div>
+</td></tr></tbody></table>
 
 ```
 ROTY -90
@@ -431,26 +373,16 @@ REVOLVE 22, 360, 1+64,
         1.564, 0,     0
 ```
 
-<a id="idm7978861392"></a>
-
-<a id="idm7978861392"></a><a id="idm7978850688"></a>
-
 **Example 2:**
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_revolve_ex4.png](../../assets/img/ac19-gdl/3Dshapes_revolve_ex4.png)
+![](../../assets/gdl-img/3Dshapes_revolve_ex4.svg)
 
-<table>
-<colgroup>
-<col/>
-<col/></colgroup>
-<tbody>
-<tr>
-<td>workaround without status code 2:</td>
-<td>the same result with status code 2:</td>
-</tr>
-<tr>
-<td>
-<pre data-enlighter-language="generic">ROTY -90
+<table><colgroup><col/><col/></colgroup><tbody><tr><td>
+<p>workaround without status code 2:</p>
+</td><td>
+<p>the same result with status code 2:</p>
+</td></tr><tr><td>
+<pre>ROTY -90
 REVOLVE 26, 180, 16+32,
         7, 1, 0,
         6.0001, 1,      1,
@@ -478,9 +410,8 @@ REVOLVE 26, 180, 16+32,
         2,      1,      0,
         1.9999, 1,      0,
         1,      1,      0</pre>
-</td>
-<td>
-<pre data-enlighter-language="generic">ROTY -90
+</td><td>
+<pre>ROTY -90
 REVOLVE 18, 180, 48,
         7, 1, 0,
         6, 1, 2,
@@ -500,28 +431,25 @@ REVOLVE 18, 180, 48,
         3+cos(165), 1+sin(165), 1,
         2, 1, 2,
         1, 1, 0</pre>
-</td>
-</tr>
-</tbody>
-</table>
+</td></tr></tbody></table>
 
-<a id="idm7978850688"></a>
+<a id="REVOLVE2_gdlcommand"></a>
 
-### REVOLVE{2}
+## REVOLVE{2}
 
 ```
 REVOLVE{2} n, alphaOffset, alpha, mask, sideMat,
         x1, y1, s1, mat1, ..., xn, yn, sn, matn
 ```
 
-Advanced version of REVOLVE. The profile polygon will always be closed and may have holes.  
+Advanced version of REVOLVE. The profile polygon will always be closed and may have holes.
 The start angle and the face materials are controllable.
 
 `alphaOffset:`rotation start angle.
 
 `alpha:`rotation angle length in degrees, may be negative.
 
-`mask:`  
+`mask:`
 controls the existence of the bottom, top and (in the case of alpha < 360°) side polygons.
 
 `mask = 4*j<sub>3</sub> + 8*j<sub>4</sub> + 16*j<sub>5</sub> + 32*j<sub>6</sub> + 64*j<sub>7</sub> + 128*j<sub>8</sub> + 256*j<sub>9</sub>`, where each j can be 0 or 1.
@@ -544,47 +472,37 @@ controls the existence of the bottom, top and (in the case of alpha < 360°) sid
 
 `mati:`material of the face generated from the i-th edge.
 
-### REVOLVE{3}
+<a id="REVOLVE3_gdlcommand"></a>
+
+## REVOLVE{3}
 
 ```
 REVOLVE{3} n, alphaOffset, alpha, betaOffset, beta, mask, sideMat,
         x1, y1, s1, mat1, ..., xn, yn, sn, matn
 ```
 
-REVOLVE{3} is an extension of the REVOLVE{2} command with the possibility of defining two snap position.  
-During the revolution the path of each point of the base polyline is a circular arc, which is approximated by a polyline.  
-With REVOLVE{3} two snap location can be defined where polyline exactly fits the circle.  
-With REVOLVE{2} this two snap locations are at the beginning and the end of the revolution.  
+REVOLVE{3} is an extension of the REVOLVE{2} command with the possibility of defining two snap position.
+During the revolution the path of each point of the base polyline is a circular arc, which is approximated by a polyline.
+With REVOLVE{3} two snap location can be defined where polyline exactly fits the circle.
+With REVOLVE{2} this two snap locations are at the beginning and the end of the revolution.
 With REVOLVE{3} the end points are not necessarily on the circle but simply cut at end planes.
 
 `betaOffset:`Angle defining the first snap location. The defined angle need not be in the range of revolution.
 
 `beta:`Angle defining the second snap location relative to the first snap location. May be negative. The defined angle need not be in the range of revolution.
 
-<a id="idm7978850688"></a><a id="idm7978822992"></a>
-
 **Example:**
 
-<table>
-<colgroup>
-<col/>
-<col/></colgroup>
-<tbody>
-<tr>
-<td>revolve{2} snap positions at ends</td>
-<td>revolve{3} custom snap positions</td>
-</tr>
-<tr>
-<td>
-<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_revolve_ex5.png" src="../../assets/img/ac19-gdl/3Dshapes_revolve_ex5.png"/></div>
-</td>
-<td>
-<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_revolve_ex6.png" src="../../assets/img/ac19-gdl/3Dshapes_revolve_ex6.png"/></div>
-</td>
-</tr>
-<tr>
-<td>
-<pre data-enlighter-language="generic">resol 8
+<table><colgroup><col/><col/></colgroup><tbody><tr><td>
+<p>revolve{2} snap positions at ends</p>
+</td><td>
+<p>revolve{3} custom snap positions</p>
+</td></tr><tr><td>
+<div><img alt="" src="../../../assets/gdl-img/3Dshapes_revolve_ex5.svg"/></div>
+</td><td>
+<div><img alt="" src="../../../assets/gdl-img/3Dshapes_revolve_ex6.svg"/></div>
+</td></tr><tr><td>
+<pre>resol 8
 revolve{2} 4,
   10, 335,    ! alphaOffset, alpha
   444, 2,
@@ -601,9 +519,8 @@ revolve{2} 4,
   0, 3.99, 2, 0,
   0, 4, 2, 0,
   -0.01, 4, 2, 0</pre>
-</td>
-<td>
-<pre data-enlighter-language="generic">resol 8
+</td><td>
+<pre>resol 8
 revolve{3} 4,
   10, 335,    ! alphaOffset, alpha
   67.5, 100,  ! betaOffset, beta
@@ -621,14 +538,11 @@ revolve{2} 4,
   0, 3.99, 2, 0,
   0, 4, 2, 0,
   -0.01, 4, 2, 0</pre>
-</td>
-</tr>
-</tbody>
-</table>
+</td></tr></tbody></table>
 
-<a id="idm7978822992"></a>
+<a id="REVOLVE4_gdlcommand"></a>
 
-### REVOLVE{4}
+## REVOLVE{4}
 
 ```
 REVOLVE{4} n, alphaOffset, alpha, betaOffset, beta, mask, sideMat,
@@ -637,10 +551,10 @@ REVOLVE{4} n, alphaOffset, alpha, betaOffset, beta, mask, sideMat,
 
 REVOLVE{4} is an extension of the REVOLVE{3} command with the possibility of hiding all edges.
 
-`mask:`  
+`mask:`
 controls the existence of the bottom, top and (in the case of alpha < 360°) side polygons.
 
-`mask = 4*j<sub>3</sub> + 8*j<sub>4</sub> + 16*j<sub>5</sub> + 32*j<sub>6</sub> + 64*j<sub>7</sub> + 128*j<sub>8</sub> + 256*j<sub>9</sub> + 512*j<sub>10</sub>`, where each j can be 0 or 1.
+`mask = 4*j<sub>3</sub> + 8*j<sub>4</sub> + 16*j<sub>5</sub> + 32*j<sub>6</sub> + 64*j<sub>7</sub> + 128*j<sub>8</sub> + 256*j<sub>9</sub> + 512*j<sub>10</sub> + 1024*j<sub>11</sub>`, where each j can be 0 or 1.
 
 `j<sub>3</sub>:`base closing side (in profile plane) is present,
 
@@ -658,21 +572,24 @@ controls the existence of the bottom, top and (in the case of alpha < 360°) sid
 
 `j<sub>10</sub>:`hide all edges of revolve,
 
-`j<sub>11</sub>:`side edge and surface is smooth in curved sections of the profile. *Compatibility: introduced in ARCHICAD 21.*
+`j<sub>11</sub>:`side edge and surface is smooth in curved sections of the profile. Compatibility: introduced in Archicad 21.
 
-### REVOLVE{5}
+<a id="REVOLVE5_gdlcommand"></a>
+
+## REVOLVE{5}
 
 ```
 REVOLVE{5}n, alphaOffset, alpha, betaOffset, beta, mask, sideMat,
         x1, y1, s1, mat1, ..., xn, yn, sn, matn
 ```
 
-<a id="idm7978822992"></a>  
-REVOLVE{5} is an extension of [the REVOLVE{4} command](shapes-generated-from-polylines.md#REVOLVE4_gdlcommand)  
-with the possibility of using inline material definition, that means materials defined in GDL script locally  
+REVOLVE{5} is an extension of [the REVOLVE{4} command](#REVOLVE4_gdlcommand)
+with the possibility of using inline material definition, that means materials defined in GDL script locally
 also can be used next to materials defined in global material definitions.
 
-### RULED
+<a id="RULED_gdlcommand"></a>
+
+## RULED
 
 ```
 RULED n, mask,
@@ -680,7 +597,9 @@ RULED n, mask,
         x1, y1, z1, ..., xn, yn, zn
 ```
 
-### RULED{2}
+<a id="RULED2_gdlcommand"></a>
+
+## RULED{2}
 
 ```
 RULED{2} n, mask,
@@ -688,16 +607,16 @@ RULED{2} n, mask,
         x1, y1, z1, ..., xn, yn, zn
 ```
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_ruled_2.png](../../assets/img/ac19-gdl/3Dshapes_ruled_2.png)
+![](../../assets/gdl-img/3Dshapes_ruled_2.svg)
 
-RULED is a surface based on a planar curve and a space curve having the same number of nodes. The planar curve polyline cannot have any holes.  
+RULED is a surface based on a planar curve and a space curve having the same number of nodes. The planar curve polyline cannot have any holes.
 Straight segments connect the corresponding nodes of the two polylines.
 
-This is the only GDL element allowing the neighboring nodes to  
+This is the only GDL element allowing the neighboring nodes to
 overlap.
 
-The second version, RULED{2}, checks the direction (clockwise or counterclockwise) in which the points of both the top polygon and  
-base polygon were defined, and reverses the direction if necessary.  
+The second version, RULED{2}, checks the direction (clockwise or counterclockwise) in which the points of both the top polygon and
+base polygon were defined, and reverses the direction if necessary.
 (The original RULED command takes only the base polygon into account, which can lead to errors.)
 
 `n:`number of polyline nodes in each curve.
@@ -706,8 +625,8 @@ base polygon were defined, and reverses the direction if necessary.
 
 `xi, yi, zi:`coordinates of the space curve nodes.
 
-`mask:`  
-controls the existence of the bottom, top and side polygon and the visibility of the edges on the generator polylines.  
+`mask:`
+controls the existence of the bottom, top and side polygon and the visibility of the edges on the generator polylines.
 The side polygon connects the first and last nodes of the curves, if any of them are not closed.
 
 `mask = j<sub>1</sub> + 2*j<sub>2</sub> + 4*j<sub>3</sub> + 16*j<sub>5</sub> + 32*j<sub>6</sub> + 64*j<sub>7</sub>`, where each j can be 0 or 1.
@@ -734,22 +653,12 @@ The side polygon connects the first and last nodes of the curves, if any of them
 n > 1
 ```
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_ruled_2_ex1.png](../../assets/img/ac19-gdl/3Dshapes_ruled_2_ex1.png)
-
-<a id="idm7978777536"></a>
+![](../../assets/gdl-img/3Dshapes_ruled_2_ex1.svg)
 
 **Example:**
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_ruled_2_ex2.png](../../assets/img/ac19-gdl/3Dshapes_ruled_2_ex2.png)
-
-<table>
-<colgroup>
-<col/>
-<col/></colgroup>
-<tbody>
-<tr>
-<td>
-<pre data-enlighter-language="generic">R = 3
+<table><colgroup><col/><col/></colgroup><tbody><tr><td>
+<pre>R=3
 RULED 16, 1+2+4+16+32,
         cos(22.5)*R,  sin(22.5)*R,  0,
         cos(45)*R,    sin(45)*R,    0,
@@ -783,24 +692,23 @@ RULED 16, 1+2+4+16+32,
         cos(45)*R,    sin(45)*R,    10,
         cos(67.5)*R,  sin(67.5)*R,  10,
         cos(90)*R,    sin(90)*R,    10</pre>
-</td>
-</tr>
-</tbody>
-</table>
+</td><td>
+<div><img alt="" src="../../../assets/gdl-img/3Dshapes_ruled_2_ex2.svg"/></div>
+</td></tr></tbody></table>
 
-<a id="idm7978777536"></a>
+<a id="RULEDSEGMENTED_gdlcommand"></a>
 
-### RULEDSEGMENTED
+## RULEDSEGMENTED
 
 ```
 RULEDSEGMENTED n, mask,
-        x11, y11, z11, s1, ..., x1n, y1n, z1n, sn,
-        x21, y21, z21,     ..., x2n, y2n, z2n
+        x11, y11, z11, s1,..., x1n, y1n, z1n, sn,
+        x21, y21, z21, ..., x2n, y2n, z2n
 ```
 
-*Compatibility: introduced in ARCHICAD 21.*
+Compatibility: introduced in Archicad 21.
 
-RULEDSEGMENTED creates a surface based on two arbitrary-shaped polyline in 3D space. The two polylines must consist of the same number of vertices.  
+RULEDSEGMENTED creates a surface based on two arbitrary-shaped polyline in 3D space. The two polylines must consist of the same number of vertices.
 It generates a sequence of doubly ruled surfaces, like RULED, but with less restriction on input polylines and with a subdivision of better quality.
 
 Corresponding vertices of the two profiles are connected with straight lines. Corresponding pair of skew segments of the profiles are connected by a doubly ruled surface (mathematically hyperbolic paraboloid), with segmentation in both directions, resulting much smoother renderings and cross-sections.
@@ -818,21 +726,23 @@ Conditions of profile polylines:
 
 `x2i, y2i, z2i:`3D positions of vertices on second profile polyline.
 
-`mask:`controls the existence of the bottom, top and side polygon and the visibility of the edges on the generator polylines.
-
+`mask:`
+controls the existence of the bottom, top and side polygon and the visibility of the edges on the generator polylines.
 The side polygon connects the first and last nodes of the curves, if any of them are not closed.
 
-`j1:`base surface is present (not effective if the first polyline is not coplanar or `j3` is not set),
+`mask = j<sub>1</sub> + 2*j<sub>2</sub> + 4*j<sub>3</sub> + 16*j<sub>5</sub> + 32*j<sub>6</sub> + 64*j<sub>7</sub>`, where each j can be 0 or 1.
 
-`j2:`top surface is present (not effective if the second polyline is not coplanar or `j3` is not set),
+`j<sub>1</sub>:`base surface is present (not effective if the first polyline is not coplanar and j3 is not set),
 
-`j3:`closing side surface is present (surface on additional segments between the last and first nodes),
+`j<sub>2</sub>:`top surface is present (not effective if the second polyline is not coplanar and j3 is not set),
 
-`j5:`edges on the first profile polyline are visible,
+`j<sub>3</sub>:`closing side surface is present (surface on additional segments between the last and first nodes),
 
-`j6:`edges on the second profile polyline are visible,
+`j<sub>5</sub>:`edges on the first profile polyline are visible,
 
-`j7:`edges on the surface are visible, surface is not smooth.
+`j<sub>6</sub>:`edges on the second profile polyline are visible,
+
+`j<sub>7</sub>:`edges on the surface are visible, surface is not smooth.
 
 `si:`status of the generatrices (lateral edges between one node on first profile polyline and corresponding node on second polyline).
 
@@ -845,8 +755,6 @@ The side polygon connects the first and last nodes of the curves, if any of them
 ```
 n > 1
 ```
-
-<a id="idm7978748736"></a>
 
 **Example:**
 
@@ -862,59 +770,58 @@ RULEDSEGMENTED 4, 16+32,
                1, 2, 2
 ```
 
-<a id="idm7978777536"></a>
+<a id="RULEDSEGMENTED2_gdlcommand"></a>
 
-### RULEDSEGMENTED{2}
+## RULEDSEGMENTED{2}
 
 ```
 RULEDSEGMENTED{2} top_material, bottom_material,
         n, mask, textureMode,
-        x11, y11, z11, s1, mat1, ..., x1n, y1n, z1n, sn, matn,
+        x11, y11, z11, s1, mat1..., x1n, y1n, z1n, sn, matn,
         x21, y21, z21, ..., x2n, y2n, z2n
 ```
 
-***Compatibility**: introduced in ARCHICAD 23.*
+Compatibility: introduced in Archicad 23.
 
-RULEDSEGMENTED{2} is an extension of the [RULEDSEGMENTED](#RULEDSEGMENTED_gdlcommand) command with the possibility of controlling the surface attributes of the generated surfaces in segment detail and applying custom texture projection.
+RULEDSEGMENTED{2} is an extension of [the RULEDSEGMENTED command](#RULEDSEGMENTED_gdlcommand) with the possibility of controlling the surface attributes of the generated surfaces in segment detail and applying custom texture projection.
 
 Additional parameters:
 
-`top_material:` surface attribute index of the base surface (if the first polyline is coplanar and j1+j3 are set).
+`top_material:`surface attribute index of the base surface (if the first polyline is coplanar and j1+j3 are set).
 
-`bottom_material:` surface attribute index of the top surface (if the second polyline is coplanar and j2+j3 are set).
+`bottom_material:`surface attribute index of the top surface (if the second polyline is coplanar and j2+j3 are set).
 
-`textureMode:` texture projection mode
+`textureMode:`texture projection mode
 
-- `0:` automatic, optimized for curved surfaces, the same as with the [RULEDSEGMENTED](#RULEDSEGMENTED_gdlcommand) command.
-- `1:` custom, defined by the COOR command.
+`0:`automatic, optimized for curved surfaces, the same as with [the RULEDSEGMENTED command](#RULEDSEGMENTED_gdlcommand).
 
-`mati:` surface attribute index of generated surface segment i.
+`1:`custom, defined by [the COOR command](primitive-elements.md#COOR_gdlcommand).
 
-<a id="idm7978748736"></a>
+`mati:`surface attribute index of generated surface segment i.
 
 **Example:**
 
 ```
-_topMatIndex       = 22
-_bottomMatIndex    = 34
+_topMatIndex = 22
+_bottomMatIndex = 34
 _segmentMatIndex_1 = 55
 _segmentMatIndex_2 = 44
 
 RULEDSEGMENTED{2} _topMatIndex, _bottomMatIndex,
-                  4, 1+2+16+32, 0,
-                  0, 0, 0, 2, _segmentMatIndex_1,
-                  1, 0, 0, 2, _segmentMatIndex_2,
-                  1, 1, 0, 2, _segmentMatIndex_1,
-                  0, 1, 0, 2, _segmentMatIndex_2,
-                  1, 0, 1,
-                  1, 1, 1,
-                  0, 1, 1,
-                  0, 0, 1
+               4, 1+2+16+32, 0, 
+               0, 0, 0, 2, _segmentMatIndex_1,
+               1, 0, 0, 2, _segmentMatIndex_2,
+               1, 1, 0, 2, _segmentMatIndex_1,
+               0, 1, 0, 2, _segmentMatIndex_2,
+               1, 0, 1,
+               1, 1, 1,
+               0, 1, 1,
+                0, 0, 1
 ```
 
-<a id="idm7978777536"></a>
+<a id="SWEEP_gdlcommand"></a>
 
-### SWEEP
+## SWEEP
 
 ```
 SWEEP n, m, alpha, scale, mask,
@@ -924,7 +831,7 @@ SWEEP n, m, alpha, scale, mask,
 
 Surface generated by a polyline sweeping along a polyline space curve path.
 
-The plane of the polyline follows the path curve. The space curve has to start from the x-y plane.  
+The plane of the polyline follows the path curve. The space curve has to start from the x-y plane.
 If this condition is not met, it is moved along the z axis to start on the x-y plane.
 
 The cross-section at point (xi, yi, zi) is perpendicular to the space curve segment between points (xi-1, yi-1, zi-1) and (xi, yi, zi).
@@ -959,7 +866,7 @@ SWEEP can be used to model the spout of a teapot and other complex shapes.
 
 `j<sub>7</sub>:`cross-section edges are visible, surface is articulated.
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_sweep_mask.png](../../assets/img/ac19-gdl/3Dshapes_sweep_mask.png)
+![](../../assets/gdl-img/3Dshapes_sweep_mask.svg)
 
 `si:`status of the lateral edges.
 
@@ -969,8 +876,7 @@ SWEEP can be used to model the spout of a teapot and other complex shapes.
 
 Additional status codes allow you to create segments and arcs in the planar polyline using special constraints.
 
-<a id="idm7978777536"></a>  
-See [the section called “Additional Status Codes”](additional-status-codes.md#AdditionalStatusCodes_section "Additional Status Codes") for details.
+See [the section called “Additional Status Codes”](additional-status-codes.md) for details.
 
 ```
 n > 1
@@ -978,22 +884,12 @@ m > 1
 z1 < z2
 ```
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_sweep_ex1.png](../../assets/img/ac19-gdl/3Dshapes_sweep_ex1.png)
-
-<a id="idm7978748736"></a>
+![](../../assets/gdl-img/3Dshapes_sweep_ex1.svg)
 
 **Example:**
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_sweep_ex2.png](../../assets/img/ac19-gdl/3Dshapes_sweep_ex2.png)
-
-<table>
-<colgroup>
-<col/>
-<col/></colgroup>
-<tbody>
-<tr>
-<td>
-<pre data-enlighter-language="generic">SWEEP 4, 12, 7.5, 1, 1+2+4+16+32,
+<table><colgroup><col/><col/></colgroup><tbody><tr><td>
+<pre>SWEEP 4, 12, 7.5, 1, 1+2+4+16+32,
         -0.5, -0.25, 0,
         0.5, -0.25, 0,
         0.5, 0.25, 0,
@@ -1010,14 +906,13 @@ z1 < z2
         0, 0, 5,
         0, 0, 5.5,
         0, 0, 6</pre>
-</td>
-</tr>
-</tbody>
-</table>
+</td><td>
+<div><img alt="" src="../../../assets/gdl-img/3Dshapes_sweep_ex2.svg"/></div>
+</td></tr></tbody></table>
 
-<a id="idm7978748736"></a>
+<a id="TUBE_gdlcommand"></a>
 
-### TUBE
+## TUBE
 
 ```
 TUBE n, m, mask,
@@ -1029,8 +924,8 @@ TUBE n, m, mask,
         xm, ym, zm, anglem
 ```
 
-Surface generated by a polyline sweeping along a space curve path without distortion of the generating cross-section.  
-The internal connection surfaces are rotatable in the U-W plane of the  
+Surface generated by a polyline sweeping along a space curve path without distortion of the generating cross-section.
+The internal connection surfaces are rotatable in the U-W plane of the
 instantaneous U-V-W coordinate system.
 
 `V axis:`approximates the tangent of the generator curve at the corresponding point.
@@ -1039,10 +934,10 @@ instantaneous U-V-W coordinate system.
 
 `U axis:`perpendicular to the V and W axes and forms with them a right-hand sided Cartesian coordinate system.
 
-If the V axis is vertical, then the W direction is not correctly defined. The W axis in the previous path node is used for  
+If the V axis is vertical, then the W direction is not correctly defined. The W axis in the previous path node is used for
 determining a horizontal direction.
 
-The cross-section polygon of the tube measured at the middle of the path segments is always equal to the base polygon (u1, w1, …, un, wn).
+The cross-section polygon of the tube measured at the middle of the path segments is always equal to the base polygon (u1, w1, ..., un, wn).
 
 Section polygons in joints are situated in the bisector plane of the joint segments. The base polygon must be closed.
 
@@ -1072,15 +967,15 @@ Section polygons in joints are situated in the bisector plane of the joint segme
 
 `j<sub>8</sub>:`cross-section edges are sharp, the surface smoothing will stop here in OpenGL and rendering,
 
-`j<sub>10</sub>:` base edges participate in line elimination *(Compatibility: introduced in ARCHICAD 23.)*,
+`j<sub>10</sub>:`base edges participate in line elimination (Compatibility: introduced in Archicad 23.),
 
-`j<sub>11</sub>:`end edges participate in line elimination *(Compatibility: introduced in ARCHICAD 23.)*,
+`j<sub>11</sub>:`end edges participate in line elimination (Compatibility: introduced in Archicad 23.),
 
-`j<sub>12</sub>:` longitudinal edges (which connect cross sections) participate in line elimination *(Compatibility: introduced in ARCHICAD 23.)*,
+`j<sub>12</sub>:`longitudinal edges (which connect cross sections) participate in line elimination (Compatibility: introduced in Archicad 23.),
 
-`j<sub>13</sub>:` edges of cross sections participate in line elimination *(Compatibility: introduced in ARCHICAD 23.)*,
+`j<sub>13</sub>:`edges of cross sections participate in line elimination (Compatibility: introduced in Archicad 23.).
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_tube_mask.png](../../assets/img/ac19-gdl/3Dshapes_tube_mask.png)
+![](../../assets/gdl-img/3Dshapes_tube_mask.svg)
 
 `si:`status of the lateral edges.
 
@@ -1088,44 +983,32 @@ Section polygons in joints are situated in the bisector plane of the joint segme
 
 `1:`lateral edges starting from the node are used for showing the contour.
 
-`2:`  
-when using or Z-buffer Rendering Engine and setting Smooth Surfaces,  
-the lateral edge belonging to this point defines a break. This solution is equivalent to the definition of additional nodes.  
+`2:`
+when using Archicad or Z-buffer Rendering Engine and setting Smooth Surfaces,
+the lateral edge belonging to this point defines a break. This solution is equivalent to the definition of additional nodes.
 The calculation is performed by the compiler. With other rendering methods, it has the same effect as using 0.
 
 Additional status codes allow you to create segments and arcs in the planar polyline using special constraints.
 
-### Note
-
-The path comprises two points more than the number of generated sections.  
-The first and the last points determine the position in space of the first and the last surfaces belonging to the TUBE.  
-These points only play a role in determining the normal of the surfaces, they are not actual nodes of the path.  
-The orientation of the surfaces is the same as that of the surfaces that would be generated at the nodes nearest to the two endpoints,  
-if the TUBE were continued in the directions indicated by these.
+> **Note**
+>
+> The path comprises two points more than the number of generated sections.
+> The first and the last points determine the position in space of the first and the last surfaces belonging to the TUBE.
+> These points only play a role in determining the normal of the surfaces, they are not actual nodes of the path.
+> The orientation of the surfaces is the same as that of the surfaces that would be generated at the nodes nearest to the two endpoints,
+> if the TUBE were continued in the directions indicated by these.
 
 ```
 n > 2 and m > 3
 ```
 
-<a id="idm7978748736"></a><a id="idm7978717712"></a>
-
 **Example 1:**
 
-<table>
-<colgroup>
-<col/>
-<col/></colgroup>
-<tbody>
-<tr>
-<td>
-<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_tube_ex1.png" src="../../assets/img/ac19-gdl/3Dshapes_tube_ex1.png"/></div>
-</td>
-<td>
-<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_tube_ex2.png" src="../../assets/img/ac19-gdl/3Dshapes_tube_ex2.png"/></div>
-</td>
-</tr>
-</tbody>
-</table>
+<table><colgroup><col/><col/></colgroup><tbody><tr><td>
+<div><img alt="" src="../../../assets/gdl-img/3Dshapes_tube_ex1.svg"/></div>
+</td><td>
+<div><img alt="" src="../../../assets/gdl-img/3Dshapes_tube_ex2.svg"/></div>
+</td></tr></tbody></table>
 
 ```
 TUBE 4, 18, 16+32,
@@ -1153,22 +1036,10 @@ TUBE 4, 18, 16+32,
         -1, 8, 1, 0
 ```
 
-<a id="idm7978717712"></a>
-
-<a id="idm7978717712"></a><a id="idm7978711136"></a>
-
 **Example 2:**
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_tube_ex4.png](../../assets/img/ac19-gdl/3Dshapes_tube_ex4.png)
-
-<table>
-<colgroup>
-<col/>
-<col/></colgroup>
-<tbody>
-<tr>
-<td>
-<pre data-enlighter-language="generic">TUBE 14, 6, 1+2+16+32,
+<table><colgroup><col/><col/></colgroup><tbody><tr><td>
+<pre>TUBE 14, 6, 1+2+16+32,
         0, 0,0,
         0.03, 0,0,
         0.03, 0.02, 0,
@@ -1189,27 +1060,14 @@ TUBE 4, 18, 16+32,
         -0.8, 0, 0, 0,
         -0.8, 0.0001, 0, 0,
         -0.8, 1, 0, 0</pre>
-</td>
-</tr>
-</tbody>
-</table>
-
-<a id="idm7978711136"></a>
-
-<a id="idm7978711136"></a><a id="idm7978706144"></a>
+</td><td>
+<div><img alt="" src="../../../assets/gdl-img/3Dshapes_tube_ex4.svg"/></div>
+</td></tr></tbody></table>
 
 **Example 3:**
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_tube_ex3.png](../../assets/img/ac19-gdl/3Dshapes_tube_ex3.png)
-
-<table>
-<colgroup>
-<col/>
-<col/></colgroup>
-<tbody>
-<tr>
-<td>
-<pre data-enlighter-language="generic">TUBE 3, 7, 16+32,
+<table><colgroup><col/><col/></colgroup><tbody><tr><td>
+<pre>TUBE 3, 7, 16+32,
         0, 0, 0,
         -0.5, 0, 0,
         0, 0.5, 0,
@@ -1220,12 +1078,13 @@ TUBE 4, 18, 16+32,
         3, 4, 5, 0,
         3, 4, 0, 0,
         3, 3.8, -0.2, 0</pre>
-</td>
-</tr>
-</tbody>
-</table>
+</td><td>
+<div><img alt="" src="../../../assets/gdl-img/3Dshapes_tube_ex3.svg"/></div>
+</td></tr></tbody></table>
 
-### TUBE{2}
+<a id="TUBE2_gdlcommand"></a>
+
+## TUBE{2}
 
 ```
 TUBE{2} top_material, bottom_material, cut_material,
@@ -1238,15 +1097,14 @@ TUBE{2} top_material, bottom_material, cut_material,
         xm, ym, zm, anglem
 ```
 
-*Compatibility: introduced in ARCHICAD 21.*
-
-Extended version of [the TUBE command](shapes-generated-from-polylines.md#TUBE_gdlcommand).
+Compatibility: introduced in Archicad 21.
+Extended version of [the TUBE command](#TUBE_gdlcommand):
 
 - holes can be defined within the contour base polygon
 - individual surfaces attribute for top, bottom polygons and cut areas
 - individual surface attribute for side polygons belonging to the same base polygon edge
 
-`V axis, W axis, U axis:`same meaning as in [the TUBE command.](shapes-generated-from-polylines.md#TUBE_gdlcommand)
+`V axis, W axis, U axis:`same meaning as in [the TUBE command](#TUBE_gdlcommand).
 
 `top_material:`surface of the closing polygon.
 
@@ -1254,9 +1112,9 @@ Extended version of [the TUBE command](shapes-generated-from-polylines.md#TUBE_g
 
 `cut_material:`surface of the cut areas.
 
-`n, m, ui, wi:`same meaning as in [the TUBE command.](shapes-generated-from-polylines.md#TUBE_gdlcommand)
+`n, m, ui, wi:`same meaning as in [the TUBE command](#TUBE_gdlcommand).
 
-`xi, yi, zi, anglei:`same meaning as in [the TUBE command.](shapes-generated-from-polylines.md#TUBE_gdlcommand)
+`xi, yi, zi, anglei:`same meaning as in [the TUBE command](#TUBE_gdlcommand). Path can not contain arcs (segmentation is manual).
 
 `mask:`controls the existence of the bottom and top polygons’ surfaces and edges.
 
@@ -1272,23 +1130,25 @@ Extended version of [the TUBE command](shapes-generated-from-polylines.md#TUBE_g
 
 `j<sub>9</sub>:`side edge and surface is smooth in curved sections of the profile,
 
-`j<sub>10</sub>:` base edges participate in line elimination *(Compatibility: introduced in ARCHICAD 23.)*,
+`j<sub>10</sub>:`base edges participate in line elimination (Compatibility: introduced in Archicad 23.),
 
-`j<sub>11</sub>:` end edges participate in line elimination *(Compatibility: introduced in ARCHICAD 23.)*,
+`j<sub>11</sub>:`end edges participate in line elimination (Compatibility: introduced in Archicad 23.),
 
-`j<sub>12</sub>:` longitudinal edges (which connect cross sections) participate in line elimination *(Compatibility: introduced in ARCHICAD 23.)*,
+`j<sub>12</sub>:`longitudinal edges (which connect cross sections) participate in line elimination (Compatibility: introduced in Archicad 23.),
 
-`j<sub>13</sub>:` edges of cross sections participate in line elimination *(Compatibility: introduced in ARCHICAD 23.)*,
+`j<sub>13</sub>:`edges of cross sections participate in line elimination (Compatibility: introduced in Archicad 23.).
 
 `si:`status of the lateral edges.
 
 `-1:`indicates the last node of a hole within the base polygon (duplicated first node of the hole), or the closing node of the outside polygon in case of a base polygon containing holes. The matn parameter is ignored in these duplicated nodes with status -1,
 
-`0, 1, 2:`same meaning as in [the TUBE command.](shapes-generated-from-polylines.md#TUBE_gdlcommand)
+`0, 1, 2:`same meaning as in [the TUBE command](#TUBE_gdlcommand).
 
 `mati:`individual surface of the side polygons belonging to the edge starting from ui, wi node of the base polygon.
 
 Additional status codes allow you to create segments and arcs in the planar polyline using special constraints. Such polygon edges are automatically segmented during processing.
+
+**Example:**
 
 ```
 matEnds1 = 12
@@ -1321,9 +1181,9 @@ TUBE{2} matEnds1, matEnds2, matCut,
           0, 0,  2, 45
 ```
 
-<a id="idm7978706144"></a>
+<a id="TUBEA_gdlcommand"></a>
 
-### TUBEA
+## TUBEA
 
 ```
 TUBEA n, m, mask,
@@ -1335,29 +1195,26 @@ TUBEA n, m, mask,
         xm, ym, zm
 ```
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_tubea.png](../../assets/img/ac19-gdl/3Dshapes_tubea.png)
+![](../../assets/gdl-img/3Dshapes_tubea.svg)
 
-<a id="idm7978706144"></a>  
-TUBEA is a surface generated by a polyline sweeping along a space curve path with a different algorithm  
-than that of [the TUBE command](shapes-generated-from-polylines.md#TUBE_gdlcommand).
+TUBEA is a surface generated by a polyline sweeping along a space curve path with a different algorithm
+than that of [the TUBE command](#TUBE_gdlcommand).
 
-The section polygon generated in each joint of the path curve is equal with the base polygon (u1, w1, …, un, wn)  
-and is situated in the bisector plane of the projections of the joint segments to the local x-y plane.  
+The section polygon generated in each joint of the path curve is equal with the base polygon (u1, w1, ..., un, wn)
+and is situated in the bisector plane of the projections of the joint segments to the local x-y plane.
 The base polygon can be opened: in this case the section polygons will be generated to reach the local x-y plane as in the case of REVOLVE surfaces.
 
 The cross section of the tube measured at the middle of the path segments can be different from the base polygon.
 
 Additional status codes allow you to create segments and arcs in the planar polyline using special constraints.
 
-See [the section called “Additional Status Codes”](additional-status-codes.md#AdditionalStatusCodes_section "Additional Status Codes") for details.
+See [the section called “Additional Status Codes”](additional-status-codes.md) for details.
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_tubea_ex1.png](../../assets/img/ac19-gdl/3Dshapes_tubea_ex1.png)
-
-<a id="idm7978691456"></a>
+![](../../assets/gdl-img/3Dshapes_tubea_ex1.svg)
 
 **Example:**
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_tubea_ex2.png](../../assets/img/ac19-gdl/3Dshapes_tubea_ex2.png)
+![](../../assets/gdl-img/3Dshapes_tubea_ex2.svg)
 
 ```
 TUBEA 9, 7, 1 + 2 + 16 + 32,
@@ -1379,9 +1236,9 @@ TUBEA 9, 7, 1 + 2 + 16 + 32,
         20, 15, 5
 ```
 
-<a id="idm7978691456"></a>
+<a id="COONS_gdlcommand"></a>
 
-### COONS
+## COONS
 
 ```
 COONS n, m, mask,
@@ -1407,9 +1264,11 @@ A Coons patch generated from four boundary curves.
 
 `j<sub>7</sub>:`edges on surface are visible, surface is not smooth.
 
-In case the edges on the surface are invisible (bit j7 is set to zero), all boundary edges become visible, with the bits j3-j6 becoming ineffective. To define boundary edge visibility independent of surface edge visibility, use [COONS{2} command](#COONS2_gdlcommand).
+In case the edges on the surface are invisible (bit j7 is set to zero),
+all boundary edges become visible, with the bits j3-j6 becoming ineffective.
+To define boundary edge visibility independent of surface edge visibility, use [the COONS{2} command](#COONS2_gdlcommand).
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_coons_mask.png](../../assets/img/ac19-gdl/3Dshapes_coons_mask.png)
+![](../../assets/gdl-img/3Dshapes_coons_mask.svg)
 
 The orientation of the boundaries is obligatory: curves 1 and 2 must go from curve 3 towards 4, and curves 3 and 4 must go from curve 1 towards 2. The corner coordinates have to be the same in the respective curves.
 
@@ -1417,20 +1276,10 @@ The orientation of the boundaries is obligatory: curves 1 and 2 must go from cur
 n > 1, m > 1
 ```
 
-<a id="idm7978691456"></a><a id="idm7978679088"></a>
-
 **Example 1:**
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_coons_ex1.png](../../assets/img/ac19-gdl/3Dshapes_coons_ex1.png)
-
-<table>
-<colgroup>
-<col/>
-<col/></colgroup>
-<tbody>
-<tr>
-<td>
-<pre data-enlighter-language="generic">COONS 6, 6, 4+8+16+32+64,
+<table><colgroup><col/><col/></colgroup><tbody><tr><td>
+<pre>COONS 6, 6, 4+8+16+32+64,
         ! 1st boundary, n=6
         0, 0, 5,
         1, 0, 4,
@@ -1459,28 +1308,14 @@ n > 1, m > 1
         5, 3, 3,
         5, 4, 4,
         5, 5, 5</pre>
-</td>
-<td></td>
-</tr>
-</tbody>
-</table>
-
-<a id="idm7978679088"></a>
-
-<a id="idm7978679088"></a><a id="idm7978673792"></a>
+</td><td>
+<div><img alt="" src="../../../assets/gdl-img/3Dshapes_coons_ex1.svg"/></div>
+</td></tr></tbody></table>
 
 **Example 2:**
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_coons_ex2.png](../../assets/img/ac19-gdl/3Dshapes_coons_ex2.png)
-
-<table>
-<colgroup>
-<col/>
-<col/></colgroup>
-<tbody>
-<tr>
-<td>
-<pre data-enlighter-language="generic">COONS 7, 6, 4+8+16+32+64,
+<table><colgroup><col/><col/></colgroup><tbody><tr><td>
+<pre>COONS 7, 6, 4+8+16+32+64,
         ! 1st boundary, n=7
         1, 2, 0,
         0.5, 1, 0,
@@ -1511,12 +1346,13 @@ n > 1, m > 1
         4, -8, -1.5,
         5, -9, -1.8,
         6, -10, -2</pre>
-</td>
-</tr>
-</tbody>
-</table>
+</td><td>
+<div><img alt="" src="../../../assets/gdl-img/3Dshapes_coons_ex2.svg"/></div>
+</td></tr></tbody></table>
 
-### COONS{2}
+<a id="COONS2_gdlcommand"></a>
+
+## COONS{2}
 
 ```
 COONS{2} n, m, mask,
@@ -1526,7 +1362,7 @@ COONS{2} n, m, mask,
         x41, y41, z41, ..., x4m, y4m, z4m
 ```
 
-COONS{2} is an extension of the [COONS command](#COONS_gdlcommand) with the possibility of setting the visibility of surface and boundary edges independently.
+COONS{2} is an extension of the [the COONS command](#COONS_gdlcommand) with the possibility of setting the visibility of surface and boundary edges independently.
 
 `mask:`
 
@@ -1542,9 +1378,9 @@ COONS{2} is an extension of the [COONS command](#COONS_gdlcommand) with the poss
 
 `j<sub>7</sub>:`edges on surface are visible, surface is not smooth.
 
-<a id="idm7978673792"></a>
+<a id="MASS_gdlcommand"></a>
 
-### MASS
+## MASS
 
 ```
 MASS top_material, bottom_material, side_material,
@@ -1557,7 +1393,7 @@ MASS top_material, bottom_material, side_material,
         xn+m, yn+m, zn+m, sn+m
 ```
 
-The equivalent of the shape generated by the Mesh tool in .
+The equivalent of the shape generated by the Mesh tool in Archicad.
 
 `top_material, bottom_material, side_material:`name/index of the top, bottom and side materials.
 
@@ -1585,33 +1421,21 @@ The equivalent of the shape generated by the Mesh tool in .
 
 `j<sub>8</sub>:`all ridges will be sharp, but the surface is smooth.
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_masking.png](../../assets/img/ac19-gdl/3Dshapes_masking.png)
+![](../../assets/gdl-img/3Dshapes_masking.svg)
 
-<a id="idm7978673792"></a>
-
-<a id="idm7978673792"></a>`si:`similar to [the PRISM_ command](basic-shapes.md#PRISM__gdlcommand).  
+`si:`similar to [the PRISM_ command](basic-shapes.md#PRISM__gdlcommand).
 Additional status codes allow you to create segments and arcs in the planar polyline using special constraints.
 
-See [the section called “Additional Status Codes”](additional-status-codes.md#AdditionalStatusCodes_section "Additional Status Codes") for details.
+See [the section called “Additional Status Codes”](additional-status-codes.md) for details.
 
 ```
 n >= 3, m >= 0
 ```
 
-<a id="idm7978649136"></a>
-
 **Example:**
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_mass_ex.png](../../assets/img/ac19-gdl/3Dshapes_mass_ex.png)
-
-<table>
-<colgroup>
-<col/>
-<col/></colgroup>
-<tbody>
-<tr>
-<td>
-<pre data-enlighter-language="generic">MASS "Surf-White", "Surf-White", "Surf-White",
+<table><colgroup><col/><col/></colgroup><tbody><tr><td>
+<pre>MASS "Surf-White", "Surf-White", "Surf-White",
         15, 12, 117, -5.0,
         0, 12, 0, 15,
         8, 12, 0, 15,
@@ -1640,14 +1464,13 @@ n >= 3, m >= 0
         28, 20, 8, -1,
         19, 17, 5, 0,
         19, 0, 5, -1</pre>
-</td>
-</tr>
-</tbody>
-</table>
+</td><td>
+<div><img alt="" src="../../../assets/gdl-img/3Dshapes_mass_ex.svg"/></div>
+</td></tr></tbody></table>
 
-<a id="idm7978649136"></a>
+<a id="MASS2_gdlcommand"></a>
 
-### MASS{2}
+## MASS{2}
 
 ```
 MASS{2} top_material, bottom_material, side_material,
@@ -1660,8 +1483,7 @@ MASS{2} top_material, bottom_material, side_material,
           xn+m, yn+m, zn+m, sn+m
 ```
 
-<a id="idm7978649136"></a>  
-Extension of [the MASS command](shapes-generated-from-polylines.md#MASS_gdlcommand) with an additional mask bit and the possibility of hiding all top edges of the mass.
+Extension of [the MASS command](#MASS_gdlcommand) with an additional mask bit and the possibility of hiding all top edges of the mass.
 
 `mask:`
 
@@ -1683,20 +1505,10 @@ Extension of [the MASS command](shapes-generated-from-polylines.md#MASS_gdlcomma
 
 `j<sub>10</sub>:`all top edges will be hidden.
 
-<a id="idm7978633360"></a>
-
 **Example:**
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_mass_2_ex.png](../../assets/img/ac19-gdl/3Dshapes_mass_2_ex.png)
-
-<table>
-<colgroup>
-<col/>
-<col/></colgroup>
-<tbody>
-<tr>
-<td>
-<pre data-enlighter-language="generic">PEN 1
+<table><colgroup><col/><col/></colgroup><tbody><tr><td>
+<pre>PEN 1
 mat = IND (MATERIAL, "Metal-Aluminium")
 FOR i=1 TO 2 STEP 1
   MASS{2} mat, mat, mat,
@@ -1709,14 +1521,13 @@ FOR i=1 TO 2 STEP 1
   BODY -1
   ADDX 2
 NEXT i</pre>
-</td>
-</tr>
-</tbody>
-</table>
+</td><td>
+<div><img alt="" src="../../../assets/gdl-img/3Dshapes_mass_2_ex.svg"/></div>
+</td></tr></tbody></table>
 
-<a id="idm7978633360"></a>
+<a id="POLYROOF_gdlcommand"></a>
 
-### POLYROOF
+## POLYROOF
 
 ```
 POLYROOF defaultMat, k, m, n,
@@ -1736,14 +1547,14 @@ POLYROOF defaultMat, k, m, n,
         contourX_n, contourY_n, contourMask_n, edgeTrim_n, edgeAngle_n, edgeMat_n
 ```
 
-The command creates a possibly multi-level roof in which the geometry is controlled by multiple parameters,  
-most importantly the roof angles and two polygons: a pivot polygon and a contour polygon. At the pivot polygon, the roof is slanted at the roof angle.  
-It ascends until it either reaches the height of the next level or until it is eliminated by its sides encountering one another.  
-It also descends downwards, until it reaches the contour polygon, which cuts off parts of the roof outside of it.  
+The command creates a possibly multi-level roof in which the geometry is controlled by multiple parameters,
+most importantly the roof angles and two polygons: a pivot polygon and a contour polygon. At the pivot polygon, the roof is slanted at the roof angle.
+It ascends until it either reaches the height of the next level or until it is eliminated by its sides encountering one another.
+It also descends downwards, until it reaches the contour polygon, which cuts off parts of the roof outside of it.
 The contour polygon can also be used to cut holes in the roof.
 
-`defaultMat:`  
-the numeric index of the “inner” material of the roof.  
+`defaultMat:`
+the numeric index of the "inner" material of the roof.
 This material becomes visible at gables and at cut surfaces, e.g., if the roof is cut by a plane.
 
 `k:`the number of levels.
@@ -1756,9 +1567,9 @@ This material becomes visible at gables and at cut surfaces, e.g., if the roof i
 
 `thickness:`the thickness of the roof.
 
-`applyContourInsidePivot:`  
-if set to 0, the outer contour polygon is only applied below the pivot polygon plane.  
-If set to 1, the outer contour polygon is applied both above and below the pivot polygon plane.  
+`applyContourInsidePivot:`
+if set to 0, the outer contour polygon is only applied below the pivot polygon plane.
+If set to 1, the outer contour polygon is applied both above and below the pivot polygon plane.
 The 0 setting may be used to prevent the contour polygon from cutting off gables that lean outwards.
 
 `z_i:`the Z coordinate of a level.
@@ -1769,16 +1580,16 @@ The 0 setting may be used to prevent the contour polygon from cutting off gables
 
 `0:`marks a normal vertex,
 
-`-1:`  
-marks the end of the current pivot subpolygon (outer contour or hole).  
-Data for such a vertex must be a copy of the data for the first vertex of the subpolygon.  
+`-1:`
+marks the end of the current pivot subpolygon (outer contour or hole).
+Data for such a vertex must be a copy of the data for the first vertex of the subpolygon.
 A polygon must always be closed with a mask value of -1, even if there are no holes inside it.
 
 `roofAngle_i:`angle of slant for a pivot edge on a given level. If the angle >= 90, that part of the roof becomes a gable.
 
-`gableOverhang_i:`  
-at the sides of a gable, the roof can extend over a lower level of itself.  
-The amount of this can be controlled by this parameter,  
+`gableOverhang_i:`
+at the sides of a gable, the roof can extend over a lower level of itself.
+The amount of this can be controlled by this parameter,
 which has effect only on gables (roofAngle >= 90) that are at least on the second level of the roof.
 
 `topMat_i, bottomMat_i:`the numeric index of the materials for the top and bottom of the roof.
@@ -1789,9 +1600,9 @@ which has effect only on gables (roofAngle >= 90) that are at least on the secon
 
 `0:`marks a normal vertex,
 
-`-1:`  
-marks the end of the current contour subpolygon (outer contour or hole).  
-Data for such a vertex must be a copy of the data for the first vertex of the subpolygon.  
+`-1:`
+marks the end of the current contour subpolygon (outer contour or hole).
+Data for such a vertex must be a copy of the data for the first vertex of the subpolygon.
 A polygon must always be closed with a mask value of -1, even if there are no holes inside it.
 
 `edgeTrim_i:`specifies the way the edge is trimmed by the contour polygon. Possible values are:
@@ -1808,37 +1619,17 @@ A polygon must always be closed with a mask value of -1, even if there are no ho
 
 `edgeMat_i:`numeric index of the material at the edge the roof, where the contour cuts it
 
-<table>
-<colgroup>
-<col/></colgroup>
-<tbody>
-<tr>
-<td>
-<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_polyroofMaterials.png" src="../../assets/img/ac19-gdl/3Dshapes_polyroofMaterials.png"/></div>
-</td>
-</tr>
-<tr>
-<td><span>Figure 1: Materials</span></td>
-</tr>
-</tbody>
-</table>
+<table><colgroup><col/></colgroup><tbody><tr><td>
+<div><img alt="" src="../../../assets/gdl-img/3Dshapes_polyroofMaterials.svg"/></div>
+</td></tr><tr><td>
+<span>Figure 1: Materials</span>
+</td></tr></tbody></table>
 
-<table>
-<colgroup>
-<col/></colgroup>
-<tbody>
-<tr>
-<td>
-<div><img alt="https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_polyroofAngles.png" src="../../assets/img/ac19-gdl/3Dshapes_polyroofAngles.png"/></div>
-</td>
-</tr>
-<tr>
-<td><span>Figure 2: Angles</span></td>
-</tr>
-</tbody>
-</table>
-
-<a id="idm7978633360"></a><a id="idm7978588800"></a>
+<table><colgroup><col/></colgroup><tbody><tr><td>
+<div><img alt="" src="../../../assets/gdl-img/3Dshapes_polyroofAngles.svg"/></div>
+</td></tr><tr><td>
+<span>Figure 2: Angles</span>
+</td></tr></tbody></table>
 
 **Example:**
 
@@ -1875,9 +1666,9 @@ POLYROOF "Paint-01",
 
 Output: see Figure 1
 
-<a id="idm7978588800"></a>
+<a id="POLYROOF2_gdlcommand"></a>
 
-### POLYROOF{2}
+## POLYROOF{2}
 
 ```
 POLYROOF{2} defaultMat, k, m, n,
@@ -1897,16 +1688,17 @@ POLYROOF{2} defaultMat, k, m, n,
         contourX_n, contourY_n, contourMask_n, edgeTrim_n, edgeAngle_n, edgeMat_n
 ```
 
-<a id="idm7978588800"></a>  
-POLYROOF{2} is an extension of [the POLYROOF command](shapes-generated-from-polylines.md#POLYROOF_gdlcommand) with the possibility of defining the total thickness of the roof.  
-This parameter should be considered together with offset and thickness, when the generation of a slice of the roof is desirable.  
-In this case the thickness and the offset should be set to the thickness of the slice and to the distance between the top planes of the slice  
+POLYROOF{2} is an extension of [the POLYROOF command](#POLYROOF_gdlcommand) with the possibility of defining the total thickness of the roof.
+This parameter should be considered together with offset and thickness, when the generation of a slice of the roof is desirable.
+In this case the thickness and the offset should be set to the thickness of the slice and to the distance between the top planes of the slice
 and the complete roof respectively.
 
-`totalThickness:`  
+`totalThickness:`
 the total thickness of the roof.
 
-### POLYROOF{3}
+<a id="POLYROOF3_gdlcommand"></a>
+
+## POLYROOF{3}
 
 ```
 POLYROOF{3} defaultMat, mask, k, m, n,
@@ -1926,7 +1718,7 @@ POLYROOF{3} defaultMat, mask, k, m, n,
           contourX_n, contourY_n, contourMask_n, edgeTrim_n, edgeAngle_n, edgeMat_n
 ```
 
-POLYROOF{3} is an extension of [the POLYROOF{2} command](shapes-generated-from-polylines.md#POLYROOF2_gdlcommand) with the possibility of controlling the global behavior of the generated roof.
+POLYROOF{3} is an extension of [the POLYROOF{2} command](#POLYROOF2_gdlcommand) with the possibility of controlling the global behavior of the generated roof.
 
 `mask:`controls the global behavior of the generated roof.
 
@@ -1936,20 +1728,10 @@ POLYROOF{3} is an extension of [the POLYROOF{2} command](shapes-generated-from-p
 
 `j<sub>2</sub>:`Make all edges invisible.
 
-<a id="idm7978574944"></a>
-
 **Example:**
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_polyroof_3_ex.png](../../assets/img/ac19-gdl/3Dshapes_polyroof_3_ex.png)
-
-<table>
-<colgroup>
-<col/>
-<col/></colgroup>
-<tbody>
-<tr>
-<td>
-<pre data-enlighter-language="generic">pen 1
+<table><colgroup><col/><col/></colgroup><tbody><tr><td>
+<pre>pen 1
 mat = IND (MATERIAL, "Metal-Aluminium")
 a = -0.4242640691048 : b =  4.424264068326
 c =  6.424264068326
@@ -1981,14 +1763,13 @@ POLYROOF{3} mat,1, 1,  5,  5,
   w, e,   0,  0,  0, mat,
   q, e,   0,  0,  0, mat,
   q, q,  -1,  0,  0, mat</pre>
-</td>
-</tr>
-</tbody>
-</table>
+</td><td>
+<div><img alt="" src="../../../assets/gdl-img/3Dshapes_polyroof_3_ex.svg"/></div>
+</td></tr></tbody></table>
 
-<a id="idm7978574944"></a>
+<a id="POLYROOF4_gdlcommand"></a>
 
-### POLYROOF{4}
+## POLYROOF{4}
 
 ```
 POLYROOF{4} defaultMat, mask, k, m, n,
@@ -2008,12 +1789,13 @@ POLYROOF{4} defaultMat, mask, k, m, n,
           contourX_n, contourY_n, contourMask_n, edgeTrim_n, edgeAngle_n, edgeMat_n
 ```
 
-<a id="idm7978574944"></a>  
-POLYROOF{4} is an extension of [the POLYROOF{3} command](shapes-generated-from-polylines.md#POLYROOF3_gdlcommand)  
-with the possibility of using inline material definition, that means materials defined in GDL script locally  
+POLYROOF{4} is an extension of [the POLYROOF{3} command](#POLYROOF3_gdlcommand)
+with the possibility of using inline material definition, that means materials defined in GDL script locally
 also can be used next to materials defined in global material definitions.
 
-### EXTRUDEDSHELL
+<a id="EXTRUDEDSHELL_gdlcommand"></a>
+
+## EXTRUDEDSHELL
 
 ```
 EXTRUDEDSHELL topMat, bottomMat, sideMat_1, sideMat_2, sideMat_3, sideMat_4,
@@ -2033,8 +1815,8 @@ Surface created by first extruding a polyline, then adding thickness to it.
 
 `topMat, bottomMat, sideMat_1, sideMat_2, sideMat_3, sideMat_4:`Materials on the top, bottom and four sides of the object.
 
-`defaultMat:`  
-the numeric index of the “inner” material of the object.  
+`defaultMat:`
+the numeric index of the "inner" material of the object.
 This material becomes visible at cut surfaces, e.g., if the object is cut by a plane.
 
 `n:`number of profile base polyline vertices.
@@ -2055,21 +1837,23 @@ This material becomes visible at cut surfaces, e.g., if the object is cut by a p
 
 `0:`otherwise.
 
-`x_tb, y_tb, x_te, y_te, topz, tangle:`  
-Specify the top plane of the extrusion.  
+`x_tb, y_tb, x_te, y_te, topz, tangle:`
+Specify the top plane of the extrusion.
 The meaning of the parameters is the same as for [the SPRISM_{2} command](basic-shapes.md#SPRISM_2_gdlcommand).
 
-`x_bb, y_bb, x_be, y_be, bottomz, bangle:`  
-Specify the bottom plane of the extrusion.  
+`x_bb, y_bb, x_be, y_be, bottomz, bangle:`
+Specify the bottom plane of the extrusion.
 The meaning of the parameters is the same as for [the SPRISM_{2} command](basic-shapes.md#SPRISM_2_gdlcommand).
 
 `preThickenTran_i:`a transformation executed before thickening. See [the XFORM command](3d-transformations.md#XFORM_gdlcommand) for the meaning of parameters.
 
-`x_i, y_i, s_i:`  
-X and Y coordinates and status values for the base profile polyline. See [the EXTRUDE command](shapes-generated-from-polylines.md#EXTRUDE_gdlcommand) for details.  
+`x_i, y_i, s_i:`
+X and Y coordinates and status values for the base profile polyline. See [the EXTRUDE command](#EXTRUDE_gdlcommand) for details.
 The visibility of the sides cannot be controlled with the status.
 
-### EXTRUDEDSHELL{2}
+<a id="EXTRUDEDSHELL2_gdlcommand"></a>
+
+## EXTRUDEDSHELL{2}
 
 ```
 EXTRUDEDSHELL{2} topMat, bottomMat, sideMat_1, sideMat_2, sideMat_3, sideMat_4,
@@ -2085,7 +1869,7 @@ EXTRUDEDSHELL{2} topMat, bottomMat, sideMat_1, sideMat_2, sideMat_3, sideMat_4,
         x_n, y_n, s_n
 ```
 
-EXTRUDEDSHELL{2} is an extension of [the EXTRUDEDSHELL command](shapes-generated-from-polylines.md#EXTRUDEDSHELL_gdlcommand) with the possibility of hiding edges between original and thickened surface.
+EXTRUDEDSHELL{2} is an extension of [the EXTRUDEDSHELL command](#EXTRUDEDSHELL_gdlcommand) with the possibility of hiding edges between original and thickened surface.
 
 `status:`Status bits:
 
@@ -2093,11 +1877,9 @@ EXTRUDEDSHELL{2} is an extension of [the EXTRUDEDSHELL command](shapes-generated
 
 `j<sub>1</sub>:`Make edges invisible between original and thickened surface.
 
-<a id="idm7978537600"></a>
-
 **Example:**
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_extrudeshell_ex.png](../../assets/img/ac19-gdl/3Dshapes_extrudeshell_ex.png)
+![](../../assets/gdl-img/3Dshapes_extrudeshell_ex.svg)
 
 ```
 EXTRUDEDSHELL "Paint-02", "Surf-Stucco Yellow",
@@ -2117,9 +1899,9 @@ EXTRUDEDSHELL "Paint-02", "Surf-Stucco Yellow",
         -2.00,   0.00,     15
 ```
 
-<a id="idm7978537600"></a>
+<a id="EXTRUDEDSHELL3_gdlcommand"></a>
 
-### EXTRUDEDSHELL{3}
+## EXTRUDEDSHELL{3}
 
 ```
 EXTRUDEDSHELL{3} topMat, bottomMat, sideMat_1, sideMat_2, sideMat_3, sideMat_4,
@@ -2135,12 +1917,13 @@ EXTRUDEDSHELL{3} topMat, bottomMat, sideMat_1, sideMat_2, sideMat_3, sideMat_4,
         x_n, y_n, s_n
 ```
 
-<a id="idm7978537600"></a>  
-EXTRUDEDSHELL{3} is an extension of [the EXTRUDEDSHELL{2} command](shapes-generated-from-polylines.md#EXTRUDEDSHELL2_gdlcommand)  
-with the possibility of using inline material definition, that means materials defined in GDL script locally  
+EXTRUDEDSHELL{3} is an extension of [the EXTRUDEDSHELL{2} command](#EXTRUDEDSHELL2_gdlcommand)
+with the possibility of using inline material definition, that means materials defined in GDL script locally
 also can be used next to materials defined in global material definitions.
 
-### REVOLVEDSHELL
+<a id="REVOLVEDSHELL_gdlcommand"></a>
+
+## REVOLVEDSHELL
 
 ```
 REVOLVEDSHELL topMat, bottomMat, sideMat_1, sideMat_2, sideMat_3, sideMat_4,
@@ -2158,8 +1941,8 @@ Surface created by rotating a polyline defined in the x-y plane around the x axi
 
 `topMat, bottomMat, sideMat_1, sideMat_2, sideMat_3, sideMat_4:`Materials on the top, bottom and four sides of the object.
 
-`defaultMat:`  
-the numeric index of the “inner” material of the object.  
+`defaultMat:`
+the numeric index of the "inner" material of the object.
 This material becomes visible at cut surfaces, e.g., if the object is cut by a plane.
 
 `n:`number of profile base polyline vertices.
@@ -2186,11 +1969,13 @@ This material becomes visible at cut surfaces, e.g., if the object is cut by a p
 
 `preThickenTran_i:`a transformation executed before thickening. See [the XFORM command](3d-transformations.md#XFORM_gdlcommand) for the meaning of parameters.
 
-`x_i, y_i, s_i:`  
-X and Y coordinates and status values for the base profile polyline. See [the EXTRUDE command](shapes-generated-from-polylines.md#EXTRUDE_gdlcommand) for details.  
+`x_i, y_i, s_i:`
+X and Y coordinates and status values for the base profile polyline. See [the EXTRUDE command](#EXTRUDE_gdlcommand) for details.
 The visibility of the sides cannot be controlled with the status.
 
-### REVOLVEDSHELL{2}
+<a id="REVOLVEDSHELL2_gdlcommand"></a>
+
+## REVOLVEDSHELL{2}
 
 ```
 REVOLVEDSHELL{2} topMat, bottomMat, sideMat_1, sideMat_2, sideMat_3, sideMat_4,
@@ -2204,7 +1989,7 @@ REVOLVEDSHELL{2} topMat, bottomMat, sideMat_1, sideMat_2, sideMat_3, sideMat_4,
         x_n, y_n, s_n
 ```
 
-REVOLVEDSHELL{2} is an extension of [the REVOLVEDSHELL command](shapes-generated-from-polylines.md#REVOLVEDSHELL_gdlcommand) with the possibility of hiding edges of surfaces, and edges between original and thickened surface.
+REVOLVEDSHELL{2} is an extension of [the REVOLVEDSHELL command](#REVOLVEDSHELL_gdlcommand) with the possibility of hiding edges of surfaces, and edges between original and thickened surface.
 
 `status:`Status bits:
 
@@ -2213,8 +1998,6 @@ REVOLVEDSHELL{2} is an extension of [the REVOLVEDSHELL command](shapes-generated
 `j<sub>1</sub>:`Make edges invisible between original and thickened surface.
 
 `j<sub>2</sub>:`Make edges invisible on surfaces.
-
-<a id="idm7978504816"></a>
 
 **Example:**
 
@@ -2232,11 +2015,11 @@ REVOLVEDSHELL "Paint-02", "Surf-Stucco Yellow",
         0.00,   4.00,      2
 ```
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_revolvedshell_ex.png](../../assets/img/ac19-gdl/3Dshapes_revolvedshell_ex.png)
+![](../../assets/gdl-img/3Dshapes_revolvedshell_ex.svg)
 
-<a id="idm7978504816"></a>
+<a id="REVOLVEDSHELL3_gdlcommand"></a>
 
-### REVOLVEDSHELL{3}
+## REVOLVEDSHELL{3}
 
 ```
 REVOLVEDSHELL{3} topMat, bottomMat, sideMat_1, sideMat_2, sideMat_3, sideMat_4,
@@ -2250,12 +2033,13 @@ REVOLVEDSHELL{3} topMat, bottomMat, sideMat_1, sideMat_2, sideMat_3, sideMat_4,
         x_n, y_n, s_n
 ```
 
-<a id="idm7978504816"></a>  
-REVOLVEDSHELL{3} is an extension of [the REVOLVEDSHELL{2} command](shapes-generated-from-polylines.md#REVOLVEDSHELL2_gdlcommand)  
-with the possibility of using inline material definition, that means materials defined in GDL script locally  
+REVOLVEDSHELL{3} is an extension of [the REVOLVEDSHELL{2} command](#REVOLVEDSHELL2_gdlcommand)
+with the possibility of using inline material definition, that means materials defined in GDL script locally
 also can be used next to materials defined in global material definitions.
 
-### REVOLVEDSHELLANGULAR
+<a id="REVOLVEDSHELLANGULAR_gdlcommand"></a>
+
+## REVOLVEDSHELLANGULAR
 
 ```
 REVOLVEDSHELLANGULAR topMat, bottomMat,
@@ -2273,7 +2057,7 @@ REVOLVEDSHELLANGULAR topMat, bottomMat,
         x_n, y_n, s_n
 ```
 
-An angular variant of [the REVOLVEDSHELL command](shapes-generated-from-polylines.md#REVOLVEDSHELL_gdlcommand). Parameters are the same with the addition of the following extra parameters:
+An angular variant of [the REVOLVEDSHELL command](#REVOLVEDSHELL_gdlcommand). Parameters are the same with the addition of the following extra parameters:
 
 `segmentationType:`Must be either 1 or 2.
 
@@ -2283,7 +2067,9 @@ An angular variant of [the REVOLVEDSHELL command](shapes-generated-from-polyline
 
 `nOfSegments:`Number of segments, see segmentationType parameter above.
 
-### REVOLVEDSHELLANGULAR{2}
+<a id="REVOLVEDSHELLANGULAR2_gdlcommand"></a>
+
+## REVOLVEDSHELLANGULAR{2}
 
 ```
 REVOLVEDSHELLANGULAR{2} topMat, bottomMat,
@@ -2301,7 +2087,7 @@ REVOLVEDSHELLANGULAR{2} topMat, bottomMat,
         x_n, y_n, s_n
 ```
 
-REVOLVEDSHELLANGULAR{2} is an extension of [the REVOLVEDSHELLANGULAR command](shapes-generated-from-polylines.md#REVOLVEDSHELLANGULAR_gdlcommand) with the possibility of hiding edges of surfaces, and edges between original and thickened surface.
+REVOLVEDSHELLANGULAR{2} is an extension of [the REVOLVEDSHELLANGULAR command](#REVOLVEDSHELLANGULAR_gdlcommand) with the possibility of hiding edges of surfaces, and edges between original and thickened surface.
 
 `status:`Status bits:
 
@@ -2311,7 +2097,9 @@ REVOLVEDSHELLANGULAR{2} is an extension of [the REVOLVEDSHELLANGULAR command](sh
 
 `j<sub>2</sub>:`Make edges invisible on surfaces.
 
-### REVOLVEDSHELLANGULAR{3}
+<a id="REVOLVEDSHELLANGULAR3_gdlcommand"></a>
+
+## REVOLVEDSHELLANGULAR{3}
 
 ```
 REVOLVEDSHELLANGULAR{3} topMat, bottomMat,
@@ -2329,11 +2117,13 @@ REVOLVEDSHELLANGULAR{3} topMat, bottomMat,
         x_n, y_n, s_n
 ```
 
-REVOLVEDSHELLANGULAR{3} is an extension of [the REVOLVEDSHELLANGULAR{2} command](shapes-generated-from-polylines.md#REVOLVEDSHELLANGULAR2_gdlcommand)  
-with the possibility of using inline material definition, that means materials defined in GDL script locally  
+REVOLVEDSHELLANGULAR{3} is an extension of [the REVOLVEDSHELLANGULAR{2} command](#REVOLVEDSHELLANGULAR2_gdlcommand)
+with the possibility of using inline material definition, that means materials defined in GDL script locally
 also can be used next to materials defined in global material definitions.
 
-### RULEDSHELL
+<a id="RULEDSHELL_gdlcommand"></a>
+
+## RULEDSHELL
 
 ```
 RULEDSHELL topMat, bottomMat,
@@ -2361,8 +2151,8 @@ Surface created by connecting two polylines.
 
 `topMat, bottomMat, sideMat_1, sideMat_2, sideMat_3, sideMat_4:`Materials on the top, bottom and four sides of the object.
 
-`defaultMat:`  
-the numeric index of the “inner” material of the object.  
+`defaultMat:`
+the numeric index of the "inner" material of the object.
 This material becomes visible at cut surfaces, e.g., if the object is cut by a plane.
 
 `n:`number of vertices for first profile base polyline.
@@ -2389,22 +2179,24 @@ This material becomes visible at cut surfaces, e.g., if the object is cut by a p
 
 `0:`otherwise
 
-`firstpolyX, firstpolyY, firstpolyS:`  
-X and Y coordinates and status values for the first base profile polyline.  
-See [the REVOLVE command](shapes-generated-from-polylines.md#REVOLVE_gdlcommand) for details.
+`firstpolyX, firstpolyY, firstpolyS:`
+X and Y coordinates and status values for the first base profile polyline.
+See [the REVOLVE command](#REVOLVE_gdlcommand) for details.
 
-`secondpolyX, secondpolyY, secondpolyS:`  
-X and Y coordinates and status values for the second base profile polyline. See [the REVOLVE command](shapes-generated-from-polylines.md#REVOLVE_gdlcommand) for details.
+`secondpolyX, secondpolyY, secondpolyS:`
+X and Y coordinates and status values for the second base profile polyline. See [the REVOLVE command](#REVOLVE_gdlcommand) for details.
 
-`profile2Tran:`  
-a transformation executed on the second profile.  
+`profile2Tran:`
+a transformation executed on the second profile.
 Use this transformation to position the second profile relative to the first one. See [the XFORM command](3d-transformations.md#XFORM_gdlcommand) for the meaning of parameters.
 
-`generatrixFirstIndex, generatrixSecondIndex:`  
-pairs of indexes, one from the first polyline and one from the second polyline.  
+`generatrixFirstIndex, generatrixSecondIndex:`
+pairs of indexes, one from the first polyline and one from the second polyline.
 The vertexes with the given indexes will be connected with a line.
 
-### RULEDSHELL{2}
+<a id="RULEDSHELL2_gdlcommand"></a>
+
+## RULEDSHELL{2}
 
 ```
 RULEDSHELL{2} topMat, bottomMat,
@@ -2428,7 +2220,7 @@ RULEDSHELL{2} topMat, bottomMat,
         generatrixFirstIndex_g, generatrixSecondIndex_g
 ```
 
-RULEDSHELL{2} is an extension of [the RULEDSHELL command](shapes-generated-from-polylines.md#RULEDSHELL_gdlcommand) with the possibility of hiding edges of surfaces, and edges between original and thickened surface.
+RULEDSHELL{2} is an extension of [the RULEDSHELL command](#RULEDSHELL_gdlcommand) with the possibility of hiding edges of surfaces, and edges between original and thickened surface.
 
 `status:`Status bits:
 
@@ -2438,11 +2230,9 @@ RULEDSHELL{2} is an extension of [the RULEDSHELL command](shapes-generated-from-
 
 `j<sub>2</sub>:`Make edges invisible on surfaces.
 
-<a id="idm7978449152"></a>
-
 **Example:**
 
-![https://gdl.graphisoft.com/wp-content/uploads/ac19-gdl/3Dshapes_ruledshell_ex.png](../../assets/img/ac19-gdl/3Dshapes_ruledshell_ex.png)
+![](../../assets/gdl-img/3Dshapes_ruledshell_ex.svg)
 
 ```
 RULEDSHELL "Paint-14", "Paint-14",
@@ -2472,9 +2262,9 @@ RULEDSHELL "Paint-14", "Paint-14",
         4,      3
 ```
 
-<a id="idm7978449152"></a>
+<a id="RULEDSHELL3_gdlcommand"></a>
 
-### RULEDSHELL{3}
+## RULEDSHELL{3}
 
 ```
 RULEDSHELL{3} topMat, bottomMat,
@@ -2498,7 +2288,6 @@ RULEDSHELL{3} topMat, bottomMat,
         generatrixFirstIndex_g, generatrixSecondIndex_g
 ```
 
-<a id="idm7978449152"></a>  
-RULEDSHELL{3} is an extension of [the RULEDSHELL{2} command](shapes-generated-from-polylines.md#RULEDSHELL2_gdlcommand)  
-with the possibility of using inline material definition, that means materials defined in GDL script locally  
+RULEDSHELL{3} is an extension of [the RULEDSHELL{2} command](#RULEDSHELL2_gdlcommand)
+with the possibility of using inline material definition, that means materials defined in GDL script locally
 also can be used next to materials defined in global material definitions.

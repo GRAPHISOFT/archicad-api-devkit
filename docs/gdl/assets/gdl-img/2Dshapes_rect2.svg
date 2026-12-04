@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   width="110"
+   height="100"
+   version="1.1">
+	<use xlink:href="defs_coord_sys.svg#_2D" transform="translate(2,92)" />
+	<rect x="45" y="8" width="31" height="42" class="bold" />
+	<text x="30" y="59">(x1, y1)</text>
+	<text x="77" y="8">(x2, y2)</text>
+</svg>

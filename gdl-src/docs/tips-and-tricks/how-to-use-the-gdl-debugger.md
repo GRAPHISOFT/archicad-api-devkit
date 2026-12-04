@@ -39,27 +39,27 @@ Control buttons:
 <th>function</th>
 </tr>
 <tr>
-<td><a href="../assets/img/HowToDebug_Run.png" title="HowToDebug_Run"><img alt="HowToDebug_Run" src="../assets/img/HowToDebug_Run.png"/></a></td>
+<td><a href="../../assets/img/HowToDebug_Run.png" title="HowToDebug_Run"><img alt="HowToDebug_Run" src="../../assets/img/HowToDebug_Run.png"/></a></td>
 <td>Run</td>
 <td>in debugging mode, automatically executes the script until its end is reached</td>
 </tr>
 <tr>
-<td><a href="../assets/img/HowToDebug_StepOver.png" title="HowToDebug_StepOver"><img alt="HowToDebug_StepOver" src="../assets/img/HowToDebug_StepOver.png"/></a></td>
+<td><a href="../../assets/img/HowToDebug_StepOver.png" title="HowToDebug_StepOver"><img alt="HowToDebug_StepOver" src="../../assets/img/HowToDebug_StepOver.png"/></a></td>
 <td>Step Over</td>
 <td>executes only one instruction.</td>
 </tr>
 <tr>
-<td><a href="../assets/img/HowToDebug_StepIn.png" title="HowToDebug_StepIn"><img alt="HowToDebug_StepIn" src="../assets/img/HowToDebug_StepIn.png"/></a></td>
+<td><a href="../../assets/img/HowToDebug_StepIn.png" title="HowToDebug_StepIn"><img alt="HowToDebug_StepIn" src="../../assets/img/HowToDebug_StepIn.png"/></a></td>
 <td>Step In</td>
 <td>like <em>Step Over</em>, but if it’s a macro call, continues the debugging inside that macro.</td>
 </tr>
 <tr>
-<td><a href="../assets/img/HowToDebug_StepOut.png" title="HowToDebug_StepOut"><img alt="HowToDebug_StepOut" src="../assets/img/HowToDebug_StepOut.png"/></a></td>
+<td><a href="../../assets/img/HowToDebug_StepOut.png" title="HowToDebug_StepOut"><img alt="HowToDebug_StepOut" src="../../assets/img/HowToDebug_StepOut.png"/></a></td>
 <td>Step Out</td>
 <td>executes the script until the current macro is ended. The debugging continues after the call macro instruction.</td>
 </tr>
 <tr>
-<td><a href="../assets/img/HowToDebug_Kill.png" title="HowToDebug_Kill"><img alt="HowToDebug_Kill" src="../assets/img/HowToDebug_Kill.png"/></a></td>
+<td><a href="../../assets/img/HowToDebug_Kill.png" title="HowToDebug_Kill"><img alt="HowToDebug_Kill" src="../../assets/img/HowToDebug_Kill.png"/></a></td>
 <td>Cancel/Kill</td>
 <td>exits the current script debugging.</td>
 </tr>

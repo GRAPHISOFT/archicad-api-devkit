@@ -10,7 +10,7 @@ wp_id: 3634
 
 *Example object for this post can be downloaded [here](../../assets/files/Examples/Other-docs/TreadComponentExample_AC21.zip).*
 
-Since the new Stair and Railing tools has been introduced in ARCHICAD 21, Tread library elements can be scripted for the Stair tool in GDL. This post helps getting through the available [Stair tread 2D-3D global variables](../reference-guide/stair-parameters.md) under the Tread Component subtype.
+Since the new Stair and Railing tools has been introduced in ARCHICAD 21, Tread library elements can be scripted for the Stair tool in GDL. This post helps getting through the available [Stair tread 2D-3D global variables](../reference-guide/stair-component-parameters.md) under the Tread Component subtype.
 
 ### Origo of the Tread
 

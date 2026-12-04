@@ -6,7 +6,7 @@ wp_id: 1863
 
 # Creating a Label Text with AC Globals
 
-*Please note, that the contents of this article apply for versions ending with ARCHICAD 21 only. From ARCHICAD 22, the text formatting logic stays the same in labels, but most of the related global variables are replaced by new fix named optional parameters [for text handling](../docs/reference-guide/parameters-for-text-handling.md) and for [label specials](../docs/reference-guide/parameters-for-labels.md).*
+*Please note, that the contents of this article apply for versions ending with ARCHICAD 21 only. From ARCHICAD 22, the text formatting logic stays the same in labels, but most of the related global variables are replaced by new fix named optional parameters [for text handling](../docs/reference-guide/fix-named-optional-parameters.md#TextHandlingACParameters_section) and for [label specials](../docs/reference-guide/fix-named-optional-parameters.md#LabelACParameters_section).*
 
 *Example object for this post can be downloaded [here](../assets/files/Examples/Tips-Tricks/Label Text AC19.lcf).*
 

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   version="1.1"
+   width="95"
+   height="65">
+	<defs>
+		<clipPath id="clip1" clipPathUnits="userSpaceOnUse">
+			<rect x="0" y="46" width="100" height="50" />
+		</clipPath>
+		<clipPath id="clip2" clipPathUnits="userSpaceOnUse">
+			<rect x="0" y="0" width="100" height="46" />
+		</clipPath>
+	</defs>
+	<ellipse cx="46" cy="46" rx="45" ry="15" clip-path="url(#clip1)" />
+	<circle cx="46" cy="46" r="45" clip-path="url(#clip2)" />
+</svg>

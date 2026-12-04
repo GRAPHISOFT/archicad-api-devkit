@@ -1,12 +1,13 @@
 ---
-title: Flow Control Statements
-old_url: https://gdl.graphisoft.com/reference-guide/flow-control-statements/
-wp_id: 881
+title: "Flow Control Statements"
+docbook_id: FlowControlStatements_section
 ---
 
 # Flow Control Statements
 
-### <a id="FlowControlStatements_section"></a>FOR – TO – NEXT
+<a id="FOR-TO-NEXT_gdlcommand"></a>
+
+## FOR - TO - NEXT
 
 ```
 FOR variable_name = initial_value TO end_value [ STEP step_value ] NEXT variable_name
@@ -16,19 +17,17 @@ FOR variable_name = initial_value TO end_value [ STEP step_value ] NEXT variable
 
 `NEXT` is the last statement of a FOR loop.
 
-The loop variable varies from the initial_value to the end_value by the step_value increment (or decrement)  
-in each execution of the body of the loop (statements between the FOR and NEXT statements).  
+The loop variable varies from the initial_value to the end_value by the step_value increment (or decrement)
+in each execution of the body of the loop (statements between the FOR and NEXT statements).
 If the loop variable exceeds the value of the end_value, the program executes the statement following the NEXT statement.
 
 If the STEP keyword and the step_value are missing, the step is assumed to be 1.
 
-### Note
-
-Changing the step_value during the execution of the loop has no effect.
+> **Note**
+>
+> Changing the step_value during the execution of the loop has no effect.
 
 A global variable is not allowed as a loop control variable.
-
-<a id="idm7976292320"></a>
 
 **Example 1:**
 
@@ -38,13 +37,7 @@ FOR i=1 TO 10 STEP 2
 NEXT i
 ```
 
-<a id="idm7976292320"></a>
-
-<a id="idm7976292320"></a><a id="idm7976291520"></a>
-
 **Example 2:**
-
-<a id="idm7976291520"></a>
 
 ```
 ! The two program fragments below are equivalent:
@@ -66,12 +59,13 @@ NEXT a
 
 The above example shows that step_value = 0 causes an infinite loop.
 
-<a id="idm7976291520"></a>  
-Only one NEXT statement is allowed after a FOR statement.  
-You can exit the loop with [the GOTO command](flow-control-statements.md#GOTO_gdlcommand) and to return after leaving,  
+Only one NEXT statement is allowed after a FOR statement.
+You can exit the loop with [the GOTO command](#GOTO_gdlcommand) and to return after leaving,
 but you cannot enter a loop skipping the FOR statement.
 
-### DO – WHILE
+<a id="DO-WHILE_gdlcommand"></a>
+
+## DO - WHILE
 
 ```
 DO [statment1
@@ -85,7 +79,9 @@ The statements between the keywords are executed as long as the condition is tru
 
 The condition is checked after each execution of the statements.
 
-### WHILE – ENDWHILE
+<a id="WHILE-ENDWHILE_gdlcommand"></a>
+
+## WHILE - ENDWHILE
 
 ```
 WHILE condition DO
@@ -100,7 +96,9 @@ The statements between the keywords are executed as long as the condition is tru
 
 The condition is checked before each execution of the statements.
 
-### REPEAT – UNTIL
+<a id="REPEAT-UNTIL_gdlcommand"></a>
+
+## REPEAT - UNTIL
 
 ```
 REPEAT [statement1
@@ -114,9 +112,7 @@ The statements between the keywords are executed until the condition becomes tru
 
 The condition is checked after each execution of the statements.
 
-<a id="idm7976273968"></a>
-
-**Example:  
+**Example:
 The following four sequences of GDL commands are equivalent**
 
 ```
@@ -151,9 +147,9 @@ REPEAT
 UNTIL i > 5
 ```
 
-<a id="idm7976273968"></a>
+<a id="IF-GOTO_gdlcommand"></a>
 
-### IF – GOTO
+## IF - GOTO
 
 ```
 IF condition THEN label
@@ -161,10 +157,8 @@ IF condition GOTO label
 IF condition GOSUB label
 ```
 
-Conditional jump statement. If the value of the condition expression is 0 (logical ‘false’), the command has no effect,  
+Conditional jump statement. If the value of the condition expression is 0 (logical 'false'), the command has no effect,
 otherwise execution continues at the label. THEN, GOTO or THEN GOTO are equivalent in this context.
-
-<a id="idm7976273968"></a><a id="idm7976263920"></a>
 
 **Example:**
 
@@ -174,9 +168,9 @@ IF i > j GOTO 200+i*j
 IF i > 0 GOSUB 9000
 ```
 
-<a id="idm7976263920"></a>
+<a id="IF-THEN-ELSE-ENDIF_gdlcommand"></a>
 
-### IF – THEN – ELSE – ENDIF
+## IF - THEN - ELSE - ENDIF
 
 ```
 IF condition THEN statement [ELSE statement]
@@ -196,14 +190,12 @@ IF condition THEN
 ENDIF
 ```
 
-If you write only one command after keywords THEN and/or ELSE in the same row, there is no need for ENDIF.  
+If you write only one command after keywords THEN and/or ELSE in the same row, there is no need for ENDIF.
 A command after THEN or ELSE in the same row means a definite ENDIF.
 
-If there is a new row after THEN, the successive commands  
-(all of them until the keyword ELSE or ENDIF) will only be executed if the expression in the condition is true (other than zero).  
+If there is a new row after THEN, the successive commands
+(all of them until the keyword ELSE or ENDIF) will only be executed if the expression in the condition is true (other than zero).
 Otherwise, the commands following ELSE will be carried out. If the ELSE keyword is absent, the commands after ENDIF will be carried out.
-
-<a id="idm7976263920"></a><a id="idm7976236624"></a>
 
 **Example:**
 
@@ -226,18 +218,16 @@ ELSE
 ENDIF
 ```
 
-<a id="idm7976236624"></a>
+<a id="GOTO_gdlcommand"></a>
 
-### GOTO
+## GOTO
 
 ```
 GOTO label
 ```
 
-Unconditional jump statement. The program executes a branch to the statement denoted by the value of the label (numerical or string).  
+Unconditional jump statement. The program executes a branch to the statement denoted by the value of the label (numerical or string).
 Variable label expressions can slow down interpretation due to runtime jumping address determination.
-
-<a id="idm7976236624"></a><a id="idm7976232128"></a>
 
 **Example:**
 
@@ -245,18 +235,20 @@ Variable label expressions can slow down interpretation due to runtime jumping a
 GOTO K+2
 ```
 
-<a id="idm7976232128"></a>
+<a id="GOSUB_gdlcommand"></a>
 
-### GOSUB
+## GOSUB
 
 ```
 GOSUB label
 ```
 
-Internal subroutine call where the label is the entry point of the subroutine. Label value can be any numerical or string expression.  
+Internal subroutine call where the label is the entry point of the subroutine. Label value can be any numerical or string expression.
 Variable label expressions can slow down interpretation due to runtime jumping address determination.
 
-### RETURN
+<a id="RETURN_gdlcommand"></a>
+
+## RETURN
 
 ```
 RETURN
@@ -264,7 +256,9 @@ RETURN
 
 Return from an internal subroutine.
 
-### END / EXIT
+<a id="ENDEXIT_gdlcommand"></a>
+
+## END / EXIT
 
 ```
 END [v1, v2, ..., vn]
@@ -274,22 +268,23 @@ END [v1, v2, ..., vn]
 EXIT [v1, v2, ..., vn]
 ```
 
-End of the current GDL script. The program terminates or returns to the level above.  
-It is possible to use several ENDs or EXITs in a GDL file. If the optional list of values is specified,  
+End of the current GDL script. The program terminates or returns to the level above.
+It is possible to use several ENDs or EXITs in a GDL file. If the optional list of values is specified,
 the current script will pass these return values to its caller.
 
-*Note: the number of possible returned elements is limited at 32767 items.*
+Note: the number of possible returned elements is limited at 32767 items.
 
-<a id="idm7976232128"></a>  
 See the description of receiving returned parameters at [the CALL command](macro-objects.md#CALL_gdlcommand).
 
-### BREAKPOINT
+<a id="BREAKPOINT_gdlcommand"></a>
+
+## BREAKPOINT
 
 ```
 BREAKPOINT expression
 ```
 
-With this command, you can specify a breakpoint in the GDL script.  
-The GDL debugger will stop at this command if the value of the parameter (a numeric expression) is true (1)  
-and the Enable Breakpoints option of the debugger is checked.  
+With this command, you can specify a breakpoint in the GDL script.
+The GDL debugger will stop at this command if the value of the parameter (a numeric expression) is true (1)
+and the Enable Breakpoints option of the debugger is checked.
 In normal execution mode, the GDL interpreter simply steps over this command.

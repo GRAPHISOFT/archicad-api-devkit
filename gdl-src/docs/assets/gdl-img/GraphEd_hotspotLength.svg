@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="img_common.css" type="text/css"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   width="253"
+   height="52"
+   version="1.1">
+	<defs>
+		<marker id="Arrow2Mend"
+		   orient="auto"
+		   refY="0"
+		   refX="0">
+			<use xlink:href="defs_arrows.svg#arrow_12_5_carved" transform="rotate(180)" />
+		</marker>
+	</defs>
+	<path d="m 0,30 h250"
+	   style="marker-end:url(#Arrow2Mend)" />
+	<circle cx="40" cy="30" r="4" />
+	<circle cx="100" cy="30" r="4" />
+	<circle cx="210" cy="30" r="4" />
+	<text x="40" y="15" class="center">Reference (3)</text>
+	<text x="100" y="15" class="center">Base (1)</text>
+	<text x="210" y="15" class="center">Moving (2)</text>
+	<text x="40" y="47" class="center">-1</text>
+	<text x="100" y="47" class="center">0</text>
+	<text x="210" y="47" class="center">x</text>
+</svg>

@@ -46,82 +46,82 @@ Each channel – except size and illumination – has a ‘State’ parameter, w
 <tr>
 <td>ChAlp</td>
 <td>Alpha</td>
-<td><a href="channel-details.md#AlphaChannel">AlphaChannel</a></td>
+<td><a href="../channel-details/#AlphaChannel">AlphaChannel</a></td>
 </tr>
 <tr>
 <td>ChBum</td>
 <td>Bump</td>
-<td><a href="channel-details.md#BumpChannel">BumpChannel</a></td>
+<td><a href="../channel-details/#BumpChannel">BumpChannel</a></td>
 </tr>
 <tr>
 <td>ChCol</td>
 <td>Color</td>
-<td><a href="channel-details.md#ColorChannel">ColorChannel</a></td>
+<td><a href="../channel-details/#ColorChannel">ColorChannel</a></td>
 </tr>
 <tr>
 <td>ChDif</td>
 <td>Diffusion</td>
-<td><a href="channel-details.md#DiffusionChannel">DiffusionChannel</a></td>
+<td><a href="../channel-details/#DiffusionChannel">DiffusionChannel</a></td>
 </tr>
 <tr>
 <td>ChDis</td>
 <td>Displacement</td>
-<td><a href="channel-details.md#DisplacementChannel">DisplacementChannel</a></td>
+<td><a href="../channel-details/#DisplacementChannel">DisplacementChannel</a></td>
 </tr>
 <tr>
 <td>ChEnv</td>
 <td>Environment</td>
-<td><a href="channel-details.md#EnvironmentChannel">EnvironmentChannel</a></td>
+<td><a href="../channel-details/#EnvironmentChannel">EnvironmentChannel</a></td>
 </tr>
 <tr>
 <td>ChFog</td>
 <td>Fog</td>
-<td><a href="channel-details.md#FogChannel">FogChannel</a></td>
+<td><a href="../channel-details/#FogChannel">FogChannel</a></td>
 </tr>
 <tr>
 <td>ChGlo</td>
 <td>Glow</td>
-<td><a href="channel-details.md#GlowChannel">GlowChannel</a></td>
+<td><a href="../channel-details/#GlowChannel">GlowChannel</a></td>
 </tr>
 <tr>
 <td>ChGra</td>
 <td>Grass</td>
-<td><a href="channel-details.md#GrassChannel">GrassChannel</a></td>
+<td><a href="../channel-details/#GrassChannel">GrassChannel</a></td>
 </tr>
 <tr>
 <td>ChIll</td>
 <td>Illumination</td>
-<td><a href="channel-details.md#IlluminationChannel">IlluminationChannel</a></td>
+<td><a href="../channel-details/#IlluminationChannel">IlluminationChannel</a></td>
 </tr>
 <tr>
 <td>ChLum</td>
 <td>Luminance</td>
-<td><a href="channel-details.md#LuminanceChannel">LuminanceChannel</a></td>
+<td><a href="../channel-details/#LuminanceChannel">LuminanceChannel</a></td>
 </tr>
 <tr>
 <td>ChNor</td>
 <td>Normal</td>
-<td><a href="channel-details.md#NormalChannel">NormalChannel</a></td>
+<td><a href="../channel-details/#NormalChannel">NormalChannel</a></td>
 </tr>
 <tr>
 <td>ChRef</td>
 <td>Reflection</td>
-<td><a href="channel-details.md#ReflectionChannel">ReflectionChannel</a></td>
+<td><a href="../channel-details/#ReflectionChannel">ReflectionChannel</a></td>
 </tr>
 <tr>
 <td>ChSize</td>
 <td>Size</td>
-<td><a href="channel-details.md#SizeChannel">SizeChannel</a></td>
+<td><a href="../channel-details/#SizeChannel">SizeChannel</a></td>
 </tr>
 <tr>
 <td>ChSpe</td>
 <td>Specular</td>
-<td><a href="channel-details.md#SpecularChannel">SpecularChannel</a></td>
+<td><a href="../channel-details/#SpecularChannel">SpecularChannel</a></td>
 </tr>
 <tr>
 <td>ChTra</td>
 <td>Transparency</td>
-<td><a href="channel-details.md#TransparencyChannel">TransparencyChannel</a></td>
+<td><a href="../channel-details/#TransparencyChannel">TransparencyChannel</a></td>
 </tr>
 </tbody>
 </table>
