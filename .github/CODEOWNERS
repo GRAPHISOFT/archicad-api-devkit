@@ -1,0 +1,3 @@
+# Replace the team handles with the real ones before merging.
+/gdl-src/  @GRAPHISOFT/gdl-center-maintainers
+/docs/gdl/ @GRAPHISOFT/gdl-center-maintainers

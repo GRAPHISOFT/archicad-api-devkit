@@ -8,6 +8,8 @@ Older versions are present on the [Archicad API developer site](https://archicad
 
 In order to register as an Archicad API developer, please visit the developer site.
 
+The GDL documentation, learning material and tips & tricks are available in the [GDL Center](https://graphisoft.github.io/archicad-api-devkit/gdl/) section (sources: [gdl-src](gdl-src/README.md)).
+
 ## License
 
 Content of this repository (the Development Kit and the API documentation) is licensed under the Graphisoft Software License Agreement. See the [LICENSE](LICENSE) file for details.
