@@ -18,7 +18,7 @@ This data has a tree-like structure, with many layers of information. Some new r
 - REQUEST for “Properties_Of_Parent”
 - REQUEST for “Property_Value_Of_Parent”
 
-Using a combination of these and the new `ui_custom_popup_infield` command, a label can handle the task.
+Using a combination of these and the new <code><strong><a href="../docs/reference-guide/the-user-interface-script.md#UI&#95;CUSTOM&#95;POPUP&#95;INFIELD&#95;gdlcommand" style="color: #529be5;" target="&#95;blank">ui&#95;custom&#95;popup&#95;infield</a></strong></code> command, a label can handle the task.
 
 This label is capable of the following features:
 
@@ -45,7 +45,7 @@ n = REQUEST ("Properties_Of_Parent", "", _parentProperties)
 
 Before creating the infield, we should create a “display string” which will be shown as a value on the ui_custom_popup_infield. You can read more about the possible usages of this infield [here](new-custom-popup-infield.md). This can be done with the “Property_Name” request – as it returns the name, type and group of a property. With the results you can create any display strings you want.
 
-Finally, we need to use the `ui_custom_popup_infield`. It is quite easy, as we can simply use the `_parentProperties` array as the possible value list:
+Finally, we need to use the <code><strong><a href="../docs/reference-guide/the-user-interface-script.md#UI&#95;CUSTOM&#95;POPUP&#95;INFIELD&#95;gdlcommand" style="color: #529be5;" target="&#95;blank">ui&#95;custom&#95;popup&#95;infield</a></strong></code>. It is quite easy, as we can simply use the `_parentProperties` array as the possible value list:
 
 ```
 ui_custom_popup_infield "myProperty", 

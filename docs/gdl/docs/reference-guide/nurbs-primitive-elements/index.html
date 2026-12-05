@@ -10222,16 +10222,16 @@ The geometry of a NURBS face is always a part of a NURBS surface but may be more
                                 cPoint_n_x, cPoint_n_y, cPoint_n_z, weight_n
 </code></pre>
 <p>2 and 3 dimensional NURBS curves with given degree, knotvector, controlpoints and weigths.</p>
-<p><code>degree:</code>degree of NURBS curve, one less than order of curve (order = degree + 1), positive</p>
-<p><code>nControlPoints:</code>number of control points (n), greater than the degree of the curve (not less than the order)</p>
-<p><code>knot_i:</code>index i knot value</p>
+<p><code><b>degree: </b></code>degree of NURBS curve, one less than order of curve (order = degree + 1), positive</p>
+<p><code><b>nControlPoints: </b></code>number of control points (n), greater than the degree of the curve (not less than the order)</p>
+<p><code><b>knot&#95;i: </b></code>index i knot value</p>
 <ul>
 <li>number of knot values (m, the size of knot vector) is given by the following: m = degree + 1 + n</li>
 <li>knots are in non-descending order (knot_i &lt;= knot_{i+1})</li>
 <li>equal knot values are allowed, with multiplicity up to degree, or with multiplicity up to degree+1 for the first and last knot.</li>
 </ul>
-<p><code>cPoint_i_x, cPoint_i_y, cPoint_i_z:</code>coordinates of index i control point</p>
-<p><code>weight_i:</code>weigth of index i control point, positive</p>
+<p><code><b>cPoint&#95;i&#95;x, cPoint&#95;i&#95;y, cPoint&#95;i&#95;z: </b></code>coordinates of index i control point</p>
+<p><code><b>weight&#95;i: </b></code>weigth of index i control point, positive</p>
 <p>Periodic curves are not handled separately, but described as floating (not clamped) NURBS curves which are geometrically closed and have appropriately continuous connection at the the ends. This is ensured by repeating sufficient number of control points and knot-intervals at the end:</p>
 <ul>
 <li>the last degree many control points are duplicates of the first degree many control points (not in reverse order),</li>
@@ -10253,17 +10253,17 @@ The geometry of a NURBS face is always a part of a NURBS surface but may be more
 </code></pre>
 <p>3-dimensional NURBS surface with u-v parameter space, given degree, knotvectors in u and v directions and given controlpoint, weigth net.
 Degrees are one less than orders of surface (order_u = degree_u + 1), degrees are positive.</p>
-<p><code>degree_u:</code>degree of surface in the u parameter direction</p>
-<p><code>degree_v:</code>degree of surface in the v parameter direction</p>
-<p><code>nu, nv:</code>number of control points in u and v directions, greater than degree (not less than order) of then surface in given direction</p>
-<p><code>knot_u_i, knot_v_i:</code>index i knot value in u and v directions</p>
+<p><code><b>degree&#95;u: </b></code>degree of surface in the u parameter direction</p>
+<p><code><b>degree&#95;v: </b></code>degree of surface in the v parameter direction</p>
+<p><code><b>nu, nv: </b></code>number of control points in u and v directions, greater than degree (not less than order) of then surface in given direction</p>
+<p><code><b>knot&#95;u&#95;i, knot&#95;v&#95;i: </b></code>index i knot value in u and v directions</p>
 <ul>
 <li>their number (the size of knot vector) is given by the following: mu = degree_u + 1 + nu</li>
 <li>knots are in non-descending order (knot_u_i &lt;= knot_u_{i+1}, knot_v_i &lt;= knot_v_{i+1})</li>
 <li>equal knot values are allowed, with multiplicity up to degree, or with multiplicity up to degree+1 for the first and last knot.</li>
 </ul>
-<p><code>cPoint_i_j_x, cPoint_i_j_y, cPoint_i_j_z:</code>control point on the control point net, index i in the u direction, index j in the v direction</p>
-<p><code>weight_i_j:</code>weight for control point cPoint_ij, positive</p>
+<p><code><b>cPoint&#95;i&#95;j&#95;x, cPoint&#95;i&#95;j&#95;y, cPoint&#95;i&#95;j&#95;z: </b></code>control point on the control point net, index i in the u direction, index j in the v direction</p>
+<p><code><b>weight&#95;i&#95;j: </b></code>weight for control point cPoint_ij, positive</p>
 <p>Surfaces may be periodic in either (u or v) direction or in both directions.
 Periodic surfaces are not handled separately, but described as floating (not clamped) NURBS surfaces which are geometrically closed and have appropriately continuous connection at the the ends. This is ensured the same way as in case of curves.</p>
 <p>The usable domain of a surface is the cross product of the closed intervals between knot_u_{degree_u + 1}, knot_u_{mu - degree_u} and knot_v_{degree_v + 1}, knot_v_{mv - degree_v} respectively.</p>
@@ -10276,11 +10276,11 @@ Periodic surfaces are not handled separately, but described as floating (not cla
 <p>Vertex, a node of a NURBS body.
 Different from any vertex created by <a href="../primitive-elements/#VERT_gdlcommand">the VERT command</a>, indexed separately from those.
 Can be used in NURBS bodies only, excluding planar-face bodies.</p>
-<p><code>x, y, z:</code>coordinates of vertex</p>
-<p><code>hard:</code></p>
+<p><code><b>x, y, z: </b></code>coordinates of vertex</p>
+<p><code><b>hard: </b></code></p>
 <p><code>1:</code>if the vertex should define a break when rendering smooth surfaces,</p>
 <p><code>0:</code>otherwise.</p>
-<p><code>tolerance:</code>maximum geometric distance between NURBS vertex and other entities (NURBS edge, NURBS face) which are topologically connected to it.
+<p><code><b>tolerance: </b></code>maximum geometric distance between NURBS vertex and other entities (NURBS edge, NURBS face) which are topologically connected to it.
 If negative, tolerance will be some predefined default.</p>
 <p><a id="NURBSEDGE_gdlcommand"></a></p>
 <h3 id="nurbsedge">NURBSEDGE</h3>
@@ -10289,21 +10289,21 @@ If negative, tolerance will be some predefined default.</p>
 <p>Edge of a NURBS body.
 Different from any edge created by <a href="../primitive-elements/#EDGE_gdlcommand">the EDGE command</a>, indexed separately from those.
 Can be used in NURBS bodies only, excluding planar-face bodies.</p>
-<p><code>vert1, vert2:</code>gdl-index of begin and end NURBS vertices</p>
+<p><code><b>vert1, vert2: </b></code>gdl-index of begin and end NURBS vertices</p>
 <ul>
 <li>vert1 and vert2 can be equal. In this case the edge is a loop edge (and its curve is closed or has a closed part)</li>
 <li>vert1 and vert2 can be zero for a ring edge (which has no vertices and its curve is closed or has a closed part)</li>
 </ul>
-<p><code>curve:</code>gdl-index of NURBS curve for the geometry of edge. Positive index, orientation of edge always coincide with orientation of the curve.</p>
-<p><code>curveDomainBeg, curveDomainEnd:</code>definition of the part of curve which geometrically represents the edge.
+<p><code><b>curve: </b></code>gdl-index of NURBS curve for the geometry of edge. Positive index, orientation of edge always coincide with orientation of the curve.</p>
+<p><code><b>curveDomainBeg, curveDomainEnd: </b></code>definition of the part of curve which geometrically represents the edge.
 The curveDomainEnd must be greater than curveDomainBeg, they must not coincide, and both value must be in the usable domain of the curve.</p>
-<p><code>status:</code>status control of the edge:</p>
-<p><code>status = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt; + 4*j&lt;sub&gt;3&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>invisible edge (may be set only if j2 is not set).</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>edge only visible if contour (may be set only if j1 is not set).</p>
-<p><code>j&lt;sub&gt;3&lt;/sub&gt;:</code>smooth edge (edge does not define a break when rendering smooth surfaces).</p>
+<p><code><b>status: </b></code>status control of the edge:</p>
+<p><code>status = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>1</sub>: </code>invisible edge (may be set only if j2 is not set).</p>
+<p><code>j<sub>2</sub>: </code>edge only visible if contour (may be set only if j1 is not set).</p>
+<p><code>j<sub>3</sub>: </code>smooth edge (edge does not define a break when rendering smooth surfaces).</p>
 <p>If both j1 and j2 are set, the edge will produce an error causing the whole NURBS-body to vanish.</p>
-<p><code>tolerance:</code>maximum geometric distance between NURBS edge and other entities (NURBS face) which are topologically connected to it.
+<p><code><b>tolerance: </b></code>maximum geometric distance between NURBS edge and other entities (NURBS face) which are topologically connected to it.
 If negative, tolerance will be some predefined default.</p>
 <p>The curve evaluated at each endpoint should coincide with the position of the appropriate vertex.
 The edge can be a ring edge with no vertex. In this case the edge restricted to [curveDomainBeg, curveDomainEnd] must be closed, i.e. it evaluates equally at each endpoints.
@@ -10321,13 +10321,13 @@ The color of a NURBS edge is defined by the last <a href="../directives/#PEN_gdl
 Used for trimming a face in the parameter space of the surface of the face.
 NURBSTRIMSINGULAR is used along singular sides of the surface (which side is contracted to one point on the surface).
 Connects the face to an edge (or to a vertex in singular case).</p>
-<p><code>edge:</code>gdl-index of NURBS edge to which this trim is attached. Positive index, edge and trim are always oriented consistently.</p>
-<p><code>vertex:</code>gdl-index of NURBS vertex to which this trim is attached (singular case).</p>
-<p><code>curve:</code>gdl-index of a 2D NURBS curve. Positive index, curve and trim are always oriented consistently.
+<p><code><b>edge: </b></code>gdl-index of NURBS edge to which this trim is attached. Positive index, edge and trim are always oriented consistently.</p>
+<p><code><b>vertex: </b></code>gdl-index of NURBS vertex to which this trim is attached (singular case).</p>
+<p><code><b>curve: </b></code>gdl-index of a 2D NURBS curve. Positive index, curve and trim are always oriented consistently.
 It is defined on the domain (u-v parameter space) of the surface of the face.</p>
-<p><code>curveDomainBeg, curveDomainEnd:</code>definition of the part of curve which geometrically represents the trim.
+<p><code><b>curveDomainBeg, curveDomainEnd: </b></code>definition of the part of curve which geometrically represents the trim.
 The curveDomainEnd must be greater than curveDomainBeg, they must not coincide, and both value must be in the usable domain of the curve.</p>
-<p><code>tolerance:</code>maximum geometric distance between 2D curve of NURBS trim and other entities (other NURBS trims) which are topologically connected to it.
+<p><code><b>tolerance: </b></code>maximum geometric distance between 2D curve of NURBS trim and other entities (other NURBS trims) which are topologically connected to it.
 If negative, tolerance will be some predefined default.</p>
 <p>The curve restricted to [curveDomainBeg, curveDomainEnd] interval should completely lie within the usable domain of the surface of the face (with given tolerance).
 For NURBSTRIMSINGULAR the 2D curve must lie along a singular side of the usable domain (u-v parameter space) of the surface of the face.</p>
@@ -10347,16 +10347,16 @@ For example a mantle of a cylinder can be one face with a seam edge.</p>
 <p>Face of a NURBS body.
 Different from any polygon created by <a href="../primitive-elements/#PGON_gdlcommand">the PGON command</a>, indexed separately from those.
 Can be used in NURBS bodies only, excluding planar-face bodies.</p>
-<p><code>n:</code>number of bounding edges (including optional hole-separator zeros).</p>
-<p><code>surface:</code>gdl-index of a NURBS surface supporting the face.
+<p><code><b>n: </b></code>number of bounding edges (including optional hole-separator zeros).</p>
+<p><code><b>surface: </b></code>gdl-index of a NURBS surface supporting the face.
 Positive index, orientation of face is always identical to the orientation of surface.</p>
-<p><code>trimi:</code>gdl-index of NURBS trim bounding the face.</p>
+<p><code><b>trimi: </b></code>gdl-index of NURBS trim bounding the face.</p>
 <ul>
 <li>The trims are listed in a counter-clocwise (mathematical positive) order on the surface for the outer contour loop and clockwise (negative) for hole contour loop(s).</li>
 <li>May be zero, which indicates end of contour (hole-separator).</li>
 <li>Negative index means trim and the contour (of face) have opposite orientation.</li>
 </ul>
-<p><code>tolerance:</code>if negative, tolerance will be some predefined default.</p>
+<p><code><b>tolerance: </b></code>if negative, tolerance will be some predefined default.</p>
 <p>The trims must connect at common vertices: the end vertex of a trim is the same as the begin vertex of the next trim in the face.
 (The vertices of a trim are the vertices of the edge of the trim for a non-singular trim.)</p>
 <p>The consecutive trims - as 2D curves - also connect in the domain (parameter space) of the face, defining one or more closed contour loops on it.
@@ -10378,8 +10378,8 @@ This is practically visible on silhouettes coming from the internal of this face
                                  trim1, trim2, ..., trimn
 </code></pre>
 <p>Similar to <a href="#NURBSFACE_gdlcommand">the NURBSFACE command</a>, extended with the ability to describe texture mapping on the NURBS face like in <a href="../primitive-elements/#PGON3_gdlcommand">the PGON{3} command</a>.</p>
-<p><code>n, surface, tolerance:</code>same as <a href="#NURBSFACE_gdlcommand">the NURBSFACE command</a>.</p>
-<p><code>wrap_method:</code>same as <a href="../primitive-elements/#PGON3_gdlcommand">the PGON{3} command</a>.</p>
+<p><code><b>n, surface, tolerance: </b></code>same as <a href="#NURBSFACE_gdlcommand">the NURBSFACE command</a>.</p>
+<p><code><b>wrap&#95;method: </b></code>same as <a href="../primitive-elements/#PGON3_gdlcommand">the PGON{3} command</a>.</p>
 <ul>
 <li>0: the global wrapping mode is applied (x1 ... z4 parameters are required but will be ignored)</li>
 <li>
@@ -10388,16 +10388,16 @@ This is practically visible on silhouettes coming from the internal of this face
 </blockquote>
 </li>
 </ul>
-<p><code>wrap_flags:</code>similar to the <a href="../primitive-elements/#PGON3_gdlcommand">the PGON{3} command</a>, except that projection type flags (j3, j4 and j5) are ignored (texture coordinates can not be applied on NURBS faces).</p>
-<p><code>x1, y1, z1 ... x4, y4, z4:</code>coordinates defining the coordinate system of the texture mapping for the NURBS face (these parameters are effective only if wrap_method &gt; 0).</p>
-<p><code>trim1 ... trimn:</code>same as <a href="#NURBSFACE_gdlcommand">the NURBSFACE command</a>.</p>
+<p><code><b>wrap&#95;flags: </b></code>similar to the <a href="../primitive-elements/#PGON3_gdlcommand">the PGON{3} command</a>, except that projection type flags (j3, j4 and j5) are ignored (texture coordinates can not be applied on NURBS faces).</p>
+<p><code><b>x1, y1, z1 ... x4, y4, z4: </b></code>coordinates defining the coordinate system of the texture mapping for the NURBS face (these parameters are effective only if wrap_method &gt; 0).</p>
+<p><code><b>trim1 ... trimn: </b></code>same as <a href="#NURBSFACE_gdlcommand">the NURBSFACE command</a>.</p>
 <p><a id="NURBSLUMP_gdlcommand"></a></p>
 <h3 id="nurbslump">NURBSLUMP</h3>
 <pre><code>NURBSLUMP n, face1, face2, ..., facen
 </code></pre>
 <p>Defines a solid part - a geometrically connected subset - of a solid NURBS body.</p>
-<p><code>n:</code>number of bounding faces (including optional void-separator zeros).</p>
-<p><code>facei:</code>gdl-index of NURBS face bounding the lump</p>
+<p><code><b>n: </b></code>number of bounding faces (including optional void-separator zeros).</p>
+<p><code><b>facei: </b></code>gdl-index of NURBS face bounding the lump</p>
 <ul>
 <li>May be zero, indicating the end of shell and the beginning of another shell (void-separator).</li>
 <li>Negative index means face is used in opposite direction. For positive index the backward side of the face correspond to the interior of the lump, for negative index the front side looks to the interior.</li>
@@ -10413,13 +10413,13 @@ Neither shell of a lump can be open - open bodies have no lumps and no shells.</
 <pre><code>NURBSBODY shadowStatus, smoothnessMin, smoothnessMax
 </code></pre>
 <p>Composes a NURBS body defined with the above NURBS primitives.</p>
-<p><code>shadowStatus:</code>status for shadow control:</p>
-<p><code>shadowStatus = 32*j&lt;sub&gt;6&lt;/sub&gt; + 64*j&lt;sub&gt;7&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;6&lt;/sub&gt;:</code>NURBS body always casts shadow independently from automatic preselection algorithm,</p>
-<p><code>j&lt;sub&gt;7&lt;/sub&gt;:</code>NURBS body never casts shadow.</p>
+<p><code><b>shadowStatus: </b></code>status for shadow control:</p>
+<p><code>shadowStatus = 32&#42;j<sub>6</sub> + 64&#42;j<sub>7</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>6</sub>: </code>NURBS body always casts shadow independently from automatic preselection algorithm,</p>
+<p><code>j<sub>7</sub>: </code>NURBS body never casts shadow.</p>
 <p>If neither j6 nor j7 are set, the automatic shadow preselection is performed.
 See the SHADOW command.</p>
-<p><code>smoothnessMin, smoothnessMax:</code>limits of automatically calculated smoothness parameter for tessellation of the surfaces and curves of body.
+<p><code><b>smoothnessMin, smoothnessMax: </b></code>limits of automatically calculated smoothness parameter for tessellation of the surfaces and curves of body.
 The automatically calculated parameter will be always in the range 0 to 1 inclusive, so that smoothnessMin &lt;= 0 means no lower limit and smoothnessMax &gt;= 1 means no upper limit.
 If smoothnessMin &gt; smoothnessMax, values will not affect the automatically calculated smoothness.</p>
 <p>Any non-NURBS primitive statement (VERT, TEVE, EDGE, VECT, PGON, PIPG, BODY) or any compound statement (BRICK, CYLIND, PRISM, REVOLVE, etc.) causes the NURBS body under construction to be finished (implicit NURBSBODY statement). In this case smoothness limits will not be set and shadowStatus will be zero (status parameter of BODY statement will not be passed).</p>

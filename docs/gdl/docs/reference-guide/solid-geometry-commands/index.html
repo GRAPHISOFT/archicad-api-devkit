@@ -10167,15 +10167,15 @@ attributes defined/set before the definition and those defined/set inside the de
 </code></pre>
 <pre><code>ISECTGROUP{3} (g_expr1, g_expr2, edgeColor, materialId, materialColor [, operationStatus])
 </code></pre>
-<p><code>g_expr1:</code>identifier of the base group.</p>
-<p><code>g_expr2:</code>identifier of the tool group.</p>
-<p><code>edgeColor:</code>the color of the new edge when it differs from 0.</p>
-<p><code>materialId:</code>the material of the new face when it differs from 0.</p>
-<p><code>materialColor:</code>the color of the new face when the materialId is 0 and it differs from 0.</p>
-<p><code>operationStatus:</code>status control of the operation.</p>
-<p><code>operationStatus = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>generated new edges will be invisible.</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>cut polygons of the result inherit material and texture projection from the corresponding polygons of the tool group.</p>
+<p><code><b>g&#95;expr1: </b></code>identifier of the base group.</p>
+<p><code><b>g&#95;expr2: </b></code>identifier of the tool group.</p>
+<p><code><b>edgeColor: </b></code>the color of the new edge when it differs from 0.</p>
+<p><code><b>materialId: </b></code>the material of the new face when it differs from 0.</p>
+<p><code><b>materialColor: </b></code>the color of the new face when the materialId is 0 and it differs from 0.</p>
+<p><code><b>operationStatus: </b></code>status control of the operation.</p>
+<p><code>operationStatus = j<sub>1</sub> + 2&#42;j<sub>2</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>1</sub>: </code>generated new edges will be invisible.</p>
+<p><code>j<sub>2</sub>: </code>cut polygons of the result inherit material and texture projection from the corresponding polygons of the tool group.</p>
 <p><a id="ISECTLINES_gdlcommand"></a></p>
 <h2 id="isectlines">ISECTLINES</h2>
 <pre><code>ISECTLINES (g_expr1, g_expr2)
@@ -10249,18 +10249,18 @@ to the direction vector of the sweeping operation with respect to the current co
 <pre><code>SWEEPGROUP{3} (g_expr, x, y, z, edgeColor, materialId, materialColor, method)
 </code></pre>
 <p>This version adds a new method selection to SWEEPGROUP{2} and works for surface models also.</p>
-<p><code>edgeColor:</code>the color of the new edge when it differs from 0.</p>
-<p><code>materialId:</code>the material of the new face when it differs from 0.</p>
-<p><code>materialColor:</code>the color of the new face when the materialId is 0 and it differs from 0.</p>
-<p><code>method:</code>controls the ending shape of the resulting body.</p>
+<p><code><b>edgeColor: </b></code>the color of the new edge when it differs from 0.</p>
+<p><code><b>materialId: </b></code>the material of the new face when it differs from 0.</p>
+<p><code><b>materialColor: </b></code>the color of the new face when the materialId is 0 and it differs from 0.</p>
+<p><code><b>method: </b></code>controls the ending shape of the resulting body.</p>
 <p><code>0:</code>same as SWEEPGROUP{2}, both ends come from the originating body,</p>
 <p><code>1:</code>the start comes from the originating body, the sweep end is flat</p>
 <pre><code>SWEEPGROUP{4} (g_expr, x, y, z, edgeColor, materialId, materialColor, method, status)
 </code></pre>
 <p>This version adds a new status parameter to SWEEPGROUP{3}.</p>
-<p><code>status:</code>Controls attributes of the result.</p>
-<p><code>status = 2*j&lt;sub&gt;2&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>Keep per-polygon texture mapping parameters on the sweeped result (see <a href="../primitive-elements/#PGON_gdlcommand">the PGON command</a> for details).</p>
+<p><code><b>status: </b></code>Controls attributes of the result.</p>
+<p><code>status = 2&#42;j<sub>2</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>2</sub>: </code>Keep per-polygon texture mapping parameters on the sweeped result (see <a href="../primitive-elements/#PGON_gdlcommand">the PGON command</a> for details).</p>
 <pre><code>SWEEPGROUP{5} (g_expr, x, y, z, edgeColor, materialId, materialColor, method, status)
 </code></pre>
 <p>SWEEPGROUP{5} is an extension of the SWEEPGROUP{4} command with the possibility of using inline material definition, that means materials defined
@@ -10281,14 +10281,14 @@ del 1
 <pre><code>CREATEGROUPWITHMATERIAL (g_expr, repl_directive, pen, material)
 </code></pre>
 <p>Returns a group that is created by replacing all pens and/or materials in group g_expr.</p>
-<p><code>g_expr:</code>group expression identifying the base group.</p>
-<p><code>repl_directive:</code></p>
-<p><code>repl_directive = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt; + 4*j&lt;sub&gt;3&lt;/sub&gt; + 8*j&lt;sub&gt;4&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>replace pen,</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>replace material,</p>
-<p><code>j&lt;sub&gt;4&lt;/sub&gt;:</code>make edges invisible.</p>
-<p><code>pen:</code> replacement pen index.</p>
-<p><code>material:</code>replacement material index.</p>
+<p><code><b>g&#95;expr: </b></code>group expression identifying the base group.</p>
+<p><code><b>repl&#95;directive: </b></code></p>
+<p><code>repl&#95;directive = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 8&#42;j<sub>4</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>1</sub>: </code>replace pen,</p>
+<p><code>j<sub>2</sub>: </code>replace material,</p>
+<p><code>j<sub>4</sub>: </code>make edges invisible.</p>
+<p><code><b>pen: </b></code> replacement pen index.</p>
+<p><code><b>material: </b></code>replacement material index.</p>
 
 
 

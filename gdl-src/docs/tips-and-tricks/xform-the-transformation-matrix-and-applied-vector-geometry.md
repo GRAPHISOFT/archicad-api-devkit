@@ -45,7 +45,7 @@ such would give errors as “Transformation matrix is singular”, or later duri
 		0,		0,		1,		3
 ```
 
-**`MUL 2, 3, 4`**:
+**<code>MUL <span style="color: blue;">2</span>, <span style="color: red;">3</span>, <span style="color: green;">4</span></code>**:
 
 ```
 	XFORM	2,		0,		0,		0,
@@ -53,8 +53,8 @@ such would give errors as “Transformation matrix is singular”, or later duri
 		0,		0,		4,		0
 ```
 
-**`ADD 1, 2, 3  
-MUL 2, 3, 4`**:
+**<code>ADD 1, 2, 3<br/>
+MUL <span style="color: blue;">2</span>, <span style="color: red;">3</span>, <span style="color: green;">4</span></code>**:
 
 ```
 	XFORM	2,		0,		0,		1,
@@ -63,8 +63,8 @@ MUL 2, 3, 4`**:
 ```
 
 but order is important!  
-**`MUL 2, 3, 4  
-ADD 1, 2, 3`**:
+**<code>MUL <span style="color: blue;">2</span>, <span style="color: red;">3</span>, <span style="color: green;">4</span><br/>
+ADD 1, 2, 3</code>**:
 
 ```
 	XFORM	2,		0,		0,		2,

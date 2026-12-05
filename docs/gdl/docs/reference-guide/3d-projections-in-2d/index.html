@@ -9944,7 +9944,7 @@ The 2nd version PROJECT2{2}, together with a previous <a href="../directives/#SE
 allows the user to control the fill background, origin and direction of the resulting drawing from the 2D script.
 The <code>SET FILL 0</code> shortcut to get an empty fill does not work in this case,
 you need to reference an actual empty fill.</p>
-<p><code>projection_code:</code>the type of projection.</p>
+<p><code><b>projection&#95;code: </b></code>the type of projection.</p>
 <p><code>3:</code>Top view,</p>
 <p><code>4:</code>Side view,</p>
 <p><code>5:</code>Side view 2,</p>
@@ -9957,8 +9957,8 @@ you need to reference an actual empty fill.</p>
 <p><code>-7:</code>Isometric bottom view,</p>
 <p><code>-8:</code>Monometric bottom view,</p>
 <p><code>-9:</code> Dimetric bottom view.</p>
-<p><code>angle:</code>the azimuth angle set in the 3D Projection Settings dialog box.</p>
-<p><code>method:</code>the chosen imaging method. If invalid or none is set, the default is hidden lines (2).</p>
+<p><code><b>angle: </b></code>the azimuth angle set in the 3D Projection Settings dialog box.</p>
+<p><code><b>method: </b></code>the chosen imaging method. If invalid or none is set, the default is hidden lines (2).</p>
 <p><code>1:</code>wireframe,</p>
 <p><code>2:</code>hidden lines (analytic),</p>
 <p><code>3:</code>shading,</p>
@@ -9969,10 +9969,10 @@ you need to reference an actual empty fill.</p>
 <p><code>256:</code>addition modifier: lines are all contour lines (effective only together with 32, if 128 is not set). Default is generic,</p>
 <p><code>512:</code>addition modifier: fills are all cut (effective only together with 32). Default is drafting fills,</p>
 <p><code>1024:</code>addition modifier: fills are all cover (effective only together with 32, if 512 is not set). Default is drafting fills.</p>
-<p><code>BackgroundColor:</code>background color of the fill.</p>
-<p><code>fillOrigoX:</code>X coordinate of the fill origin.</p>
-<p><code>fillOrigoY:</code>Y coordinate of the fill origin.</p>
-<p><code>filldirection:</code>direction angle of fill.</p>
+<p><code><b>BackgroundColor: </b></code>background color of the fill.</p>
+<p><code><b>fillOrigoX: </b></code>X coordinate of the fill origin.</p>
+<p><code><b>fillOrigoY: </b></code>Y coordinate of the fill origin.</p>
+<p><code><b>filldirection: </b></code>direction angle of fill.</p>
 <blockquote>
 <p><strong>Note</strong></p>
 <p><a href="../directives/#SETFILL_gdlcommand">the [SET] FILL command</a> is effective for PROJECT2{2}</p>
@@ -10032,7 +10032,7 @@ DEL n*2</pre>
 The third version, PROJECT2{3}, adds the possibility to define which parts of the projected model are required
 and to control separately the attributes of the cut and view part, including the line type.
 You can also generate the projection with actual parameters set in the command.</p>
-<p><code>method:</code>the chosen imaging method. If invalid or none is set, the default is hidden lines (2).</p>
+<p><code><b>method: </b></code>the chosen imaging method. If invalid or none is set, the default is hidden lines (2).</p>
 <p><code>1:</code>wireframe,</p>
 <p><code>2:</code>hidden lines (analytic),</p>
 <p><code>3:</code>shading,</p>
@@ -10049,15 +10049,15 @@ You can also generate the projection with actual parameters set in the command.<
 <p><code>16384:</code>addition modifier: enables transparency for transparent surfaces. Note that transparency in this case means full transparency for surfaces with transmittance greater than 50, everything else is non-transparent.</p>
 <p>Known limitation: lines of the cut part cannot be treated separately, only all lines together can be set to be inner or contour.</p>
 <p>Compatibility note: up to Archicad 19, cut polygons were generated with attributes defined by <a href="../directives/#SECT_FILL_gdlcommand">the SECT_FILL command</a> or <a href="../directives/#SECT_ATTRS_gdlcommand">the SECT_ATTRS command</a> in the 3D script. From Archicad 20 the attributes of the cut polygons are defined by the cover fill of the outer surfaces (in case the addition modifier 32 is not set).</p>
-<p><code>parts:</code>defines the parts to generate. The 1+2+4+8+16+32 value means all parts.</p>
-<p><code>parts = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt; + 4*j&lt;sub&gt;3&lt;/sub&gt; + 8*j&lt;sub&gt;4&lt;/sub&gt; + 16*j&lt;sub&gt;5&lt;/sub&gt; + 32*j&lt;sub&gt;6&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
+<p><code><b>parts: </b></code>defines the parts to generate. The 1+2+4+8+16+32 value means all parts.</p>
+<p><code>parts = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 8&#42;j<sub>4</sub> + 16&#42;j<sub>5</sub> + 32&#42;j<sub>6</sub></code>, where each j can be 0 or 1.</p>
 <p>The j1, j2, j3, j4, j5, j6 numbers represent whether the corresponding parts of the projected model are present (1) or omitted (0):</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>cut polygons (effective only in shading mode),</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>cut polygon edges,</p>
-<p><code>j&lt;sub&gt;3&lt;/sub&gt;:</code>view polygons,</p>
-<p><code>j&lt;sub&gt;4&lt;/sub&gt;:</code>view polygon edges,</p>
-<p><code>j&lt;sub&gt;5&lt;/sub&gt;:</code>project 3D hotspots as static 2D hotspots,</p>
-<p><code>j&lt;sub&gt;6&lt;/sub&gt;:</code>project 3D hotlines and hotarcs (including related 3D hotspots converted to static 2D hotspots).</p>
+<p><code>j<sub>1</sub>: </code>cut polygons (effective only in shading mode),</p>
+<p><code>j<sub>2</sub>: </code>cut polygon edges,</p>
+<p><code>j<sub>3</sub>: </code>view polygons,</p>
+<p><code>j<sub>4</sub>: </code>view polygon edges,</p>
+<p><code>j<sub>5</sub>: </code>project 3D hotspots as static 2D hotspots,</p>
+<p><code>j<sub>6</sub>: </code>project 3D hotlines and hotarcs (including related 3D hotspots converted to static 2D hotspots).</p>
 <p><a id="PROJECT24_gdlcommand"></a></p>
 <h2 id="project24">PROJECT2{4}</h2>
 <pre><code>PROJECT2{4} projection_code, angle,
@@ -10093,15 +10093,15 @@ You can also generate the projection with actual parameters set in the command.<
 The fourth version, PROJECT2{4}, adds the possibility to define multiple cutting planes parallel to the X-Y plane,
 and to control the attributes of the cut and projected parts of the slices, including the line type, pens and fills.
 The number of cutplanes can be zero, creating exactly one uncut slice (numCutplanes+1).</p>
-<p><code>useTransparency:</code>can be 0 (no transparency) or positive integer (1: transparency enabled).</p>
-<p><code>statusParts:</code>defines the status parts to generate (hotlines, hotspots, hotarcs). The 1+2 value means all parts. Setting is applied for all slices.</p>
-<p><code>statusParts = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
+<p><code><b>useTransparency: </b></code>can be 0 (no transparency) or positive integer (1: transparency enabled).</p>
+<p><code><b>statusParts: </b></code>defines the status parts to generate (hotlines, hotspots, hotarcs). The 1+2 value means all parts. Setting is applied for all slices.</p>
+<p><code>statusParts = j<sub>1</sub> + 2&#42;j<sub>2</sub></code>, where each j can be 0 or 1.</p>
 <p>The j1, j2 numbers represent whether the corresponding status parts of the projected model are present (1) or omitted (0):</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>project 3D hotspots as static 2D hotspots,</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>project 3D hotlines and hotarcs (including related 3D hotspots converted to static 2D hotspots).</p>
-<p><code>numCutplanes:</code>the number of defined cutplanes. Can be zero, but preferably more.</p>
-<p><code>cutplaneHeighti:</code>the position of each individually defined cutplane. Measured as length perpendicularly from the X-Y plane of the object.</p>
-<p><code>method:</code>the chosen imaging method. If invalid or none is set, the default is hidden lines (2).</p>
+<p><code>j<sub>1</sub>: </code>project 3D hotspots as static 2D hotspots,</p>
+<p><code>j<sub>2</sub>: </code>project 3D hotlines and hotarcs (including related 3D hotspots converted to static 2D hotspots).</p>
+<p><code><b>numCutplanes: </b></code>the number of defined cutplanes. Can be zero, but preferably more.</p>
+<p><code><b>cutplaneHeighti: </b></code>the position of each individually defined cutplane. Measured as length perpendicularly from the X-Y plane of the object.</p>
+<p><code><b>method: </b></code>the chosen imaging method. If invalid or none is set, the default is hidden lines (2).</p>
 <p><code>0:</code>the current slice is not part of the projection,</p>
 <p><code>1:</code>wireframe,</p>
 <p><code>2:</code>hidden lines (analytic),</p>
@@ -10117,30 +10117,30 @@ The number of cutplanes can be zero, creating exactly one uncut slice (numCutpla
 <p><code>2048:</code>addition modifier: modifiers 16, 32, 64, 128, 256, 512, 1024 and fill attribute parameters are effective only for the view part of the projection. By default they are effective for all parts.</p>
 <p><code>4096:</code>addition modifier: modifiers 16, 32, 64, 128, 256, 512, 1024 and fill attribute parameters are effective only for the cut part of the projection. By default they are effective for all parts.</p>
 <p><code>8192:</code>addition modifier: cut fills are slanted.</p>
-<p><code>partsi:</code>defines the parts to generate. The 1+2+4+8+64 value means all parts.</p>
-<p><code>partsi = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt; + 4*j&lt;sub&gt;3&lt;/sub&gt; + 8*j&lt;sub&gt;4&lt;/sub&gt; + 64*j&lt;sub&gt;7&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
+<p><code><b>partsi: </b></code>defines the parts to generate. The 1+2+4+8+64 value means all parts.</p>
+<p><code>partsi = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 8&#42;j<sub>4</sub> + 64&#42;j<sub>7</sub></code>, where each j can be 0 or 1.</p>
 <p>The j1, j2, j3, j4, j7 numbers represent whether the corresponding parts of the projected model are present (1) or omitted (0):</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>cut polygons (effective only in shading mode),</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>cut polygon edges,</p>
-<p><code>j&lt;sub&gt;3&lt;/sub&gt;:</code>view polygons,</p>
-<p><code>j&lt;sub&gt;4&lt;/sub&gt;:</code>view polygon edges,</p>
-<p><code>j&lt;sub&gt;7&lt;/sub&gt;:</code>project pointclouds.</p>
-<p><code>cutFillIndexi:</code>fill type index of the cut part of the current slice.</p>
-<p><code>cutFillFgPeni:</code>fill pen of the cut part of the current slice.</p>
-<p><code>cutFillBgPeni:</code>fill background pen of the cut part of the current slice.</p>
-<p><code>cutFillOrigoXi:</code>X coordinate of the cut fill origin of the current slice.</p>
-<p><code>cutFillOrigoYi:</code>Y coordinate of the cut fill origin of the current slice.</p>
-<p><code>cutFillDirectioni:</code>direction angle of the cut fill of the current slice.</p>
-<p><code>cutLinePeni:</code>pen index of cut lines of the current slice.</p>
-<p><code>cutLineTypei:</code>line type of cut lines of the current slice.</p>
-<p><code>projectedFillIndexi:</code>fill type index of the projected part of the current slice.</p>
-<p><code>projectedFillFgPeni:</code>fill pen of the projected part of the current slice.</p>
-<p><code>projectedFillBgPeni:</code>fill background pen of the projected part of the current slice.</p>
-<p><code>projectedFillOrigoXi:</code>X coordinate of the projected fill origin of the current slice.</p>
-<p><code>projectedFillOrigoYi:</code>Y coordinate of the projected fill origin of the current slice.</p>
-<p><code>projectedFillDirectioni:</code>direction angle of the projected fill of the current slice.</p>
-<p><code>projectedLinePeni:</code>pen index of projected lines of the current slice.</p>
-<p><code>projectedLineTypei:</code>line type of projected lines of the current slice.</p>
+<p><code>j<sub>1</sub>: </code>cut polygons (effective only in shading mode),</p>
+<p><code>j<sub>2</sub>: </code>cut polygon edges,</p>
+<p><code>j<sub>3</sub>: </code>view polygons,</p>
+<p><code>j<sub>4</sub>: </code>view polygon edges,</p>
+<p><code>j<sub>7</sub>: </code>project pointclouds.</p>
+<p><code><b>cutFillIndexi: </b></code>fill type index of the cut part of the current slice.</p>
+<p><code><b>cutFillFgPeni: </b></code>fill pen of the cut part of the current slice.</p>
+<p><code><b>cutFillBgPeni: </b></code>fill background pen of the cut part of the current slice.</p>
+<p><code><b>cutFillOrigoXi: </b></code>X coordinate of the cut fill origin of the current slice.</p>
+<p><code><b>cutFillOrigoYi: </b></code>Y coordinate of the cut fill origin of the current slice.</p>
+<p><code><b>cutFillDirectioni: </b></code>direction angle of the cut fill of the current slice.</p>
+<p><code><b>cutLinePeni: </b></code>pen index of cut lines of the current slice.</p>
+<p><code><b>cutLineTypei: </b></code>line type of cut lines of the current slice.</p>
+<p><code><b>projectedFillIndexi: </b></code>fill type index of the projected part of the current slice.</p>
+<p><code><b>projectedFillFgPeni: </b></code>fill pen of the projected part of the current slice.</p>
+<p><code><b>projectedFillBgPeni: </b></code>fill background pen of the projected part of the current slice.</p>
+<p><code><b>projectedFillOrigoXi: </b></code>X coordinate of the projected fill origin of the current slice.</p>
+<p><code><b>projectedFillOrigoYi: </b></code>Y coordinate of the projected fill origin of the current slice.</p>
+<p><code><b>projectedFillDirectioni: </b></code>direction angle of the projected fill of the current slice.</p>
+<p><code><b>projectedLinePeni: </b></code>pen index of projected lines of the current slice.</p>
+<p><code><b>projectedLineTypei: </b></code>line type of projected lines of the current slice.</p>
 
 
 

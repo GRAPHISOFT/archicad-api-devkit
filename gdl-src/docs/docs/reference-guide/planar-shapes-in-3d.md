@@ -18,13 +18,13 @@ HOTSPOT x, y, z [, unID [, paramReference [, flags [, displayParam [, customDesc
 
 A 3D hotspot in the point (x, y, z).
 
-`unID:`the unique identifier of the hotspot in the 3D script. It is useful if you have a variable number of hotspots.
+<code><b>unID: </b></code>the unique identifier of the hotspot in the 3D script. It is useful if you have a variable number of hotspots.
 
-`paramReference:`parameter that can be edited by this hotspot using the graphical hotspot based parameter editing method.
+<code><b>paramReference: </b></code>parameter that can be edited by this hotspot using the graphical hotspot based parameter editing method.
 
-`displayParam:`parameter to display in the information palette when editing the paramRefrence parameter. Members of arrays can be passed as well.
+<code><b>displayParam: </b></code>parameter to display in the information palette when editing the paramRefrence parameter. Members of arrays can be passed as well.
 
-`customDescription:`
+<code><b>customDescription: </b></code>
 custom description of the displayed parameter in the information palette.
 When using this option, displayParam must be set as well (use paramReference for default).
 
@@ -104,7 +104,7 @@ POLY_ n, x1, y1, s1, ..., xn, yn, sn
 
 Similar to the normal POLY statement, but any of the edges can be omitted.
 
-`si:`
+<code><b>si: </b></code>
 status code that allows you to control the visibility of polygon edges and side surfaces.
 You can also define holes and create segments and arcs in the polyline using special constraints.
 

@@ -9921,9 +9921,9 @@ This is the simplest way to obtain the date/time information, with just a single
 </code></pre>
 <p>Its return value is a positive integer that will identify the opened channel. This value will become the channel’s future reference number.
 The paramstring can contain specifiers and other characters.</p>
-<p><code>filter:</code>the internal name of the Add-On, in this case "DateTime"</p>
-<p><code>filename:</code>unused (there is no need to open any file to get the system date and time)</p>
-<p><code>paramstring:</code>add-on specific parameter, contains the desired output format of the date and time</p>
+<p><code><b>filter: </b></code>the internal name of the Add-On, in this case "DateTime"</p>
+<p><code><b>filename: </b></code>unused (there is no need to open any file to get the system date and time)</p>
+<p><code><b>paramstring: </b></code>add-on specific parameter, contains the desired output format of the date and time</p>
 <p>The specifiers are replaced with date and time values as follows:</p>
 <table><colgroup><col/><col/></colgroup><tbody><tr><td>%y</td><td>
                                     year without century, as a decimal number (00-99)
@@ -9986,8 +9986,8 @@ PRINT dstr !it prints 3/03/27/1996, 14:36 PM
 <p>It reads a string type value which represents the date and/or time in the format given at the OPEN sequence.
 The second and third parameters are unused (they can be empty strings or 0-s as well)</p>
 <p>The return value is the number of successfully read values, in this case 1.</p>
-<p><code>channel:</code>channel value, used to identify the connection.</p>
-<p><code>datetimestr:</code>string type value</p>
+<p><code><b>channel: </b></code>channel value, used to identify the connection.</p>
+<p><code><b>datetimestr: </b></code>string type value</p>
 <h2 id="closing-channel">Closing Channel</h2>
 <pre><code>CLOSE channel
 </code></pre>

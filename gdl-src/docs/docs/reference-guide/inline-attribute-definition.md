@@ -48,9 +48,9 @@ See [the section called “Additional Data”](#AdditionalData_section) for deta
 Any GDL script can include material definitions prior to the first reference to that material name.
 This material can only be used for 3D elements in its own script and its second generation scripts.
 
-`name:`name of the material.
+<code><b>name: </b></code>name of the material.
 
-`type:`
+<code><b>type: </b></code>
 type of the material. The actual number (n) of parameters that define the material is different, depending on the type.
 The meaning of the parameters and their limits are explained in the examples’ comments.
 
@@ -170,9 +170,9 @@ Specified parameters of the original material will be overwritten by the new val
 Using the command without actual parameters results in a material exactly the same as the original, but with a different name.
 Parameter values of a material can be obtained using [the "MATERIAL_INFO" REQUEST](request-options.md#MATERIAL_INFO_gdlrequest).
 
-`orig_name:`name of the original material (name of an existing, previously defined GDL or floor plan material).
+<code><b>orig&#95;name: </b></code>name of the original material (name of an existing, previously defined GDL or floor plan material).
 
-`namei:`material parameter name to be overwritten by a new value. Names corresponding to parameters of material definition:
+<code><b>namei: </b></code>material parameter name to be overwritten by a new value. Names corresponding to parameters of material definition:
 
 `gs_mat_surface_r, gs_mat_surface_g, gs_mat_surface_b:`(surface RGB [0.0..1.0])
 
@@ -200,7 +200,7 @@ Parameter values of a material can be obtained using [the "MATERIAL_INFO" REQUES
 
 `gs_mat_texture_ind:`(texture index)
 
-`expri:`new value to overwrite the specified parameter of the material. Value ranges are the same as at the material definition.
+<code><b>expri: </b></code>new value to overwrite the specified parameter of the material. Value ranges are the same as at the material definition.
 
 **Example:**
 
@@ -231,54 +231,54 @@ DEFINE TEXTURE name expression, x, y, mask, angle
 Any GDL script can include texture definition prior to the first reference to that texture name.
 The texture can be used only in the script in which it was defined and its subsequent second generation scripts.
 
-`name:`name of the texture.
+<code><b>name: </b></code>name of the texture.
 
-`expression:`
+<code><b>expression: </b></code>
 picture associated with the texture.
 A string expression means a file name, a numerical expression an index of a picture stored in the library part.
 A 0 index is a special value which refers to the preview picture of the library part.
 
-`x:`logical width of the texture.
+<code><b>x: </b></code>logical width of the texture.
 
-`y:`logical height of the texture.
+<code><b>y: </b></code>logical height of the texture.
 
-`mask:`
+<code><b>mask: </b></code>
 
-`mask = j<sub>1</sub> + 2*j<sub>2</sub> + 4*j<sub>3</sub> + 8*j<sub>4</sub> + 16*j<sub>5</sub> + 32*j<sub>6</sub> + 64*j<sub>7</sub> + 128*j<sub>8</sub> + 256*j<sub>9</sub>`, where each j can be 0 or 1.
+<code>mask = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 8&#42;j<sub>4</sub> + 16&#42;j<sub>5</sub> + 32&#42;j<sub>6</sub> + 64&#42;j<sub>7</sub> + 128&#42;j<sub>8</sub> + 256&#42;j<sub>9</sub></code>, where each j can be 0 or 1.
 
 Alpha channel controls (j1... j6):
 
-`j<sub>1</sub>:`alpha channel changes the transparency of texture,
+<code>j<sub>1</sub>: </code>alpha channel changes the transparency of texture,
 
-`j<sub>2</sub>:`
+<code>j<sub>2</sub>: </code>
 Bump mapping or surface normal perturbation.
 Bump mapping uses the alpha channel to determine the amplitude of the surface normal,
 
-`j<sub>3</sub>:`alpha channel changes the diffuse color of texture,
+<code>j<sub>3</sub>: </code>alpha channel changes the diffuse color of texture,
 
-`j<sub>4</sub>:`alpha channel changes the specular color of texture,
+<code>j<sub>4</sub>: </code>alpha channel changes the specular color of texture,
 
-`j<sub>5</sub>:`alpha channel changes the ambient color of texture,
+<code>j<sub>5</sub>: </code>alpha channel changes the ambient color of texture,
 
-`j<sub>6</sub>:`alpha channel changes the surface color of texture,
+<code>j<sub>6</sub>: </code>alpha channel changes the surface color of texture,
 
 Connection controls (j7... j9): (If the value is zero, normal mode is selected.)
 
 ![](../../assets/gdl-img/Attributes_defineTexture_connectContZero.svg)
 
-`j<sub>7</sub>:`the texture will be shifted randomly,
+<code>j<sub>7</sub>: </code>the texture will be shifted randomly,
 
 ![](../../assets/gdl-img/Attributes_defineTexture_connectContj7.svg)
 
-`j<sub>8</sub>:`mirroring in x direction,
+<code>j<sub>8</sub>: </code>mirroring in x direction,
 
 ![](../../assets/gdl-img/Attributes_defineTexture_connectContj8.svg)
 
-`j<sub>9</sub>:`mirroring in y direction.
+<code>j<sub>9</sub>: </code>mirroring in y direction.
 
 ![](../../assets/gdl-img/Attributes_defineTexture_connectContj9.svg)
 
-`angle:`angle of the rotation.
+<code><b>angle: </b></code>angle of the rotation.
 
 **Example:**
 
@@ -315,42 +315,42 @@ The fill defined this way can be used only for 2D elements in the script in whic
 
 ![](../../assets/gdl-img/Attributes_defineFill_params1.svg)
 
-`name:`name of the fill.
+<code><b>name: </b></code>name of the fill.
 
-`fill_types:`
+<code><b>fill&#95;types: </b></code>
 
-`fill_types = j<sub>1</sub> + 2*j<sub>2</sub> + 4*j<sub>3</sub>`, where each j can be 0 or 1.
+<code>fill&#95;types = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub></code>, where each j can be 0 or 1.
 
-`j<sub>1</sub>:`cut fills,
+<code>j<sub>1</sub>: </code>cut fills,
 
-`j<sub>2</sub>:`cover fills,
+<code>j<sub>2</sub>: </code>cover fills,
 
-`j<sub>3</sub>:`drafting fills.
+<code>j<sub>3</sub>: </code>drafting fills.
 
 If the j bit is set, the defined fill can be used corresponding to its specified type. Default is all fills (0).
 
-`pattern definition: pattern1, pattern2, pattern3, pattern4, pattern5, pattern6, pattern7, pattern8:`
+<code><b>pattern definition: pattern1, pattern2, pattern3, pattern4, pattern5, pattern6, pattern7, pattern8: </b></code>
 8 numbers between 0 and 255 representing binary values. Defines the bitmap pattern of the fill.
 
 ![](../../assets/gdl-img/Attributes_defineFill_params2.svg)
 
-`spacing:`
+<code><b>spacing: </b></code>
 hatch spacing - defines a global scaling factor for the whole fill.
 All values will be multiplied by this number in both the x and y direction.
 
-`angle:`global rotation angle in degrees.
+<code><b>angle: </b></code>global rotation angle in degrees.
 
-`n:`number of hatch lines.
+<code><b>n: </b></code>number of hatch lines.
 
-`frequencyi:`frequency of the line (the distance between two lines is spacing * frequencyi).
+<code><b>frequencyi: </b></code>frequency of the line (the distance between two lines is spacing * frequencyi).
 
-`diri:`direction angle of the line in degrees.
+<code><b>diri: </b></code>direction angle of the line in degrees.
 
-`offset_xi, offset_yi:`offset of the line from the origin.
+<code><b>offset&#95;xi, offset&#95;yi: </b></code>offset of the line from the origin.
 
-`mi:`number of line parts.
+<code><b>mi: </b></code>number of line parts.
 
-`lengthij:`
+<code><b>lengthij: </b></code>
 length of the line parts (the real length is spacing * lengthij). Line parts are segments and spaces following each other.
 First line part is a segment, zero length means a dot.
 
@@ -436,12 +436,12 @@ An extended DEFINE FILL statement.
 
 ![](../../assets/gdl-img/Attributes_defineFilla_params2.svg)
 
-`spacing_x, spacing_y:`
+<code><b>spacing&#95;x, spacing&#95;y: </b></code>
 spacing factor in the x and y direction, respectively.
 These two parameters define a global scaling factor for the whole fill.
 All values in the x direction will be multiplied by spacing_x and all values in the y direction will be multiplied by spacing_y.
 
-`directional_offseti:`
+<code><b>directional&#95;offseti: </b></code>
 the offset of the beginning of the next similar hatch line, measured along the line’s direction.
 Each line of the series will be drawn at a distance defined by frequencyi with an offset defined by directional_offseti.
 The real length of the offset will be modulated by the defined spacing.
@@ -509,15 +509,15 @@ See [the section called “Additional Data”](#AdditionalData_section) for deta
 An extended DEFINE FILL statement, which allows you to include a library part drawing in a fill definition.
 The usage of macro_name and the parameters are the same as for [the CALL command](macro-objects.md#CALL_gdlcommand).
 
-`spacingx1, spacingx2:`horizontal spacings.
+<code><b>spacingx1, spacingx2: </b></code>horizontal spacings.
 
-`spacingy1, spacingy2:`vertical spacings.
+<code><b>spacingy1, spacingy2: </b></code>vertical spacings.
 
-`scaling1:`horizontal scale.
+<code><b>scaling1: </b></code>horizontal scale.
 
-`scaling2:`vertical scale.
+<code><b>scaling2: </b></code>vertical scale.
 
-`macro_name:`the name of the library part.
+<code><b>macro&#95;name: </b></code>the name of the library part.
 
 <a id="DEFINESOLID_FILL_gdlcommand"></a>
 
@@ -583,7 +583,7 @@ DEFINE TRANSLUCENT_FILL name [[,] FILLTYPES_MASK fill_types]
 
 Define a fill, which shows the background and foreground colors in mixture defined by the given percentage value.
 
-`percentage:`
+<code><b>percentage: </b></code>
 percentage of foreground color opacity;
 0 displays background color only (like empty fill), 100 displays the foreground color only (like solid fill).
 
@@ -599,21 +599,21 @@ DEFINE IMAGE_FILL name image_name [[,] FILLTYPES_MASK fill_types]
 
 Define a fill based on an image pattern.
 
-`image_name:`name of the pattern image loaded in the current library.
+<code><b>image&#95;name: </b></code>name of the pattern image loaded in the current library.
 
-`image_vert_size, image_hor_size:`model size of the pattern.
+<code><b>image&#95;vert&#95;size, image&#95;hor&#95;size: </b></code>model size of the pattern.
 
-`image_mask:`tiling directive
+<code><b>image&#95;mask: </b></code>tiling directive
 
-`image_mask = 1024*j<sub>11</sub> + 2048*j<sub>12</sub>`, where each j can be 0 or 1.
+<code>image&#95;mask = 1024&#42;j<sub>11</sub> + 2048&#42;j<sub>12</sub></code>, where each j can be 0 or 1.
 
 For more information about laying out images on a surface see [the DEFINE TEXTURE command](#DEFINETEXTURE_gdlcommand).
 
-`j<sub>11</sub>:`mirroring in x direction
+<code>j<sub>11</sub>: </code>mirroring in x direction
 
-`j<sub>12</sub>:`mirroring in y direction
+<code>j<sub>12</sub>: </code>mirroring in y direction
 
-`image_rotangle:`rotation angle of the pattern from the normal coordinate system.
+<code><b>image&#95;rotangle: </b></code>rotation angle of the pattern from the normal coordinate system.
 
 ## Line Types
 
@@ -635,13 +635,13 @@ See [the section called “Additional Data”](#AdditionalData_section) for deta
 Any GDL script may include line type definitions prior to the first reference to that line-type name.
 The line type defined this way can be used only for 2D elements in the script in which it was defined and its subsequent second generation scripts.
 
-`name:`name of the line type.
+<code><b>name: </b></code>name of the line type.
 
-`spacing:`spacing factor.
+<code><b>spacing: </b></code>spacing factor.
 
-`n:`number of the line parts.
+<code><b>n: </b></code>number of the line parts.
 
-`lengthi:`
+<code><b>lengthi: </b></code>
 length of the line parts (the real length is spacing * lengthi). Line parts consist of segments and spaces.
 First line part is a segment, zero length means a dot.
 
@@ -676,9 +676,9 @@ See [the section called “Additional Data”](#AdditionalData_section) for deta
 An extended DEFINE LINE statement, which allows you to include a library part drawing in a line definition.
 The usage of macro_name and the parameters are the same as for [the CALL command](macro-objects.md#CALL_gdlcommand).
 
-`dash:`scale of both line components.
+<code><b>dash: </b></code>scale of both line components.
 
-`gap:`gap between each component.
+<code><b>gap: </b></code>gap between each component.
 
 ## Text Styles and Text Blocks
 
@@ -695,11 +695,11 @@ Recommended to be used with the [`TEXT2`](text-element.md#TEXT2_gdlcommand) and 
 GDL scripts may include style definitions prior to the first reference to that style name.
 The style defined this way can be used only in the script in which it was defined and its subsequent second generation scripts.
 
-`name:`name of the style.
+<code><b>name: </b></code>name of the style.
 
-`font_family:`name of the used font family (e.g., Garamond).
+<code><b>font&#95;family: </b></code>name of the used font family (e.g., Garamond).
 
-`size:`height of the "l" character in millimeters in paper space or meters in model space.
+<code><b>size: </b></code>height of the "l" character in millimeters in paper space or meters in model space.
 
 If the defined style is used with the TEXT2 and TEXT commands, size means character heights in millimeters.
 
@@ -707,19 +707,19 @@ If used with PARAGRAPH strings in the RICHTEXT2 and RICHTEXT commands,
 size meaning millimeters or meters depends on the fixed_height parameter of the TEXTBLOCK definition,
 while the outline and shadow face_code values and the anchor values are not effective.
 
-`anchor:`code of the position point in the text.
+<code><b>anchor: </b></code>code of the position point in the text.
 
 ![](../../assets/gdl-img/Attributes_anchor.svg)
 
-`face_code:`a combination of the following values:
+<code><b>face&#95;code: </b></code>a combination of the following values:
 
-`face_code = j<sub>1</sub> + 2*j<sub>2</sub> + 4*j<sub>3</sub>`, where each j can be 0 or 1.
+<code>face&#95;code = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub></code>, where each j can be 0 or 1.
 
-`j<sub>1</sub>:`bold,
+<code>j<sub>1</sub>: </code>bold,
 
-`j<sub>2</sub>:`italic,
+<code>j<sub>2</sub>: </code>italic,
 
-`j<sub>3</sub>:`underline,
+<code>j<sub>3</sub>: </code>underline,
 
 If face_code = 0, then style is normal.
 
@@ -733,27 +733,27 @@ DEFINE STYLE{2} name font_family, size, face_code
 
 New version of style definition, recommended to be used with [`PARAGRAPH`](#PARAGRAPH_gdlcommand) definitions.
 
-`name:`name of the style.
+<code><b>name: </b></code>name of the style.
 
-`font_family:`name of the used font family (e.g., Garamond).
+<code><b>font&#95;family: </b></code>name of the used font family (e.g., Garamond).
 
-`size:`height of the characters in mm or m in model space.
+<code><b>size: </b></code>height of the characters in mm or m in model space.
 
-`face_code:`a combination of the following values:
+<code><b>face&#95;code: </b></code>a combination of the following values:
 
-`face_code = j<sub>1</sub> + 2*j<sub>2</sub> + 4*j<sub>3</sub> + 32*j<sub>6</sub> + 64*j<sub>7</sub> + 128*j<sub>8</sub>`, where each j can be 0 or 1.
+<code>face&#95;code = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 32&#42;j<sub>6</sub> + 64&#42;j<sub>7</sub> + 128&#42;j<sub>8</sub></code>, where each j can be 0 or 1.
 
-`j<sub>1</sub>:`bold,
+<code>j<sub>1</sub>: </code>bold,
 
-`j<sub>2</sub>:`italic,
+<code>j<sub>2</sub>: </code>italic,
 
-`j<sub>3</sub>:`underline,
+<code>j<sub>3</sub>: </code>underline,
 
-`j<sub>6</sub>:`superscript,
+<code>j<sub>6</sub>: </code>superscript,
 
-`j<sub>7</sub>:`subscript,
+<code>j<sub>7</sub>: </code>subscript,
 
-`j<sub>8</sub>:`strikethrough.
+<code>j<sub>8</sub>: </code>strikethrough.
 
 If face_code = 0, then style is normal.
 
@@ -799,11 +799,11 @@ Paragraph definitions can be referenced by name in [the TEXTBLOCK command](#TEXT
 All length type parameters (firstline_indent, left_indent, right_indent, tab_position) meaning millimeters or meters
 depends on the fixed_height parameter of the TEXTBLOCK definition.
 
-`name:`
+<code><b>name: </b></code>
 name of the paragraph. Can be either string or integer.
 Integer identifiers works only with [the TEXTBLOCK_ command](#TEXTBLOCK__gdlcommand)
 
-`alignment:`alignment of the paragraph strings. Possible values:
+<code><b>alignment: </b></code>alignment of the paragraph strings. Possible values:
 
 `1:`left aligned,
 
@@ -813,23 +813,23 @@ Integer identifiers works only with [the TEXTBLOCK_ command](#TEXTBLOCK__gdlcomm
 
 `4:`full justified.
 
-`firstline_indent:`first line indentation, in mm or m in model space.
+<code><b>firstline&#95;indent: </b></code>first line indentation, in mm or m in model space.
 
-`left_indent:`left indentation, in mm or m in model space.
+<code><b>left&#95;indent: </b></code>left indentation, in mm or m in model space.
 
-`right_indent:`right indentation, in mm or m in model space.
+<code><b>right&#95;indent: </b></code>right indentation, in mm or m in model space.
 
-`line_spacing:`
+<code><b>line&#95;spacing: </b></code>
 line spacing factor. The default distance between the lines (character size + distance to the next line)
 defined by the actual style will be multiplied by this number.
 
-`tab_positioni:`
+<code><b>tab&#95;positioni: </b></code>
 consecutive tabulator positions (each relative to the beginning of the paragraph), in mm or m in model space.
 Tabulators in the paragraph strings will snap to these positions.
 If no tabulator positions are specified, default values are used (12.7 mm).
 Works only with '\t' special character.
 
-`stringi:`
+<code><b>stringi: </b></code>
 part of the text. Can be either constant string or string type parameter.
 
 <a id="TEXTBLOCK_gdlcommand"></a>
@@ -847,27 +847,27 @@ A textblock is defined to be a sequence of an arbitrary number of strings or par
 using [the RICHTEXT2 command](text-element.md#RICHTEXT2_gdlcommand) and [the RICHTEXT command](3d-text-elements.md#RICHTEXT_gdlcommand).
 Use [the "TEXTBLOCK_INFO" REQUEST](request-options.md#TEXTBLOCK_INFO_gdlrequest) to obtain information on the calculated width and height of a textblock.
 
-`name:`name of the textblock, string type value.
+<code><b>name: </b></code>name of the textblock, string type value.
 
-`width:`textblock width in mm or m in model space, if 0 it is calculated automatically.
+<code><b>width: </b></code>textblock width in mm or m in model space, if 0 it is calculated automatically.
 
-`anchor:`code of the position point in the text.
+<code><b>anchor: </b></code>code of the position point in the text.
 
 ![](../../assets/gdl-img/Attributes_anchor.svg)
 
-`angle:`rotation angle of the textblock in degrees.
+<code><b>angle: </b></code>rotation angle of the textblock in degrees.
 
-`width_factor:`Character widths defined by the actual style will be multiplied by this number.
+<code><b>width&#95;factor: </b></code>Character widths defined by the actual style will be multiplied by this number.
 
-`charspace_factor:`The horizontal distance between two characters will be multiplied by this number.
+<code><b>charspace&#95;factor: </b></code>The horizontal distance between two characters will be multiplied by this number.
 
-`fixed_height:`Possible values:
+<code><b>fixed&#95;height: </b></code>Possible values:
 
 `1:`the placed TEXTBLOCK will be scale-independent and all specified length type parameters will mean millimeters,
 
 `0:`the placed TEXTBLOCK will be scale-dependent and all specified length type parameters will mean meters in model space.
 
-`string_expri:`means paragraph name if it was previously defined, simple string otherwise (with default paragraph parameters).
+<code><b>string&#95;expri: </b></code>means paragraph name if it was previously defined, simple string otherwise (with default paragraph parameters).
 
 <a id="TEXTBLOCK__gdlcommand"></a>
 
@@ -881,9 +881,9 @@ TEXTBLOCK_ name width, anchor, angle, width_factor, charspace_factor, fixed_heig
 Similar to [the TEXTBLOCK command](#TEXTBLOCK_gdlcommand).
 The meaning of all the parameters are the same, with the following additions:
 
-`expr_i:`paragraph names can be either string or integer types within one textblock.
+<code><b>expr&#95;i: </b></code>paragraph names can be either string or integer types within one textblock.
 
-`n:`number of listed expr_i names
+<code><b>n: </b></code>number of listed expr_i names
 
 <a id="AdditionalData_section"></a>
 

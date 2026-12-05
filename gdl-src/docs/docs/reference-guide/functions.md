@@ -284,7 +284,7 @@ REQ (parameter_string)
 Asks the current state of the program. Its parameter - the question - is a string. The GDL interpreter answers with a numeric value.
 If it does not understand the question, the answer is negative.
 
-`parameter_string:`question string, one of the following:
+<code><b>parameter&#95;string: </b></code>question string, one of the following:
 
 `"GDL_version":`version number of the GDL compiler/interpreter. Warning: it is not the same as the Archicad version.
 
@@ -406,13 +406,13 @@ Parameter and migration scripts should not use LIBRARYGLOBAL values, the current
 
 Returns 1 if successful, 0 otherwise.
 
-`object_name:`name of library global object. Must be a string constant.
+<code><b>object&#95;name: </b></code>name of library global object. Must be a string constant.
 Warning: If string variables or parameters are used as object names, then the 2d and 3d view of objects querying
 this library global object will not refresh automatically.
 
-`parameter:`name of requested parameter.
+<code><b>parameter: </b></code>name of requested parameter.
 
-`value:`filled with the requested parameter value.
+<code><b>value: </b></code>filled with the requested parameter value.
 
 **Example:**
 
@@ -478,9 +478,9 @@ Formatting is specified by format_string which can either be a variable or a str
 If the format is empty, the output is formatted as meters, with an accuracy of three decimals (displaying 0s).
 If the extra accuracy flags are set in the format_string, the STR{2} function will return the corresponding extra accuracy string in the 3rd parameter.
 
-`format_string:`"%[0 or more flags][field_width][.precision] conv_spec"
+<code><b>format&#95;string: </b></code>"%[0 or more flags][field_width][.precision] conv_spec"
 
-`flags:`(for m, mm, cm, dm, e, df, di, sqm, sqcm, sqf, sqi, dd, gr, rad, cum, l, cucm, cumm, cuf, cui, cuy, gal):
+<code><b>flags: </b></code>(for m, mm, cm, dm, e, df, di, sqm, sqcm, sqf, sqi, dd, gr, rad, cum, l, cucm, cumm, cuf, cui, cuy, gal):
 
 `(none):`right justify (default),
 
@@ -525,11 +525,11 @@ display 0 inches before fractions, effective if the '0' flag is not specified (f
 
 `j3:`display 0 inches before fractions (1'-0 3/4"), effective when value is at least 1 foot
 
-`field_width:`unsigned decimal integer, the minimum number of characters to generate.
+<code><b>field&#95;width: </b></code>unsigned decimal integer, the minimum number of characters to generate.
 
-`precision:`unsigned decimal integer, the number of fraction digits to generate.
+<code><b>precision: </b></code>unsigned decimal integer, the number of fraction digits to generate.
 
-`conv_spec:`(conversion specifier):
+<code><b>conv&#95;spec: </b></code>(conversion specifier):
 
 `e:`exponential format (meter),
 
@@ -669,15 +669,15 @@ SPLIT (string, format, variable1 [, variable2, ..., variablen])
 Splits the string parameter according to the format in one or more numeric or string parts.
 The split process stops when the first non-matching part is encountered. Returns the number of successfully read values (integer).
 
-`string:`the string to be split.
+<code><b>string: </b></code>the string to be split.
 
-`format:`
+<code><b>format: </b></code>
 any combination of constant strings, %s, %n and %^n -s.
 Parts in the string must fit the constant strings, %s denotes any string value delimited by spaces or tabs,
 while %n or %^n denotes any numeric value. If the '^' flag is present, current system settings for decimal separator and
 digit grouping characters are taken into consideration when matching the actual numerical value.
 
-`variablei:`names of the variables to store the split string parts.
+<code><b>variablei: </b></code>names of the variables to store the split string parts.
 
 **Example:**
 
@@ -740,7 +740,7 @@ If the first string doesn’t contain the second one, the function returns 0.
 
 Note: In case `string_expression2` is an empty string, the function returns 1.
 
-`case_insensitivity:`
+<code><b>case&#95;insensitivity: </b></code>
 
 `0 or not set:`Case sensitive
 

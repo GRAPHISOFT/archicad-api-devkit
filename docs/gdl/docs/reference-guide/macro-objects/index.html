@@ -9880,7 +9880,7 @@ The parameters A and B are generally used for resizing objects.</p>
     PARAMETERS [ALL][name1=value1, ..., namen=valuen][[,]
     RETURNED_PARAMETERS r1, r2, ...]
 </code></pre>
-<p><code>macro_name_string:</code>string, the name of an existing library part</p>
+<p><code><b>macro&#95;name&#95;string: </b></code>string, the name of an existing library part</p>
 <p>Macro names cannot be longer than 31 characters.
 Macro names can be string constants, string variables or parameters. String operations cannot be used with a macro call as a macro name.
 Warning: If string variables or parameters are used as macro names, the called macro may not be included in the archive project.
@@ -9889,18 +9889,18 @@ The macro name must be put between quotation marks (",',`,´,”,’,“,‘), u
 i.e., it begins with a letter or a '<em>' or '~' character and contains only letters, numbers and the '</em>' and '~' characters.
 Otherwise, the quotation marks used in <a href="#CALL_gdlcommand">the CALL command</a> must be the same at the beginning and at the end,
 and should be different from any character of the macro name. Macro name itself also can be used as a command, without the CALL keyword.</p>
-<p><code>PARAMETERS:</code>the actual parameter list of the macro can follow</p>
+<p><code><b>PARAMETERS: </b></code>the actual parameter list of the macro can follow</p>
 <p>The parameter names of the called macro can be listed in any sequence, with both an '=' sign and an actual value for each.
 You can use string type expressions here, but only give a string value to string type parameters of the called macro.
 Array parameters have to be given full array values.
 If a parameter name in the parameter list cannot be found in the called macro, you will get an error message.
 Parameters of the called macro that are not listed in the macro call will be given their original default values
 as defined in the library part called as a macro.</p>
-<p><code>ALL:</code>all parameters of the caller are passed to the macro</p>
+<p><code><b>ALL: </b></code>all parameters of the caller are passed to the macro</p>
 <p>If this keyword is present, there is no need to specify the parameters one by one.
 For a parameter of the macro which cannot be found in the caller, the default value will be used.
 If parameter values are specified one by one, they will override the values coming from the caller or parameters of the called macro left to be default.</p>
-<p><code>RETURNED_PARAMETERS:</code>a variable list can follow to collect the returned parameters of the macro</p>
+<p><code><b>RETURNED&#95;PARAMETERS: </b></code>a variable list can follow to collect the returned parameters of the macro</p>
 <p>At the caller’s side, returned values can be collected using the RETURNED_PARAMETERS keyword followed by a variable list.
 The returned values will be stored in these variables in the order they are returned in the called macro.
 The number and the type of the variables specified in the caller and those returned in the macro must match.

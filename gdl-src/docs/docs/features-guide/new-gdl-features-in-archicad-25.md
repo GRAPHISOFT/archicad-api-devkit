@@ -16,16 +16,16 @@ Built-in properties and built-in component properties can be requested using a f
 
 A series of new property REQUESTs are introduced in ARCHICAD 25. In contrast with `Properties_Of_Parent`, `Component_Properties_Of_Parent` requests, these variations can return the newly introduced built-in properties too, and provide better organized property tree.
 
-- `REQUEST("Property_Tree_Of_Parent")` for property of parent element.
-- `REQUEST("Component_Property_Tree_Of_Parent")` for property of component of parent element.
+- <code>REQUEST("<a href="../reference-guide/request-options.md#PROPERTY&#95;TREE&#95;OF&#95;PARENT&#95;request" rel="noopener" target="&#95;blank">Property&#95;Tree&#95;Of&#95;Parent</a>")</code> for property of parent element.
+- <code>REQUEST("<a href="../reference-guide/request-options.md#COMPONENT&#95;PROPERTY&#95;TREE&#95;OF&#95;PARENT&#95;request" rel="noopener" target="&#95;blank">Component&#95;Property&#95;Tree&#95;Of&#95;Parent</a>")</code> for property of component of parent element.
 
 ### New Global Variables
 
 New global variables have been added to support the newly introduced Survey Point of the project and to enhance label capabilities by geometry information of parent elements. Please, refer to each global for the exact environmental information.
 
-- `SYMB_POS_FROM_SURVEY_POINT` defines calculated coordinates of the object’s position relative to the Survey Point of the project. Applied for objects.
-- `LABEL_ASSOC_ELEM_GEOMETRY` defines reference line of the associated walls. Applied for labels.
-- `STAIR_BREAKMARK_GEOMETRY` defines geometry of the breakmarks. Applied for labels placed on stairs.
+- <code><a href="../reference-guide/general-object-parameters.md#SYMB&#95;POS&#95;FROM&#95;SURVEY&#95;POINT&#95;gdlglobal" rel="noopener" target="&#95;blank">SYMB&#95;POS&#95;FROM&#95;SURVEY&#95;POINT</a></code> defines calculated coordinates of the object’s position relative to the Survey Point of the project. Applied for objects.
+- <code><a href="../reference-guide/label-parameters.md#LABEL&#95;ASSOC&#95;ELEM&#95;GEOMETRY&#95;gdlglobal" rel="noopener" target="&#95;blank">LABEL&#95;ASSOC&#95;ELEM&#95;GEOMETRY</a></code> defines reference line of the associated walls. Applied for labels.
+- <code><a href="../reference-guide/stair-parameters.md#STAIR&#95;BREAKMARK&#95;GEOMETRY&#95;gdlglobal" rel="noopener" target="&#95;blank">STAIR&#95;BREAKMARK&#95;GEOMETRY</a></code> defines geometry of the breakmarks. Applied for labels placed on stairs.
 
 ### New localizable container called Library Package
 

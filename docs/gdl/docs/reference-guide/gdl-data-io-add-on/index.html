@@ -9970,9 +9970,9 @@ If the database file is to be opened for reading and the file does not exist, an
 <p>Its return value is a positive integer that will identify the specific database.
 This value will be the database’s future reference number.</p>
 <p>If the database is opened before open command, it will generate a channel number only.</p>
-<p><code>filter:</code>the internal name of the Add-On, in this case "DATA"</p>
-<p><code>filename:</code>the name of the database file to be opened</p>
-<p><code>paramstring:</code>add-on specific parameter, contains separator characters and file opening mode parameters</p>
+<p><code><b>filter: </b></code>the internal name of the Add-On, in this case "DATA"</p>
+<p><code><b>filename: </b></code>the name of the database file to be opened</p>
+<p><code><b>paramstring: </b></code>add-on specific parameter, contains separator characters and file opening mode parameters</p>
 <p>The paramstring may contain the following:</p>
 <p><code>SEPARATOR:</code>
 after the keyword between single quotation marks ('') you can define a character that you want to use
@@ -10020,12 +10020,12 @@ The return value is the number of successfully read values.</p>
 <p>If there are more parameters than values, the parameters without corresponding values will be set to zero.
 In case of empty columns (i.e. if there is nothing between the separator characters) the parameters will be set to zero.</p>
 <p>If it finds no record it returns (-1).</p>
-<p><code>channel:</code>channel value, used to identify the connection.</p>
-<p><code>recordID:</code>key value (numeric or string).</p>
-<p><code>fieldID:</code>
+<p><code><b>channel: </b></code>channel value, used to identify the connection.</p>
+<p><code><b>recordID: </b></code>key value (numeric or string).</p>
+<p><code><b>fieldID: </b></code>
 the column number in the given record (the smallest number,
 1 refers to the item after the key value).</p>
-<p><code>vari:</code>variables to receive the read record items.</p>
+<p><code><b>vari: </b></code>variables to receive the read record items.</p>
 <p><strong>Example:</strong></p>
 <pre><code>! input of three values from the first column of the first row
 nr = INPUT (ch1, &quot;key1&quot;, 1, v1, v2, v3)
@@ -10041,9 +10041,9 @@ There has to be at least one expression.</p>
 <p>In case of deletion the record belonging to the given key value is removed from the database.
 The expression values are ignored, however at least one should be specified.</p>
 <p>Modifying data files loaded with the library is only enabled in the parameter, user interface and property scripts.</p>
-<p><code>recordID:</code>key value (numeric or string)</p>
-<p><code>fieldID:</code>flag: specify 0 (or &lt;= 0) to delete a record, specify 1 (or &gt; 0) to create or modify a record</p>
-<p><code>expri:</code>new item values of the found or new record. In case of deletion these values are ignored</p>
+<p><code><b>recordID: </b></code>key value (numeric or string)</p>
+<p><code><b>fieldID: </b></code>flag: specify 0 (or &lt;= 0) to delete a record, specify 1 (or &gt; 0) to create or modify a record</p>
+<p><code><b>expri: </b></code>new item values of the found or new record. In case of deletion these values are ignored</p>
 <p><strong>Example:</strong></p>
 <pre><code>string = &quot;Date: 19.01.1996&quot;
 a = 1.5
@@ -10055,7 +10055,7 @@ OUTPUT ch2, &quot;keyB&quot;, 1, a, string
 <h2 id="closing-database">Closing Database</h2>
 <pre><code>CLOSE channel
 </code></pre>
-<p><code>channel:</code>channel value</p>
+<p><code><b>channel: </b></code>channel value</p>
 <p>Closes the database identified by the channel value.</p>
 
 

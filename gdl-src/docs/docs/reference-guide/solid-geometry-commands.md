@@ -178,23 +178,23 @@ ISECTGROUP{2} (g_expr1, g_expr2, edgeColor, materialId, materialColor [, operati
 ISECTGROUP{3} (g_expr1, g_expr2, edgeColor, materialId, materialColor [, operationStatus])
 ```
 
-`g_expr1:`identifier of the base group.
+<code><b>g&#95;expr1: </b></code>identifier of the base group.
 
-`g_expr2:`identifier of the tool group.
+<code><b>g&#95;expr2: </b></code>identifier of the tool group.
 
-`edgeColor:`the color of the new edge when it differs from 0.
+<code><b>edgeColor: </b></code>the color of the new edge when it differs from 0.
 
-`materialId:`the material of the new face when it differs from 0.
+<code><b>materialId: </b></code>the material of the new face when it differs from 0.
 
-`materialColor:`the color of the new face when the materialId is 0 and it differs from 0.
+<code><b>materialColor: </b></code>the color of the new face when the materialId is 0 and it differs from 0.
 
-`operationStatus:`status control of the operation.
+<code><b>operationStatus: </b></code>status control of the operation.
 
-`operationStatus = j<sub>1</sub> + 2*j<sub>2</sub>`, where each j can be 0 or 1.
+<code>operationStatus = j<sub>1</sub> + 2&#42;j<sub>2</sub></code>, where each j can be 0 or 1.
 
-`j<sub>1</sub>:`generated new edges will be invisible.
+<code>j<sub>1</sub>: </code>generated new edges will be invisible.
 
-`j<sub>2</sub>:`cut polygons of the result inherit material and texture projection from the corresponding polygons of the tool group.
+<code>j<sub>2</sub>: </code>cut polygons of the result inherit material and texture projection from the corresponding polygons of the tool group.
 
 <a id="ISECTLINES_gdlcommand"></a>
 
@@ -296,13 +296,13 @@ SWEEPGROUP{3} (g_expr, x, y, z, edgeColor, materialId, materialColor, method)
 
 This version adds a new method selection to SWEEPGROUP{2} and works for surface models also.
 
-`edgeColor:`the color of the new edge when it differs from 0.
+<code><b>edgeColor: </b></code>the color of the new edge when it differs from 0.
 
-`materialId:`the material of the new face when it differs from 0.
+<code><b>materialId: </b></code>the material of the new face when it differs from 0.
 
-`materialColor:`the color of the new face when the materialId is 0 and it differs from 0.
+<code><b>materialColor: </b></code>the color of the new face when the materialId is 0 and it differs from 0.
 
-`method:`controls the ending shape of the resulting body.
+<code><b>method: </b></code>controls the ending shape of the resulting body.
 
 `0:`same as SWEEPGROUP{2}, both ends come from the originating body,
 
@@ -314,11 +314,11 @@ SWEEPGROUP{4} (g_expr, x, y, z, edgeColor, materialId, materialColor, method, st
 
 This version adds a new status parameter to SWEEPGROUP{3}.
 
-`status:`Controls attributes of the result.
+<code><b>status: </b></code>Controls attributes of the result.
 
-`status = 2*j<sub>2</sub>`, where each j can be 0 or 1.
+<code>status = 2&#42;j<sub>2</sub></code>, where each j can be 0 or 1.
 
-`j<sub>2</sub>:`Keep per-polygon texture mapping parameters on the sweeped result (see [the PGON command](primitive-elements.md#PGON_gdlcommand) for details).
+<code>j<sub>2</sub>: </code>Keep per-polygon texture mapping parameters on the sweeped result (see [the PGON command](primitive-elements.md#PGON_gdlcommand) for details).
 
 ```
 SWEEPGROUP{5} (g_expr, x, y, z, edgeColor, materialId, materialColor, method, status)
@@ -353,18 +353,18 @@ CREATEGROUPWITHMATERIAL (g_expr, repl_directive, pen, material)
 
 Returns a group that is created by replacing all pens and/or materials in group g_expr.
 
-`g_expr:`group expression identifying the base group.
+<code><b>g&#95;expr: </b></code>group expression identifying the base group.
 
-`repl_directive:`
+<code><b>repl&#95;directive: </b></code>
 
-`repl_directive = j<sub>1</sub> + 2*j<sub>2</sub> + 4*j<sub>3</sub> + 8*j<sub>4</sub>`, where each j can be 0 or 1.
+<code>repl&#95;directive = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 8&#42;j<sub>4</sub></code>, where each j can be 0 or 1.
 
-`j<sub>1</sub>:`replace pen,
+<code>j<sub>1</sub>: </code>replace pen,
 
-`j<sub>2</sub>:`replace material,
+<code>j<sub>2</sub>: </code>replace material,
 
-`j<sub>4</sub>:`make edges invisible.
+<code>j<sub>4</sub>: </code>make edges invisible.
 
-`pen:` replacement pen index.
+<code><b>pen: </b></code> replacement pen index.
 
-`material:`replacement material index.
+<code><b>material: </b></code>replacement material index.

@@ -33,39 +33,39 @@ VALUES "profile_parameter_name" [[,] PROFILETYPES_MASK profile_types], value_def
 
 Defines a value restriction for a parameter (except dictionary types). The command has a special syntax for fill type and profile type parameters. If used on an array parameter, the restriction will be applied to all items individually.
 
-`parameter_name:`name of an existing parameter
+<code><b>parameter&#95;name: </b></code>name of an existing parameter
 
-`fill_parameter_name:`name of an existing fillpattern type parameter
+<code><b>fill&#95;parameter&#95;name: </b></code>name of an existing fillpattern type parameter
 
-`fill_types:`
+<code><b>fill&#95;types: </b></code>
 
-`fill_types = j<sub>1</sub> + 2*j<sub>2</sub> + 4*j<sub>3</sub>`, where each j can be 0 or 1.
+<code>fill&#95;types = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub></code>, where each j can be 0 or 1.
 
-`j<sub>1</sub>:`cut fills,
+<code>j<sub>1</sub>: </code>cut fills,
 
-`j<sub>2</sub>:`cover fills,
+<code>j<sub>2</sub>: </code>cover fills,
 
-`j<sub>3</sub>:`drafting fills.
+<code>j<sub>3</sub>: </code>drafting fills.
 
 Can be used for fill-pattern type parameters only.
 The fill popup for this parameter will contain only those types of fills which are specified by the bits set to 1.
 Default is all fills (0).
 
-`profile_parameter_name:`name of an existing profile type parameter
+<code><b>profile&#95;parameter&#95;name: </b></code>name of an existing profile type parameter
 
-`profile_types:`
+<code><b>profile&#95;types: </b></code>
 
-`profile_types = j<sub>1</sub> + 2*j<sub>2</sub> + 4*j<sub>3</sub> + 8*j<sub>4</sub> + 16*j<sub>5</sub>`, where each j can be 0 or 1.
+<code>profile&#95;types = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 8&#42;j<sub>4</sub> + 16&#42;j<sub>5</sub></code>, where each j can be 0 or 1.
 
-`j<sub>1</sub>:`wall,
+<code>j<sub>1</sub>: </code>wall,
 
-`j<sub>2</sub>:`beam,
+<code>j<sub>2</sub>: </code>beam,
 
-`j<sub>3</sub>:`column,
+<code>j<sub>3</sub>: </code>column,
 
-`j<sub>4</sub>:`handrail,
+<code>j<sub>4</sub>: </code>handrail,
 
-`j<sub>5</sub>:`other.
+<code>j<sub>5</sub>: </code>other.
 
 Can be set for profile type parameters only.
 The value list for any profile type parameter includes all existing profiles of the planfile automatically, no individual VALUES definition is needed.
@@ -73,7 +73,7 @@ Using VALUES without masking (0) has the exact same result.
 Using VALUES with masking can filter the value list, leaving only the corresponding profiles of the bits set to 1.
 Individual profile indexes can be listed as regular value definitions as well.
 
-`value_definitioni:`value definition, can be:
+<code><b>value&#95;definitioni: </b></code>value definition, can be:
 
 `expression:`numerical or string expression, or
 
@@ -106,14 +106,14 @@ VALUES{2} "parameter_name" [,]num_values_array1, descriptions_array1
             [, num_values_array2, descriptions_array2, ...]
 ```
 
-`parameter_name:`name of an existing angle, length, real, or integer type parameter
+<code><b>parameter&#95;name: </b></code>name of an existing angle, length, real, or integer type parameter
 
-`num_expressioni, num_values_arrayi:`
+<code><b>num&#95;expressioni, num&#95;values&#95;arrayi: </b></code>
 simple value definition for a numerical parameter, or array expression containing multiple numerical values.
 
 If num_expression1 has an explicit '+' sign, the ',' after the parameter name must be added.
 
-`descriptioni, descriptions_arrayi:`description string of the numerical value i, or array expression containing multiple description strings of
+<code><b>descriptioni, descriptions&#95;arrayi: </b></code>description string of the numerical value i, or array expression containing multiple description strings of
 the values defined by num_values_arrayi (array dimensions must match). Available only for VALUES{2}
 
 **Example 1:
@@ -161,9 +161,9 @@ PARAMETERS name1 = expression1 [,
         namen = expressionn]
 ```
 
-`namei:`the name of the parameter.
+<code><b>namei: </b></code>the name of the parameter.
 
-`expressioni:`the new value of the parameter.
+<code><b>expressioni: </b></code>the new value of the parameter.
 
 Using this command, the parameter values of a Library Part can be modified by the Parameter Script.
 
@@ -183,7 +183,7 @@ LOCK "name1" [, "name2", ..., "namen"]
 Locks the named parameter(s) in the settings dialog box.
 A locked parameter will appear grayed in the dialog box and its value cannot be modified by the user.
 
-`namen:`string expression, name of the parameter to be locked.
+<code><b>namen: </b></code>string expression, name of the parameter to be locked.
 
 Compatibility: starting from Archicad 22, the locking/hiding of selected Archicad interface controls is extended.
 
@@ -210,7 +210,7 @@ HIDEPARAMETER "name1" [, "name2", ..., "namen"]
 Hides the named parameter(s) and its child parameters in the settings dialog box.
 A parameter hidden using this command in the parameter script will automatically disappear from the parameter list.
 
-`namen:`string expression, name of the parameter to be hidden.
+<code><b>namen: </b></code>string expression, name of the parameter to be hidden.
 
 Compatibility: starting from Archicad 22, the locking/hiding of selected Archicad interface controls is extended. For details, see [the LOCK command](#LOCK_gdlcommand).
 

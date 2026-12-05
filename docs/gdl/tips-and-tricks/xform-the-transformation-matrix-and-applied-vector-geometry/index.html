@@ -10028,19 +10028,19 @@ With <a href="../../docs/reference-guide/3d-transformations/#XFORM_gdlcommand">X
         0,      1,      0,      2,
         0,      0,      1,      3
 </code></pre>
-<p><strong><code>MUL 2, 3, 4</code></strong>:</p>
+<p><strong><code>MUL <span style="color: blue;">2</span>, <span style="color: red;">3</span>, <span style="color: green;">4</span></code></strong>:</p>
 <pre><code>    XFORM   2,      0,      0,      0,
         0,      3,      0,      0,
         0,      0,      4,      0
 </code></pre>
-<p><strong><code>ADD 1, 2, 3  
-MUL 2, 3, 4</code></strong>:</p>
+<p><strong><code>ADD 1, 2, 3<br/>
+MUL <span style="color: blue;">2</span>, <span style="color: red;">3</span>, <span style="color: green;">4</span></code></strong>:</p>
 <pre><code>    XFORM   2,      0,      0,      1,
         0,      3,      0,      2,
         0,      0,      4,      3
 </code></pre>
 <p>but order is important!<br />
-<strong><code>MUL 2, 3, 4  
+<strong><code>MUL <span style="color: blue;">2</span>, <span style="color: red;">3</span>, <span style="color: green;">4</span><br/>
 ADD 1, 2, 3</code></strong>:</p>
 <pre><code>    XFORM   2,      0,      0,      2,
         0,      3,      0,      6,

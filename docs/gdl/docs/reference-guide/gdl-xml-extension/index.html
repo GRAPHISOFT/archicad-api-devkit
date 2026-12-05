@@ -9940,10 +9940,10 @@ by the GetLastError instruction of <a href="../file-operations/#INPUT_gdlcommand
 <h2 id="opening-an-xml-document">Opening an XML Document</h2>
 <pre><code>channel = OPEN (filter, filename, parameter_string)
 </code></pre>
-<p><code>filter:</code>file extension. This should be 'XML'.</p>
-<p><code>filename:</code>name and path of the file to open (or create), or an identifier name if the file is opened through a dialog box and the
+<p><code><b>filter: </b></code>file extension. This should be 'XML'.</p>
+<p><code><b>filename: </b></code>name and path of the file to open (or create), or an identifier name if the file is opened through a dialog box and the
 file’s location is given by the user.</p>
-<p><code>parameter_string:</code>a sequence of character flags that determine the open-mode:</p>
+<p><code><b>parameter&#95;string: </b></code>a sequence of character flags that determine the open-mode:</p>
 <p><code>'r':</code>open in read-only mode. In general only <a href="../file-operations/#INPUT_gdlcommand">the INPUT command</a> can be used.</p>
 <p><code>'e':</code>entity references are not translated into text nodes in the tree.
 Without this flag there are no entity-references in the document structure.</p>
@@ -9959,7 +9959,7 @@ In later runs it will be associated with the identifier given in the filename pa
 (If the identifier is already associated to a file, the dialog box will not be opened to the user.)</p>
 <p><code>'f':</code>the filename parameter contains a full path.</p>
 <p><code>'l':</code>the file is in the loaded library parts. Opening data file from the loaded library for reading is possible from all scripts, but writing is only enabled in the parameter, user interface and property scripts.</p>
-<p><code>channel:</code>used to identify the connection in subsequent I/O commands.</p>
+<p><code><b>channel: </b></code>used to identify the connection in subsequent I/O commands.</p>
 <p>If you want to open an existing XML file for modification,
 then none of the 'r', 'n' and 'w' flags must be set in the parameter string.
 Only one of the 'd', 'f' and 'l' flags should be set.
@@ -9973,10 +9973,10 @@ The descriptor is in fact a 32 bit identification number whose value has no inte
 The position it refers to can be changed as we move from one node in the tree to another.</p>
 <pre><code>n = INPUT (ch, recordID, fieldID, var1, var2, ...)
 </code></pre>
-<p><code>ch:</code>channel returned by <a href="../file-operations/#OPEN_gdlcommand">the OPEN command</a>.</p>
-<p><code>recordID:</code>instruction name plus parameters.</p>
-<p><code>fieldID:</code>usually a position descriptor.</p>
-<p><code>var1, var2, ...:</code>optional list of variables receiving returned data.</p>
+<p><code><b>ch: </b></code>channel returned by <a href="../file-operations/#OPEN_gdlcommand">the OPEN command</a>.</p>
+<p><code><b>recordID: </b></code>instruction name plus parameters.</p>
+<p><code><b>fieldID: </b></code>usually a position descriptor.</p>
+<p><code><b>var1, var2, ...: </b></code>optional list of variables receiving returned data.</p>
 <p>INPUT instructions:</p>
 <ul>
 <li><strong>GetLastError:</strong> retrieve the result of the last operation</li>
@@ -10077,10 +10077,10 @@ The position it refers to can be changed as we move from one node in the tree to
 <h2 id="modifying-an-xml-document">Modifying an XML Document</h2>
 <pre><code>OUTPUT ch, recordID, fieldID, var1, var2, ...
 </code></pre>
-<p><code>ch:</code>channel returned by <a href="../file-operations/#OPEN_gdlcommand">the OPEN command</a>.</p>
-<p><code>recordID:</code>instruction name plus parameters.</p>
-<p><code>fieldID:</code>usually a position descriptor.</p>
-<p><code>var1, var2, ...:</code>additional input data.</p>
+<p><code><b>ch: </b></code>channel returned by <a href="../file-operations/#OPEN_gdlcommand">the OPEN command</a>.</p>
+<p><code><b>recordID: </b></code>instruction name plus parameters.</p>
+<p><code><b>fieldID: </b></code>usually a position descriptor.</p>
+<p><code><b>var1, var2, ...: </b></code>additional input data.</p>
 <p>OUTPUT instructions:</p>
 <p>Most of the OUTPUT instructions are invalid for files opened in read-only mode.</p>
 <p>This instruction can be called even if the file was opened in read-only mode.

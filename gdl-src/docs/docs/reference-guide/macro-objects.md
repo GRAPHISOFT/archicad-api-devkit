@@ -26,7 +26,7 @@ CALL macro_name_string [,]
     RETURNED_PARAMETERS r1, r2, ...]
 ```
 
-`macro_name_string:`string, the name of an existing library part
+<code><b>macro&#95;name&#95;string: </b></code>string, the name of an existing library part
 
 Macro names cannot be longer than 31 characters.
 Macro names can be string constants, string variables or parameters. String operations cannot be used with a macro call as a macro name.
@@ -37,7 +37,7 @@ i.e., it begins with a letter or a '_' or '~' character and contains only letter
 Otherwise, the quotation marks used in [the CALL command](#CALL_gdlcommand) must be the same at the beginning and at the end,
 and should be different from any character of the macro name. Macro name itself also can be used as a command, without the CALL keyword.
 
-`PARAMETERS:`the actual parameter list of the macro can follow
+<code><b>PARAMETERS: </b></code>the actual parameter list of the macro can follow
 
 The parameter names of the called macro can be listed in any sequence, with both an '=' sign and an actual value for each.
 You can use string type expressions here, but only give a string value to string type parameters of the called macro.
@@ -46,13 +46,13 @@ If a parameter name in the parameter list cannot be found in the called macro, y
 Parameters of the called macro that are not listed in the macro call will be given their original default values
 as defined in the library part called as a macro.
 
-`ALL:`all parameters of the caller are passed to the macro
+<code><b>ALL: </b></code>all parameters of the caller are passed to the macro
 
 If this keyword is present, there is no need to specify the parameters one by one.
 For a parameter of the macro which cannot be found in the caller, the default value will be used.
 If parameter values are specified one by one, they will override the values coming from the caller or parameters of the called macro left to be default.
 
-`RETURNED_PARAMETERS:`a variable list can follow to collect the returned parameters of the macro
+<code><b>RETURNED&#95;PARAMETERS: </b></code>a variable list can follow to collect the returned parameters of the macro
 
 At the caller’s side, returned values can be collected using the RETURNED_PARAMETERS keyword followed by a variable list.
 The returned values will be stored in these variables in the order they are returned in the called macro.

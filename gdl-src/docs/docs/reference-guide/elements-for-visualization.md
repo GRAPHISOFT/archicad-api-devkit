@@ -28,7 +28,7 @@ The distance_falloff parameter controls the decrease in intensity depending on t
 
 GDL transformations affect only the starting point and the direction of the light.
 
-`shadow:`controls the light’s shadow casting.
+<code><b>shadow: </b></code>controls the light’s shadow casting.
 
 `0:`light casts no shadows,
 
@@ -116,15 +116,15 @@ Other pictures can only be stored in library parts when saving the project or se
 Indexed picture reference cannot be used in the MASTER_GDL script when attributes are merged into the current attribute set.
 The image is fitted on a rectangle treated as a RECT in any other 3D projection method.
 
-`mask:`alpha + distortion
+<code><b>mask: </b></code>alpha + distortion
 
-`alpha:`alpha channel control.
+<code><b>alpha: </b></code>alpha channel control.
 
 `0:`do not use alpha channel; picture is a rectangle,
 
 `1:`use alpha channel; parts of the picture may be transparent.
 
-`distortion:`distortion control.
+<code><b>distortion: </b></code>distortion control.
 
 `0:`fit the picture into the given rectangle,
 

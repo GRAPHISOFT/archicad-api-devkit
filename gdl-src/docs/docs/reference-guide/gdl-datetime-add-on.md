@@ -29,11 +29,11 @@ channel = OPEN (filter, filename, paramstring)
 Its return value is a positive integer that will identify the opened channel. This value will become the channel’s future reference number.
 The paramstring can contain specifiers and other characters.
 
-`filter:`the internal name of the Add-On, in this case "DateTime"
+<code><b>filter: </b></code>the internal name of the Add-On, in this case "DateTime"
 
-`filename:`unused (there is no need to open any file to get the system date and time)
+<code><b>filename: </b></code>unused (there is no need to open any file to get the system date and time)
 
-`paramstring:`add-on specific parameter, contains the desired output format of the date and time
+<code><b>paramstring: </b></code>add-on specific parameter, contains the desired output format of the date and time
 
 The specifiers are replaced with date and time values as follows:
 
@@ -106,9 +106,9 @@ The second and third parameters are unused (they can be empty strings or 0-s as 
 
 The return value is the number of successfully read values, in this case 1.
 
-`channel:`channel value, used to identify the connection.
+<code><b>channel: </b></code>channel value, used to identify the connection.
 
-`datetimestr:`string type value
+<code><b>datetimestr: </b></code>string type value
 
 ## Closing Channel
 

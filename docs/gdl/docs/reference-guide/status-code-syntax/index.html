@@ -9797,14 +9797,14 @@
 
 
 <h1 id="status-code-syntax">Status Code Syntax</h1>
-<p><code>si:</code>The si number is a binary integer (between 0 and 127) or -1.</p>
-<p><code>si = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt; + 4*j&lt;sub&gt;3&lt;/sub&gt; + 8*j&lt;sub&gt;4&lt;/sub&gt; + 64*j&lt;sub&gt;7&lt;/sub&gt;[+ a_code]</code>, where each j can be 0 or 1.</p>
+<p><code><b>si: </b></code>The si number is a binary integer (between 0 and 127) or -1.</p>
+<p><code>si = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 8&#42;j<sub>4</sub> + 64&#42;j<sub>7</sub>[+ a&#95;code]</code>, where each j can be 0 or 1.</p>
 <p>The j1, j2, j3, j4 numbers represent whether the vertices and the sides are present (1) or omitted (0):</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>lower horizontal edge,</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>vertical edge,</p>
-<p><code>j&lt;sub&gt;3&lt;/sub&gt;:</code>upper horizontal edge,</p>
-<p><code>j&lt;sub&gt;4&lt;/sub&gt;:</code>side face,</p>
-<p><code>j&lt;sub&gt;7&lt;/sub&gt;:</code>special additional status value effective only when j2=1 and
+<p><code>j<sub>1</sub>: </code>lower horizontal edge,</p>
+<p><code>j<sub>2</sub>: </code>vertical edge,</p>
+<p><code>j<sub>3</sub>: </code>upper horizontal edge,</p>
+<p><code>j<sub>4</sub>: </code>side face,</p>
+<p><code>j<sub>7</sub>: </code>special additional status value effective only when j2=1 and
 controls the viewpoint dependent visibility of the current vertical edge,</p>
 <p><code>a_code:</code>additional status code (optional), which allows you to create segments and arcs in the polyline,</p>
 <p><code>j2=0</code>: the vertical edge is always invisible</p>

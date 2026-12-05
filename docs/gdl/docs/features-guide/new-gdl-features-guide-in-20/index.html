@@ -10080,44 +10080,44 @@
 <p>The biggest hit this year in GDL is the possibility to create and store exact NURBS geometries. A whole bunch of related commands will be available, see <a href="../../reference-guide/nurbs-primitive-elements/">here</a>. The main purpose of these commands is to enable the import of exact NURBS descriptions via the Rhino in add-on of ARCHICAD, without losing any of the geometric data in the process. The visualization still relies on tesselation, but the data will stay intact during the process. Of course, using these commands, it is possible to create NURBS geometries by direct coding as well.</p>
 <h3 id="new-versions-of-existing-commands-in-relations-with-nurbs">New versions of existing commands in relations with NURBS</h3>
 <ul>
-<li><strong><code>COOR{3}</code></strong>: The coordinate system of the projection body is included in the COOR{3} command itself, no need to define additional vertexes in the current BODY. Compatible with NURBS bodies (no non-NURBS primitives are needed to set up the texture coordinate system).</li>
-<li><strong><code>PROJECT2{4}</code></strong>: adds the possibility to define multiple cutting planes parallel to the X-Y plane, and to control the attributes of the cut and projected parts of the slices, including the line type, pens and fills, within one command.</li>
+<li><strong><code><a href="../reference-guide/primitive-elements.md#COOR3&#95;gdlcommand" rel="noopener" style="color: #529be5;" target="&#95;blank">COOR{3}</a></code></strong>: The coordinate system of the projection body is included in the COOR{3} command itself, no need to define additional vertexes in the current BODY. Compatible with NURBS bodies (no non-NURBS primitives are needed to set up the texture coordinate system).</li>
+<li><strong><code><a href="../reference-guide/3d-projections-in-2d.md#PROJECT24&#95;gdlcommand" rel="noopener" style="color: #529be5;" target="&#95;blank">PROJECT2{4}</a></code></strong>: adds the possibility to define multiple cutting planes parallel to the X-Y plane, and to control the attributes of the cut and projected parts of the slices, including the line type, pens and fills, within one command.</li>
 </ul>
 <p><em><strong>Note</strong>: the previous versions of <code>COOR</code> commands got deprecated.</em></p>
 <h3 id="new-global-variables">New Global Variables</h3>
 <ul>
-<li><strong><code>WALL_TEXTURE_WRAP</code></strong>: this array contains all data for correct texture alignment of wall-connected objects (wall ends, doors, windows)</li>
+<li><strong><code><a href="../reference-guide/wall-door-window-and-wall-end-parameters.md#WALL&#95;TEXTURE&#95;WRAP&#95;gdlglobal" rel="noopener" style="color: #529be5;" target="&#95;blank">WALL&#95;TEXTURE&#95;WRAP</a></code></strong>: this array contains all data for correct texture alignment of wall-connected objects (wall ends, doors, windows)</li>
 </ul>
 <h3 id="property-related-new-features">Property related new features</h3>
 <p>Instead of the existing Application Queries, a series of new <strong>Request Options</strong> are introduced in ARCHICAD 20:</p>
 <ul>
-<li><strong><code>REQUEST "Properties_Of_Parent"</code></strong>: Returns the properties of the parent object. All properties are returned in one array with the following form: ID, type, group, name. Can be used only in labels. Causes warning if used in parameter script.</li>
-<li><strong><code>REQUEST "Property_Value_Of_Parent"</code></strong>: Returns value array of the selected property. Can be used only in labels. Causes warning if used in parameter script.</li>
-<li><strong><code>REQUEST "Property_Name"</code></strong>: Returns the type, group and name of the selected property. Can be used only in labels. Causes warning if used in parameter script.</li>
+<li><strong><code><a href="../reference-guide/request-options.md#PROPERTIES&#95;OF&#95;PARENT&#95;request" style="color: #529be5;">REQUEST "Properties&#95;Of&#95;Parent"</a></code></strong>: Returns the properties of the parent object. All properties are returned in one array with the following form: ID, type, group, name. Can be used only in labels. Causes warning if used in parameter script.</li>
+<li><strong><code><a href="../reference-guide/request-options.md#PROPERTY&#95;VALUE&#95;OF&#95;PARENT&#95;request" style="color: #529be5;">REQUEST "Property&#95;Value&#95;Of&#95;Parent"</a></code></strong>: Returns value array of the selected property. Can be used only in labels. Causes warning if used in parameter script.</li>
+<li><strong><code><a href="../reference-guide/request-options.md#PROPERTY&#95;NAME&#95;request" style="color: #529be5;">REQUEST "Property&#95;Name"</a></code></strong>: Returns the type, group and name of the selected property. Can be used only in labels. Causes warning if used in parameter script.</li>
 </ul>
 <p>In addition, new <strong>User Interface commands</strong> were created to support the visualization of the above requests:</p>
 <ul>
-<li><code>UI_CUSTOM_POPUP_INFIELD</code> (and version {2} supporting string variable input): Generates a popup for a value list of a parameter defined in the User Interface script to avoid using the Parameter script. Suitable value lists which can not be requested in Parameter script.</li>
-<li><code>UI_CUSTOM_POPUP_LISTITEM</code> (and version {2} supporting string variable input): Generates a listitem with popup for a value list of a parameter defined in the User Interface script to avoid using the Parameter script. Suitable for value lists which can not be requested in Parameter script.</li>
+<li><code><strong><a href="../reference-guide/the-user-interface-script.md#UI&#95;CUSTOM&#95;POPUP&#95;INFIELD&#95;gdlcommand" style="color: #529be5;">UI&#95;CUSTOM&#95;POPUP&#95;INFIELD</a></strong></code> (and version {2} supporting string variable input): Generates a popup for a value list of a parameter defined in the User Interface script to avoid using the Parameter script. Suitable value lists which can not be requested in Parameter script.</li>
+<li><code><strong><a href="../reference-guide/the-user-interface-script.md#UI&#95;CUSTOM&#95;POPUP&#95;LISTITEM&#95;gdlcommand" style="color: #529be5;">UI&#95;CUSTOM&#95;POPUP&#95;LISTITEM</a></strong></code> (and version {2} supporting string variable input): Generates a listitem with popup for a value list of a parameter defined in the User Interface script to avoid using the Parameter script. Suitable for value lists which can not be requested in Parameter script.</li>
 </ul>
 <h3 id="additional-new-request-options">Additional new REQUEST Options</h3>
 <p>In addition to the above, here is a list of some more new requests:</p>
 <ul>
-<li><strong><code>REQUEST{3} "Sum_with_rounding"</code></strong>: Returns the sum of the numbers in <code>addends_array</code>, with rounding according to the “Calculate Totals by” project preference. This preference can be found in Project Preferences / Calculation Units and Rules.</li>
-<li><strong><code>REQUEST "AUTOTEXT_LIST"</code></strong>: Returns one AUTOTEXT array of the autotexts used in the project with the following triplets [“ID”, “Category”, Name”]. Causes warning if used in parameter script. Can be used only in UI script.</li>
-<li><strong><code>REQUEST "Configuration_number"</code></strong>: Returns the configuration number of the current ARCHICAD license. Causes warning if used in parameter script.</li>
+<li><strong><code><a href="../reference-guide/request-options.md#SUM&#95;WITH&#95;ROUNDING&#95;request" style="color: #529be5;">REQUEST{3} "Sum&#95;with&#95;rounding"</a></code></strong>: Returns the sum of the numbers in <code>addends_array</code>, with rounding according to the “Calculate Totals by” project preference. This preference can be found in Project Preferences / Calculation Units and Rules.</li>
+<li><strong><code><a href="../reference-guide/request-options.md#AUTOTEXT&#95;LIST&#95;request" style="color: #529be5;">REQUEST "AUTOTEXT&#95;LIST"</a></code></strong>: Returns one AUTOTEXT array of the autotexts used in the project with the following triplets [“ID”, “Category”, Name”]. Causes warning if used in parameter script. Can be used only in UI script.</li>
+<li><strong><code><a href="../reference-guide/request-options.md#CONFIGURATION&#95;NUMBER&#95;request" rel="noopener" style="color: #529be5;" target="&#95;blank">REQUEST "Configuration&#95;number"</a></code></strong>: Returns the configuration number of the current ARCHICAD license. Causes warning if used in parameter script.</li>
 </ul>
 <h3 id="additional-new-fix-named-optional-parameters">Additional new Fix Named Optional Parameters</h3>
 <p>The following parameters can be used to customize label frame and pointer connection:</p>
 <ul>
-<li><strong><code>ac_bDisableLabelFrameDisplay</code></strong>: enable/disable built-in rectangular frame display in connection with Pointer</li>
-<li><strong><code>ac_bCustomPointerConnection</code></strong>: set up custom connection points on a label head using special hotspots</li>
+<li><strong><code><a href="../reference-guide/fix-named-optional-parameters.md#AC&#95;BDISABLELABELFRAMEDISPLAY&#95;gdlglobal" style="color: #529be5;">ac&#95;bDisableLabelFrameDisplay</a></code></strong>: enable/disable built-in rectangular frame display in connection with Pointer</li>
+<li><strong><code><a href="../reference-guide/fix-named-optional-parameters.md#AC&#95;BCUSTOMPOINTERCONNECTION&#95;gdlglobal" style="color: #529be5;">ac&#95;bCustomPointerConnection</a></code></strong>: set up custom connection points on a label head using special hotspots</li>
 </ul>
 <h3 id="enhanced-gdl-commands">Enhanced GDL commands</h3>
 <ul>
-<li><strong><code>UI_RADIOBUTTON{2}</code></strong>: option to use the command with string expressions as well.</li>
-<li><strong><code>UI_INFIELD</code></strong>: new method <code>9</code> introduced to position popup arrow outside the drawing area (opposed to method 3).</li>
-<li><strong><code>STR{2}</code></strong>: new flag <code>*7</code> to return fractional part in extra accuracy string for inch-type formats (fi, ffi)</li>
+<li><strong><code><a href="../reference-guide/the-user-interface-script.md#UI&#95;RADIOBUTTON2&#95;gdlcommand" style="color: #529be5;">UI&#95;RADIOBUTTON{2}</a></code></strong>: option to use the command with string expressions as well.</li>
+<li><strong><code><a href="../reference-guide/the-user-interface-script.md#UI&#95;INFIELD4&#95;gdlcommand" style="color: #529be5;">UI&#95;INFIELD</a></code></strong>: new method <code>9</code> introduced to position popup arrow outside the drawing area (opposed to method 3).</li>
+<li><strong><code><a href="../reference-guide/functions.md#STR2&#95;gdlcommand" style="color: #529be5;">STR{2}</a></code></strong>: new flag <code>*7</code> to return fractional part in extra accuracy string for inch-type formats (fi, ffi)</li>
 </ul>
 <h3 id="deprecated-commands-and-functions">Deprecated commands and functions</h3>
 <p>Due to some of the new features of ARCHICAD 20, some of the existing commands got deprecated:</p>

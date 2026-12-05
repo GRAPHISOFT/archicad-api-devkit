@@ -9969,30 +9969,30 @@ values can be defined as strings using the VALUES{2} command.</p>
             [, value_definition2, ...]
 </code></pre>
 <p>Defines a value restriction for a parameter (except dictionary types). The command has a special syntax for fill type and profile type parameters. If used on an array parameter, the restriction will be applied to all items individually.</p>
-<p><code>parameter_name:</code>name of an existing parameter</p>
-<p><code>fill_parameter_name:</code>name of an existing fillpattern type parameter</p>
-<p><code>fill_types:</code></p>
-<p><code>fill_types = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt; + 4*j&lt;sub&gt;3&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>cut fills,</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>cover fills,</p>
-<p><code>j&lt;sub&gt;3&lt;/sub&gt;:</code>drafting fills.</p>
+<p><code><b>parameter&#95;name: </b></code>name of an existing parameter</p>
+<p><code><b>fill&#95;parameter&#95;name: </b></code>name of an existing fillpattern type parameter</p>
+<p><code><b>fill&#95;types: </b></code></p>
+<p><code>fill&#95;types = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>1</sub>: </code>cut fills,</p>
+<p><code>j<sub>2</sub>: </code>cover fills,</p>
+<p><code>j<sub>3</sub>: </code>drafting fills.</p>
 <p>Can be used for fill-pattern type parameters only.
 The fill popup for this parameter will contain only those types of fills which are specified by the bits set to 1.
 Default is all fills (0).</p>
-<p><code>profile_parameter_name:</code>name of an existing profile type parameter</p>
-<p><code>profile_types:</code></p>
-<p><code>profile_types = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt; + 4*j&lt;sub&gt;3&lt;/sub&gt; + 8*j&lt;sub&gt;4&lt;/sub&gt; + 16*j&lt;sub&gt;5&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>wall,</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>beam,</p>
-<p><code>j&lt;sub&gt;3&lt;/sub&gt;:</code>column,</p>
-<p><code>j&lt;sub&gt;4&lt;/sub&gt;:</code>handrail,</p>
-<p><code>j&lt;sub&gt;5&lt;/sub&gt;:</code>other.</p>
+<p><code><b>profile&#95;parameter&#95;name: </b></code>name of an existing profile type parameter</p>
+<p><code><b>profile&#95;types: </b></code></p>
+<p><code>profile&#95;types = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 8&#42;j<sub>4</sub> + 16&#42;j<sub>5</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>1</sub>: </code>wall,</p>
+<p><code>j<sub>2</sub>: </code>beam,</p>
+<p><code>j<sub>3</sub>: </code>column,</p>
+<p><code>j<sub>4</sub>: </code>handrail,</p>
+<p><code>j<sub>5</sub>: </code>other.</p>
 <p>Can be set for profile type parameters only.
 The value list for any profile type parameter includes all existing profiles of the planfile automatically, no individual VALUES definition is needed.
 Using VALUES without masking (0) has the exact same result.
 Using VALUES with masking can filter the value list, leaving only the corresponding profiles of the bits set to 1.
 Individual profile indexes can be listed as regular value definitions as well.</p>
-<p><code>value_definitioni:</code>value definition, can be:</p>
+<p><code><b>value&#95;definitioni: </b></code>value definition, can be:</p>
 <p><code>expression:</code>numerical or string expression, or</p>
 <p><code>CUSTOM:</code>keyword, meaning that any custom value can be entered, or</p>
 <p><code>RANGE:</code>range definition, with optional step</p>
@@ -10012,11 +10012,11 @@ step_value: step value.</p>
 <pre><code>VALUES{2} &quot;parameter_name&quot; [,]num_values_array1, descriptions_array1
             [, num_values_array2, descriptions_array2, ...]
 </code></pre>
-<p><code>parameter_name:</code>name of an existing angle, length, real, or integer type parameter</p>
-<p><code>num_expressioni, num_values_arrayi:</code>
+<p><code><b>parameter&#95;name: </b></code>name of an existing angle, length, real, or integer type parameter</p>
+<p><code><b>num&#95;expressioni, num&#95;values&#95;arrayi: </b></code>
 simple value definition for a numerical parameter, or array expression containing multiple numerical values.</p>
 <p>If num_expression1 has an explicit '+' sign, the ',' after the parameter name must be added.</p>
-<p><code>descriptioni, descriptions_arrayi:</code>description string of the numerical value i, or array expression containing multiple description strings of
+<p><code><b>descriptioni, descriptions&#95;arrayi: </b></code>description string of the numerical value i, or array expression containing multiple description strings of
 the values defined by num_values_arrayi (array dimensions must match). Available only for VALUES{2}</p>
 <p><strong>Example 1:
 Simple value lists</strong></p>
@@ -10053,8 +10053,8 @@ VALUES &quot;RefNote&quot; sarray
         name2 = expression2, ...,
         namen = expressionn]
 </code></pre>
-<p><code>namei:</code>the name of the parameter.</p>
-<p><code>expressioni:</code>the new value of the parameter.</p>
+<p><code><b>namei: </b></code>the name of the parameter.</p>
+<p><code><b>expressioni: </b></code>the new value of the parameter.</p>
 <p>Using this command, the parameter values of a Library Part can be modified by the Parameter Script.</p>
 <p>The modification will only be effective for the next interpretation. Commands in macros refer to the caller’s parameters.
 If the parameter is a value list, the value chosen will be either an existing value, the custom value, or the first value from the value list.</p>
@@ -10065,7 +10065,7 @@ If the parameter is a value list, the value chosen will be either an existing va
 </code></pre>
 <p>Locks the named parameter(s) in the settings dialog box.
 A locked parameter will appear grayed in the dialog box and its value cannot be modified by the user.</p>
-<p><code>namen:</code>string expression, name of the parameter to be locked.</p>
+<p><code><b>namen: </b></code>string expression, name of the parameter to be locked.</p>
 <p>Compatibility: starting from Archicad 22, the locking/hiding of selected Archicad interface controls is extended.</p>
 <p>The extended feature can be activated with "Enable hide/lock of specific fix named optional parameters" setting (see "Details/Compatibility Options" dialog of the object in the Library Part Editor). The extended selection contains fix named optional parameters corresponding to:</p>
 <ul>
@@ -10082,7 +10082,7 @@ A locked parameter will appear grayed in the dialog box and its value cannot be 
 </code></pre>
 <p>Hides the named parameter(s) and its child parameters in the settings dialog box.
 A parameter hidden using this command in the parameter script will automatically disappear from the parameter list.</p>
-<p><code>namen:</code>string expression, name of the parameter to be hidden.</p>
+<p><code><b>namen: </b></code>string expression, name of the parameter to be hidden.</p>
 <p>Compatibility: starting from Archicad 22, the locking/hiding of selected Archicad interface controls is extended. For details, see <a href="#LOCK_gdlcommand">the LOCK command</a>.</p>
 <pre><code>HIDEPARAMETER ALL [&quot;name1&quot; [, &quot;name2&quot;, ..., &quot;namen&quot;]]
 </code></pre>

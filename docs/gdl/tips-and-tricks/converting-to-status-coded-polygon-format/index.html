@@ -9985,7 +9985,7 @@
 <p>If there are no arcs in the polygon, it can be easily converted in a loop, deleting or adding status codes can be done by separating them into an edgeinfo array which can be handled by PolyOperations.</p>
 <p>Converting arcs is not trivial, <em>ProfileConverter</em> macro is written to convert between the two polygon formats. It was written to work on status-coded polygons received from a profile request, so it only handles additional status codes -1, 900, 3000 and 4000 (and normal status codes 0-99). These are enough to describe any geometry, and generally these are the ones that can be used to define the geometry the easiest from the available parameters. It can handle one polygon only as input in one call. Multiple polygons can be converted in a loop. Closing points should always be given in the input and are always present in the output, with one exception: dict input closing points can be omitted. The macro has two modes: handling the PolyOperations polygon as an array or as a dictionary. This is set by the boolean parameter bPolyOpDict. This article will show you both the array and the dictionary handling as well.</p>
 <h3 id="converting-from-arrays">Converting from arrays</h3>
-<p>Let’s work with the <code>STAIR_TREAD_GEOMETRY</code> global variable for a simple example. We will convert the global variable to extrude its geometry.</p>
+<p>Let’s work with the <code><strong><a href="../docs/reference-guide/stair-parameters.md#STAIR&#95;TREAD&#95;GEOMETRY&#95;gdlglobal" rel="noopener" style="color: #529be5;" target="&#95;blank">STAIR&#95;TREAD&#95;GEOMETRY</a></strong></code> global variable for a simple example. We will convert the global variable to extrude its geometry.</p>
 <h4 id="showing-array-contents">Showing array contents</h4>
 <p>First of all, create a library part as <em>Model Element / Building Element / Design Stair / Stair 3D Component / Tread Component</em> subtype.<br />
 In the 3D script, use the following code to print some debug information:</p>
@@ -10128,7 +10128,7 @@ del 1
 <p>Note that the default 0 edgeinfo doesn’t interfere with the leading edge 0 edgeinfo, because the new points in the status-coded polygon are the arc centers (900) and don’t have effect on the model using cprism_{3}. If you use edgeinfo for other purposes, be sure to reserve 0 for new edges.</p>
 <p>You can download the complete example <em>SimpleTread 2.gsm</em> file at top of the post.</p>
 <h3 id="converting-from-dictionaries">Converting from dictionaries</h3>
-<p>As mentioned earlier, the ProfileConverter can handle dictionaries as well. One of the global variables that has data as a dictionary is the Opening Symbol’s <code>OPENING_SYMBOL_GEOMETRY</code>.</p>
+<p>As mentioned earlier, the ProfileConverter can handle dictionaries as well. One of the global variables that has data as a dictionary is the Opening Symbol’s <code><strong><a href="../docs/reference-guide/opening-parameters.md#OPENING&#95;SYMBOL&#95;GEOMETRY&#95;gdlglobal" rel="noopener" style="color: #529be5;" target="&#95;blank">OPENING&#95;SYMBOL&#95;GEOMETRY</a></strong></code>.</p>
 <p>Create a library part as <em>Documentation Element / Drawing Symbol/ Opening Symbol</em> subtype.<br />
 An Opening Symbol can’t display text, so we are printing in the session report window in this example.<br />
 The dictionary format doesn’t need to contain the endpoints of closed polylines/polygons. When the key .isClosed is true, the closing point is auto-detected with a fixed precision (1/10 mm), the conversion works with or without it too.</p>

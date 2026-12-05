@@ -15,15 +15,15 @@ HOTSPOT x, y, z [, unID [, paramReference [, flags [, displayParam [, "customDes
 HOTSPOT2 x, y [, unID [, paramReference [, flags [, displayParam [, "customDescription"]]]]]
 ```
 
-`unID:`unique identifier, which must be unique among the hotspots defined in the library part.
+<code><b>unID: </b></code>unique identifier, which must be unique among the hotspots defined in the library part.
 
-`paramReference:`parameter that can be edited by this hotspot using the graphical hotspot based parameter editing method.
+<code><b>paramReference: </b></code>parameter that can be edited by this hotspot using the graphical hotspot based parameter editing method.
 
-`displayParam:`
+<code><b>displayParam: </b></code>
 parameter to display in the information palette when editing the paramRefrence parameter.
 Members of arrays can be passed as well.
 
-`customDescription:`
+<code><b>customDescription: </b></code>
 custom description string for the displayed parameter in the information palette.
 When using this option, displayParam must be set as well (use paramReference for default).
 The value set for the moving type hotspot will be displayed only.
@@ -35,9 +35,9 @@ Examples of valid arguments:
 D, Arr[5], Arr[2*I+3][D+1], etc.
 ```
 
-`flags:`hotspot’s type + hotspot’s attribute:
+<code><b>flags: </b></code>hotspot’s type + hotspot’s attribute:
 
-`type:`
+<code><b>type: </b></code>
 
 `1:`length type editing, base hotspot,
 
@@ -53,17 +53,17 @@ D, Arr[5], Arr[2*I+3][D+1], etc.
 
 `7:`angle type editing, reference hotspot (always hidden).
 
-`attribute:`Can be zero or:
+<code><b>attribute: </b></code>Can be zero or:
 
-`attribute = 128*j<sub>8</sub> + 256*j<sub>9</sub> + 512*j<sub>10</sub> + 1024*j<sub>11</sub>`, where each j can be 0 or 1.
+<code>attribute = 128&#42;j<sub>8</sub> + 256&#42;j<sub>9</sub> + 512&#42;j<sub>10</sub> + 1024&#42;j<sub>11</sub></code>, where each j can be 0 or 1.
 
-`j<sub>8</sub>:`hide hotspot (meaningful for types: 1,2,4,5),
+<code>j<sub>8</sub>: </code>hide hotspot (meaningful for types: 1,2,4,5),
 
-`j<sub>9</sub>:`editable base hotspot (for types: 1,4),
+<code>j<sub>9</sub>: </code>editable base hotspot (for types: 1,4),
 
-`j<sub>10</sub>:`reverse the angle in 2D (for type 6),
+<code>j<sub>10</sub>: </code>reverse the angle in 2D (for type 6),
 
-`j<sub>11</sub>:`the value of paramReference is used as meters in paper space, the editable hotspot's distance from the base hotspot is scaled to view scale (for type 1).
+<code>j<sub>11</sub>: </code>the value of paramReference is used as meters in paper space, the editable hotspot's distance from the base hotspot is scaled to view scale (for type 1).
 
 To edit a length type parameter, three hotspots must be defined with types 1, 2 and 3.
 The positive direction of the editing line is given by the vector from the reference hotspot to the base hotspot.

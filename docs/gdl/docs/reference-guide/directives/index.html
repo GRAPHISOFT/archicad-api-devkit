@@ -10430,7 +10430,7 @@ If the script refers to a non-existing index, PEN 1 becomes the default setting.
 <a href="../drawing-elements/#SPLINE2_gdlcommand"><code>SPLINE2</code></a>, <a href="../drawing-elements/#SPLINE2A_gdlcommand"><code>SPLINE2A</code></a>,
 <a href="../drawing-elements/#POLY2_gdlcommand"><code>POLY2</code></a>, <a href="../binary-2d/#FRAGMENT2_gdlcommand"><code>FRAGMENT2</code></a> commands)
 until the next LINE_PROPERTY statement. Default value is generic.</p>
-<p><code>expr:</code>possible values:</p>
+<p><code><b>expr: </b></code>possible values:</p>
 <p><code>0:</code>all lines are generic lines,</p>
 <p><code>1:</code>all lines are inner,</p>
 <p><code>2:</code>all lines are contour.</p>
@@ -10516,9 +10516,9 @@ If the script refers to a non-existing index, MATERIAL 0 becomes the default set
 </code></pre>
 <p>Compatibility: introduced in Archicad 21.</p>
 <p>All the shapes generated afterwards will represent the surface, cut fill type (in Section/Elevation), foreground and background pens of the set building material.</p>
-<p><code>cut_fill_pen:</code>custom cut fill foreground pen index to override the index of the active building material attribute</p>
-<p><code>cut_fill_bkgd_pen:</code>custom cut fill background pen index to override the index of the active building material attribute</p>
-<p><code>iOverrideFlag:</code>
+<p><code><b>cut&#95;fill&#95;pen: </b></code>custom cut fill foreground pen index to override the index of the active building material attribute</p>
+<p><code><b>cut&#95;fill&#95;bkgd&#95;pen: </b></code>custom cut fill background pen index to override the index of the active building material attribute</p>
+<p><code><b>iOverrideFlag: </b></code>
 enable "cut_fill_pen" and/or "cut_fill_bkgd_pen" to take effect</p>
 <p><code>iOverrideFlag = j1 + 2*j2:</code>, where each j can be 0 or 1.</p>
 <p><code>j1:</code>Override cut fill foreground pen with cut_fill_pen</p>
@@ -10573,11 +10573,11 @@ If the script refers to a non-existing index, BUILDING_MATERIAL 0 becomes the de
 <p>Defines the attributes used for the cut part of the 3D elements in the Section/Elevation window.
 Compatibility: up to Archicad 19 <a href="../3d-projections-in-2d/#PROJECT23_gdlcommand">the PROJECT2{3} command</a> is affected too. 
 Inline fill and line_type attributes (defined in master script or 3d script) are not accepted.</p>
-<p><code>fill:</code>fill name or index number.</p>
-<p><code>fill_background_pen:</code>fill background pencolor number.</p>
-<p><code>fill_pen:</code>fill pencolor number.</p>
-<p><code>contour_pen:</code>fill contour pencolor number.</p>
-<p><code>line_type:</code>line type of polygon edges.</p>
+<p><code><b>fill: </b></code>fill name or index number.</p>
+<p><code><b>fill&#95;background&#95;pen: </b></code>fill background pencolor number.</p>
+<p><code><b>fill&#95;pen: </b></code>fill pencolor number.</p>
+<p><code><b>contour&#95;pen: </b></code>fill contour pencolor number.</p>
+<p><code><b>line&#95;type: </b></code>line type of polygon edges.</p>
 <p><a id="SECT_ATTRS2_gdlcommand"></a></p>
 <h3 id="sect_attrs2">SECT_ATTRS{2}</h3>
 <pre><code>SECT_ATTRS{2} contour_pen [, line_type]
@@ -10586,21 +10586,21 @@ Inline fill and line_type attributes (defined in master script or 3d script) are
 <p>Defines the contour pen and line type used for the cut part of the 3D elements in Section/Elevation.
 Can be combined with BUILDING_MATERIAL statement for handling all of the Section/Elevation attributes.
 Inline line_type attribute (defined in master script or 3d script) is not accepted.</p>
-<p><code>contour_pen:</code>fill contour pencolor number.</p>
-<p><code>line_type:</code>line type of polygon edges.</p>
+<p><code><b>contour&#95;pen: </b></code>fill contour pencolor number.</p>
+<p><code><b>line&#95;type: </b></code>line type of polygon edges.</p>
 <p><a id="SHADOW_gdlcommand"></a></p>
 <h3 id="shadow">SHADOW</h3>
 <pre><code>SHADOW casting [, catching]
 </code></pre>
 <p>Controls the shadow casting of the elements in
 PhotoRendering and in vectorial shadow casting.</p>
-<p><code>casting:</code>ON, AUTO or OFF</p>
+<p><code><b>casting: </b></code>ON, AUTO or OFF</p>
 <p><code>ON:</code>all the subsequent elements will cast shadows in all circumstances,</p>
 <p><code>OFF:</code>none of the subsequent elements will cast shadows in any circumstance,</p>
 <p><code>AUTO:</code>shadow casting will be determined automatically</p>
 <p>Setting SHADOW OFF for hidden parts will spare memory space and processing time.</p>
 <p>Setting SHADOW ON ensures that even tiny details will cast shadows.</p>
-<p><code>catching:</code>ON or OFF</p>
+<p><code><b>catching: </b></code>ON or OFF</p>
 <p>This optional parameter controls the appearance of shadows (from other bodies) on surfaces.</p>
 <p>If shadow casting is not specified, the default will be AUTO.</p>
 <p><strong>Example:</strong></p>

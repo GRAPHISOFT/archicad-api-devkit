@@ -9964,9 +9964,9 @@ Text files can be handled by <a href="../gdl-text-io-add-on/">the section called
 If positive, this value, the channel number, will be the file’s reference number in succeeding instances.
 To include the referenced file in the archive project,
 use <a href="../external-file-dependence/#FILE_DEPENDENCE_gdlcommand">the FILE_DEPENDENCE command</a> with the file name.</p>
-<p><code>filter:</code>string, the name of an existing extension.</p>
-<p><code>filename:</code>string, the name of the file.</p>
-<p><code>parameter_string:</code>
+<p><code><b>filter: </b></code>string, the name of an existing extension.</p>
+<p><code><b>filename: </b></code>string, the name of the file.</p>
+<p><code><b>parameter&#95;string: </b></code>
 string, it contains the specific separation characters of the operational extension and the mode of opening.
 Its contents are interpreted by the extension.</p>
 <p><a id="INPUT_gdlcommand"></a></p>
@@ -9977,7 +9977,7 @@ Its contents are interpreted by the extension.</p>
 The parameter list must contain at least one value. This function puts the read values into the parameters as ordered.
 These values can be of numeric or string type, independent of the parameter type defined for storage.</p>
 <p>The return value is the number of the successfully read values. When encountering an end of file character, -1 is returned.</p>
-<p><code>recordID, fieldID:</code>the string or numeric type starting position of the reading, its contents are interpreted by the extension.</p>
+<p><code><b>recordID, fieldID: </b></code>the string or numeric type starting position of the reading, its contents are interpreted by the extension.</p>
 <p><a id="VARTYPE_gdlcommand"></a></p>
 <h2 id="vartype">VARTYPE</h2>
 <pre><code>VARTYPE (expression)
@@ -9997,7 +9997,7 @@ The type of these variables is not checked during the compilation process.</p>
 </code></pre>
 <p>Writes as many values into the file identified by the channel value from the given position as there are defined expressions.
 There has to be at least one expression. The type of values is the same as those of the expressions.</p>
-<p><code>recordID, fieldID:</code>the string or numeric type starting position of the writing; its contents are interpreted by the extension.</p>
+<p><code><b>recordID, fieldID: </b></code>the string or numeric type starting position of the writing; its contents are interpreted by the extension.</p>
 <p><a id="CLOSE_gdlcommand"></a></p>
 <h2 id="close">CLOSE</h2>
 <pre><code>CLOSE channel

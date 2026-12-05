@@ -139,7 +139,7 @@ Similar to [the PRISM command](#PRISM_gdlcommand), but any of the horizontal edg
 n >= 3
 ```
 
-`si:`
+<code><b>si: </b></code>
 status code that allows you to control the visibility of polygon edges and side surfaces.
 You can also define holes and create segments and arcs in the polyline using special constraints.
 
@@ -258,7 +258,7 @@ n >= 3
 
 See also [the section called “Materials”](inline-attribute-definition.md#Materials_section).
 
-`si:`
+<code><b>si: </b></code>
 status code that allows you to control the visibility of polygon edges and side surfaces.
 You can also define holes and create segments and arcs in the polyline using special constraints.
 
@@ -303,9 +303,9 @@ CPRISM_{2} is an extension of [the CPRISM_ command](#CPRISM__gdlcommand) with th
 
 The side angle definition is similar to the one of [the CROOF_ command](#CROOF__gdlcommand).
 
-`alphai:`the angle between the face belonging to the edge i of the prism and the plane perpendicular to the base.
+<code><b>alphai: </b></code>the angle between the face belonging to the edge i of the prism and the plane perpendicular to the base.
 
-`mati:`material reference that allows you to control the material of the side surfaces.
+<code><b>mati: </b></code>material reference that allows you to control the material of the side surfaces.
 
 <a id="CPRISM_3_gdlcommand"></a>
 
@@ -321,17 +321,17 @@ CPRISM_{3} top_material, bottom_material, side_material, mask,
 
 CPRISM_{3} is an extension of [the CPRISM_{2} command](#CPRISM_2_gdlcommand) with the possibility of controlling the global behavior of the generated prism.
 
-`mask:`controls the global behavior of the generated prism.
+<code><b>mask: </b></code>controls the global behavior of the generated prism.
 
-`mask = j<sub>1</sub> + 2*j<sub>2</sub> + 4*j<sub>3</sub> + 8*j<sub>4</sub>`, where each j can be 0 or 1.
+<code>mask = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 8&#42;j<sub>4</sub></code>, where each j can be 0 or 1.
 
-`j<sub>1</sub>:`top edge in line elimination.
+<code>j<sub>1</sub>: </code>top edge in line elimination.
 
-`j<sub>2</sub>:`bottom edge in line elimination.
+<code>j<sub>2</sub>: </code>bottom edge in line elimination.
 
-`j<sub>3</sub>:`side edge in line elimination.
+<code>j<sub>3</sub>: </code>side edge in line elimination.
 
-`j<sub>4</sub>:`side edge and surface is smooth in curved sections of the profile. Compatibility: introduced in Archicad 21.
+<code>j<sub>4</sub>: </code>side edge and surface is smooth in curved sections of the profile. Compatibility: introduced in Archicad 21.
 
 **Example 1:**
 
@@ -441,7 +441,7 @@ edges along the z axis will be radial in direction.
 
 See [the BWALL_ command](#BWALL__gdlcommand) for details.
 
-`si:`
+<code><b>si: </b></code>
 status code that allows you to control the visibility of polygon edges and side surfaces.
 You can also define holes and create segments and arcs in the polyline using special constraints.
 
@@ -502,18 +502,18 @@ FPRISM_ top_material, bottom_material, side_material, hill_material,
 Similar to [the PRISM_ command](#PRISM__gdlcommand), with the additional hill_material, angle and hill_height parameters
 for forming a ramp on the top.
 
-`hill_material:`the side material of the ramp part.
+<code><b>hill&#95;material: </b></code>the side material of the ramp part.
 
-`angle:`the inclination angle of the ramp side edges.
+<code><b>angle: </b></code>the inclination angle of the ramp side edges.
 
 Restriction: 0 <= angle < 90.
 
 If angle = 0, the hill side edges seen from an orthogonal view form a quarter circle with the current resolution
 (see [the RADIUS command](directives.md#RADIUS_gdlcommand), [the RESOL command](directives.md#RESOL_gdlcommand) and [the TOLER command](directives.md#TOLER_gdlcommand)).
 
-`hill_height:`the height of the ramp. Note that the thickness parameter represents the whole height of the prism.
+<code><b>hill&#95;height: </b></code>the height of the ramp. Note that the thickness parameter represents the whole height of the prism.
 
-`si:`
+<code><b>si: </b></code>
 status code that allows you to control the visibility of polygon edges and side surfaces.
 You can also define holes and create segments and arcs in the polyline using special constraints.
 
@@ -576,7 +576,7 @@ HPRISM_ top_mat, bottom_mat, side_mat,
 
 Similar to FPRISM_, with an additional parameter controlling the visibility of the hill edges.
 
-`status:`controls the visibility of the hill edges:
+<code><b>status: </b></code>controls the visibility of the hill edges:
 
 `0:`hill edges are all visible (FPRISM_)
 
@@ -601,11 +601,11 @@ Upper and lower polygon intersection is forbidden.
 
 ![](../../assets/gdl-img/3Dshapes_sprism_.svg)
 
-`xb, yb, xe, ye:`reference line (vector) starting and end coordinates.
+<code><b>xb, yb, xe, ye: </b></code>reference line (vector) starting and end coordinates.
 
-`angle:`rotation angle of the upper polygon around the given oriented reference line in degrees (CCW).
+<code><b>angle: </b></code>rotation angle of the upper polygon around the given oriented reference line in degrees (CCW).
 
-`si:`
+<code><b>si: </b></code>
 status code that allows you to control the visibility of polygon edges and side surfaces.
 You can also define holes and create segments and arcs in the polyline using special constraints.
 
@@ -649,25 +649,25 @@ Extension of [the SPRISM_ command](#SPRISM__gdlcommand), with the possibility of
 The definition of the planes is similar to the plane definition of [the CROOF_ command](#CROOF__gdlcommand).
 The top and bottom of the prism is defined at the reference line. Upper and lower polygon intersection is forbidden.
 
-`xtb, ytb, xte, yte:`reference line (vector) of the top polygon starting and end coordinates.
+<code><b>xtb, ytb, xte, yte: </b></code>reference line (vector) of the top polygon starting and end coordinates.
 
-`topz:`the 'z' level of the reference line of the top polygon.
+<code><b>topz: </b></code>the 'z' level of the reference line of the top polygon.
 
-`tangle:`rotation angle of the top polygon around the given oriented reference line in degrees (CCW).
+<code><b>tangle: </b></code>rotation angle of the top polygon around the given oriented reference line in degrees (CCW).
 
-`xbb, ybb, xbe, ybe:`reference line (vector) of the bottom polygon starting and end coordinates.
+<code><b>xbb, ybb, xbe, ybe: </b></code>reference line (vector) of the bottom polygon starting and end coordinates.
 
-`bottomz:`the 'z' level of the reference line of the bottom polygon.
+<code><b>bottomz: </b></code>the 'z' level of the reference line of the bottom polygon.
 
-`bangle:`rotation angle of the bottom polygon around the given oriented reference line in degrees (CCW).
+<code><b>bangle: </b></code>rotation angle of the bottom polygon around the given oriented reference line in degrees (CCW).
 
-`si:`
+<code><b>si: </b></code>
 status code that allows you to control the visibility of polygon edges and side surfaces.
 You can also define holes and create segments and arcs in the polyline using special constraints.
 
 See [Chapter 7, *Status Codes*](status-codes.md) for details.
 
-`mati:`material reference that allows you to control the material of the side surfaces.
+<code><b>mati: </b></code>material reference that allows you to control the material of the side surfaces.
 
 **Example:**
 
@@ -707,17 +707,17 @@ SPRISM_{3} top_material, bottom_material, side_material, mask,
 
 Extension of [the SPRISM_{2} command](#SPRISM_2_gdlcommand) with the possibility of controlling the global behavior of the generated prism.
 
-`mask:`controls the global behavior of the generated prism.
+<code><b>mask: </b></code>controls the global behavior of the generated prism.
 
-`mask = j<sub>1</sub> + 2*j<sub>2</sub> + 4*j<sub>3</sub> + 8*j<sub>4</sub>`, where each j can be 0 or 1.
+<code>mask = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 8&#42;j<sub>4</sub></code>, where each j can be 0 or 1.
 
-`j<sub>1</sub>:`top edge in line elimination.
+<code>j<sub>1</sub>: </code>top edge in line elimination.
 
-`j<sub>2</sub>:`bottom edge in line elimination.
+<code>j<sub>2</sub>: </code>bottom edge in line elimination.
 
-`j<sub>3</sub>:`side edge in line elimination.
+<code>j<sub>3</sub>: </code>side edge in line elimination.
 
-`j<sub>4</sub>:`side edge and surface is smooth in curved sections of the profile. Compatibility: introduced in Archicad 21.
+<code>j<sub>4</sub>: </code>side edge and surface is smooth in curved sections of the profile. Compatibility: introduced in Archicad 21.
 
 **Example:**
 
@@ -798,7 +798,7 @@ SLAB_ n, h, x1, y1, z1, s1, ..., xn, yn, zn, sn
 Similar to [the SLAB command](#SLAB_gdlcommand), but any of the edges and faces of the side polygons can be omitted.
 This statement is an analogy of [the PRISM_ command](#PRISM__gdlcommand).
 
-`si:`
+<code><b>si: </b></code>
 status code that allows you to control the visibility of polygon edges and side surfaces.
 You can also define holes and create segments and arcs in the polyline using special constraints.
 
@@ -817,7 +817,7 @@ CSLAB_ top_material, bottom_material, side_material,
 Extension of [the SLAB_ command](#SLAB__gdlcommand); the first three parameters are used for the material name/index of the top, bottom and side surfaces.
 The other parameters are the same as above in [the SLAB_ command](#SLAB__gdlcommand).
 
-`si:`
+<code><b>si: </b></code>
 status code that allows you to control the visibility of polygon edges and side surfaces.
 You can also define holes and create segments and arcs in the polyline using special constraints.
 
@@ -841,19 +841,19 @@ CWALL_ left_material, right_material, side_material,
         am, bm, cm, dm
 ```
 
-`Left_material, right_material, side_material:`Material names/indices for the left, right and side surfaces. (The left and right sides of the wall follow the x axis.)
+<code><b>Left&#95;material, right&#95;material, side&#95;material: </b></code>Material names/indices for the left, right and side surfaces. (The left and right sides of the wall follow the x axis.)
 
 ![](../../assets/gdl-img/3Dshapes_cwall_.svg)
 
 The reference line of the wall is always transformed to coincide with the x axis. The sides of the wall are in the x-z plane.
 
-`height:`The height of the wall relative to its base.
+<code><b>height: </b></code>The height of the wall relative to its base.
 
-`x1, x2, x3, x4:`
+<code><b>x1, x2, x3, x4: </b></code>
 The projected endpoints of the wall lying on the x-y plane as seen below.
 If the wall stands on its own, then x1 = x4 = 0, x2 = x3 = the length of the wall.
 
-`t:`the thickness of the wall.
+<code><b>t: </b></code>the thickness of the wall.
 
 `t < 0:`if the body of the wall is to the right of the x axis,
 
@@ -863,23 +863,23 @@ If the wall stands on its own, then x1 = x4 = 0, x2 = x3 = the length of the wal
 
 ![](../../assets/gdl-img/3Dshapes_cwall_thickness.svg)
 
-`mask1, mask2, mask3, mask4:`
+<code><b>mask1, mask2, mask3, mask4: </b></code>
 Control the visibility of edges and side polygons.
 
-`mask1, mask2, mask3, mask4 = j<sub>1</sub> + 2*j<sub>2</sub> + 4*j<sub>3</sub> + 8*j<sub>4</sub>`, where each j can be 0 or 1.
+<code>mask1, mask2, mask3, mask4 = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 8&#42;j<sub>4</sub></code>, where each j can be 0 or 1.
 
 The j1, j2, j3 bits represent whether the edges of the side polygon are present (1) or omitted (0).
 The j4 bit represents whether edges on the side polygon arisen from cut are present (1) or omitted (0).
 
 ![](../../assets/gdl-img/3Dshapes_cwall_mask.svg)
 
-`n:`the number of openings in the wall.
+<code><b>n: </b></code>the number of openings in the wall.
 
-`x_starti, y_lowi, x_endi, y_highi:`coordinates of the openings as shown below.
+<code><b>x&#95;starti, y&#95;lowi, x&#95;endi, y&#95;highi: </b></code>coordinates of the openings as shown below.
 
 ![](../../assets/gdl-img/3Dshapes_cwall_openings.svg)
 
-`frame_showni:`
+<code><b>frame&#95;showni: </b></code>
 
 `1:`if the edges of the hole are visible,
 
@@ -894,9 +894,9 @@ while j5 to j8 affect the edges on the right-hand side, as shown on the illustra
 
 An edge that is perpendicular to the surface of the wall is visible if there are visible edges drawn from both of its endpoints.
 
-`m:`the number of cutting planes.
+<code><b>m: </b></code>the number of cutting planes.
 
-`ai, bi, ci, di:`
+<code><b>ai, bi, ci, di: </b></code>
 coefficients of the equation defining the cutting plane [ai*x + bi*y + ci*z = di].
 Parts on the positive side of the cutting plane (i.e., ai*x + bi*y + ci*z > di) will be cut and removed
 
@@ -988,33 +988,33 @@ XWALL_ left_material, right_material, vertical_material, horizontal_material,
 
 Extended wall definition based on the same data structure as the BWALL_ element.
 
-`vertical_material, horizontal_material:`name or index of the vertical/horizontal side materials.
+<code><b>vertical&#95;material, horizontal&#95;material: </b></code>name or index of the vertical/horizontal side materials.
 
-`y1, y2, y3, y4:`the projected endpoints of the wall lying in the x-y plane as seen below.
+<code><b>y1, y2, y3, y4: </b></code>the projected endpoints of the wall lying in the x-y plane as seen below.
 
 ![](../../assets/gdl-img/3Dshapes_xwall_projection.svg)
 
-`log_height, log_offset:`additional parameters allowing you to compose a wall from logs. Effective only for straight walls.
+<code><b>log&#95;height, log&#95;offset: </b></code>additional parameters allowing you to compose a wall from logs. Effective only for straight walls.
 
 ![](../../assets/gdl-img/3Dshapes_xwall_logs.svg)
 
-`status:`controls the behavior of log walls
+<code><b>status: </b></code>controls the behavior of log walls
 
-`status = j<sub>1</sub> + 2*j<sub>2</sub> + 4*j<sub>3</sub> + 32*j<sub>6</sub> + 64*j<sub>7</sub> + 128*j<sub>8</sub> + 256*j<sub>9</sub>`, where each j can be 0 or 1.
+<code>status = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 32&#42;j<sub>6</sub> + 64&#42;j<sub>7</sub> + 128&#42;j<sub>8</sub> + 256&#42;j<sub>9</sub></code>, where each j can be 0 or 1.
 
-`j<sub>1</sub>:`apply right side material on horizontal edges,
+<code>j<sub>1</sub>: </code>apply right side material on horizontal edges,
 
-`j<sub>2</sub>:`apply left side material on horizontal edges,
+<code>j<sub>2</sub>: </code>apply left side material on horizontal edges,
 
-`j<sub>3</sub>:`start with half log,
+<code>j<sub>3</sub>: </code>start with half log,
 
-`j<sub>6</sub>:`align texture to wall edges,
+<code>j<sub>6</sub>: </code>align texture to wall edges,
 
-`j<sub>7</sub>:`double radius on bended side,
+<code>j<sub>7</sub>: </code>double radius on bended side,
 
-`j<sub>8</sub>:`square log on the right side,
+<code>j<sub>8</sub>: </code>square log on the right side,
 
-`j<sub>9</sub>:`square log on the left side.
+<code>j<sub>9</sub>: </code>square log on the left side.
 
 **Example:**
 
@@ -1060,11 +1060,11 @@ XWALL_{2} left_material, right_material, vertical_material, horizontal_material,
 
 Extended wall definition based on the same data structure as the XWALL_ element.
 
-`silldepthi:`
+<code><b>silldepthi: </b></code>
 logical depth of the opening sill. If the j9 bit of the frame_showni parameter is set,
 the wall side materials wraps the hole polygons, silldepthi defining the separator line between them.
 
-`frame_showni:`
+<code><b>frame&#95;showni: </b></code>
 
 `1:`if the edges of the hole are visible,
 
@@ -1105,25 +1105,25 @@ XWALL_{3} left_material, right_material, vertical_material, horizontal_material,
 
 XWALL_{3} is an extension of XWALL_{2} command with the possibility of hiding all edges of the log wall.
 
-`status:`controls the behavior of log walls
+<code><b>status: </b></code>controls the behavior of log walls
 
-`status = j<sub>1</sub> + 2*j<sub>2</sub> + 4*j<sub>3</sub> + 32*j<sub>6</sub> + 64*j<sub>7</sub> + 128*j<sub>8</sub> + 256*j<sub>9</sub> + 512*j<sub>10</sub>`, where each j can be 0 or 1.
+<code>status = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 32&#42;j<sub>6</sub> + 64&#42;j<sub>7</sub> + 128&#42;j<sub>8</sub> + 256&#42;j<sub>9</sub> + 512&#42;j<sub>10</sub></code>, where each j can be 0 or 1.
 
-`j<sub>1</sub>:`apply right side material on horizontal edges,
+<code>j<sub>1</sub>: </code>apply right side material on horizontal edges,
 
-`j<sub>2</sub>:`apply left side material on horizontal edges,
+<code>j<sub>2</sub>: </code>apply left side material on horizontal edges,
 
-`j<sub>3</sub>:`start with half log,
+<code>j<sub>3</sub>: </code>start with half log,
 
-`j<sub>6</sub>:`align texture to wall edges,
+<code>j<sub>6</sub>: </code>align texture to wall edges,
 
-`j<sub>7</sub>:`double radius on bended side,
+<code>j<sub>7</sub>: </code>double radius on bended side,
 
-`j<sub>8</sub>:`square log on the right side,
+<code>j<sub>8</sub>: </code>square log on the right side,
 
-`j<sub>9</sub>:`square log on the left side,
+<code>j<sub>9</sub>: </code>square log on the left side,
 
-`j<sub>10</sub>:`hide all edges of log wall.
+<code>j<sub>10</sub>: </code>hide all edges of log wall.
 
 **Example:**
 
@@ -1181,7 +1181,7 @@ BEAM left_material, right_material, vertical_material,
 
 Beam definition. Parameters are similar to those of the XWALL_ element.
 
-`top_material, bottom_material:`top and bottom materials.
+<code><b>top&#95;material, bottom&#95;material: </b></code>top and bottom materials.
 
 **Example:**
 
@@ -1209,26 +1209,26 @@ CROOF_ top_material, bottom_material, side_material,
 
 A sloped roof pitch with custom angle ridges.
 
-`top_material, bottom_material, side_material:`name/index of the top, bottom and side material.
+<code><b>top&#95;material, bottom&#95;material, side&#95;material: </b></code>name/index of the top, bottom and side material.
 
-`n:`the number of nodes in the roof polygon.
+<code><b>n: </b></code>the number of nodes in the roof polygon.
 
-`xb, yb, xe, ye:`reference line (vector).
+<code><b>xb, yb, xe, ye: </b></code>reference line (vector).
 
-`height:`the height of the roof at the reference line (lower surface).
+<code><b>height: </b></code>the height of the roof at the reference line (lower surface).
 
-`angle:`the rotation angle of the roof plane around the given oriented reference line in degrees (CCW).
+<code><b>angle: </b></code>the rotation angle of the roof plane around the given oriented reference line in degrees (CCW).
 
-`thickness:`the thickness of the roof measured perpendicularly to the plane of the roof.
+<code><b>thickness: </b></code>the thickness of the roof measured perpendicularly to the plane of the roof.
 
-`xi, yi:`the coordinates of the nodes of the roof’s lower polygon.
+<code><b>xi, yi: </b></code>the coordinates of the nodes of the roof’s lower polygon.
 
-`alphai:`
+<code><b>alphai: </b></code>
 the angle between the face belonging to the edge i of the roof and the plane perpendicular to the roof plane, -90° < alphai < 90°.
 Looking in the direction of the edge of the properly oriented roof polygon, the CCW rotation angle is positive.
 The edges of the roof polygon are oriented properly if, in top view, the contour is sequenced CCW and the holes are sequenced CW.
 
-`si:`
+<code><b>si: </b></code>
 status code that allows you to control the visibility of polygon edges and side surfaces.
 You can also define holes and create segments and arcs in the polyline using special constraints.
 
@@ -1306,7 +1306,7 @@ CROOF_{2} top_material, bottom_material, side_material,
 
 Extension of [the CROOF_ command](#CROOF__gdlcommand) with the possibility of defining different materials for the sides.
 
-`mati:`material reference that allows you to control the material of the side surfaces.
+<code><b>mati: </b></code>material reference that allows you to control the material of the side surfaces.
 
 <a id="CROOF_3_gdlcommand"></a>
 
@@ -1322,17 +1322,17 @@ CROOF_{3} top_material, bottom_material, side_material, mask,
 
 Extension of [the CROOF_{2} command](#CROOF_2_gdlcommand) with the possibility of controlling the global behavior of the generated roof.
 
-`mask:`controls the global behavior of the generated roof.
+<code><b>mask: </b></code>controls the global behavior of the generated roof.
 
-`mask = j<sub>1</sub> + 2*j<sub>2</sub> + 4*j<sub>3</sub> + 8*j<sub>4</sub>`, where each j can be 0 or 1.
+<code>mask = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 8&#42;j<sub>4</sub></code>, where each j can be 0 or 1.
 
-`j<sub>1</sub>:`top edge in line elimination.
+<code>j<sub>1</sub>: </code>top edge in line elimination.
 
-`j<sub>2</sub>:`bottom edge in line elimination.
+<code>j<sub>2</sub>: </code>bottom edge in line elimination.
 
-`j<sub>3</sub>:`side edge in line elimination.
+<code>j<sub>3</sub>: </code>side edge in line elimination.
 
-`j<sub>4</sub>:`side edge and surface is smooth in curved sections of the profile. Compatibility: introduced in Archicad 21.
+<code>j<sub>4</sub>: </code>side edge and surface is smooth in curved sections of the profile. Compatibility: introduced in Archicad 21.
 
 **Example:**
 
@@ -1396,19 +1396,19 @@ Masking:
 
 ![](../../assets/gdl-img/3Dshapes_masking.svg)
 
-`mask:`
+<code><b>mask: </b></code>
 
-`mask = j<sub>1</sub> + 4*j<sub>3</sub> + 16*j<sub>5</sub> + 32*j<sub>6</sub> + 64*j<sub>7</sub>`, where each j can be 0 or 1.
+<code>mask = j<sub>1</sub> + 4&#42;j<sub>3</sub> + 16&#42;j<sub>5</sub> + 32&#42;j<sub>6</sub> + 64&#42;j<sub>7</sub></code>, where each j can be 0 or 1.
 
-`j<sub>1</sub>:`base surface is present,
+<code>j<sub>1</sub>: </code>base surface is present,
 
-`j<sub>3</sub>:`side surfaces are present,
+<code>j<sub>3</sub>: </code>side surfaces are present,
 
-`j<sub>5</sub>:`base and side edges are visible,
+<code>j<sub>5</sub>: </code>base and side edges are visible,
 
-`j<sub>6</sub>:`top edges are visible,
+<code>j<sub>6</sub>: </code>top edges are visible,
 
-`j<sub>7</sub>:`top edges are visible, top surface is not smooth.
+<code>j<sub>7</sub>: </code>top edges are visible, top surface is not smooth.
 
 ```
 m >= 2, n >= 2

@@ -42,7 +42,7 @@ DRAWING3{2} projection_code, angle, method [, backgroundColor,
 Similarly to PROJECT2, creates a projection of the 3D script of the library part associated with the property library part containing this command.
 All parameters are similar to those of PROJECT2 and PROJECT2{2}.
 
-`method:`New method flags in DRAWING3{2}
+<code><b>method: </b></code>New method flags in DRAWING3{2}
 
 `3:`shading,
 
@@ -63,7 +63,7 @@ DRAWING3{3} projection_code, angle, method, parts [, backgroundColor,
 Similarly to PROJECT2, creates a projection of the 3D script of the library part associated with the property library part containing this command.
 All parameters are similar to those of PROJECT2, PROJECT2{2} and PROJECT2{3}.
 
-`method:`New method flags in DRAWING3{3}
+<code><b>method: </b></code>New method flags in DRAWING3{3}
 
 `2048:`
 addition modifier: modifiers 16, 32, 64, 128, 256, 512, 1024 and fill attribute parameters are effective only

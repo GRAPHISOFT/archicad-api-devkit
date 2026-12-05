@@ -1,12 +1,39 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<?xml-stylesheet href="img_common.css" type="text/css"?>
 <svg
    xmlns="http://www.w3.org/2000/svg"
    xmlns:xlink="http://www.w3.org/1999/xlink"
    version="1.1"
    width="140"
-   height="66">
-	<use xlink:href="StatCod_defs.svg#par" transform="translate(72,17)" />
+   height="66"><style>text { font-size:9px;fill:black;stroke:none;font-family:Arial }
+text.center { text-align:center;text-anchor:middle }
+text.right { text-align:end;text-anchor:end }
+tspan.sub { font-size:65%; baseline-shift:sub; }
+text.big,tspan.big { font-size:15px; }
+path,circle,rect,ellipse { fill:none;stroke:black;stroke-width:0.4; }
+.bold,.bold * { stroke-width:1.75 }
+.hair,.hair * { stroke-width:.1 }
+.hiddenline { stroke-dasharray:5,5 }
+.imaginary { stroke-dasharray:.8,1.5 }
+.axis { stroke-dasharray:14,2,1.5,2 }
+marker { overflow:visible }
+</style><defs>
+		<rect id="par"
+		   x="-1.5" y="-1.5" width="3" height="3" />
+		<path id="o"
+		   d="m-1.5,0 h3 m-1.5,-1.5 v3" />
+		<circle id="pt"
+		   r="1.5" />
+		<path id="poly"
+		   d="m 0.89,102.69 0,-60.43 34.19,-34.19 a24,24 0,0,1 34.18,0 l 15.92,18.19" />
+		<marker id="ptrEnd"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<path d="m -12,3 12,-3 -12,-3"
+			  style="fill:none;stroke-width:1px;stroke-linecap:butt" />
+		</marker>
+	</defs>
+	<use xlink:href="#par" transform="translate(72,17)" />
 	<text x="72" y="26">(x1,y1)</text>
 	<text x="110" y="20" class="big">600</text>
 	<path d="m 2,64 0,-64 1.7,6.35 m -1.7,-6.35 -1.7,6.35 m 1.7,57.7 64,0 -6.35,1.7 m 6.35,-1.7 -6.35,-1.7" />

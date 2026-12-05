@@ -314,7 +314,7 @@ Memory size and processing speed is generally not an issue for GDL scripts, comp
 - Consider creating a simplified symbol/model for graphical editing with the use of *GLOB_FEEDBACK_MODE*.
 - Consider creating a simplified symbol/model for the settings/favorite preview with the use of *GLOB_PREVIEW_MODE*.
 - Views generated from 3D (section, elevation and 2D view with `PROJECT2` command) may be slow based on how complex the 3D model is. Consider creating an alternate model for 2D and section/elevation usage with *GLOB_VIEW_TYPE*.
-- Reduce the number of surfaces to the minimum to make 3D regeneration faster. Use `RESOL`, `TOLER`, and `RADIUS` commands to control the segmentation of curved surfaces. Make sure that hand-made segmentation reacts to resolution settings as well (e.g. circular path for `TUBE` command, manually given points for `COONS`, `RULED`, and other surfaces).
+- Reduce the number of surfaces to the minimum to make 3D regeneration faster. Use <code><a href="../../learning/basics/basic-3d-elements.md#RESOL&#95;gdlcommand">RESOL</a></code>, `TOLER`, and `RADIUS` commands to control the segmentation of curved surfaces. Make sure that hand-made segmentation reacts to resolution settings as well (e.g. circular path for `TUBE` command, manually given points for `COONS`, `RULED`, and other surfaces).
 - High polygon count negatively affects rendering time. Consider using images instead of modeling (e.g. trees, fire).
 - High polygon count also affects the speed of Solid Element Operations negatively. Consider creating an alternate model for SEO context with the use of *GLOB_SEO_TOOL_MODE*.
 - Try to create closed bodies instead of open ones. Open bodies have double the polygonal count and are also slower in Solid Element Operations

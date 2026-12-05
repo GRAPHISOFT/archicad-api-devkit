@@ -173,7 +173,7 @@ Defines the property for all subsequently generated lines in the 2D script ([`RE
 [`POLY2`](drawing-elements.md#POLY2_gdlcommand), [`FRAGMENT2`](binary-2d.md#FRAGMENT2_gdlcommand) commands)
 until the next LINE_PROPERTY statement. Default value is generic.
 
-`expr:`possible values:
+<code><b>expr: </b></code>possible values:
 
 `0:`all lines are generic lines,
 
@@ -315,11 +315,11 @@ Compatibility: introduced in Archicad 21.
 
 All the shapes generated afterwards will represent the surface, cut fill type (in Section/Elevation), foreground and background pens of the set building material.
 
-`cut_fill_pen:`custom cut fill foreground pen index to override the index of the active building material attribute
+<code><b>cut&#95;fill&#95;pen: </b></code>custom cut fill foreground pen index to override the index of the active building material attribute
 
-`cut_fill_bkgd_pen:`custom cut fill background pen index to override the index of the active building material attribute
+<code><b>cut&#95;fill&#95;bkgd&#95;pen: </b></code>custom cut fill background pen index to override the index of the active building material attribute
 
-`iOverrideFlag:`
+<code><b>iOverrideFlag: </b></code>
 enable "cut_fill_pen" and/or "cut_fill_bkgd_pen" to take effect
 
 `iOverrideFlag = j1 + 2*j2:`, where each j can be 0 or 1.
@@ -402,15 +402,15 @@ Defines the attributes used for the cut part of the 3D elements in the Section/E
 Compatibility: up to Archicad 19 [the PROJECT2{3} command](3d-projections-in-2d.md#PROJECT23_gdlcommand) is affected too. 
 Inline fill and line_type attributes (defined in master script or 3d script) are not accepted.
 
-`fill:`fill name or index number.
+<code><b>fill: </b></code>fill name or index number.
 
-`fill_background_pen:`fill background pencolor number.
+<code><b>fill&#95;background&#95;pen: </b></code>fill background pencolor number.
 
-`fill_pen:`fill pencolor number.
+<code><b>fill&#95;pen: </b></code>fill pencolor number.
 
-`contour_pen:`fill contour pencolor number.
+<code><b>contour&#95;pen: </b></code>fill contour pencolor number.
 
-`line_type:`line type of polygon edges.
+<code><b>line&#95;type: </b></code>line type of polygon edges.
 
 <a id="SECT_ATTRS2_gdlcommand"></a>
 
@@ -426,9 +426,9 @@ Defines the contour pen and line type used for the cut part of the 3D elements i
 Can be combined with BUILDING_MATERIAL statement for handling all of the Section/Elevation attributes.
 Inline line_type attribute (defined in master script or 3d script) is not accepted.
 
-`contour_pen:`fill contour pencolor number.
+<code><b>contour&#95;pen: </b></code>fill contour pencolor number.
 
-`line_type:`line type of polygon edges.
+<code><b>line&#95;type: </b></code>line type of polygon edges.
 
 <a id="SHADOW_gdlcommand"></a>
 
@@ -441,7 +441,7 @@ SHADOW casting [, catching]
 Controls the shadow casting of the elements in
 PhotoRendering and in vectorial shadow casting.
 
-`casting:`ON, AUTO or OFF
+<code><b>casting: </b></code>ON, AUTO or OFF
 
 `ON:`all the subsequent elements will cast shadows in all circumstances,
 
@@ -453,7 +453,7 @@ Setting SHADOW OFF for hidden parts will spare memory space and processing time.
 
 Setting SHADOW ON ensures that even tiny details will cast shadows.
 
-`catching:`ON or OFF
+<code><b>catching: </b></code>ON or OFF
 
 This optional parameter controls the appearance of shadows (from other bodies) on surfaces.
 

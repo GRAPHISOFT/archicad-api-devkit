@@ -17,49 +17,49 @@ New parameter type available in GDL starting from ARCHICAD 21. In addition, gene
 
 Existing commands are extended and new ones are introduced to support this feature.
 
-`[SET] BUILDING_MATERIAL`: new command for 3D use to set the building material parameter for bodies. Check out the command link for more explanation.
+<code><b><a href="../reference-guide/directives.md#SETBUILDING&#95;MATERIAL&#95;gdlcommand">[SET] BUILDING&#95;MATERIAL</a></b></code>: new command for 3D use to set the building material parameter for bodies. Check out the command link for more explanation.
 
-`SECT_ATTRS{2}`: new command to enhance control over all section attributes. Can be used in combination with BUILDING_MATERIAL.
+<code><b><a href="../reference-guide/directives.md#SECT&#95;ATTRS2&#95;gdlcommand">SECT&#95;ATTRS{2}</a></b></code>: new command to enhance control over all section attributes. Can be used in combination with BUILDING_MATERIAL.
 
-`IND`: command extended with BUILDING_MATERIAL keyword to support then new building material attribute’s index accessibility.
+<code><b><a href="../reference-guide/functions.md#IND&#95;gdlcommand">IND</a></b></code>: command extended with BUILDING_MATERIAL keyword to support then new building material attribute’s index accessibility.
 
 ### Building material – global variables
 
 Global variables have been added or enhanced to support building material data.
 
-`WALL_BMAT`: building material index of the wall, see [Wall Globals section](../reference-guide/window-door-and-wall-end-parameters.md)
+<code><b>WALL&#95;BMAT</b></code>: building material index of the wall, see [Wall Globals section](../reference-guide/window-door-and-wall-end-parameters.md)
 
-`WALL_SKINS_PARAMS`: building material index added to the array, see [Wall Globals section](../reference-guide/window-door-and-wall-end-parameters.md)
+<code><b>WALL&#95;SKINS&#95;PARAMS</b></code>: building material index added to the array, see [Wall Globals section](../reference-guide/window-door-and-wall-end-parameters.md)
 
-`COLU_CORE_BMAT`: building material index of the column core, see [Column Globals section](../reference-guide/column-parameters-available-for-listing-and-labels-only.md)
+<code><b>COLU&#95;CORE&#95;BMAT</b></code>: building material index of the column core, see [Column Globals section](../reference-guide/column-parameters-available-for-listing-and-labels-only.md)
 
-`COLU_VENEER_BMAT`: building material index of the column veneer, see [Column Globals section](../reference-guide/column-parameters-available-for-listing-and-labels-only.md)
+<code><b>COLU&#95;VENEER&#95;BMAT</b></code>: building material index of the column veneer, see [Column Globals section](../reference-guide/column-parameters-available-for-listing-and-labels-only.md)
 
-`BEAM_BMAT`: building material index of the beam, see [Beam Globals section](../reference-guide/column-parameters-available-for-listing-and-labels-only.md)
+<code><b>BEAM&#95;BMAT</b></code>: building material index of the beam, see [Beam Globals section](../reference-guide/column-parameters-available-for-listing-and-labels-only.md)
 
-`SLAB_BMAT`: building material index of the slab, see [Slab Globals section](../reference-guide/column-parameters-available-for-listing-and-labels-only.md)
+<code><b>SLAB&#95;BMAT</b></code>: building material index of the slab, see [Slab Globals section](../reference-guide/column-parameters-available-for-listing-and-labels-only.md)
 
-`SLAB_SKINS_PARAMS`: building material index added to the array, see [Slab Globals section](../reference-guide/column-parameters-available-for-listing-and-labels-only.md)
+<code><b>SLAB&#95;SKINS&#95;PARAMS</b></code>: building material index added to the array, see [Slab Globals section](../reference-guide/column-parameters-available-for-listing-and-labels-only.md)
 
-`ROOF_BMAT`: building material index of the roof, see [Roof Globals section](../reference-guide/roof-parameters-available-for-listing-and-labels-only.md)
+<code><b>ROOF&#95;BMAT</b></code>: building material index of the roof, see [Roof Globals section](../reference-guide/roof-parameters-available-for-listing-and-labels-only.md)
 
-`ROOF_SKINS_PARAMS`: building material index added to the array, see [Roof Globals section](../reference-guide/roof-parameters-available-for-listing-and-labels-only.md)
+<code><b>ROOF&#95;SKINS&#95;PARAMS</b></code>: building material index added to the array, see [Roof Globals section](../reference-guide/roof-parameters-available-for-listing-and-labels-only.md)
 
-`MESH_BMAT`: building material index of the mesh, see [Mesh Globals section](../reference-guide/mesh-parameters-available-for-listing-and-labels-only.md)
+<code><b>MESH&#95;BMAT</b></code>: building material index of the mesh, see [Mesh Globals section](../reference-guide/mesh-parameters-available-for-listing-and-labels-only.md)
 
-`SHELLBASE_BMAT`: building material index of the shell, see [Shell Globals section](../reference-guide/roof-parameters-available-for-listing-and-labels-only.md)
+<code><b>SHELLBASE&#95;BMAT</b></code>: building material index of the shell, see [Shell Globals section](../reference-guide/roof-parameters-available-for-listing-and-labels-only.md)
 
-`SHELLBASE_SKINS_PARAMS`: building material index added to the array, see [Shell Globals section](../reference-guide/roof-parameters-available-for-listing-and-labels-only.md)
+<code><b>SHELLBASE&#95;SKINS&#95;PARAMS</b></code>: building material index added to the array, see [Shell Globals section](../reference-guide/roof-parameters-available-for-listing-and-labels-only.md)
 
-`MORPH_BMAT`: building material index of the morph, see [Morph Globals section](../reference-guide/parameters-for-morphs-available-for-listing-and-labels-only.md)
+<code><b>MORPH&#95;BMAT</b></code>: building material index of the morph, see [Morph Globals section](../reference-guide/parameters-for-morphs-available-for-listing-and-labels-only.md)
 
 ### Building material – request options
 
 Request options have been added or enhanced to support building material data.
 
-`Request("Name_of_building_material")`: returns the building material name identified by index.
+<code><b>Request("Name&#95;of&#95;building&#95;material")</b></code>: returns the building material name identified by index.
 
-`Request("ASSOCLP_PARVALUE_WITH_DESCRIPTION")`: building material is now a valid parameter type.
+<code><b>Request("ASSOCLP&#95;PARVALUE&#95;WITH&#95;DESCRIPTION")</b></code>: building material is now a valid parameter type.
 
 ## Introducing Profiles in GDL
 
@@ -69,47 +69,47 @@ New parameter type available in GDL starting from ARCHICAD 21. In addition, gene
 
 Existing commands are extended and new ones are introduced to support this feature.
 
-`RULEDSEGMENTED`: creates a surface based on two arbitrary-shaped polyline in 3D space. It generates a sequence of doubly ruled surfaces, like RULED, but with less restriction on input polylines and with a subdivision of better quality.
+<code><b><a href="../reference-guide/shapes-generated-from-polylines.md#RULEDSEGMENTED&#95;gdlcommand">RULEDSEGMENTED</a></b></code>: creates a surface based on two arbitrary-shaped polyline in 3D space. It generates a sequence of doubly ruled surfaces, like RULED, but with less restriction on input polylines and with a subdivision of better quality.
 
-`TUBE{2}`: TUBE just got better. The base polygon can contain holes, individual surface settings for all parts to support profiles
+<code><b><a href="../reference-guide/shapes-generated-from-polylines.md#TUBE2&#95;gdlcommand">TUBE{2}</a></b></code>: TUBE just got better. The base polygon can contain holes, individual surface settings for all parts to support profiles
 
-`POLY2_B{6}`: contour attributes (pen and linetype) can be controlled individually for each contour segment. Works well together with profile requests.
+<code><b><a href="../reference-guide/drawing-elements.md#POLY2&#95;B6&#95;gdlcommand">POLY2&#95;B{6}</a></b></code>: contour attributes (pen and linetype) can be controlled individually for each contour segment. Works well together with profile requests.
 
-`VALUES`: PROFILETYPES_MASK added to support profile type categories.
+<code><b><a href="../reference-guide/the-parameter-script.md#VALUES&#95;gdlcommand">VALUES</a></b></code>: PROFILETYPES_MASK added to support profile type categories.
 
-`IND`: command extended with PROFILE_ATTR keyword to support then new profile attribute’s index accessibility.
+<code><b><a href="../reference-guide/functions.md#IND&#95;gdlcommand">IND</a></b></code>: command extended with PROFILE_ATTR keyword to support then new profile attribute’s index accessibility.
 
 In CPRISM_, SPRISM_, CROOF, TUBE and REVOLVE commands (versions {3} and above), curved surface can be smooth, the curved segment edges no longer copy the masking settings of the first node of the curved section:
 
-`CPRISM_{3}`: mask value +8
+<code><b><a href="../reference-guide/basic-shapes.md#CPRISM&#95;3&#95;gdlcommand">CPRISM&#95;{3}</a></b></code>: mask value +8
 
-`SPRISM_{3}`: mask value +8
+<code><b><a href="../reference-guide/basic-shapes.md#SPRISM&#95;3&#95;gdlcommand">SPRISM&#95;{3}</a></b></code>: mask value +8
 
-`CROOF_{3}`: mask value +8
+<code><b><a href="../reference-guide/basic-shapes.md#CROOF&#95;3&#95;gdlcommand">CROOF&#95;{3}</a></b></code>: mask value +8
 
-`TUBE{2}`: mask value +256
+<code><b><a href="../reference-guide/shapes-generated-from-polylines.md">TUBE{2}</a></b></code>: mask value +256
 
-`REVOLVE{4}`: mask value +1024
+<code><b><a href="../reference-guide/shapes-generated-from-polylines.md#REVOLVE4&#95;gdlcommand">REVOLVE{4}</a></b></code>: mask value +1024
 
 ### Profile – request options
 
 Request options have been added or enhanced to support profile data. See the [Profile Requests](../reference-guide/request-options.md#ProfileRequestOptions) for more.
 
-`Request("Name_of_Profile")`: returns the profile name identified by index.
+<code><b>Request("Name&#95;of&#95;Profile")</b></code>: returns the profile name identified by index.
 
-`Request("Profile_components")`: returns number and component type of the profile identified by index.
+<code><b>Request("Profile&#95;components")</b></code>: returns number and component type of the profile identified by index.
 
-`Request("Profile_default_boundingbox")`: returns the 2 defining coordinate point of the original bounding rectangle.
+<code><b>Request("Profile&#95;default&#95;boundingbox")</b></code>: returns the 2 defining coordinate point of the original bounding rectangle.
 
-`Request("Profile_default_geometry")`: returns the original geometric data of the profile.
+<code><b>Request("Profile&#95;default&#95;geometry")</b></code>: returns the original geometric data of the profile.
 
-`Request{4}("Profile_component_info")`: returns a requested attribute value of a dedicated component.
+<code><b>Request{4}("Profile&#95;component&#95;info")</b></code>: returns a requested attribute value of a dedicated component.
 
 ## Classification system updates
 
 Request options have been enhanced to support the new classification system.
 
-`Request("Properties_Of_Parent")`: “propertyType” parameter have been added to this request with possible values for: core property, AC property, IFC property or classification
+<code><b>Request("Properties&#95;Of&#95;Parent")</b></code>: “propertyType” parameter have been added to this request with possible values for: core property, AC property, IFC property or classification
 
 ## Introducing the new Stair Tool
 
@@ -119,21 +119,21 @@ ARCHICAD provides a whole new set of global variables to assist the creation of 
 
 Just a few examples:
 
-`GLOB_ELEM_TYPE`: new values are added to support the new stair and railing object types. See [General element parameters](../reference-guide/global-variables.md#Generalelementparameters_section) for details.
+<code><b>GLOB&#95;ELEM&#95;TYPE</b></code>: new values are added to support the new stair and railing object types. See [General element parameters](../reference-guide/global-variables.md#Generalelementparameters_section) for details.
 
-`STAIR_AREA`: projected 2D area of the stair. See [General stair variables](../reference-guide/stair-component-parameters.md#StairGlobalsGeneral_section) for details.
+<code><b>STAIR&#95;AREA</b></code>: projected 2D area of the stair. See [General stair variables](../reference-guide/stair-component-parameters.md#StairGlobalsGeneral_section) for details.
 
-`TREAD_ELEVATION`: elevation to Project Zero of the selected (current) tread. See [General tread variables](../reference-guide/stair-component-parameters.md#TreadGlobalsGeneral_section) for details.
+<code><b>TREAD&#95;ELEVATION</b></code>: elevation to Project Zero of the selected (current) tread. See [General tread variables](../reference-guide/stair-component-parameters.md#TreadGlobalsGeneral_section) for details.
 
-`RISER_FRONT_AREA`: front surface area of the selected (current) riser. See [General riser variables](../reference-guide/stair-component-parameters.md#RiserGlobalsGeneral_section) for details.
+<code><b>RISER&#95;FRONT&#95;AREA</b></code>: front surface area of the selected (current) riser. See [General riser variables](../reference-guide/stair-component-parameters.md#RiserGlobalsGeneral_section) for details.
 
-`STRUCTURE_WIDTH`: width of the selected (current) structure component. See [Stair structure variables](../reference-guide/stair-component-parameters.md#StairStructureGlobalsGeneral_section) for details.
+<code><b>STRUCTURE&#95;WIDTH</b></code>: width of the selected (current) structure component. See [Stair structure variables](../reference-guide/stair-component-parameters.md#StairStructureGlobalsGeneral_section) for details.
 
-`GLOB_MVO_STAIR_FLOOR_PLAN_COMP`: stair MVO component bitset. See [Stair Model View Options variables](../reference-guide/stair-component-parameters.md#StairGlobalsMVO_section) for details.
+<code><b>GLOB&#95;MVO&#95;STAIR&#95;FLOOR&#95;PLAN&#95;COMP</b></code>: stair MVO component bitset. See [Stair Model View Options variables](../reference-guide/stair-component-parameters.md#StairGlobalsMVO_section) for details.
 
-`STAIR2D_FULL_TPOLYGON_GEOM[n][3]`: data triplets of tread 2D polygon nodes. See [General 2D related variables](../reference-guide/stair-component-parameters.md#Stair2DGlobals_section) for details.
+<code><b>STAIR2D&#95;FULL&#95;TPOLYGON&#95;GEOM[n][3]</b></code>: data triplets of tread 2D polygon nodes. See [General 2D related variables](../reference-guide/stair-component-parameters.md#Stair2DGlobals_section) for details.
 
-`STAIR_TREAD_GEOMETRY[n][3]`: data triplets of tread 3D polygon nodes. See [Stair 3D variables](../reference-guide/stair-component-parameters.md#Stair3DGlobals_section) for details.
+<code><b>STAIR&#95;TREAD&#95;GEOMETRY[n][3]</b></code>: data triplets of tread 3D polygon nodes. See [Stair 3D variables](../reference-guide/stair-component-parameters.md#Stair3DGlobals_section) for details.
 
 See [Stair component parameters](../reference-guide/stair-component-parameters.md) in general for the new global variables related to stair components.
 
@@ -151,13 +151,13 @@ ARCHICAD provides a whole new set of global variables to assist the creation of 
 
 Just a few examples:
 
-`GLOB_ELEM_TYPE`: new values are added to support the new stair and railing object types. See [General element parameters](../reference-guide/global-variables.md#Generalelementparameters_section) for details.
+<code><b>GLOB&#95;ELEM&#95;TYPE</b></code>: new values are added to support the new stair and railing object types. See [General element parameters](../reference-guide/global-variables.md#Generalelementparameters_section) for details.
 
-`RAILING_HEIGHT`: height of the railing segment (as set in Railing Settings Dialog / Segment Settings). See [Railing component parameters](../reference-guide/railing-component-parameters.md#RailingGlobalsGeneral_section) for details.
+<code><b>RAILING&#95;HEIGHT</b></code>: height of the railing segment (as set in Railing Settings Dialog / Segment Settings). See [Railing component parameters](../reference-guide/railing-component-parameters.md#RailingGlobalsGeneral_section) for details.
 
-`RAILING_REFLINE_DISTANCE`: horizontal offsets of rail element from railing reference line. See [Railing 3D variables](../reference-guide/railing-component-parameters.md#Railing3DGlobalsGeneral_section) for details.
+<code><b>RAILING&#95;REFLINE&#95;DISTANCE</b></code>: horizontal offsets of rail element from railing reference line. See [Railing 3D variables](../reference-guide/railing-component-parameters.md#Railing3DGlobalsGeneral_section) for details.
 
-`RAIL2D_FULL_POLYLINE_GEOM`: contains geometric data of the railing panel. See [Railing 2D variables](../reference-guide/railing-component-parameters.md#Railing2DGlobalsGeneral_section) for details.
+<code><b>RAIL2D&#95;FULL&#95;POLYLINE&#95;GEOM</b></code>: contains geometric data of the railing panel. See [Railing 2D variables](../reference-guide/railing-component-parameters.md#Railing2DGlobalsGeneral_section) for details.
 
 See [Railing component parameters](../reference-guide/stair-component-parameters.md#RailingGlobals_section)in general for the new global variables related to railing components.
 

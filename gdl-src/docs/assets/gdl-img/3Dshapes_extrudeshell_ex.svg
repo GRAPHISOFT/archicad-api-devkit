@@ -3,7 +3,19 @@
    xmlns="http://www.w3.org/2000/svg"
    version="1.1"
    width="276"
-   height="110">
+   height="110"><style>text { font-size:9px;fill:black;stroke:none;font-family:Arial }
+text.center { text-align:center;text-anchor:middle }
+text.right { text-align:end;text-anchor:end }
+tspan.sub { font-size:65%; baseline-shift:sub; }
+text.big,tspan.big { font-size:15px; }
+path,circle,rect,ellipse { fill:none;stroke:black;stroke-width:0.4; }
+.bold,.bold * { stroke-width:1.75 }
+.hair,.hair * { stroke-width:.1 }
+.hiddenline { stroke-dasharray:5,5 }
+.imaginary { stroke-dasharray:.8,1.5 }
+.axis { stroke-dasharray:14,2,1.5,2 }
+marker { overflow:visible }
+</style>
 	<g transform="translate(-11.1182912,-155.558504) scale(1.416)"
 	   style="fill:none;stroke:#000000;stroke-width:0.28222179;stroke-miterlimit:4">
 		<path d="M 163.205,110.255 41.679,119.9 8.34456,154.307 112.036,180.053" />

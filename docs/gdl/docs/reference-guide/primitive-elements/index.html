@@ -10196,8 +10196,8 @@ The default for each status is zero.</p>
 </code></pre>
 <p>Extension of <a href="#VERT_gdlcommand">the VERT command</a> including a possibility to declare a node to be hard vertex.
 A hard vertex defines a break when rendering smooth surfaces.</p>
-<p><code>x, y, z:</code>coordinates of the node.</p>
-<p><code>hard:</code></p>
+<p><code><b>x, y, z: </b></code>coordinates of the node.</p>
+<p><code><b>hard: </b></code></p>
 <p><code>1:</code>if the vertex should define a break when rendering smooth surfaces</p>
 <p><code>0:</code>otherwise</p>
 <p><a id="TEVE_gdlcommand"></a></p>
@@ -10207,8 +10207,8 @@ A hard vertex defines a break when rendering smooth surfaces.</p>
 <p>Extension of <a href="#VERT_gdlcommand">the VERT command</a> including a texture coordinate definition.
 Can be used instead of <a href="#VERT_gdlcommand">the VERT command</a> if user-defined texture coordinates are required
 instead of the automatic texture wrapping (see <a href="#COOR_gdlcommand">the COOR command</a>).</p>
-<p><code>x, y, z:</code>coordinates of a node.</p>
-<p><code>u, v:</code>
+<p><code><b>x, y, z: </b></code>coordinates of a node.</p>
+<p><code><b>u, v: </b></code>
 texture coordinates of the node (u, v)
 coordinates for each vertex of the current body must be specified and each vertex should have only one texture coordinate.
 If VERT and TEVE statements are mixed inside a body definition, (u, v) coordinates are ineffective.</p>
@@ -10227,47 +10227,47 @@ In case of a simplified definition (vect=0 in a PGON), these statements can be o
 <pre><code>EDGE vert1, vert2, pgon1, pgon2, status
 </code></pre>
 <p>Definition of an edge.</p>
-<p><code>vert1, vert2:</code>index of the endpoints. The vert1 and vert2 indices must be different and referenced to previously defined VERTs.</p>
-<p><code>pgon1, pgon2:</code>indices of the neighboring polygons. Zero and negative values have special meanings:</p>
+<p><code><b>vert1, vert2: </b></code>index of the endpoints. The vert1 and vert2 indices must be different and referenced to previously defined VERTs.</p>
+<p><code><b>pgon1, pgon2: </b></code>indices of the neighboring polygons. Zero and negative values have special meanings:</p>
 <p><code>0:</code>terminal or standalone edge,</p>
 <p><code>&lt; 0:</code>possible neighbors will be searched for,</p>
-<p><code>status:</code>Status bits:</p>
-<p><code>status = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt; + 4*j&lt;sub&gt;3&lt;/sub&gt; + 8*j&lt;sub&gt;4&lt;/sub&gt; + 16*j&lt;sub&gt;5&lt;/sub&gt; + 32*j&lt;sub&gt;6&lt;/sub&gt; + 64*j&lt;sub&gt;7&lt;/sub&gt; + 262144*j&lt;sub&gt;19&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>invisible edge,</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>edge of a curved surface.</p>
+<p><code><b>status: </b></code>Status bits:</p>
+<p><code>status = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 8&#42;j<sub>4</sub> + 16&#42;j<sub>5</sub> + 32&#42;j<sub>6</sub> + 64&#42;j<sub>7</sub> + 262144&#42;j<sub>19</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>1</sub>: </code>invisible edge,</p>
+<p><code>j<sub>2</sub>: </code>edge of a curved surface.</p>
 <p>Reserved status bits for future use:</p>
-<p><code>j&lt;sub&gt;3&lt;/sub&gt;:</code>first edge of a curved surface (effective only when j2=1),</p>
-<p><code>j&lt;sub&gt;4&lt;/sub&gt;:</code>last edge of a curved surface (effective only when j2=1),</p>
-<p><code>j&lt;sub&gt;5&lt;/sub&gt;:</code>the edge is an arc segment,</p>
-<p><code>j&lt;sub&gt;6&lt;/sub&gt;:</code>first segment of an arc (effective only when j4=1),</p>
-<p><code>j&lt;sub&gt;7&lt;/sub&gt;:</code>last segment of an arc (effective only when j4=1),</p>
-<p><code>j&lt;sub&gt;19&lt;/sub&gt;:</code>render sharp edge between 2 curved polygons (effective only when j2=1).</p>
+<p><code>j<sub>3</sub>: </code>first edge of a curved surface (effective only when j2=1),</p>
+<p><code>j<sub>4</sub>: </code>last edge of a curved surface (effective only when j2=1),</p>
+<p><code>j<sub>5</sub>: </code>the edge is an arc segment,</p>
+<p><code>j<sub>6</sub>: </code>first segment of an arc (effective only when j4=1),</p>
+<p><code>j<sub>7</sub>: </code>last segment of an arc (effective only when j4=1),</p>
+<p><code>j<sub>19</sub>: </code>render sharp edge between 2 curved polygons (effective only when j2=1).</p>
 <p><a id="PGON_gdlcommand"></a></p>
 <h2 id="pgon">PGON</h2>
 <pre><code>PGON n, vect, status, edge1, edge2, ..., edgen
 </code></pre>
 <p>Polygon definition.</p>
-<p><code>n:</code>number of edges in the edge list.</p>
-<p><code>vect:</code>index of the normal vector. It must refer to a previously defined VECT.</p>
+<p><code><b>n: </b></code>number of edges in the edge list.</p>
+<p><code><b>vect: </b></code>index of the normal vector. It must refer to a previously defined VECT.</p>
 <blockquote>
 <p><strong>Note</strong></p>
 <p>If vect = 0, the program will calculate the normal vector during the analysis.</p>
 </blockquote>
-<p><code>edge1, edge2, ..., edgen:</code>
+<p><code><b>edge1, edge2, ..., edgen: </b></code>
 these indices must refer to previously defined EDGEs.
 A zero value means the beginning or the end of a hole definition.
 A negative index changes the direction of the stored normal vector or edge to the opposite in the polygon.
 (The stored vector or edge does not change; other polygons can refer to it using the original orientation with a positive index.)</p>
-<p><code>status:</code>Status bits:</p>
-<p><code>status = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt; + 16*j&lt;sub&gt;5&lt;/sub&gt; + 32*j&lt;sub&gt;6&lt;/sub&gt; + 64*j&lt;sub&gt;7&lt;/sub&gt; + 4*j&lt;sub&gt;3&lt;/sub&gt; + 8*j&lt;sub&gt;4&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>invisible polygon,</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>polygon of a curved surface,</p>
-<p><code>j&lt;sub&gt;5&lt;/sub&gt;:</code>concave polygon,</p>
-<p><code>j&lt;sub&gt;6&lt;/sub&gt;:</code>polygon with hole(s),</p>
-<p><code>j&lt;sub&gt;7&lt;/sub&gt;:</code>hole(s) are convex (effective only when j6=1),</p>
+<p><code><b>status: </b></code>Status bits:</p>
+<p><code>status = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 16&#42;j<sub>5</sub> + 32&#42;j<sub>6</sub> + 64&#42;j<sub>7</sub> + 4&#42;j<sub>3</sub> + 8&#42;j<sub>4</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>1</sub>: </code>invisible polygon,</p>
+<p><code>j<sub>2</sub>: </code>polygon of a curved surface,</p>
+<p><code>j<sub>5</sub>: </code>concave polygon,</p>
+<p><code>j<sub>6</sub>: </code>polygon with hole(s),</p>
+<p><code>j<sub>7</sub>: </code>hole(s) are convex (effective only when j6=1),</p>
 <p>Reserved status bits for future use:</p>
-<p><code>j&lt;sub&gt;3&lt;/sub&gt;:</code>first polygon of a curved surface (effective only when j2=1),</p>
-<p><code>j&lt;sub&gt;4&lt;/sub&gt;:</code>last polygon of a curved surface (effective only when j2=1).</p>
+<p><code>j<sub>3</sub>: </code>first polygon of a curved surface (effective only when j2=1),</p>
+<p><code>j<sub>4</sub>: </code>last polygon of a curved surface (effective only when j2=1).</p>
 <p>If the status value is negative, the engine will calculate the status of the polygon (like concave polygon or polygon with hole).</p>
 <p>n = 0 is allowed for special purposes.</p>
 <p><a id="PGON2_gdlcommand"></a></p>
@@ -10275,10 +10275,10 @@ A negative index changes the direction of the stored normal vector or edge to th
 <pre><code>PGON{2} n, vect, status, wrap, edge_or_wrap1, ..., edge_or_wrapn
 </code></pre>
 <p>The first three parameters are similar to the ones at <a href="#PGON_gdlcommand">the PGON command</a>.</p>
-<p><code>wrap:</code>wrapping mode + projection type.</p>
+<p><code><b>wrap: </b></code>wrapping mode + projection type.</p>
 <p><code>0:</code>the global wrapping mode is applied,</p>
 <p><code>&gt; 0:</code>the meaning is the same as it is in <a href="#COOR_gdlcommand">the COOR command</a>.</p>
-<p><code>edge_or_wrap1, ..., edge_or_wrapn:</code>The number and meaning of these parameters are based on the wrap definition:</p>
+<p><code><b>edge&#95;or&#95;wrap1, ..., edge&#95;or&#95;wrapn: </b></code>The number and meaning of these parameters are based on the wrap definition:</p>
 <p><code>edge1, ..., edgen:</code>
 if wrap is 0; in this case <code>edgen</code> means the same as at <a href="#PGON_gdlcommand">the PGON command</a>,
 and globally defined texture mapping will be applied;</p>
@@ -10307,15 +10307,15 @@ The first four parameters are the same as in <a href="../elements-for-visualizat
 </code></pre>
 <p>Deprecated. See <a href="#COOR3_gdlcommand">the COOR{3} command</a>.</p>
 <p>Local coordinate system of a BODY for the fill and texture mapping.</p>
-<p><code>wrap:</code>wrapping mode + projection type</p>
-<p><code>Wrapping modes:</code></p>
+<p><code><b>wrap: </b></code>wrapping mode + projection type</p>
+<p><code><b>Wrapping modes: </b></code></p>
 <p><code>1:</code>planar box (deprecated),</p>
 <p><code>2:</code>box,</p>
 <p><code>3:</code>cylindrical,</p>
 <p><code>4:</code>spherical,</p>
 <p><code>5:</code>same as the cylindrical fill mapping, but in rendering the top and the bottom surface will get a circular mapping,</p>
 <p><code>6:</code>planar</p>
-<p><code>Projection types:</code></p>
+<p><code><b>Projection types: </b></code></p>
 <p><code>256:</code>the fill always starts at the origin of the local coordinate system,</p>
 <p><code>1024:</code>quadratic texture projection (recommended),</p>
 <p><code>2048:</code>linear texture projection based on the average distance,</p>
@@ -10325,8 +10325,8 @@ The first four parameters are the same as in <a href="../elements-for-visualizat
 <p>The last three values are only effective with custom texture coordinate definitions
 (see <a href="#TEVE_gdlcommand">the TEVE command</a>).</p>
 </blockquote>
-<p><code>vert1:</code>index of a VERT, representing the origin of the local coordinate system.</p>
-<p><code>vert2, vert3, vert4:</code>indices of VERTs defining the three coordinate axes.</p>
+<p><code><b>vert1: </b></code>index of a VERT, representing the origin of the local coordinate system.</p>
+<p><code><b>vert2, vert3, vert4: </b></code>indices of VERTs defining the three coordinate axes.</p>
 <p>Use a minus sign (-) before VERT indices if they are used only for defining the local coordinate system.</p>
 <p><img alt="" src="../../../assets/gdl-img/3Dshapes_coor.svg" /></p>
 <p><strong>Example:
@@ -10352,18 +10352,18 @@ BODY 1
 </code></pre>
 <p>Deprecated. See <a href="#COOR3_gdlcommand">the COOR{3} command</a>.</p>
 <p>Similar to <a href="#COOR_gdlcommand">the COOR command</a>, changing <code>wrap</code> to two parameters <code>wrap_method</code> and <code>wrap_flags</code>, and also extending the possibilities of it.</p>
-<p><code>wrap_method:</code>Wrapping modes are the same as described in the <a href="#COOR_gdlcommand">the COOR command</a>. Projection types do not apply, use <code>wrap_flags</code> instead.</p>
-<p><code>wrap_flags:</code>Wrapping flags</p>
-<p><code>wrap_flags = 4*j&lt;sub&gt;3&lt;/sub&gt; + 8*j&lt;sub&gt;4&lt;/sub&gt; + 16*j&lt;sub&gt;5&lt;/sub&gt; + 32*j&lt;sub&gt;6&lt;/sub&gt; + 64*j&lt;sub&gt;7&lt;/sub&gt; + 128*j&lt;sub&gt;8&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;3&lt;/sub&gt;:</code>quadratic texture projection (recommended),</p>
-<p><code>j&lt;sub&gt;4&lt;/sub&gt;:</code>linear texture projection based on the average distance,</p>
-<p><code>j&lt;sub&gt;5&lt;/sub&gt;:</code>linear texture projection based on normal triangulation,</p>
-<p><code>j&lt;sub&gt;8&lt;/sub&gt;:</code>translate the origin of the texture coordinate system closest to the global origin in the direction of the X, Y or Z axis respectively. For example, <code>j6</code> makes the origin translating in the direction of the X axis (along <code>v2 - v1</code> vector) so that it will be the orthogonal projection of the global origin to the line of the X axis. That is, if all <code>j6</code>, <code>j7</code> and <code>j8</code> are <code>1</code>, the origin is translated into the global origin (same as if projection type is <code>256</code> in the <a href="#COOR_gdlcommand">the COOR command</a>).</p>
+<p><code><b>wrap&#95;method: </b></code>Wrapping modes are the same as described in the <a href="#COOR_gdlcommand">the COOR command</a>. Projection types do not apply, use <code>wrap_flags</code> instead.</p>
+<p><code><b>wrap&#95;flags: </b></code>Wrapping flags</p>
+<p><code>wrap&#95;flags = 4&#42;j<sub>3</sub> + 8&#42;j<sub>4</sub> + 16&#42;j<sub>5</sub> + 32&#42;j<sub>6</sub> + 64&#42;j<sub>7</sub> + 128&#42;j<sub>8</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>3</sub>: </code>quadratic texture projection (recommended),</p>
+<p><code>j<sub>4</sub>: </code>linear texture projection based on the average distance,</p>
+<p><code>j<sub>5</sub>: </code>linear texture projection based on normal triangulation,</p>
+<p><code>j<sub>8</sub>: </code>translate the origin of the texture coordinate system closest to the global origin in the direction of the X, Y or Z axis respectively. For example, <code>j6</code> makes the origin translating in the direction of the X axis (along <code>v2 - v1</code> vector) so that it will be the orthogonal projection of the global origin to the line of the X axis. That is, if all <code>j6</code>, <code>j7</code> and <code>j8</code> are <code>1</code>, the origin is translated into the global origin (same as if projection type is <code>256</code> in the <a href="#COOR_gdlcommand">the COOR command</a>).</p>
 <blockquote>
 <p><strong>Note</strong></p>
 <p>The <code>j3</code>, <code>j4</code> and <code>j5</code> flags are only effective if <code>wrap_method</code> is <code>0</code> and only one of them can be <code>1</code>. The <code>j6</code>, <code>j7</code> and <code>j8</code> flags are only effective if <code>wrap_method</code> is not <code>0</code>. These can be <code>1</code> at the same time in any combination.</p>
 </blockquote>
-<p><code>vert1, vert2, vert3, vert4:</code>like in <a href="#COOR_gdlcommand">the COOR command</a>.</p>
+<p><code><b>vert1, vert2, vert3, vert4: </b></code>like in <a href="#COOR_gdlcommand">the COOR command</a>.</p>
 <p><a id="COOR3_gdlcommand"></a></p>
 <h2 id="coor3">COOR{3}</h2>
 <pre><code>COOR{3} wrapping_method, wrap_flags,
@@ -10376,7 +10376,7 @@ BODY 1
 <p>Similar to <a href="#COOR2_gdlcommand">the COOR{2} command</a>. Can be used with array parameter input (see WALL_TEXTURE_WRAP global in <a href="../wall-parameters-available-for-doors-windows-listing-and/">the section called “Wall parameters - available for Doors/Windows, listing and labels”</a> for more).</p>
 <p>The coordinate system of the projection body is included in the COOR{3} command itself, no need to define additional vertexes in the current BODY.
 Compatible with NURBS bodies (no non-NURBS primitives are needed to set up the texture coordinate system).</p>
-<p><code>wrap_method:</code>
+<p><code><b>wrap&#95;method: </b></code>
 Wrapping modes are the same as described in the <a href="#COOR_gdlcommand">the COOR command</a> supplemented by NURBS based wrapping mode. Projection types do not apply, use <code>wrap_flags</code> instead.</p>
 <p><code>1:</code>planar box (deprecated),</p>
 <p><code>2:</code>box,</p>
@@ -10385,20 +10385,20 @@ Wrapping modes are the same as described in the <a href="#COOR_gdlcommand">the C
 <p><code>5:</code>same as the cylindrical fill mapping, but in rendering the top and the bottom surface will get a circular mapping,</p>
 <p><code>6:</code>planar,</p>
 <p><code>7:</code>NURBS based, the vertices' texture coordinates are from their surface parameters, only in case of NURBS bodies.</p>
-<p><code>wrap_flags:</code>Wrapping flags</p>
-<p><code>wrap_flags = 4*j&lt;sub&gt;3&lt;/sub&gt; + 8*j&lt;sub&gt;4&lt;/sub&gt; + 16*j&lt;sub&gt;5&lt;/sub&gt; + 32*j&lt;sub&gt;6&lt;/sub&gt; + 64*j&lt;sub&gt;7&lt;/sub&gt; + 128*j&lt;sub&gt;8&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;3&lt;/sub&gt;:</code>quadratic texture projection (recommended),</p>
-<p><code>j&lt;sub&gt;4&lt;/sub&gt;:</code>linear texture projection based on the average distance,</p>
-<p><code>j&lt;sub&gt;5&lt;/sub&gt;:</code>linear texture projection based on normal triangulation,</p>
-<p><code>j&lt;sub&gt;8&lt;/sub&gt;:</code>translate the origin of the texture coordinate system closest to the global origin in the direction of the X, Y or Z axis respectively. For example, <code>j6</code> makes the origin translating in the direction of the X axis so that it will be the orthogonal projection of the global origin to the line of the X axis. That is, if all <code>j6</code>, <code>j7</code> and <code>j8</code> are <code>1</code>, the origin is translated into the global origin (opposite effect of projection type <code>256</code> in the <a href="#COOR_gdlcommand">the COOR command</a>).</p>
+<p><code><b>wrap&#95;flags: </b></code>Wrapping flags</p>
+<p><code>wrap&#95;flags = 4&#42;j<sub>3</sub> + 8&#42;j<sub>4</sub> + 16&#42;j<sub>5</sub> + 32&#42;j<sub>6</sub> + 64&#42;j<sub>7</sub> + 128&#42;j<sub>8</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>3</sub>: </code>quadratic texture projection (recommended),</p>
+<p><code>j<sub>4</sub>: </code>linear texture projection based on the average distance,</p>
+<p><code>j<sub>5</sub>: </code>linear texture projection based on normal triangulation,</p>
+<p><code>j<sub>8</sub>: </code>translate the origin of the texture coordinate system closest to the global origin in the direction of the X, Y or Z axis respectively. For example, <code>j6</code> makes the origin translating in the direction of the X axis so that it will be the orthogonal projection of the global origin to the line of the X axis. That is, if all <code>j6</code>, <code>j7</code> and <code>j8</code> are <code>1</code>, the origin is translated into the global origin (opposite effect of projection type <code>256</code> in the <a href="#COOR_gdlcommand">the COOR command</a>).</p>
 <blockquote>
 <p><strong>Note</strong></p>
 <p>The <code>j3</code>, <code>j4</code> and <code>j5</code> flags are only effective if <code>wrap_method</code> is <code>0</code> and only one of them can be <code>1</code>. The <code>j6</code>, <code>j7</code> and <code>j8</code> flags are only effective if <code>wrap_method</code> is not <code>0</code>. These can be <code>1</code> at the same time in any combination.</p>
 </blockquote>
-<p><code>origin_X, origin_Y, origin_Z:</code>node in the x-y-z space, defined by three coordinates, texture origin.</p>
-<p><code>endOfX_X, endOfX_Y, endOfX_Z:</code>node in the x-y-z space, defined by three coordinates, texture mapping X direction.</p>
-<p><code>endOfY_X, endOfY_Y, endOfY_Z:</code>node in the x-y-z space, defined by three coordinates, texture mapping Y direction.</p>
-<p><code>endOfZ_X, endOfZ_Y, endOfZ_Z:</code>node in the x-y-z space, defined by three coordinates, texture mapping Z direction.</p>
+<p><code><b>origin&#95;X, origin&#95;Y, origin&#95;Z: </b></code>node in the x-y-z space, defined by three coordinates, texture origin.</p>
+<p><code><b>endOfX&#95;X, endOfX&#95;Y, endOfX&#95;Z: </b></code>node in the x-y-z space, defined by three coordinates, texture mapping X direction.</p>
+<p><code><b>endOfY&#95;X, endOfY&#95;Y, endOfY&#95;Z: </b></code>node in the x-y-z space, defined by three coordinates, texture mapping Y direction.</p>
+<p><code><b>endOfZ&#95;X, endOfZ&#95;Y, endOfZ&#95;Z: </b></code>node in the x-y-z space, defined by three coordinates, texture mapping Z direction.</p>
 <p><strong>Example:
 COOR{3} and equivalent COOR{2} parametrisation</strong></p>
 <pre><code>COOR{3} wrapping_method, wrap_flags,
@@ -10421,13 +10421,13 @@ COOR{2} wrapping_method, wrap_flags, -1, -2, -3, -4
 <pre><code>BODY status
 </code></pre>
 <p>Composes a body defined with the above primitives.</p>
-<p><code>status:</code>Status bits:</p>
-<p><code>status = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt; + 4*j&lt;sub&gt;3&lt;/sub&gt; + 32*j&lt;sub&gt;6&lt;/sub&gt; + 64*j&lt;sub&gt;7&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>closed body (deprecated),</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>body including curved surface(s) (deprecated),</p>
-<p><code>j&lt;sub&gt;3&lt;/sub&gt;:</code>surface model: when the body is cut, no surface originates on the cutting plane,</p>
-<p><code>j&lt;sub&gt;6&lt;/sub&gt;:</code>body always casts shadow independently from automatic preselection algorithm,</p>
-<p><code>j&lt;sub&gt;7&lt;/sub&gt;:</code>body never casts shadow.</p>
+<p><code><b>status: </b></code>Status bits:</p>
+<p><code>status = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 32&#42;j<sub>6</sub> + 64&#42;j<sub>7</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>1</sub>: </code>closed body (deprecated),</p>
+<p><code>j<sub>2</sub>: </code>body including curved surface(s) (deprecated),</p>
+<p><code>j<sub>3</sub>: </code>surface model: when the body is cut, no surface originates on the cutting plane,</p>
+<p><code>j<sub>6</sub>: </code>body always casts shadow independently from automatic preselection algorithm,</p>
+<p><code>j<sub>7</sub>: </code>body never casts shadow.</p>
 <p>If neither j6 nor j7 are set, the automatic shadow preselection is performed.</p>
 <p>See <a href="../directives/#SHADOW_gdlcommand">the SHADOW command</a>.</p>
 <p>If the status value is negative, the engine will calculate the status of the body.</p>

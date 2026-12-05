@@ -19,7 +19,7 @@ These are transformed according to the current transformations and merged into t
 
 The data contained in the binary section is not editable by the user.
 
-`mode:`defines pencolor and material attribute definition usage.
+<code><b>mode: </b></code>defines pencolor and material attribute definition usage.
 
 `0:`the current PEN and MATERIAL settings are in effect,
 
@@ -31,7 +31,7 @@ The library part will be shown with the stored colors and material definitions. 
 
 `3:`the stored PEN and MATERIAL settings are used, non-defined materials are replaced by the stored default attributes.
 
-`section:`index of the binary part, from 1 to 16.
+<code><b>section: </b></code>index of the binary part, from 1 to 16.
 
 `0:`you can refer simultaneously to all the existing binary parts,
 
@@ -39,6 +39,6 @@ The library part will be shown with the stored colors and material definitions. 
 
 `2-16:`can be used by third party tools.
 
-`elementID:`ID of an element of this binary part. This parameter is generated during the import process.
+<code><b>elementID: </b></code>ID of an element of this binary part. This parameter is generated during the import process.
 
 If you open files with a different data structure (e.g., DXF or ZOOM) their 3D description can be converted into binary format. A binary description is not parametric.

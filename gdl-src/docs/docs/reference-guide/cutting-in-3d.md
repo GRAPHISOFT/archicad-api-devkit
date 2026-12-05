@@ -58,23 +58,23 @@ If two or more values are 0, the cutplane will be undefined (writing a warning t
 
 4: same as for three parameters, plus the side parameter as follows:
 
-`side:`definition of the side to cut.
+<code><b>side: </b></code>definition of the side to cut.
 
 `0:`removes parts above cutting plane (default),
 
 `1:`removes parts below cutting plane; in case of x-y, x-z, y-z, removes the parts in the negative direction of the axis.
 
-`status:`status control of the cut surfaces. If the status is not given the status is set to 1+2 automatically.
+<code><b>status: </b></code>status control of the cut surfaces. If the status is not given the status is set to 1+2 automatically.
 
-`status = j<sub>1</sub> + 2*j<sub>2</sub> + 4*j<sub>3</sub> + 256*j<sub>9</sub>`, where each j can be 0 or 1.
+<code>status = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 256&#42;j<sub>9</sub></code>, where each j can be 0 or 1.
 
-`j<sub>1</sub>:`use the attributes of the body for the generated polygons and edges.
+<code>j<sub>1</sub>: </code>use the attributes of the body for the generated polygons and edges.
 
-`j<sub>2</sub>:`generated cut polygons will be treated as normal polygons.
+<code>j<sub>2</sub>: </code>generated cut polygons will be treated as normal polygons.
 
-`j<sub>3</sub>:`generated cut edges will be invisible.
+<code>j<sub>3</sub>: </code>generated cut edges will be invisible.
 
-`j<sub>9</sub>:`vertices on the cutting plane are treated as removed.
+<code>j<sub>9</sub>: </code>vertices on the cutting plane are treated as removed.
 
 The cut (without the side parameter) removes the parts on the side of the cutting plane that is opposite the origin.
 If the first three parameters define the x-y, x-z or y-z plane (for example, 1.0, 1.0, 0.0 defines the x-y plane),
@@ -295,19 +295,19 @@ If the end of the cutting form hangs down into the body, it will cut out the cor
 
 ![](../../assets/gdl-img/3Dshapes_cutpolya.svg)
 
-`status:`controls the treatment of the generated cut polygons.
+<code><b>status: </b></code>controls the treatment of the generated cut polygons.
 
 `1:`use the attributes of the body for the generated polygons and edges,
 
 `2:`generated cut polygons will be treated as normal polygons.
 
-`d:`the distance between the local origin and the end of the half-infinite tube.
+<code><b>d: </b></code>the distance between the local origin and the end of the half-infinite tube.
 
 `0:`means a cut with an infinite tube.
 
-`maski:`similar to [the PRISM_ command](basic-shapes.md#PRISM__gdlcommand).
+<code><b>maski: </b></code>similar to [the PRISM_ command](basic-shapes.md#PRISM__gdlcommand).
 
-`maski = j<sub>1</sub> + 2*j<sub>2</sub> + 4*j<sub>3</sub> + 64*j<sub>7</sub>`, where each j can be 0 or 1.
+<code>maski = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 64&#42;j<sub>7</sub></code>, where each j can be 0 or 1.
 
 **Example:**
 
@@ -350,13 +350,13 @@ CUTEND
 
 Cuts a block with "d" thickness, infinite length (both sides of the y axis) and semi-infinite height (above the xy plane).
 
-`status:`controls the treatment of the generated cut polygons. If not specified (for compatibility reasons) the default value is 3.
+<code><b>status: </b></code>controls the treatment of the generated cut polygons. If not specified (for compatibility reasons) the default value is 3.
 
-`status = j<sub>1</sub> + 2*j<sub>2</sub>`, where each j can be 0 or 1.
+<code>status = j<sub>1</sub> + 2&#42;j<sub>2</sub></code>, where each j can be 0 or 1.
 
-`j<sub>1</sub>:`use the attributes of the body for the generated polygons and edges,
+<code>j<sub>1</sub>: </code>use the attributes of the body for the generated polygons and edges,
 
-`j<sub>2</sub>:`generated cut polygons will be treated as normal polygons.
+<code>j<sub>2</sub>: </code>generated cut polygons will be treated as normal polygons.
 
 **Example:**
 
@@ -392,7 +392,7 @@ CUTFORM n, method, status,
 Similar to [the CUTPOLYA command](#CUTPOLYA_gdlcommand), but with the possibility
 to control the form and extent of the cutting body.
 
-`method:`controls the form of the cutting body.
+<code><b>method: </b></code>controls the form of the cutting body.
 
 `1:`prism shaped,
 
@@ -404,25 +404,25 @@ The direction of the wedge’s top edge is parallel to the Y axis and its positi
 
 ![](../../assets/gdl-img/3Dshapes_cutform.svg)
 
-`status:`Controls the extent of the cutting body and the treatment of the generated cut polygons and new edges.
+<code><b>status: </b></code>Controls the extent of the cutting body and the treatment of the generated cut polygons and new edges.
 
-`status = j<sub>1</sub> + 2*j<sub>2</sub> + 8*j<sub>4</sub> + 16*j<sub>5</sub> + 32*j<sub>6</sub> + 64*j<sub>7</sub> + 128*j<sub>8</sub> + 256*j<sub>9</sub>`, where each j can be 0 or 1.
+<code>status = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 8&#42;j<sub>4</sub> + 16&#42;j<sub>5</sub> + 32&#42;j<sub>6</sub> + 64&#42;j<sub>7</sub> + 128&#42;j<sub>8</sub> + 256&#42;j<sub>9</sub></code>, where each j can be 0 or 1.
 
-`j<sub>1</sub>:`use the attributes of the body for the generated polygons and edges,
+<code>j<sub>1</sub>: </code>use the attributes of the body for the generated polygons and edges,
 
-`j<sub>2</sub>:`generated cut polygons will be treated as normal polygons,
+<code>j<sub>2</sub>: </code>generated cut polygons will be treated as normal polygons,
 
-`j<sub>4</sub>:`define the limit of the cut (with j5),
+<code>j<sub>4</sub>: </code>define the limit of the cut (with j5),
 
-`j<sub>5</sub>:`define the limit of the cut (with j4):
+<code>j<sub>5</sub>: </code>define the limit of the cut (with j4):
 
-`j<sub>6</sub>:`generate a boolean intersection with the cutting body rather than a boolean difference. (can only be used with [the CUTFORM command](#CUTFORM_gdlcommand)),
+<code>j<sub>6</sub>: </code>generate a boolean intersection with the cutting body rather than a boolean difference. (can only be used with [the CUTFORM command](#CUTFORM_gdlcommand)),
 
-`j<sub>7</sub>:`edges generated by the bottom of the cutting body will be invisible,
+<code>j<sub>7</sub>: </code>edges generated by the bottom of the cutting body will be invisible,
 
-`j<sub>8</sub>:`edges generated by the top of the cutting body will be invisible,
+<code>j<sub>8</sub>: </code>edges generated by the top of the cutting body will be invisible,
 
-`j<sub>9</sub>:`cutting shape has custom side materials (mati).
+<code>j<sub>9</sub>: </code>cutting shape has custom side materials (mati).
 
 `j4 = 0 and j5 = 0:` finite cut
 
@@ -430,12 +430,12 @@ The direction of the wedge’s top edge is parallel to the Y axis and its positi
 
 `j4 = 1 and j5 = 1:` infinite cut
 
-`rx, ry, rz:`
+<code><b>rx, ry, rz: </b></code>
 these three coordinates define the direction of cutting if the cutting form is prism-shaped;
 these three coordinates define the top point of the pyramid if the method of cutting is pyramidal;
 rx-rz coordinates define the end edge of the wedge and ry is ignored if the cutting from is wedge-shaped
 
-`d:`
+<code><b>d: </b></code>
 defines the distance along rx, ry, rz to the end of the cut.
 If the cut is infinite, this parameter has no effect.
 If the cut is finite, then the start of the cutting body will be at the local coordinate system
@@ -445,25 +445,25 @@ If the cut is semi-infinite, then the start of the cutting body will be at a dis
 along the direction defined by rx, ry, rz, and the direction of the semi-infinite cut will be
 in the opposite direction defined by rx, ry, rz.
 
-`mask:`defines the visibility of the edges of the cutting body.
+<code><b>mask: </b></code>defines the visibility of the edges of the cutting body.
 
-`mask = j<sub>1</sub> + 2*j<sub>2</sub> + 4*j<sub>3</sub> + 8*j<sub>4</sub> + 16*j<sub>5</sub> + 64*j<sub>7</sub>`, where each j can be 0 or 1.
+<code>mask = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 8&#42;j<sub>4</sub> + 16&#42;j<sub>5</sub> + 64&#42;j<sub>7</sub></code>, where each j can be 0 or 1.
 
-`j<sub>1</sub>:`the polygon will create a visible edge upon entry into the body being cut (except when cutting solid body with wedge-shaped cutform, see below),
+<code>j<sub>1</sub>: </code>the polygon will create a visible edge upon entry into the body being cut (except when cutting solid body with wedge-shaped cutform, see below),
 
-`j<sub>2</sub>:`the lengthwise edge of the cutting form will be visible,
+<code>j<sub>2</sub>: </code>the lengthwise edge of the cutting form will be visible,
 
-`j<sub>3</sub>:`polygon will create a visible edge upon exiting the body being cut (except when cutting solid body with wedge-shaped cutform, see below),
+<code>j<sub>3</sub>: </code>polygon will create a visible edge upon exiting the body being cut (except when cutting solid body with wedge-shaped cutform, see below),
 
-`j<sub>4</sub>:`the bottom edge of the cutting form will be visible,
+<code>j<sub>4</sub>: </code>the bottom edge of the cutting form will be visible,
 
-`j<sub>5</sub>:`the top edge of the cutting form will be visible,
+<code>j<sub>5</sub>: </code>the top edge of the cutting form will be visible,
 
-`j<sub>7</sub>:`controls the viewpoint dependent visibility of the lengthwise edge.
+<code>j<sub>7</sub>: </code>controls the viewpoint dependent visibility of the lengthwise edge.
 
 In case of cutting solid body with wedge-shaped cutform the values for visibility of entry-edges and exit-edges (`j1` and `j3`) are swapped. This behavior is kept for compatibility reasons.
 
-`mati:`side material of the cutting shape (when status j9 = 1)
+<code><b>mati: </b></code>side material of the cutting shape (when status j9 = 1)
 
 <a id="CUTFORM2_gdlcommand"></a>
 

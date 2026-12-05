@@ -36,19 +36,19 @@ All these names get translated in localized Archicad versions.
 
 Scripts can include any number of DATABASE_SET selections.
 
-`set_name:`database set name.
+<code><b>set&#95;name: </b></code>database set name.
 
-`descriptor_name:`descriptor data file name.
+<code><b>descriptor&#95;name: </b></code>descriptor data file name.
 
-`component_name:`component data file name.
+<code><b>component&#95;name: </b></code>component data file name.
 
-`unit_name:`unit data file name.
+<code><b>unit&#95;name: </b></code>unit data file name.
 
-`key_name:`key data file name.
+<code><b>key&#95;name: </b></code>key data file name.
 
-`criteria_name:`criteria file name.
+<code><b>criteria&#95;name: </b></code>criteria file name.
 
-`list_set_name:`list Scheme file name.
+<code><b>list&#95;set&#95;name: </b></code>list Scheme file name.
 
 <a id="DESCRIPTOR_gdlcommand"></a>
 
@@ -60,16 +60,16 @@ DESCRIPTOR name [, code, keycode]
 
 Local descriptor definition. Scripts can include any number of DESCRIPTORs.
 
-`name:`
+<code><b>name: </b></code>
 can extend to more than one line. New lines can be defined by the character '\n' and tabulators by '\t'.
 Adding '\' to the end of a line allows you to continue the string in the next line without adding a new line.
 Inside the string, if the '\' character is doubled (\\), it will lose its control function and simply mean '\'.
 The length of the string (including the new line characters) cannot exceed 255 characters:
 additional characters will be simply cut by the compiler. If you need a longer text, use several DESCRIPTORs.
 
-`code:`string, defines a code for the descriptor.
+<code><b>code: </b></code>string, defines a code for the descriptor.
 
-`keycode:`string, reference to a key in an external database.
+<code><b>keycode: </b></code>string, reference to a key in an external database.
 
 The key will be assigned to the descriptor.
 
@@ -93,13 +93,13 @@ COMPONENT name, quantity, unit [, proportional_with, code, keycode, unitcode]
 
 Local component definition. Scripts can include any number of COMPONENTs.
 
-`name:`the name of the component (max. 128 characters).
+<code><b>name: </b></code>the name of the component (max. 128 characters).
 
-`quantity:`a numeric expression.
+<code><b>quantity: </b></code>a numeric expression.
 
-`unit:`the string used for unit description.
+<code><b>unit: </b></code>the string used for unit description.
 
-`proportional_with:`
+<code><b>proportional&#95;with: </b></code>
 a code between 1 and 6.
 When listing, the component quantity defined above will be automatically multiplied by a value calculated for the current listed element:
 
@@ -115,11 +115,11 @@ When listing, the component quantity defined above will be automatically multipl
 
 `6:`volume.
 
-`code:`string, defines a code for the component.
+<code><b>code: </b></code>string, defines a code for the component.
 
-`keycode:`string, reference to a key in an external database. The key will be assigned to the component.
+<code><b>keycode: </b></code>string, reference to a key in an external database. The key will be assigned to the component.
 
-`unitcode:`
+<code><b>unitcode: </b></code>
 string, reference to a unit in an external database that controls the output format of the component quantity.
 This will replace the locally defined unit string.
 
@@ -187,7 +187,7 @@ Effective only in the Component List.
 Changes only the type of the element the following descriptors and components are associated to.
 If there are no such directives in the Properties script, descriptors and components will be listed with their default element types.
 
-`position_keyword:`keywords are the following:
+<code><b>position&#95;keyword: </b></code>keywords are the following:
 
 `WALLS`
 

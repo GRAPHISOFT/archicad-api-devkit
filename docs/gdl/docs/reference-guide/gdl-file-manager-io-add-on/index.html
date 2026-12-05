@@ -9930,10 +9930,10 @@ Later, MyFavouriteFolder id will represent that folder.</p>
 <h2 id="specifying-folder">Specifying Folder</h2>
 <pre><code>channel = OPEN (filter, filename, paramstring)
 </code></pre>
-<p><code>channel:</code>folder id</p>
-<p><code>filter:</code>the internal name of the Add-On, in this case "FileMan"</p>
-<p><code>filename:</code>the name of folder to be scanned (OS dependent path) - folder id string (in DIALOG mode - see later)</p>
-<p><code>paramstring:</code>Add-on specific parameter. The parameters in paramString must be separated by commas (,).</p>
+<p><code><b>channel: </b></code>folder id</p>
+<p><code><b>filter: </b></code>the internal name of the Add-On, in this case "FileMan"</p>
+<p><code><b>filename: </b></code>the name of folder to be scanned (OS dependent path) - folder id string (in DIALOG mode - see later)</p>
+<p><code><b>paramstring: </b></code>Add-on specific parameter. The parameters in paramString must be separated by commas (,).</p>
 <p><code>1. parameter: FILES/FOLDERS:</code>What would you like to search for?</p>
 <p><code>2. parameter (optional): DIALOG:</code>Indicates that the folder is given by a file id string instead of a file path.
 When this is the case, at the first time (and each time when the corresponding file path seems to be invalid) the user will be faced a dialog box to set the id string
@@ -9945,11 +9945,11 @@ Opening the root directory of the C drive (on a PC) for file-scanning</strong></
 <h2 id="getting-filefolder-name">Getting File/Folder Name</h2>
 <pre><code>n = INPUT (channel, recordID, fieldID, var1 [, var2, ...])
 </code></pre>
-<p><code>channel:</code>folder id (returned by <a href="../file-operations/#OPEN_gdlcommand">the OPEN command</a>)</p>
-<p><code>recordID:</code>0 (reserved for further development)</p>
-<p><code>fieldID:</code>0 (reserved for future development)</p>
-<p><code>var1, ...:</code>variable(s) to receive the file/folder name(s)</p>
-<p><code>n:</code>the number of successfully filled variables</p>
+<p><code><b>channel: </b></code>folder id (returned by <a href="../file-operations/#OPEN_gdlcommand">the OPEN command</a>)</p>
+<p><code><b>recordID: </b></code>0 (reserved for further development)</p>
+<p><code><b>fieldID: </b></code>0 (reserved for future development)</p>
+<p><code><b>var1, ...: </b></code>variable(s) to receive the file/folder name(s)</p>
+<p><code><b>n: </b></code>the number of successfully filled variables</p>
 <p><strong>Example:
 Fetching the next file name from the specified folder</strong></p>
 <pre><code>n = INPUT (folder, 0, 0, fileName)

@@ -95,29 +95,29 @@ PREPAREFUNCTION ch, "Dispose", "poly1", "myContainer"
 
 The dictionary format is more simple to handle (it can have any name, it is identified by its position in the function parameter list):
 
-`.isClosed:`(boolean) 1 - polygon or closed polyline, 0 - open polyline (the last point given as an extra edge)
+<code><b>.isClosed: </b></code>(boolean) 1 - polygon or closed polyline, 0 - open polyline (the last point given as an extra edge)
 
-`.useEdgeInfo:`(boolean, optional) when set to 1, PolyOperations expects the .edgeInfo key, otherwise disregards it
+<code><b>.useEdgeInfo: </b></code>(boolean, optional) when set to 1, PolyOperations expects the .edgeInfo key, otherwise disregards it
 
-`.defaultInhEdgeInfo:`(integer, optional) corresponds to the defaultInhEdgeInfo parameter of ["Store"](#PolygonOperationsExtension_Store_section)
+<code><b>.defaultInhEdgeInfo: </b></code>(integer, optional) corresponds to the defaultInhEdgeInfo parameter of ["Store"](#PolygonOperationsExtension_Store_section)
 
-`.contour:`(dictionary) contains data of the polygon contour, corresponding to **vertArray**
+<code><b>.contour: </b></code>(dictionary) contains data of the polygon contour, corresponding to **vertArray**
 
-`.contour.edges[n]:`(array) contains an embedded dictionary for each edge of the polygon
+<code><b>.contour.edges[n]: </b></code>(array) contains an embedded dictionary for each edge of the polygon
 
-`.contour.edges[n].type:`(integer) 0 - straight, 1 - curved (circular arc)
+<code><b>.contour.edges[n].type: </b></code>(integer) 0 - straight, 1 - curved (circular arc)
 
-`.contour.edges[n].begPoint:`(dictionary) an embedded dictionary for the beginning point of the edge
+<code><b>.contour.edges[n].begPoint: </b></code>(dictionary) an embedded dictionary for the beginning point of the edge
 
-`.contour.edges[n].begPoint.x:`(float)
+<code><b>.contour.edges[n].begPoint.x: </b></code>(float)
 
-`.contour.edges[n].begPoint.y:`(float)
+<code><b>.contour.edges[n].begPoint.y: </b></code>(float)
 
-`.contour.edges[n].arcAngle:`(angle) central angle of the edge curve, positive counter-clockwise, negative clockwise (not set for straight edges)
+<code><b>.contour.edges[n].arcAngle: </b></code>(angle) central angle of the edge curve, positive counter-clockwise, negative clockwise (not set for straight edges)
 
-`.contour.edges[n].edgeInfo:`(integer, optional) information attached to the edge
+<code><b>.contour.edges[n].edgeInfo: </b></code>(integer, optional) information attached to the edge
 
-`.holes[m]:`(array, optional) contains data of inner holes, similar to .contour, only set when hole(s) exist
+<code><b>.holes[m]: </b></code>(array, optional) contains data of inner holes, similar to .contour, only set when hole(s) exist
 
 Some global variables use a dictionary structure that is compatible with PolyOperations (e.g. [OPENING_SYMBOL_GEOMETRY.polygon2D](opening-symbol-parameters.md#OPENING_SYMBOL_GEOMETRY_gdlglobal))
 
@@ -135,9 +135,9 @@ Stores the polygon "poly1" described as a dictionary in the actual source contai
 PREPAREFUNCTION ch, "StoreDictPolygon", "poly1", PolyOpPolygon
 ```
 
-`poly1:`name of the stored polygon
+<code><b>poly1: </b></code>name of the stored polygon
 
-`PolyOpPolygon:`polygon as dictionary
+<code><b>PolyOpPolygon: </b></code>polygon as dictionary
 
 <a id="PolygonOperationsExtension_StoreDictPolyline_section"></a>
 
@@ -149,9 +149,9 @@ Stores the polyline "polyline1" described as a dictionary in the actual source c
 PREPAREFUNCTION ch, "StoreDictPolyline", "polyline1", PolyOpPolyline
 ```
 
-`polyline1:`name of the stored polyline
+<code><b>polyline1: </b></code>name of the stored polyline
 
-`PolyOpPolyline:`polyline as dictionary
+<code><b>PolyOpPolyline: </b></code>polyline as dictionary
 
 <a id="PolygonOperationsExtension_StorePolyline_section"></a>
 
@@ -164,19 +164,19 @@ PREPAREFUNCTION ch, "StorePolyline", "polyline1", nVertices,
 vertArray, [, defaultInhEdgeInfo, inhEdgeInfosArray]
 ```
 
-`polyline1:`name of the stored polyline
+<code><b>polyline1: </b></code>name of the stored polyline
 
-`nVertices:`number of vertices
+<code><b>nVertices: </b></code>number of vertices
 
-`vertArray:`Array containing exactly nVertices items that describes the polyline. Two dimension array of (x, y, angle)
+<code><b>vertArray: </b></code>Array containing exactly nVertices items that describes the polyline. Two dimension array of (x, y, angle)
 records where x, y, and angle is real value. The angle parameter is the view-angle (deflection) in case of curved edges.
 This is a signed value, reflecting the orientation. Zero value means straight edge.
 
-`defaultInhEdgeInfo:`One piece of inherited edge information.
+<code><b>defaultInhEdgeInfo: </b></code>One piece of inherited edge information.
 To the brand new edges (not created with split) this information will be attached in operations performed.
 This data helps tracing newly created edges after complex operations. (Optional)
 
-`inhEdgeInfosArray:`Array containing information attached to edges. It must contain exactly nVertices integer type items.
+<code><b>inhEdgeInfosArray: </b></code>Array containing information attached to edges. It must contain exactly nVertices integer type items.
 If an edge splits into more than one new edge in an operation, this information will be inherited without change to all new edges created.
 Can be used to store the side angles of a roof, for example. (Optional)
 
@@ -196,23 +196,23 @@ PREPAREFUNCTION ch, "Store", "poly1", nVertices, nContours,
 vertArray, contourArray [, defaultInhEdgeInfo, inhEdgeInfosArray]
 ```
 
-`poly1:`name of the stored polygon
+<code><b>poly1: </b></code>name of the stored polygon
 
-`nVertices:`number of vertices
+<code><b>nVertices: </b></code>number of vertices
 
-`nContours:`number of contours
+<code><b>nContours: </b></code>number of contours
 
-`vertArray:`Array containing exactly nVertices items that describes all contours of the polygon. Two dimension array of (x, y, angle)
+<code><b>vertArray: </b></code>Array containing exactly nVertices items that describes all contours of the polygon. Two dimension array of (x, y, angle)
 records where x, y, and angle is real value. The angle parameter is the view-angle (deflection) in case of curved edges.
 This is a signed value, reflecting the orientation. Zero value means straight edge.
 
-`contourArray:`An array which contains the index of the last vertex of the i-th contour. It must have exactly nContours items.
+<code><b>contourArray: </b></code>An array which contains the index of the last vertex of the i-th contour. It must have exactly nContours items.
 
-`defaultInhEdgeInfo:`One piece of inherited edge information.
+<code><b>defaultInhEdgeInfo: </b></code>One piece of inherited edge information.
 To the brand new edges (not created with split) this information will be attached in operations performed.
 This data helps tracing newly created edges after complex operations. (Optional)
 
-`inhEdgeInfosArray:`Array containing information attached to edges. It must contain exactly nVertices integer type items.
+<code><b>inhEdgeInfosArray: </b></code>Array containing information attached to edges. It must contain exactly nVertices integer type items.
 If an edge splits into more than one new edge in an operation, this information will be inherited without change to all new edges created.
 Can be used to store the side angles of a roof, for example. (Optional)
 
@@ -228,15 +228,15 @@ Remarks:
 
 The array format is three separate arrays (they can have any name, they are identified by their position in the function parameter list):
 
-`contourArray:`Only needed for polygons, not polylines.
+<code><b>contourArray: </b></code>Only needed for polygons, not polylines.
 An array which contains the index of the last vertex of each contour in **vertArray**.
 Given with ["Store"](#PolygonOperationsExtension_Store_section), returned from ["GetContourEnds"](#PolygonOperationsExtension_GetContourEnds_section).
 
-`vertArray:`Array containing all vertices describing all contours of the polygon / polyline.
+<code><b>vertArray: </b></code>Array containing all vertices describing all contours of the polygon / polyline.
 Two-dimensional array to use with ["Store"](#PolygonOperationsExtension_Store_section) and ["StorePolyline"](#PolygonOperationsExtension_StorePolyline_section),
 one-dimensional (flattened two-dimensional) array returned from ["GetVertices"](#PolygonOperationsExtension_GetVertices_section) and ["GetPolylineVertices"](#PolygonOperationsExtension_GetVertices_section).
 
-`inhEdgeInfosArray:`Optional array containing information attached to edges, defined by the caller.
+<code><b>inhEdgeInfosArray: </b></code>Optional array containing information attached to edges, defined by the caller.
 It must contain the same number of vertices as **vertArray**.
 Given with ["Store"](#PolygonOperationsExtension_Store_section) and ["StorePolyline"](#PolygonOperationsExtension_StorePolyline_section), returned from ["GetInhEdgeInfos"](#PolygonOperationsExtension_GetInhEdgeInfos_section) and ["GetPolylineInhEdgeInfos"](#PolygonOperationsExtension_GetInhEdgeInfos_section).
 
@@ -256,11 +256,11 @@ PREPAREFUNCTION ch, "HalfPlaneParams", "", ca, cb, cc
 
 Defining inequality for the half plane: ca * x + cb * y > cc.
 
-`ca:`Coefficient of x
+<code><b>ca: </b></code>Coefficient of x
 
-`cb:`Coefficient of y
+<code><b>cb: </b></code>Coefficient of y
 
-`cc:`Constant
+<code><b>cc: </b></code>Constant
 
 <a id="PolygonOperationsExtension_MultipleEdgeOffsetParams_section"></a>
 
@@ -272,9 +272,9 @@ Set the offset parameters used in ["OffsetMultipleEdges"](#PolygonOperationsExte
 PREPAREFUNCTION ch, "MultipleEdgeOffsetParams", "", nOffset, offsetArray
 ```
 
-`nOffset:`Number of edges to offset.
+<code><b>nOffset: </b></code>Number of edges to offset.
 
-`offsetArray:`Array containing nOffset items that describe edges to offset. Two dimensional array of (edgeIndex, offsetValue) records,
+<code><b>offsetArray: </b></code>Array containing nOffset items that describe edges to offset. Two dimensional array of (edgeIndex, offsetValue) records,
 where edgeIndex is 1-based index of the edge, offsetValue is the distance of translation.
 For open polylines, it is positive to the left, negative to the right (viewed in the direction of the edge).
 
@@ -288,10 +288,10 @@ Set the offset parameters used in ["OffsetEdge"](#PolygonOperationsExtension_Off
 PREPAREFUNCTION ch, "OffsetParams", "", itemIdx, offsetValue
 ```
 
-`itemIdx:`Index of the edge to be translated for ["OffsetEdge"](#PolygonOperationsExtension_OffsetEdge_section) operation. Index of the resizable contour
+<code><b>itemIdx: </b></code>Index of the edge to be translated for ["OffsetEdge"](#PolygonOperationsExtension_OffsetEdge_section) operation. Index of the resizable contour
 for ["ResizeContour"](#PolygonOperationsExtension_ResizeContour_section) operation. Always 1 for ["PolylineOffsetVectors"](#PolygonOperationsExtension_PolylineOffsetVectors_section) operation.
 
-`offsetValue:`Distance of the translation. Negative and positive offset values make the edge move inside and outside,
+<code><b>offsetValue: </b></code>Distance of the translation. Negative and positive offset values make the edge move inside and outside,
 respectively. If the offset is big, the neighboring vertices can be cut out.
 
 <a id="PolygonOperationsExtension_PolylineOffsetVectors_section"></a>
@@ -304,9 +304,9 @@ Set the end offset parameters used in ["OffsetPolylineWithVectors"](#PolygonOper
 PREPAREFUNCTION ch, "PolylineOffsetVectors", "", sx, sy, ex, ey
 ```
 
-`sx, sy:`Start vertex offset direction vector. (Compatibility: has to be a unit vector up till version Archicad 21.)
+<code><b>sx, sy: </b></code>Start vertex offset direction vector. (Compatibility: has to be a unit vector up till version Archicad 21.)
 
-`ex, ey:`End vertex offset direction vector. (Compatibility: has to be a unit vector up till version Archicad 21.)
+<code><b>ex, ey: </b></code>End vertex offset direction vector. (Compatibility: has to be a unit vector up till version Archicad 21.)
 
 ## Polygon / polyline operations
 
@@ -326,9 +326,9 @@ n = CALLFUNCTION (ch, "CentreOfGravity", "poly1", x, y)
 
 Returned values:
 
-`n:`1 on success, 0 if the centre of gravity is not well-defined, e.g. the polygon was self-intersecting.
+<code><b>n: </b></code>1 on success, 0 if the centre of gravity is not well-defined, e.g. the polygon was self-intersecting.
 
-`x, y:`The coordinates of the centre of gravity.
+<code><b>x, y: </b></code>The coordinates of the centre of gravity.
 
 #### ClipPolyline
 
@@ -339,11 +339,11 @@ dim resPolyIDArray[]
 nPline = CALLFUNCTION (ch, "ClipPolyline", "polyline1 poly1", resPolyIDArray)
 ```
 
-`polyline1:`Name of the polyline in the source container.
+<code><b>polyline1: </b></code>Name of the polyline in the source container.
 
-`poly1:`Name of the clip polygon in the source container.
+<code><b>poly1: </b></code>Name of the clip polygon in the source container.
 
-`resPolyIDArray:`Array of resulting polyline identifiers.
+<code><b>resPolyIDArray: </b></code>Array of resulting polyline identifiers.
 
 #### CopyPolygon
 
@@ -364,7 +364,7 @@ dim resPolyIDArray[]
 nPgon = CALLFUNCTION (ch, "poly1 OP poly2", "", resPolyIDArray)
 ```
 
-`OP:`can be:
+<code><b>OP: </b></code>can be:
 
 `+:`Polygon addition
 
@@ -372,7 +372,7 @@ nPgon = CALLFUNCTION (ch, "poly1 OP poly2", "", resPolyIDArray)
 
 `/:`Polygon intersection
 
-`resPolyIDArray:`Array of resulting polygon identifiers.
+<code><b>resPolyIDArray: </b></code>Array of resulting polygon identifiers.
 
 <a id="PolygonOperationsExtension_OffsetEdge_section"></a>
 

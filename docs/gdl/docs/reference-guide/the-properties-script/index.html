@@ -10084,26 +10084,26 @@ The default Database set name is "Default Set", and will be used if no other set
 The default Database set file names are: DESCDATA, COMPDATA, COMPUNIT, LISTKEY, LISTCRIT, LISTSET.
 All these names get translated in localized Archicad versions.</p>
 <p>Scripts can include any number of DATABASE_SET selections.</p>
-<p><code>set_name:</code>database set name.</p>
-<p><code>descriptor_name:</code>descriptor data file name.</p>
-<p><code>component_name:</code>component data file name.</p>
-<p><code>unit_name:</code>unit data file name.</p>
-<p><code>key_name:</code>key data file name.</p>
-<p><code>criteria_name:</code>criteria file name.</p>
-<p><code>list_set_name:</code>list Scheme file name.</p>
+<p><code><b>set&#95;name: </b></code>database set name.</p>
+<p><code><b>descriptor&#95;name: </b></code>descriptor data file name.</p>
+<p><code><b>component&#95;name: </b></code>component data file name.</p>
+<p><code><b>unit&#95;name: </b></code>unit data file name.</p>
+<p><code><b>key&#95;name: </b></code>key data file name.</p>
+<p><code><b>criteria&#95;name: </b></code>criteria file name.</p>
+<p><code><b>list&#95;set&#95;name: </b></code>list Scheme file name.</p>
 <p><a id="DESCRIPTOR_gdlcommand"></a></p>
 <h2 id="descriptor">DESCRIPTOR</h2>
 <pre><code>DESCRIPTOR name [, code, keycode]
 </code></pre>
 <p>Local descriptor definition. Scripts can include any number of DESCRIPTORs.</p>
-<p><code>name:</code>
+<p><code><b>name: </b></code>
 can extend to more than one line. New lines can be defined by the character '\n' and tabulators by '\t'.
 Adding '\' to the end of a line allows you to continue the string in the next line without adding a new line.
 Inside the string, if the '\' character is doubled (\), it will lose its control function and simply mean '\'.
 The length of the string (including the new line characters) cannot exceed 255 characters:
 additional characters will be simply cut by the compiler. If you need a longer text, use several DESCRIPTORs.</p>
-<p><code>code:</code>string, defines a code for the descriptor.</p>
-<p><code>keycode:</code>string, reference to a key in an external database.</p>
+<p><code><b>code: </b></code>string, defines a code for the descriptor.</p>
+<p><code><b>keycode: </b></code>string, reference to a key in an external database.</p>
 <p>The key will be assigned to the descriptor.</p>
 <p><a id="REFDESCRIPTOR_gdlcommand"></a></p>
 <h2 id="ref-descriptor">REF DESCRIPTOR</h2>
@@ -10115,10 +10115,10 @@ additional characters will be simply cut by the compiler. If you need a longer t
 <pre><code>COMPONENT name, quantity, unit [, proportional_with, code, keycode, unitcode]
 </code></pre>
 <p>Local component definition. Scripts can include any number of COMPONENTs.</p>
-<p><code>name:</code>the name of the component (max. 128 characters).</p>
-<p><code>quantity:</code>a numeric expression.</p>
-<p><code>unit:</code>the string used for unit description.</p>
-<p><code>proportional_with:</code>
+<p><code><b>name: </b></code>the name of the component (max. 128 characters).</p>
+<p><code><b>quantity: </b></code>a numeric expression.</p>
+<p><code><b>unit: </b></code>the string used for unit description.</p>
+<p><code><b>proportional&#95;with: </b></code>
 a code between 1 and 6.
 When listing, the component quantity defined above will be automatically multiplied by a value calculated for the current listed element:</p>
 <p><code>1:</code>item,</p>
@@ -10127,9 +10127,9 @@ When listing, the component quantity defined above will be automatically multipl
 <p><code>4:</code>surface B,</p>
 <p><code>5:</code>surface,</p>
 <p><code>6:</code>volume.</p>
-<p><code>code:</code>string, defines a code for the component.</p>
-<p><code>keycode:</code>string, reference to a key in an external database. The key will be assigned to the component.</p>
-<p><code>unitcode:</code>
+<p><code><b>code: </b></code>string, defines a code for the component.</p>
+<p><code><b>keycode: </b></code>string, reference to a key in an external database. The key will be assigned to the component.</p>
+<p><code><b>unitcode: </b></code>
 string, reference to a unit in an external database that controls the output format of the component quantity.
 This will replace the locally defined unit string.</p>
 <p><a id="REFCOMPONENT_gdlcommand"></a></p>
@@ -10167,7 +10167,7 @@ this function will give you the total sum of all shapes’ volumes.</p>
 <p>Effective only in the Component List.</p>
 <p>Changes only the type of the element the following descriptors and components are associated to.
 If there are no such directives in the Properties script, descriptors and components will be listed with their default element types.</p>
-<p><code>position_keyword:</code>keywords are the following:</p>
+<p><code><b>position&#95;keyword: </b></code>keywords are the following:</p>
 <p><code>WALLS</code></p>
 <p><code>COLUMNS</code></p>
 <p><code>BEAMS</code></p>

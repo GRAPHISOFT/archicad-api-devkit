@@ -1,10 +1,88 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<?xml-stylesheet href="img_common.css" type="text/css"?>
 <svg
    xmlns="http://www.w3.org/2000/svg"
    version="1.1"
    width="285"
-   height="100">
+   height="100"><style>text { font-size:9px;fill:black;stroke:none;font-family:Arial }
+text.center { text-align:center;text-anchor:middle }
+text.right { text-align:end;text-anchor:end }
+tspan.sub { font-size:65%; baseline-shift:sub; }
+text.big,tspan.big { font-size:15px; }
+path,circle,rect,ellipse { fill:none;stroke:black;stroke-width:0.4; }
+.bold,.bold * { stroke-width:1.75 }
+.hair,.hair * { stroke-width:.1 }
+.hiddenline { stroke-dasharray:5,5 }
+.imaginary { stroke-dasharray:.8,1.5 }
+.axis { stroke-dasharray:14,2,1.5,2 }
+marker { overflow:visible }
+</style><defs>
+		<path id="arrow_18_5_solid"
+		  d="m 0,0 -18,5 0,-10 z"
+		  style="fill:black;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:2" />
+
+		<path id="arrow_12_5_carved"
+		  d="M 0,0 L 5,-5 L -12.5,0 L 5,5 z"
+		  style="stroke-width:1.0pt"
+		  transform="translate(10,0)" />
+
+		<use id="arrow_5_2_carved"
+			xlink:href="#arrow_12_5_carved"
+			transform="scale(0.4)" />
+
+		<use id="arrow_9_3_carved"
+			xlink:href="#arrow_18_5_solid"
+			transform="scale(0.5)" />
+
+		<marker id="pointerStart"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_12_5_carved"
+			   style="fill:#00001f;stroke:black;" />
+		</marker>
+		<marker id="pointerEnd"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_12_5_carved"
+			   style="fill:#00001f;stroke:black;" transform="scale(-1)" />
+		</marker>
+		<marker id="coordSysStart"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_12_5_carved"
+			   style="fill:none;stroke:black;" />
+		</marker>
+		<marker id="coordSysEnd"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_12_5_carved"
+			   style="fill:none;stroke:black;" transform="scale(-1)" />
+		</marker>
+		<marker id="dimEnd"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_9_3_carved"
+			   style="fill:#0000ff;stroke:#0000ff;" />
+		</marker>
+		<marker id="dimStart"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_9_3_carved"
+			   style="fill:#0000ff;stroke:#0000ff;" transform="scale(-1)" />
+		</marker>
+		<marker id="moveEnd"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_18_5_solid"
+			   style="fill:#0000ff;stroke:#0000ff;" />
+		</marker>
+	</defs>
 	<g transform="matrix(1,0,0,-1,-12,195)">
 		<path
 		  d="m 75.98,112.13 0,44.17 3.1,7.25 20.6,16.64 3.1,-2.24 0,-42.73 -26.8,-23.09"
@@ -44,7 +122,7 @@
 	</g>
 	<path d="m 7.97,32.2 49.63,-8.46 19.78,-1.11 91.17,-10.58 73.92,20.64 32.59,-3.83" class="bold" />
 	<path d="m 63.98,46 0,-7.47 3.1,-7.25 20.6,-16.64 3.1,2.24 0,6.03" class="bold" />
-	<path d="m 96.34,95.3 -21.5,0 -12.62,-9.77" style="marker-end:url(defs_arrows.svg#pointerEnd)"/>
+	<path d="m 96.34,95.3 -21.5,0 -12.62,-9.77" style="marker-end:url(#pointerEnd)"/>
 	<text x="98" y="98">bisector plane</text>
 	<text x="2" y="32">1</text>
 	<text x="51" y="21">2</text>

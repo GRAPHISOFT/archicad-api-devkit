@@ -38,13 +38,13 @@ Later, MyFavouriteFolder id will represent that folder.
 channel = OPEN (filter, filename, paramstring)
 ```
 
-`channel:`folder id
+<code><b>channel: </b></code>folder id
 
-`filter:`the internal name of the Add-On, in this case "FileMan"
+<code><b>filter: </b></code>the internal name of the Add-On, in this case "FileMan"
 
-`filename:`the name of folder to be scanned (OS dependent path) - folder id string (in DIALOG mode - see later)
+<code><b>filename: </b></code>the name of folder to be scanned (OS dependent path) - folder id string (in DIALOG mode - see later)
 
-`paramstring:`Add-on specific parameter. The parameters in paramString must be separated by commas (,).
+<code><b>paramstring: </b></code>Add-on specific parameter. The parameters in paramString must be separated by commas (,).
 
 `1. parameter: FILES/FOLDERS:`What would you like to search for?
 
@@ -65,15 +65,15 @@ folder = OPEN ("FileMan", "c:\", "FOLDERS")
 n = INPUT (channel, recordID, fieldID, var1 [, var2, ...])
 ```
 
-`channel:`folder id (returned by [the OPEN command](file-operations.md#OPEN_gdlcommand))
+<code><b>channel: </b></code>folder id (returned by [the OPEN command](file-operations.md#OPEN_gdlcommand))
 
-`recordID:`0 (reserved for further development)
+<code><b>recordID: </b></code>0 (reserved for further development)
 
-`fieldID:`0 (reserved for future development)
+<code><b>fieldID: </b></code>0 (reserved for future development)
 
-`var1, ...:`variable(s) to receive the file/folder name(s)
+<code><b>var1, ...: </b></code>variable(s) to receive the file/folder name(s)
 
-`n:`the number of successfully filled variables
+<code><b>n: </b></code>the number of successfully filled variables
 
 **Example:
 Fetching the next file name from the specified folder**

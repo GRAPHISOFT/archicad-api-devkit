@@ -34,7 +34,7 @@ n = APPLICATION_QUERY ("document_feature", "view_direction", type)
 This command returns the viewing direction of the current document type in which the object is being visualized.
 This command has no additional parameters.
 
-`type:`Returned type values:
+<code><b>type: </b></code>Returned type values:
 
 `"vertical_only":`for floor plan
 
@@ -61,15 +61,15 @@ DIM d[2][]
 n = APPLICATION_QUERY ("MEPSYSTEM", "GetMEPSystems(domain)", d)
 ```
 
-`domain:`MEP classification index (DuctWork – 1, PipeWork – 2) (GDL defines the MEP classifications based on connector class)
+<code><b>domain: </b></code>MEP classification index (DuctWork – 1, PipeWork – 2) (GDL defines the MEP classifications based on connector class)
 
-`d:`Array of values:
+<code><b>d: </b></code>Array of values:
 
 `[2*k-1]:`MEP system index
 
 `[2*k]:`MEP system name
 
-`n:`Number of MEP systems multiplied by 2.
+<code><b>n: </b></code>Number of MEP systems multiplied by 2.
 
 #### Get Domain
 
@@ -77,9 +77,9 @@ n = APPLICATION_QUERY ("MEPSYSTEM", "GetMEPSystems(domain)", d)
 n = APPLICATION_QUERY ("MEPSYSTEM", "GetDomain(idx)", d)
 ```
 
-`idx:`MEP system index
+<code><b>idx: </b></code>MEP system index
 
-`d:`domains (integer)
+<code><b>d: </b></code>domains (integer)
 
 `1:`DuctWork
 
@@ -95,7 +95,7 @@ n = APPLICATION_QUERY ("MEPSYSTEM", "GetDomain(idx)", d)
 
 `7:`DuctWork, PipeWork and Cabling
 
-`n:`1 if successful, 0 otherwise
+<code><b>n: </b></code>1 if successful, 0 otherwise
 
 #### Get Contour Pen
 
@@ -103,11 +103,11 @@ n = APPLICATION_QUERY ("MEPSYSTEM", "GetDomain(idx)", d)
 n = APPLICATION_QUERY ("MEPSYSTEM", "GetContourPen(idx)", pen)
 ```
 
-`idx:`MEP system index
+<code><b>idx: </b></code>MEP system index
 
-`pen:`contour pen index (integer)
+<code><b>pen: </b></code>contour pen index (integer)
 
-`n:`1 if successful, 0 otherwise
+<code><b>n: </b></code>1 if successful, 0 otherwise
 
 #### Get Fill Pen
 
@@ -115,11 +115,11 @@ n = APPLICATION_QUERY ("MEPSYSTEM", "GetContourPen(idx)", pen)
 n = APPLICATION_QUERY ("MEPSYSTEM", "GetFillPen(idx)", pen)
 ```
 
-`idx:`MEP system index
+<code><b>idx: </b></code>MEP system index
 
-`pen:`fill pen index (integer)
+<code><b>pen: </b></code>fill pen index (integer)
 
-`n:`1 if successful, 0 otherwise
+<code><b>n: </b></code>1 if successful, 0 otherwise
 
 #### Get Background Pen
 
@@ -127,11 +127,11 @@ n = APPLICATION_QUERY ("MEPSYSTEM", "GetFillPen(idx)", pen)
 n = APPLICATION_QUERY ("MEPSYSTEM", "GetBgPen(idx)", pen)
 ```
 
-`idx:`MEP system index
+<code><b>idx: </b></code>MEP system index
 
-`pen:`background pen index (integer)
+<code><b>pen: </b></code>background pen index (integer)
 
-`n:`1 if successful, 0 otherwise
+<code><b>n: </b></code>1 if successful, 0 otherwise
 
 #### Get Fill Type
 
@@ -139,11 +139,11 @@ n = APPLICATION_QUERY ("MEPSYSTEM", "GetBgPen(idx)", pen)
 n = APPLICATION_QUERY ("MEPSYSTEM", "GetFillType(idx)", filltype)
 ```
 
-`idx:`MEP system index
+<code><b>idx: </b></code>MEP system index
 
-`filltype:`fill type index (integer)
+<code><b>filltype: </b></code>fill type index (integer)
 
-`n:`1 if successful, 0 otherwise
+<code><b>n: </b></code>1 if successful, 0 otherwise
 
 #### Get Center Line Type
 
@@ -151,11 +151,11 @@ n = APPLICATION_QUERY ("MEPSYSTEM", "GetFillType(idx)", filltype)
 n = APPLICATION_QUERY ("MEPSYSTEM", "GetCenterLineType(idx)", line)
 ```
 
-`idx:`MEP system index
+<code><b>idx: </b></code>MEP system index
 
-`line:`center line type index (integer)
+<code><b>line: </b></code>center line type index (integer)
 
-`n:`1 if successful, 0 otherwise
+<code><b>n: </b></code>1 if successful, 0 otherwise
 
 #### Get Center Line Pen
 
@@ -163,11 +163,11 @@ n = APPLICATION_QUERY ("MEPSYSTEM", "GetCenterLineType(idx)", line)
 n = APPLICATION_QUERY ("MEPSYSTEM", "GetCenterLinePen(idx)", pen)
 ```
 
-`idx:`MEP system index
+<code><b>idx: </b></code>MEP system index
 
-`pen:`center line pen index (integer)
+<code><b>pen: </b></code>center line pen index (integer)
 
-`n:`1 if successful, 0 otherwise
+<code><b>n: </b></code>1 if successful, 0 otherwise
 
 #### Get System Material
 
@@ -175,11 +175,11 @@ n = APPLICATION_QUERY ("MEPSYSTEM", "GetCenterLinePen(idx)", pen)
 n = APPLICATION_QUERY ("MEPSYSTEM", "GetSystemMaterial(idx)", material)
 ```
 
-`idx:`MEP system index
+<code><b>idx: </b></code>MEP system index
 
-`material:`system material index (integer)
+<code><b>material: </b></code>system material index (integer)
 
-`n:`1 if successful, 0 otherwise
+<code><b>n: </b></code>1 if successful, 0 otherwise
 
 #### Get Insulation Material
 
@@ -187,11 +187,11 @@ n = APPLICATION_QUERY ("MEPSYSTEM", "GetSystemMaterial(idx)", material)
 n = APPLICATION_QUERY ("MEPSYSTEM", "GetInsulationMaterial(idx)", material)
 ```
 
-`idx:`MEP system index
+<code><b>idx: </b></code>MEP system index
 
-`material:`insulation material index (integer)
+<code><b>material: </b></code>insulation material index (integer)
 
-`n:`1 if successful, 0 otherwise
+<code><b>n: </b></code>1 if successful, 0 otherwise
 
 ## MEP Modeler
 
@@ -204,9 +204,9 @@ It has one function which can be addressed via the `parameter_string` parameter:
 n = APPLICATION_QUERY ("MEPMODELER", "IsAvailable()", isavailable)
 ```
 
-`isavailable:`MEP Modeler is present (integer)
+<code><b>isavailable: </b></code>MEP Modeler is present (integer)
 
-`n:`1 if successful, 0 otherwise
+<code><b>n: </b></code>1 if successful, 0 otherwise
 
 ## MEP Connection Type
 
@@ -223,15 +223,15 @@ DIM d[2][]
 n = APPLICATION_QUERY ("MEPCONNECTIONTYPE", "GetConnectionTypes(connectorClass)", d)
 ```
 
-`connectorClass:`connector class (Duct – 1, Pipe – 2, Cable carrier – 3)
+<code><b>connectorClass: </b></code>connector class (Duct – 1, Pipe – 2, Cable carrier – 3)
 
-`d:`Array of values:
+<code><b>d: </b></code>Array of values:
 
 `[2*k-1]:`connection type GUID
 
 `[2*k]:`connection type name
 
-`n:`Number of connection types multiplied by 2.
+<code><b>n: </b></code>Number of connection types multiplied by 2.
 
 #### Get Connection Type Style
 
@@ -243,13 +243,13 @@ DIM d[]
 n = APPLICATION_QUERY ("MEPCONNECTIONTYPE", "GetConnectionTypeStyle(connectorClass)", d)
 ```
 
-`connectorClass:`connector class (Duct – 1, Pipe – 2, Cable carrier – 3)
+<code><b>connectorClass: </b></code>connector class (Duct – 1, Pipe – 2, Cable carrier – 3)
 
-`d:`Array of values:
+<code><b>d: </b></code>Array of values:
 
 `[]:`connection type styles
 
-`n:`Number of connection types.
+<code><b>n: </b></code>Number of connection types.
 
 ## MEP Flexible Segment
 
@@ -264,9 +264,9 @@ n = APPLICATION_QUERY ("MEPFLEXIBLESEGMENT", "StartSectioning()", r)
 
 Indicates that sectioning has begun.
 
-`r:`not used
+<code><b>r: </b></code>not used
 
-`n:`1 if successful, 0 otherwise
+<code><b>n: </b></code>1 if successful, 0 otherwise
 
 #### Add Control Point
 
@@ -276,7 +276,7 @@ n = APPLICATION_QUERY ("MEPFLEXIBLESEGMENT", "AddControlPoint(x; y; z)", r)
 
 Provides a control point to the add-on.
 
-`AddControlPoint:`
+<code><b>AddControlPoint: </b></code>
 
 `x:`X coordinate of the control point
 
@@ -284,9 +284,9 @@ Provides a control point to the add-on.
 
 `z:`Z coordinate of the control point
 
-`r:`not used
+<code><b>r: </b></code>not used
 
-`n:`1 if successful, 0 otherwise
+<code><b>n: </b></code>1 if successful, 0 otherwise
 
 #### Add Direction and Width Vector
 
@@ -297,7 +297,7 @@ n = APPLICATION_QUERY ("MEPFLEXIBLESEGMENT",
 
 Provides the direction and side vectors of the ends of spline to add-on. It is called twice.
 
-`AddDirectionAndWidthVector:`
+<code><b>AddDirectionAndWidthVector: </b></code>
 
 `i:`id of port (1: 0. port, 2: 1. port etc.)
 
@@ -313,9 +313,9 @@ Provides the direction and side vectors of the ends of spline to add-on. It is c
 
 `wz:`Z component of side vector of the port
 
-`r:`not used
+<code><b>r: </b></code>not used
 
-`n:`1 if successful, 0 otherwise
+<code><b>n: </b></code>1 if successful, 0 otherwise
 
 #### End Sectioning
 
@@ -329,9 +329,9 @@ n = APPLICATION_QUERY ("MEPFLEXIBLESEGMENT", "EndSectioning(res)", d)
 
 Getting of the result of sectioning.
 
-`res:`resolution of sectioning
+<code><b>res: </b></code>resolution of sectioning
 
-`d:`Array of values:
+<code><b>d: </b></code>Array of values:
 
 `[9*k-8]:`X position of k segment
 
@@ -351,7 +351,7 @@ Getting of the result of sectioning.
 
 `[9*k]:`Z component of normal vector k segment
 
-`n:`Number of segments
+<code><b>n: </b></code>Number of segments
 
 ## MEP Bend
 
@@ -364,7 +364,7 @@ It has four functions which can be addressed via the `parameter_string` paramete
 n = APPLICATION_QUERY ("MEPBEND", "GetBendTypeNames()", d)
 ```
 
-`d:`Bend Type Names (examples of INT version)
+<code><b>d: </b></code>Bend Type Names (examples of INT version)
 
 `"Radius"`
 
@@ -388,7 +388,7 @@ n = APPLICATION_QUERY ("MEPBEND", "GetBendTypeNames()", d)
 
 `"Segmented Standing Seam"`
 
-`n:`1 if successful, 0 otherwise
+<code><b>n: </b></code>1 if successful, 0 otherwise
 
 ## Parameter Script
 
@@ -408,7 +408,7 @@ This command has no additional parameters.
 The distinction may be important when a part of the parameter script executes a triggered event
 - e.g. it handles the pushing of a function button.
 
-`isFirstRun:`The returned value shows whether the current run is the first run
+<code><b>isFirstRun: </b></code>The returned value shows whether the current run is the first run
 
 ## Core & IFC Properties
 
@@ -436,9 +436,9 @@ n = APPLICATION_QUERY (extension_name, "GetParameterFolderNames()", folderNamesA
 
 Returns the folder names of core & IFC properties.
 
-`folderNamesArray:`String array which contains the foldernames of the properties
+<code><b>folderNamesArray: </b></code>String array which contains the foldernames of the properties
 
-`n / 3:`Number of folders
+<code><b>n / 3: </b></code>Number of folders
 
 #### Get Parameter Names
 
@@ -452,13 +452,13 @@ n = APPLICATION_QUERY (extension_name, "GetParameterNames(folderID)", parNamesAr
 
 Returns the names of core & IFC properties.
 
-`GetParameterNames:`
+<code><b>GetParameterNames: </b></code>
 
 `folderID:`The ID string of the folder returned from "GetParameterFolderNames".
 
-`parNamesArray:`String array which contains the names of the properties
+<code><b>parNamesArray: </b></code>String array which contains the names of the properties
 
-`n / 3:`Number of parameters
+<code><b>n / 3: </b></code>Number of parameters
 
 #### Get Parameter
 
@@ -468,13 +468,13 @@ n = APPLICATION_QUERY (extension_name, "GetParameter(parID)", parValue)
 
 Returns the value of a core or IFC property.
 
-`GetParameter:`
+<code><b>GetParameter: </b></code>
 
 `parID:`The ID string of the parameter returned from "GetParameterNames".
 
-`parValue:`String which contains the value of the property
+<code><b>parValue: </b></code>String which contains the value of the property
 
-`n:`1 if successful, 0 otherwise
+<code><b>n: </b></code>1 if successful, 0 otherwise
 
 **Example:
 Querying all core & IFC property values**

@@ -44,12 +44,12 @@ by the GetLastError instruction of [the INPUT command](file-operations.md#INPUT_
 channel = OPEN (filter, filename, parameter_string)
 ```
 
-`filter:`file extension. This should be 'XML'.
+<code><b>filter: </b></code>file extension. This should be 'XML'.
 
-`filename:`name and path of the file to open (or create), or an identifier name if the file is opened through a dialog box and the
+<code><b>filename: </b></code>name and path of the file to open (or create), or an identifier name if the file is opened through a dialog box and the
 file’s location is given by the user.
 
-`parameter_string:`a sequence of character flags that determine the open-mode:
+<code><b>parameter&#95;string: </b></code>a sequence of character flags that determine the open-mode:
 
 `'r':`open in read-only mode. In general only [the INPUT command](file-operations.md#INPUT_gdlcommand) can be used.
 
@@ -74,7 +74,7 @@ In later runs it will be associated with the identifier given in the filename pa
 
 `'l':`the file is in the loaded library parts. Opening data file from the loaded library for reading is possible from all scripts, but writing is only enabled in the parameter, user interface and property scripts.
 
-`channel:`used to identify the connection in subsequent I/O commands.
+<code><b>channel: </b></code>used to identify the connection in subsequent I/O commands.
 
 If you want to open an existing XML file for modification,
 then none of the 'r', 'n' and 'w' flags must be set in the parameter string.
@@ -94,13 +94,13 @@ The position it refers to can be changed as we move from one node in the tree to
 n = INPUT (ch, recordID, fieldID, var1, var2, ...)
 ```
 
-`ch:`channel returned by [the OPEN command](file-operations.md#OPEN_gdlcommand).
+<code><b>ch: </b></code>channel returned by [the OPEN command](file-operations.md#OPEN_gdlcommand).
 
-`recordID:`instruction name plus parameters.
+<code><b>recordID: </b></code>instruction name plus parameters.
 
-`fieldID:`usually a position descriptor.
+<code><b>fieldID: </b></code>usually a position descriptor.
 
-`var1, var2, ...:`optional list of variables receiving returned data.
+<code><b>var1, var2, ...: </b></code>optional list of variables receiving returned data.
 
 INPUT instructions:
 
@@ -279,13 +279,13 @@ INPUT instructions:
 OUTPUT ch, recordID, fieldID, var1, var2, ...
 ```
 
-`ch:`channel returned by [the OPEN command](file-operations.md#OPEN_gdlcommand).
+<code><b>ch: </b></code>channel returned by [the OPEN command](file-operations.md#OPEN_gdlcommand).
 
-`recordID:`instruction name plus parameters.
+<code><b>recordID: </b></code>instruction name plus parameters.
 
-`fieldID:`usually a position descriptor.
+<code><b>fieldID: </b></code>usually a position descriptor.
 
-`var1, var2, ...:`additional input data.
+<code><b>var1, var2, ...: </b></code>additional input data.
 
 OUTPUT instructions:
 

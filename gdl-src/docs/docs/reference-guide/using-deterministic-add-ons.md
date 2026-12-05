@@ -22,11 +22,11 @@ INITADDONSCOPE (extension, parameter_string1, parameter_string2)
 Opens a channel as directed. Its return value is a positive integer that will identify the specific connection.
 This value, the channel number, will be the connection’s reference number in succeeding instances.
 
-`extension:`string, the name of an existing extension.
+<code><b>extension: </b></code>string, the name of an existing extension.
 
-`parameter_string1:`string, its contents are interpreted by the extension.
+<code><b>parameter&#95;string1: </b></code>string, its contents are interpreted by the extension.
 
-`parameter_string2:`string, its contents are interpreted by the extension.
+<code><b>parameter&#95;string2: </b></code>string, its contents are interpreted by the extension.
 
 <a id="PREPAREFUNCTION_gdlcommand"></a>
 
@@ -38,9 +38,9 @@ PREPAREFUNCTION channel, function_name, expression1 [, expression2, ...]
 
 Sets some values in the add-on as a preparation step for calling a later function.
 
-`function_name:`the string or numeric identifier of the function to be called; its contents are interpreted by the extension.
+<code><b>function&#95;name: </b></code>the string or numeric identifier of the function to be called; its contents are interpreted by the extension.
 
-`expression:`parameters to be passed for the preparation step.
+<code><b>expression: </b></code>parameters to be passed for the preparation step.
 
 <a id="CALLFUNCTION_gdlcommand"></a>
 
@@ -54,13 +54,13 @@ The function named function_name in the add-on specified by channel is called.
 The parameter list must contain at least one value. This function puts the returned values into the parameters as ordered.
 The return value is the number of the successfully set values.
 
-`channel:`channel value, used to identify the connection.
+<code><b>channel: </b></code>channel value, used to identify the connection.
 
-`function_name:`the string or numeric identifier of the function to be called; its contents are interpreted by the extension.
+<code><b>function&#95;name: </b></code>the string or numeric identifier of the function to be called; its contents are interpreted by the extension.
 
-`parameter:`input parameter; its contents are interpreted by the extension.
+<code><b>parameter: </b></code>input parameter; its contents are interpreted by the extension.
 
-`variablei:`output parameter.
+<code><b>variablei: </b></code>output parameter.
 
 <a id="CLOSEADDONSCOPE_gdlcommand"></a>
 

@@ -24,11 +24,11 @@ If positive, this value, the channel number, will be the file’s reference numb
 To include the referenced file in the archive project,
 use [the FILE_DEPENDENCE command](external-file-dependence.md#FILE_DEPENDENCE_gdlcommand) with the file name.
 
-`filter:`string, the name of an existing extension.
+<code><b>filter: </b></code>string, the name of an existing extension.
 
-`filename:`string, the name of the file.
+<code><b>filename: </b></code>string, the name of the file.
 
-`parameter_string:`
+<code><b>parameter&#95;string: </b></code>
 string, it contains the specific separation characters of the operational extension and the mode of opening.
 Its contents are interpreted by the extension.
 
@@ -46,7 +46,7 @@ These values can be of numeric or string type, independent of the parameter type
 
 The return value is the number of the successfully read values. When encountering an end of file character, -1 is returned.
 
-`recordID, fieldID:`the string or numeric type starting position of the reading, its contents are interpreted by the extension.
+<code><b>recordID, fieldID: </b></code>the string or numeric type starting position of the reading, its contents are interpreted by the extension.
 
 <a id="VARTYPE_gdlcommand"></a>
 
@@ -77,7 +77,7 @@ OUTPUT channel, recordID, fieldID, expression1 [, expression2, ...]
 Writes as many values into the file identified by the channel value from the given position as there are defined expressions.
 There has to be at least one expression. The type of values is the same as those of the expressions.
 
-`recordID, fieldID:`the string or numeric type starting position of the writing; its contents are interpreted by the extension.
+<code><b>recordID, fieldID: </b></code>the string or numeric type starting position of the writing; its contents are interpreted by the extension.
 
 <a id="CLOSE_gdlcommand"></a>
 

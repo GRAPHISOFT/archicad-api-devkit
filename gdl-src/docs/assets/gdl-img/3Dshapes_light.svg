@@ -1,16 +1,127 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<?xml-stylesheet href="img_common.css" type="text/css"?>
 <svg
    xmlns="http://www.w3.org/2000/svg"
    xmlns:xlink="http://www.w3.org/1999/xlink"
    version="1.1"
    width="285"
-   height="210">
+   height="210"><style>text { font-size:9px;fill:black;stroke:none;font-family:Arial }
+text.center { text-align:center;text-anchor:middle }
+text.right { text-align:end;text-anchor:end }
+tspan.sub { font-size:65%; baseline-shift:sub; }
+text.big,tspan.big { font-size:15px; }
+path,circle,rect,ellipse { fill:none;stroke:black;stroke-width:0.4; }
+.bold,.bold * { stroke-width:1.75 }
+.hair,.hair * { stroke-width:.1 }
+.hiddenline { stroke-dasharray:5,5 }
+.imaginary { stroke-dasharray:.8,1.5 }
+.axis { stroke-dasharray:14,2,1.5,2 }
+marker { overflow:visible }
+</style><defs>
+		<path id="arrow_18_5_solid"
+		  d="m 0,0 -18,5 0,-10 z"
+		  style="fill:black;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:2" />
+
+		<path id="arrow_12_5_carved"
+		  d="M 0,0 L 5,-5 L -12.5,0 L 5,5 z"
+		  style="stroke-width:1.0pt"
+		  transform="translate(10,0)" />
+
+		<use id="arrow_5_2_carved"
+			xlink:href="#arrow_12_5_carved"
+			transform="scale(0.4)" />
+
+		<use id="arrow_9_3_carved"
+			xlink:href="#arrow_18_5_solid"
+			transform="scale(0.5)" />
+
+		<marker id="pointerStart"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_12_5_carved"
+			   style="fill:#00001f;stroke:black;" />
+		</marker>
+		<marker id="pointerEnd"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_12_5_carved"
+			   style="fill:#00001f;stroke:black;" transform="scale(-1)" />
+		</marker>
+		<marker id="coordSysStart"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_12_5_carved"
+			   style="fill:none;stroke:black;" />
+		</marker>
+		<marker id="coordSysEnd"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_12_5_carved"
+			   style="fill:none;stroke:black;" transform="scale(-1)" />
+		</marker>
+		<marker id="dimEnd"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_9_3_carved"
+			   style="fill:#0000ff;stroke:#0000ff;" />
+		</marker>
+		<marker id="dimStart"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_9_3_carved"
+			   style="fill:#0000ff;stroke:#0000ff;" transform="scale(-1)" />
+		</marker>
+		<marker id="moveEnd"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_18_5_solid"
+			   style="fill:#0000ff;stroke:#0000ff;" />
+		</marker>
+	</defs><defs>
+		<pattern
+		   patternUnits="userSpaceOnUse"
+		   width="100"
+		   height="3.5"
+		   patternTransform="rotate(-45)"
+		   id="Strips45_h_3">
+			<path d="m-1,1 h102" style="fill:none;stroke:black;stroke-width:.5" />
+		</pattern>
+		<pattern
+		   patternUnits="userSpaceOnUse"
+		   width="100"
+		   height="3.5"
+		   patternTransform="rotate(45)"
+		   id="Strips-45_h_3">
+			<path d="m-1,1 h102" style="fill:none;stroke:black;stroke-width:.5" />
+		</pattern>
+		<pattern
+		   patternUnits="userSpaceOnUse"
+		   width="100"
+		   height="3.5"
+		   patternTransform="rotate(0)"
+		   id="Strips0_h_3">
+			<path d="m-1,1 h102" style="fill:none;stroke:black;stroke-width:.5" />
+		</pattern>
+		<pattern
+		   patternUnits="userSpaceOnUse"
+		   width="100"
+		   height="3.5"
+		   patternTransform="rotate(90)"
+		   id="Strips90_h_3">
+			<path d="m-1,1 h102" style="fill:none;stroke:black;stroke-width:.5" />
+		</pattern>
+	</defs>
 	<style type="text/css">
-		path.horizfill { fill:url(defs_patterns.svg#Strips0_h_3) }
-		path.vertfill { fill:url(defs_patterns.svg#Strips90_h_3) }
-		path.dim { marker-start:url(defs_arrows.svg#dimStart); marker-end:url(defs_arrows.svg#dimEnd); }
-		path.dimout { marker-end:url(defs_arrows.svg#dimEnd) }
+		path.horizfill { fill:url(#Strips0_h_3) }
+		path.vertfill { fill:url(#Strips90_h_3) }
+		path.dim { marker-start:url(#dimStart); marker-end:url(#dimEnd); }
+		path.dimout { marker-end:url(#dimEnd) }
 	</style>
 	<text x="111" y="12">beta</text>
 	<text x="133" y="22">alpha</text>

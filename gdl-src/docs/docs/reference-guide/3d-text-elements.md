@@ -18,7 +18,7 @@ expression in the current style.
 
 See [the [SET] STYLE command](directives.md#SETSTYLE_gdlcommand) and [the DEFINE STYLE command](inline-attribute-definition.md#DEFINESTYLE_gdlcommand).
 
-`d:`thickness of the characters in meters.
+<code><b>d: </b></code>thickness of the characters in meters.
 
 In the current version of GDL, the second parameter is always zero.
 
@@ -63,10 +63,10 @@ RICHTEXT x, y,
 A 3D representation of a previously defined TEXTBLOCK.
 For more details, see [the TEXTBLOCK command](inline-attribute-definition.md#TEXTBLOCK_gdlcommand).
 
-`x, y:`X-Y coordinates of the richtext location.
+<code><b>x, y: </b></code>X-Y coordinates of the richtext location.
 
-`height:`thickness of the characters in meters.
+<code><b>height: </b></code>thickness of the characters in meters.
 
-`textblock_name:`the name of a previously defined TEXTBLOCK.
+<code><b>textblock&#95;name: </b></code>the name of a previously defined TEXTBLOCK.
 
 In the current version of GDL, the 4th parameter is always zero.

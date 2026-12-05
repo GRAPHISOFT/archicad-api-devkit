@@ -9940,16 +9940,16 @@ For example polygon operations can be executed via the PolyOperations add-on. Ad
 </code></pre>
 <p>Opens a channel as directed. Its return value is a positive integer that will identify the specific connection.
 This value, the channel number, will be the connection’s reference number in succeeding instances.</p>
-<p><code>extension:</code>string, the name of an existing extension.</p>
-<p><code>parameter_string1:</code>string, its contents are interpreted by the extension.</p>
-<p><code>parameter_string2:</code>string, its contents are interpreted by the extension.</p>
+<p><code><b>extension: </b></code>string, the name of an existing extension.</p>
+<p><code><b>parameter&#95;string1: </b></code>string, its contents are interpreted by the extension.</p>
+<p><code><b>parameter&#95;string2: </b></code>string, its contents are interpreted by the extension.</p>
 <p><a id="PREPAREFUNCTION_gdlcommand"></a></p>
 <h2 id="preparefunction">PREPAREFUNCTION</h2>
 <pre><code>PREPAREFUNCTION channel, function_name, expression1 [, expression2, ...]
 </code></pre>
 <p>Sets some values in the add-on as a preparation step for calling a later function.</p>
-<p><code>function_name:</code>the string or numeric identifier of the function to be called; its contents are interpreted by the extension.</p>
-<p><code>expression:</code>parameters to be passed for the preparation step.</p>
+<p><code><b>function&#95;name: </b></code>the string or numeric identifier of the function to be called; its contents are interpreted by the extension.</p>
+<p><code><b>expression: </b></code>parameters to be passed for the preparation step.</p>
 <p><a id="CALLFUNCTION_gdlcommand"></a></p>
 <h2 id="callfunction">CALLFUNCTION</h2>
 <pre><code>CALLFUNCTION (channel, function_name, parameter, variable1 [, variable2, ...])
@@ -9957,10 +9957,10 @@ This value, the channel number, will be the connection’s reference number in s
 <p>The function named function_name in the add-on specified by channel is called.
 The parameter list must contain at least one value. This function puts the returned values into the parameters as ordered.
 The return value is the number of the successfully set values.</p>
-<p><code>channel:</code>channel value, used to identify the connection.</p>
-<p><code>function_name:</code>the string or numeric identifier of the function to be called; its contents are interpreted by the extension.</p>
-<p><code>parameter:</code>input parameter; its contents are interpreted by the extension.</p>
-<p><code>variablei:</code>output parameter.</p>
+<p><code><b>channel: </b></code>channel value, used to identify the connection.</p>
+<p><code><b>function&#95;name: </b></code>the string or numeric identifier of the function to be called; its contents are interpreted by the extension.</p>
+<p><code><b>parameter: </b></code>input parameter; its contents are interpreted by the extension.</p>
+<p><code><b>variablei: </b></code>output parameter.</p>
 <p><a id="CLOSEADDONSCOPE_gdlcommand"></a></p>
 <h2 id="closeaddonscope">CLOSEADDONSCOPE</h2>
 <pre><code>CLOSEADDONSCOPE channel

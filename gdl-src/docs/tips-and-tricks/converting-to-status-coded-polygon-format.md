@@ -16,7 +16,7 @@ Converting arcs is not trivial, *ProfileConverter* macro is written to convert b
 
 ### Converting from arrays
 
-Let’s work with the `STAIR_TREAD_GEOMETRY` global variable for a simple example. We will convert the global variable to extrude its geometry.
+Let’s work with the <code><strong><a href="../docs/reference-guide/stair-parameters.md#STAIR&#95;TREAD&#95;GEOMETRY&#95;gdlglobal" rel="noopener" style="color: #529be5;" target="&#95;blank">STAIR&#95;TREAD&#95;GEOMETRY</a></strong></code> global variable for a simple example. We will convert the global variable to extrude its geometry.
 
 #### Showing array contents
 
@@ -193,7 +193,7 @@ You can download the complete example *SimpleTread 2.gsm* file at top of the pos
 
 ### Converting from dictionaries
 
-As mentioned earlier, the ProfileConverter can handle dictionaries as well. One of the global variables that has data as a dictionary is the Opening Symbol’s `OPENING_SYMBOL_GEOMETRY`.
+As mentioned earlier, the ProfileConverter can handle dictionaries as well. One of the global variables that has data as a dictionary is the Opening Symbol’s <code><strong><a href="../docs/reference-guide/opening-parameters.md#OPENING&#95;SYMBOL&#95;GEOMETRY&#95;gdlglobal" rel="noopener" style="color: #529be5;" target="&#95;blank">OPENING&#95;SYMBOL&#95;GEOMETRY</a></strong></code>.
 
 Create a library part as *Documentation Element / Drawing Symbol/ Opening Symbol* subtype.  
 An Opening Symbol can’t display text, so we are printing in the session report window in this example.  

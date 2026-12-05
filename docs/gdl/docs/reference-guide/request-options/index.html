@@ -12649,10 +12649,10 @@ PRINT program_name
 <pre><code>n = REQUEST(&quot;PROGRAM_INFO&quot;, &quot;&quot;, name[, version[, keySerialNumber[, isCommercial]]])
 </code></pre>
 <p>Returns information on the currently running program. Expression returns 0 and contains dummy return values (empty string or 0) if used in parameter script, causing additional warning.</p>
-<p><code>name:</code>name of the program</p>
-<p><code>version:</code>version number of the program</p>
-<p><code>keySerialNumber:</code>serial number of the keyplug</p>
-<p><code>isCommercial:</code>returns true if there is running a full (commercial) version of the program</p>
+<p><code><b>name: </b></code>name of the program</p>
+<p><code><b>version: </b></code>version number of the program</p>
+<p><code><b>keySerialNumber: </b></code>serial number of the keyplug</p>
+<p><code><b>isCommercial: </b></code>returns true if there is running a full (commercial) version of the program</p>
 <p><a id="CONFIGURATION_NUMBER_gdlrequest"></a></p>
 <h3 id="configuration_number">CONFIGURATION_NUMBER</h3>
 <pre><code>n = REQUEST(&quot;CONFIGURATION_NUMBER&quot;, &quot;&quot;, stConfigurationNumber)
@@ -12666,21 +12666,21 @@ PRINT program_name
 </code></pre>
 <p>Returns, in the given variables, information (as string expressions) on the currently logged-in user.
 The function return value is the number of successfully retrieved values, or 0 if an error occurred.</p>
-<p><code>userId:</code>unique user Id of the currently logged-in user. Always retrieved if there is a logged-in user.</p>
-<p><code>organizationIds:</code>organization Id strings array, can be empty.</p>
+<p><code><b>userId: </b></code>unique user Id of the currently logged-in user. Always retrieved if there is a logged-in user.</p>
+<p><code><b>organizationIds: </b></code>organization Id strings array, can be empty.</p>
 <p>Expression returns 0 and contains dummy return values (empty strings) if used in parameter script, creating an additional warning.</p>
 <p>Compatibility: introduced in Archicad 26.</p>
 <p><a id="NAME_OF_MACRO_gdlrequest"></a></p>
 <h3 id="name_of_macro">NAME_OF_MACRO</h3>
 <pre><code>n = REQUEST(&quot;NAME_OF_MACRO&quot;, &quot;&quot;, my_name)
 </code></pre>
-<p><code>my_name:</code>
+<p><code><b>my&#95;name: </b></code>
 Returns the name of the macro (if it doesn’t exist, empty string).</p>
 <p><a id="NAME_OF_MAIN_gdlrequest"></a></p>
 <h3 id="name_of_main">NAME_OF_MAIN</h3>
 <pre><code>n = REQUEST(&quot;NAME_OF_MAIN&quot;, &quot;&quot;, main_name)
 </code></pre>
-<p><code>main_name:</code>
+<p><code><b>main&#95;name: </b></code>
 Returns the name of the caller library part (if it doesn’t exist, empty string).</p>
 <p><a id="ID_OF_MAIN_gdlrequest"></a></p>
 <h3 id="id_of_main">ID_OF_MAIN</h3>
@@ -12718,7 +12718,7 @@ Expression returns 0 and contains dummy return values (empty string or 0) if use
 </code></pre>
 <p>Ancestry information on a library part.
 Expression returns 0 and contains dummy return values (empty string or 0) if used in parameter script, causing additional warning.</p>
-<p><code>expr:</code>Select queried library part</p>
+<p><code><b>expr: </b></code>Select queried library part</p>
 <p><code>0:</code>returns in the given variables the name and the globally unique identifier of the library part containing this request function.
 Optionally the function returns the names and globally unique identifiers of the parents of the library part (parent_namei, parent_guidi).
 If the parent templates are not loaded their names will be empty strings.</p>
@@ -12745,7 +12745,7 @@ ENDIF
 </code></pre>
 <p>Returns in the given variables the internal ID (integer),
 the user ID and name (strings) of the home database (where the library part containing this request was placed).</p>
-<p><code>homeContext:</code>the contents of <code>homeDBIntId, homeDBUserId, homeDBName</code> depend on the home database</p>
+<p><code><b>homeContext: </b></code>the contents of <code>homeDBIntId, homeDBUserId, homeDBName</code> depend on the home database</p>
 <p><code>1:</code>placed on the floor plan: the story internal ID, index as a string and name</p>
 <p><code>2:</code>placed on a section: the section internal ID, reference ID and name</p>
 <p><code>3:</code>placed on a detail: the detail internal ID, reference ID and name</p>
@@ -12801,11 +12801,11 @@ It is recommended to include this function in the ARCHICAD_Library_Master file.<
 <p>Returns information in the given variables on the library part parameter with which the library part containing this request is associated.
 Can be used in property objects, labels and marker objects.</p>
 <p>The function return value is the number of successfully retrieved values, 0 if the specified parameter does not exist or an error occurred.</p>
-<p><code>expr:</code>the request’s object, associated library part parameter name or index expression.</p>
-<p><code>name_or_index:</code>
+<p><code><b>expr: </b></code>the request’s object, associated library part parameter name or index expression.</p>
+<p><code><b>name&#95;or&#95;index: </b></code>
 returns the index or the name of the parameter, depending on the previous expression type
 (returns index if a parameter name, name if the index is specified).</p>
-<p><code>type:</code>parameter type, possible values:</p>
+<p><code><b>type: </b></code>parameter type, possible values:</p>
 <p><code>1:</code>boolean</p>
 <p><code>2:</code>integer</p>
 <p><code>3:</code>real number</p>
@@ -12823,19 +12823,19 @@ returns the index or the name of the parameter, depending on the previous expres
 <p><code>15:</code>title</p>
 <p><code>16:</code>building material</p>
 <p><code>17:</code>profile Compatibility: introduced in Archicad 23</p>
-<p><code>flags:</code></p>
-<p><code>flags = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt; + 64*j&lt;sub&gt;7&lt;/sub&gt; + 128*j&lt;sub&gt;8&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>child/indented in parameter list</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>with bold text in parameter list</p>
-<p><code>j&lt;sub&gt;7&lt;/sub&gt;:</code>disabled (locked in all contexts)</p>
-<p><code>j&lt;sub&gt;8&lt;/sub&gt;:</code>hidden in the parameter list</p>
-<p><code>dim1, dim2:</code>dim1 is the number of rows, dim2 the number of columns.</p>
+<p><code><b>flags: </b></code></p>
+<p><code>flags = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 64&#42;j<sub>7</sub> + 128&#42;j<sub>8</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>1</sub>: </code>child/indented in parameter list</p>
+<p><code>j<sub>2</sub>: </code>with bold text in parameter list</p>
+<p><code>j<sub>7</sub>: </code>disabled (locked in all contexts)</p>
+<p><code>j<sub>8</sub>: </code>hidden in the parameter list</p>
+<p><code><b>dim1, dim2: </b></code>dim1 is the number of rows, dim2 the number of columns.</p>
 <p><code>dim1 = 0, dim2 = 0:</code>simple, scalar value</p>
 <p><code>dim1 &gt; 0, dim2 = 0:</code>one dimensional array</p>
 <p><code>dim1 &gt; 0, dim2 &gt; 0:</code>two dimensional array</p>
 <pre><code>If dim2 &gt; 0, then dim1 &gt; 0.
 </code></pre>
-<p><code>p_values:</code>
+<p><code><b>p&#95;values: </b></code>
 returns the parameter value or array of values. The array elements are returned successively,
 row by row as a one dimensional array, independently of the dimensions of the variable specified to store it.
 If the variable is not a dynamic array, there are as many elements stored as there is room for
@@ -12846,7 +12846,7 @@ If the variable is not a dynamic array, there are as many elements stored as the
             flags, dim1, dim2, p_values_and_descriptions)
 </code></pre>
 <p>Works the same as <a href="#ASSOCLP_PARVALUE_gdlrequest"><code>ASSOCLP_PARVALUE</code></a>, except instead p_values:</p>
-<p><code>p_values_and_descriptions:</code>
+<p><code><b>p&#95;values&#95;and&#95;descriptions: </b></code>
 returns the parameter value followed by the parameter description string
 (as specified at <a href="../the-parameter-script/#VALUES_gdlcommand">the VALUES command</a> command) or an array of these pairs.
 For string type parameters the description string is always empty.
@@ -12894,7 +12894,7 @@ Causes warning if used in parameter script.</p>
             index2, name2, ...])
 </code></pre>
 <p>Returns the story information in the given variables: number of stories and story index, name, elevation, height to next successively.</p>
-<p><code>expr:</code>Selects which stories to request</p>
+<p><code><b>expr: </b></code>Selects which stories to request</p>
 <p><code>a story index:</code>only the number of stories and the information on the specified story is returned.</p>
 <p><code>"":</code>information on all stories is requested.</p>
 <p>The return value of the function is the number of successfully retrieved values.</p>
@@ -12941,7 +12941,7 @@ Causes warning if used in parameter script.</p>
 <pre><code>n = REQUEST(&quot;WINDOW_DOOR_ZONE_RELEV&quot;, &quot;&quot;, out_direction)
 </code></pre>
 <p>Effective only for Doors and Windows. Use it as complement to <a href="#ZONE_RELATIONS_gdlrequest">the "ZONE_RELATIONS" REQUEST</a>.</p>
-<p><code>out_direction:</code>Returned Door/Window opening direction</p>
+<p><code><b>out&#95;direction: </b></code>Returned Door/Window opening direction</p>
 <p><code>1:</code>is in that of the first room identified by <a href="#ZONE_RELATIONS_gdlrequest">the "ZONE_RELATIONS" REQUEST</a>.</p>
 <p><code>2:</code>is towards the second room or there is only one room and the opening direction is to the outside.</p>
 <p><a id="WINDOW_DOOR_ZONE_RELEV_OF_OWNER_gdlrequest"></a></p>
@@ -12950,7 +12950,7 @@ Causes warning if used in parameter script.</p>
 </code></pre>
 <p>Effective only if the library part’s parent is a door or a window (markers, labels).
 Use it as a complement to <a href="#ZONE_RELATIONS_OF_OWNER_gdlrequest">the "ZONE_RELATIONS_OF_OWNER" REQUEST</a>.</p>
-<p><code>out_direction:</code>Returned Door/Window opening direction</p>
+<p><code><b>out&#95;direction: </b></code>Returned Door/Window opening direction</p>
 <p><code>1:</code>is in that of the first room identified by <a href="#ZONE_RELATIONS_OF_OWNER_gdlrequest">the "ZONE_RELATIONS_OF_OWNER" REQUEST</a>.</p>
 <p><code>2:</code>is towards the second room or there is only one room and the opening direction is to the outside.</p>
 <p>Causes warning if used in parameter script.</p>
@@ -12961,29 +12961,29 @@ Use it as a complement to <a href="#ZONE_RELATIONS_OF_OWNER_gdlrequest">the "ZON
 </code></pre>
 <p>Returns attributes specific to the MEP routing tool. Can be used only in MEP routing. Expression returns 0 and contains dummy return values (empty dictionary) if used in parameter script, causing additional warning.</p>
 <p>Compatibility: introduced in Archicad 27. The floorPlanAndSection and overheadLine parameters were introduced in Archicad 28. The floorPlanAndSection.symbolicLoD value was introduced in Archicad 29. In Archicad 30 the level of detail was split into six values.</p>
-<p><code>InputAttributes:</code>(dictionary) should be an empty, predefined dictionary.</p>
-<p><code>MEPRouteAttributes:</code>(dictionary) containing the following keys:</p>
-<p><code>.penContour:</code>(integer) pen index of contour</p>
-<p><code>.surface:</code>(integer) surface index of element</p>
-<p><code>.symbolFill.type:</code>(integer) fill type index of symbol fill</p>
-<p><code>.symbolFill.pen:</code>(integer) fill pen index of symbol fill</p>
-<p><code>.symbolFill.bgPen:</code>(integer) fill background pen index of symbol fill</p>
-<p><code>.centerLine.bShow:</code>(boolean) centerline visibility setting</p>
-<p><code>.centerLine.linetype:</code>(integer) line type index of centerline</p>
-<p><code>.centerLine.pen:</code>(integer) pen index of centerline</p>
-<p><code>.insulation.surface:</code>(integer) surface index of insulation</p>
-<p><code>.floorPlanAndSection.cutPlanePosition:</code>(integer) cut plane position value: 1 - At Upper Display Limit, 2 - By View Settings</p>
-<p><code>.floorPlanAndSection.floorPlanDisplay:</code>(integer) floor plan display value: 1 - Projected, 2 - Projected with Overhead, 3 - Symbolic</p>
-<p><code>.floorPlanAndSection.showProjection:</code>(integer) show projection value: 1 - To Floor Plan Range, 2 - To Absolute Display Limit, 3 - Entire Element</p>
-<p><code>.floorPlanAndSection.symbolicLoD:</code>(integer - deprecated from Archicad 30) symbolic floor plan display representation's level of detail: 1 - Center line only, 2 - Center line + Outlines, 3 - Center line + Outlines + Insulation</p>
-<p><code>.floorPlanAndSection.ductRouteLoD:</code>(integer) floor plan display representation's level of detail for Duct Routes: 1 - Schematic, 2 - Simplified, 3 - Detailed, 4 - Projected</p>
-<p><code>.floorPlanAndSection.ductAcessoriesLoD:</code>(integer) floor plan display representation's level of detail for Duct Accessories: 1 - Schematic, 2 - Simplified, 3 - Detailed, 4 - Projected</p>
-<p><code>.floorPlanAndSection.pipeRouteLoD:</code>(integer) floor plan display representation's level of detail for Pipe Routes: 1 - Schematic, 2 - Simplified, 3 - Detailed, 4 - Projected</p>
-<p><code>.floorPlanAndSection.pipeAcessoriesLoD:</code>(integer) floor plan display representation's level of detail for Pipe Accessories: 1 - Schematic, 2 - Simplified, 3 - Detailed, 4 - Projected</p>
-<p><code>.floorPlanAndSection.cableCarrierLoD:</code>(integer) floor plan display representation's level of detail for Cable Carrier Routes: 1 - Schematic, 2 - Simplified, 3 - Detailed, 4 - Projected</p>
-<p><code>.floorPlanAndSection.equipmentLoD:</code>(integer) floor plan display representation's level of detail for Equipments: 1 - Schematic, 2 - Simplified, 3 - Detailed, 4 - Projected</p>
-<p><code>.overheadLine.linetype:</code>(integer) line type index of overhead line</p>
-<p><code>.overheadLine.pen:</code>(integer) pen index of overhead line</p>
+<p><code><b>InputAttributes: </b></code>(dictionary) should be an empty, predefined dictionary.</p>
+<p><code><b>MEPRouteAttributes: </b></code>(dictionary) containing the following keys:</p>
+<p><code><b>.penContour: </b></code>(integer) pen index of contour</p>
+<p><code><b>.surface: </b></code>(integer) surface index of element</p>
+<p><code><b>.symbolFill.type: </b></code>(integer) fill type index of symbol fill</p>
+<p><code><b>.symbolFill.pen: </b></code>(integer) fill pen index of symbol fill</p>
+<p><code><b>.symbolFill.bgPen: </b></code>(integer) fill background pen index of symbol fill</p>
+<p><code><b>.centerLine.bShow: </b></code>(boolean) centerline visibility setting</p>
+<p><code><b>.centerLine.linetype: </b></code>(integer) line type index of centerline</p>
+<p><code><b>.centerLine.pen: </b></code>(integer) pen index of centerline</p>
+<p><code><b>.insulation.surface: </b></code>(integer) surface index of insulation</p>
+<p><code><b>.floorPlanAndSection.cutPlanePosition: </b></code>(integer) cut plane position value: 1 - At Upper Display Limit, 2 - By View Settings</p>
+<p><code><b>.floorPlanAndSection.floorPlanDisplay: </b></code>(integer) floor plan display value: 1 - Projected, 2 - Projected with Overhead, 3 - Symbolic</p>
+<p><code><b>.floorPlanAndSection.showProjection: </b></code>(integer) show projection value: 1 - To Floor Plan Range, 2 - To Absolute Display Limit, 3 - Entire Element</p>
+<p><code><b>.floorPlanAndSection.symbolicLoD: </b></code>(integer - deprecated from Archicad 30) symbolic floor plan display representation's level of detail: 1 - Center line only, 2 - Center line + Outlines, 3 - Center line + Outlines + Insulation</p>
+<p><code><b>.floorPlanAndSection.ductRouteLoD: </b></code>(integer) floor plan display representation's level of detail for Duct Routes: 1 - Schematic, 2 - Simplified, 3 - Detailed, 4 - Projected</p>
+<p><code><b>.floorPlanAndSection.ductAcessoriesLoD: </b></code>(integer) floor plan display representation's level of detail for Duct Accessories: 1 - Schematic, 2 - Simplified, 3 - Detailed, 4 - Projected</p>
+<p><code><b>.floorPlanAndSection.pipeRouteLoD: </b></code>(integer) floor plan display representation's level of detail for Pipe Routes: 1 - Schematic, 2 - Simplified, 3 - Detailed, 4 - Projected</p>
+<p><code><b>.floorPlanAndSection.pipeAcessoriesLoD: </b></code>(integer) floor plan display representation's level of detail for Pipe Accessories: 1 - Schematic, 2 - Simplified, 3 - Detailed, 4 - Projected</p>
+<p><code><b>.floorPlanAndSection.cableCarrierLoD: </b></code>(integer) floor plan display representation's level of detail for Cable Carrier Routes: 1 - Schematic, 2 - Simplified, 3 - Detailed, 4 - Projected</p>
+<p><code><b>.floorPlanAndSection.equipmentLoD: </b></code>(integer) floor plan display representation's level of detail for Equipments: 1 - Schematic, 2 - Simplified, 3 - Detailed, 4 - Projected</p>
+<p><code><b>.overheadLine.linetype: </b></code>(integer) line type index of overhead line</p>
+<p><code><b>.overheadLine.pen: </b></code>(integer) pen index of overhead line</p>
 <p><strong>Example:</strong></p>
 <pre><code>DICT InputAttributes, MEPRouteAttributes
 n = REQUEST (&quot;MEP_ROUTE_ATTRIBUTES&quot;, InputAttributes, MEPRouteAttributes)
@@ -12994,56 +12994,56 @@ n = REQUEST (&quot;MEP_ROUTE_ATTRIBUTES&quot;, InputAttributes, MEPRouteAttribut
 </code></pre>
 <p>Returns geometrical data specific to the MEP routing tool. Can be used only in MEP routing. Expression returns 0 and contains dummy return values (empty dictionary) if used in parameter script, causing additional warning.</p>
 <p>Compatibility: introduced in Archicad 29.</p>
-<p><code>InputParameters:</code>(dictionary)</p>
-<p><code>.elemType:</code>(integer) MEP element type. Segment = 1, Bend = 2, Transition = 3, Branch = 4</p>
-<p><code>MEPRouteInfo:</code>(dictionary) containing the following keys:</p>
-<p><code>.portData:</code>(array) descriptors of ports</p>
-<p><code>.portData[n].position:</code>(dictionary) position of the port</p>
-<p><code>.portData[n].position.x:</code>(float)</p>
-<p><code>.portData[n].position.y:</code>(float)</p>
-<p><code>.portData[n].position.z:</code>(float)</p>
-<p><code>.portData[n].directionVector:</code>(dictionary) unitvector pointing away from the port</p>
-<p><code>.portData[n].directionVector.ux:</code>(float)</p>
-<p><code>.portData[n].directionVector.uy:</code>(float)</p>
-<p><code>.portData[n].directionVector.uz:</code>(float)</p>
-<p><code>.portData[n].widthVector:</code>(dictionary) unitvector pointing sideways of the port</p>
-<p><code>.portData[n].widthVector.ux:</code>(float)</p>
-<p><code>.portData[n].widthVector.uy:</code>(float)</p>
-<p><code>.portData[n].widthVector.uz:</code>(float)</p>
-<p><code>.portData[n].width:</code>(float) width of the port</p>
-<p><code>.portData[n].height:</code>(float) height of the port</p>
-<p><code>.portData[n].wallThickness:</code>(float) wall thickness of the port</p>
-<p><code>.portData[n].flangeSize:</code>(float) size of the flange</p>
-<p><code>.portData[n].depth:</code>(float) depth of the connector</p>
-<p><code>.portData[n].length:</code>(float) length of the port</p>
-<p><code>.portData[n].isConnected:</code>(boolean) True if connected to any other port</p>
-<p><code>.portData[n].class:</code>(integer) Duct = 1, Pipe = 2, CableCarrier = 3</p>
-<p><code>.portData[n].gender:</code>(integer) Unisex = 0, Male = 1, Female = 2</p>
-<p><code>.portData[n].shape:</code>(integer) Rectangular = 1, Circular = 2, Oval = 3, UShape = 4</p>
-<p><code>.portData[n].visibility:</code>(boolean) True if port is visible</p>
-<p><code>.portData[n].style:</code>(integer) NoConnector = 1, Flanged = 2, Overlap = 3</p>
-<p><code>.position:</code>(dictionary) position of the element within the local coordinate system</p>
-<p><code>.position.x:</code>(float)</p>
-<p><code>.position.y:</code>(float)</p>
-<p><code>.position.z:</code>(float)</p>
-<p><code>.directionVector:</code>(dictionary) unitvector determining the direction of the element</p>
-<p><code>.directionVector.ux:</code>(float)</p>
-<p><code>.directionVector.uy:</code>(float)</p>
-<p><code>.directionVector.uz:</code>(float)</p>
-<p><code>.widthVector:</code>(dictionary) unitvector pointing to the side of the element</p>
-<p><code>.widthVector.ux:</code>(float)</p>
-<p><code>.widthVector.uy:</code>(float)</p>
-<p><code>.widthVector.uz:</code>(float)</p>
-<p><code>.numberConnections:</code>(integer) number of the element's ports</p>
-<p><code>.hasInsulation:</code>(boolean) element has insulation</p>
-<p><code>.insulationThickness:</code>(float) insulation thickness</p>
-<p><code>.straightLength:</code>(float) length of the element (Only filled for Segment and Transition elements)</p>
-<p><code>.transitionOffsetY:</code>(float) offset of the second port along the width axis (Only filled for Transition elements)</p>
-<p><code>.transitionOffsetZ:</code>(float) offset of the second port along the height axis (Only filled for Transition elements)</p>
-<p><code>.bendAngle:</code>(float) angle of bend (Only filled for Bend elements)</p>
-<p><code>.bendRadius:</code>(float) radius of bend (Only filled for Bend elements)</p>
-<p><code>.branchAngle:</code>(float) angle of branch (Only filled for tee elements)</p>
-<p><code>.branchOffset:</code>(float) offset of the branch, measured from its first port (Only filled for tee elements)</p>
+<p><code><b>InputParameters: </b></code>(dictionary)</p>
+<p><code><b>.elemType: </b></code>(integer) MEP element type. Segment = 1, Bend = 2, Transition = 3, Branch = 4</p>
+<p><code><b>MEPRouteInfo: </b></code>(dictionary) containing the following keys:</p>
+<p><code><b>.portData: </b></code>(array) descriptors of ports</p>
+<p><code><b>.portData[n].position: </b></code>(dictionary) position of the port</p>
+<p><code><b>.portData[n].position.x: </b></code>(float)</p>
+<p><code><b>.portData[n].position.y: </b></code>(float)</p>
+<p><code><b>.portData[n].position.z: </b></code>(float)</p>
+<p><code><b>.portData[n].directionVector: </b></code>(dictionary) unitvector pointing away from the port</p>
+<p><code><b>.portData[n].directionVector.ux: </b></code>(float)</p>
+<p><code><b>.portData[n].directionVector.uy: </b></code>(float)</p>
+<p><code><b>.portData[n].directionVector.uz: </b></code>(float)</p>
+<p><code><b>.portData[n].widthVector: </b></code>(dictionary) unitvector pointing sideways of the port</p>
+<p><code><b>.portData[n].widthVector.ux: </b></code>(float)</p>
+<p><code><b>.portData[n].widthVector.uy: </b></code>(float)</p>
+<p><code><b>.portData[n].widthVector.uz: </b></code>(float)</p>
+<p><code><b>.portData[n].width: </b></code>(float) width of the port</p>
+<p><code><b>.portData[n].height: </b></code>(float) height of the port</p>
+<p><code><b>.portData[n].wallThickness: </b></code>(float) wall thickness of the port</p>
+<p><code><b>.portData[n].flangeSize: </b></code>(float) size of the flange</p>
+<p><code><b>.portData[n].depth: </b></code>(float) depth of the connector</p>
+<p><code><b>.portData[n].length: </b></code>(float) length of the port</p>
+<p><code><b>.portData[n].isConnected: </b></code>(boolean) True if connected to any other port</p>
+<p><code><b>.portData[n].class: </b></code>(integer) Duct = 1, Pipe = 2, CableCarrier = 3</p>
+<p><code><b>.portData[n].gender: </b></code>(integer) Unisex = 0, Male = 1, Female = 2</p>
+<p><code><b>.portData[n].shape: </b></code>(integer) Rectangular = 1, Circular = 2, Oval = 3, UShape = 4</p>
+<p><code><b>.portData[n].visibility: </b></code>(boolean) True if port is visible</p>
+<p><code><b>.portData[n].style: </b></code>(integer) NoConnector = 1, Flanged = 2, Overlap = 3</p>
+<p><code><b>.position: </b></code>(dictionary) position of the element within the local coordinate system</p>
+<p><code><b>.position.x: </b></code>(float)</p>
+<p><code><b>.position.y: </b></code>(float)</p>
+<p><code><b>.position.z: </b></code>(float)</p>
+<p><code><b>.directionVector: </b></code>(dictionary) unitvector determining the direction of the element</p>
+<p><code><b>.directionVector.ux: </b></code>(float)</p>
+<p><code><b>.directionVector.uy: </b></code>(float)</p>
+<p><code><b>.directionVector.uz: </b></code>(float)</p>
+<p><code><b>.widthVector: </b></code>(dictionary) unitvector pointing to the side of the element</p>
+<p><code><b>.widthVector.ux: </b></code>(float)</p>
+<p><code><b>.widthVector.uy: </b></code>(float)</p>
+<p><code><b>.widthVector.uz: </b></code>(float)</p>
+<p><code><b>.numberConnections: </b></code>(integer) number of the element's ports</p>
+<p><code><b>.hasInsulation: </b></code>(boolean) element has insulation</p>
+<p><code><b>.insulationThickness: </b></code>(float) insulation thickness</p>
+<p><code><b>.straightLength: </b></code>(float) length of the element (Only filled for Segment and Transition elements)</p>
+<p><code><b>.transitionOffsetY: </b></code>(float) offset of the second port along the width axis (Only filled for Transition elements)</p>
+<p><code><b>.transitionOffsetZ: </b></code>(float) offset of the second port along the height axis (Only filled for Transition elements)</p>
+<p><code><b>.bendAngle: </b></code>(float) angle of bend (Only filled for Bend elements)</p>
+<p><code><b>.bendRadius: </b></code>(float) radius of bend (Only filled for Bend elements)</p>
+<p><code><b>.branchAngle: </b></code>(float) angle of branch (Only filled for tee elements)</p>
+<p><code><b>.branchOffset: </b></code>(float) offset of the branch, measured from its first port (Only filled for tee elements)</p>
 <p><strong>Example:</strong></p>
 <pre><code>DICT InputParameters, MEPRouteInfo
 n = REQUEST (&quot;MEP_ROUTE_INFO&quot;, InputParameters, MEPRouteInfo)
@@ -13054,25 +13054,25 @@ n = REQUEST (&quot;MEP_ROUTE_INFO&quot;, InputParameters, MEPRouteInfo)
 </code></pre>
 <p>Returns the points and vectors describing the Flexible Pipe's geometry. Can be used only in Flexible Pipe. Expression returns 0 and contains dummy return values (empty dictionary) if used in parameter script, causing additional warning.</p>
 <p>Compatibility: introduced in Archicad 28.</p>
-<p><code>InputParameters:</code>(dictionary)</p>
-<p><code>.resolution:</code>(integer) segmentation resolution for the spline</p>
-<p><code>FlexibleSegmentGeometry:</code>(dictionary)</p>
-<p><code>.controlPoints:</code>(array) coordinates of control points</p>
-<p><code>.controlPoints[n].x:</code>(float)</p>
-<p><code>.controlPoints[n].y:</code>(float)</p>
-<p><code>.controlPoints[n].z:</code>(float)</p>
-<p><code>.flexSegmentCoords:</code>(array) coordinates of segmented points</p>
-<p><code>.flexSegmentCoords[n].x:</code>(float)</p>
-<p><code>.flexSegmentCoords[n].y:</code>(float)</p>
-<p><code>.flexSegmentCoords[n].z:</code>(float)</p>
-<p><code>.normals:</code>(array) normal vectors for each segmented point (x axis of the local coordinate system)</p>
-<p><code>.normals[n].x:</code>(float)</p>
-<p><code>.normals[n].y:</code>(float)</p>
-<p><code>.normals[n].z:</code>(float)</p>
-<p><code>.tangents:</code>(array) direction vectors for each segmented point (y axis of the local coordinate system)</p>
-<p><code>.tangents[n].x:</code>(float)</p>
-<p><code>.tangents[n].y:</code>(float)</p>
-<p><code>.tangents[n].z:</code>(float)</p>
+<p><code><b>InputParameters: </b></code>(dictionary)</p>
+<p><code><b>.resolution: </b></code>(integer) segmentation resolution for the spline</p>
+<p><code><b>FlexibleSegmentGeometry: </b></code>(dictionary)</p>
+<p><code><b>.controlPoints: </b></code>(array) coordinates of control points</p>
+<p><code><b>.controlPoints[n].x: </b></code>(float)</p>
+<p><code><b>.controlPoints[n].y: </b></code>(float)</p>
+<p><code><b>.controlPoints[n].z: </b></code>(float)</p>
+<p><code><b>.flexSegmentCoords: </b></code>(array) coordinates of segmented points</p>
+<p><code><b>.flexSegmentCoords[n].x: </b></code>(float)</p>
+<p><code><b>.flexSegmentCoords[n].y: </b></code>(float)</p>
+<p><code><b>.flexSegmentCoords[n].z: </b></code>(float)</p>
+<p><code><b>.normals: </b></code>(array) normal vectors for each segmented point (x axis of the local coordinate system)</p>
+<p><code><b>.normals[n].x: </b></code>(float)</p>
+<p><code><b>.normals[n].y: </b></code>(float)</p>
+<p><code><b>.normals[n].z: </b></code>(float)</p>
+<p><code><b>.tangents: </b></code>(array) direction vectors for each segmented point (y axis of the local coordinate system)</p>
+<p><code><b>.tangents[n].x: </b></code>(float)</p>
+<p><code><b>.tangents[n].y: </b></code>(float)</p>
+<p><code><b>.tangents[n].z: </b></code>(float)</p>
 <p><strong>Example:</strong></p>
 <pre><code>DICT InputParameters, FlexibleSegmentGeometry
 n = REQUEST (&quot;MEP_PIPE_FLEXIBLE_SEGMENT_GEOMETRY&quot;, InputParameters, FlexibleSegmentGeometry)
@@ -13083,16 +13083,16 @@ n = REQUEST (&quot;MEP_PIPE_FLEXIBLE_SEGMENT_GEOMETRY&quot;, InputParameters, Fl
 </code></pre>
 <p>Returns the MEP information related to the current view. Expression returns 0 and contains dummy return values (empty dictionary) if used in parameter script, causing additional warning.</p>
 <p>Compatibility: introduced in Archicad 29. In Archicad 30 the level of detail was split into six values.</p>
-<p><code>InputParameters:</code>(dictionary)</p>
-<p><code>MEPViewInfo:</code>(dictionary)</p>
-<p><code>.floorPlanRepresentationMode:</code>(integer) floor plan representation mode for MEP elements according to the MVO: 1 - Projected, 2 - Symbolic</p>
-<p><code>.floorPlanAndSection.symbolicLoD:</code>(integer - deprecated from Archicad 30) symbolic floor plan display representation's level of detail: 1 - Center line only, 2 - Center line + Outlines, 3 - Center line + Outlines + Insulation</p>
-<p><code>.floorPlanAndSection.ductRouteLoD:</code>(integer) floor plan display representation's level of detail for Duct Routes: 1 - Schematic, 2 - Simplified, 3 - Detailed, 4 - Projected</p>
-<p><code>.floorPlanAndSection.ductAcessoriesLoD:</code>(integer) floor plan display representation's level of detail for Duct Accessories: 1 - Schematic, 2 - Simplified, 3 - Detailed, 4 - Projected</p>
-<p><code>.floorPlanAndSection.pipeRouteLoD:</code>(integer) floor plan display representation's level of detail for Pipe Routes: 1 - Schematic, 2 - Simplified, 3 - Detailed, 4 - Projected</p>
-<p><code>.floorPlanAndSection.pipeAcessoriesLoD:</code>(integer) floor plan display representation's level of detail for Pipe Accessories: 1 - Schematic, 2 - Simplified, 3 - Detailed, 4 - Projected</p>
-<p><code>.floorPlanAndSection.cableCarrierLoD:</code>(integer) floor plan display representation's level of detail for Cable Carrier Routes: 1 - Schematic, 2 - Simplified, 3 - Detailed, 4 - Projected</p>
-<p><code>.floorPlanAndSection.equipmentLoD:</code>(integer) floor plan display representation's level of detail for Equipments: 1 - Schematic, 2 - Simplified, 3 - Detailed, 4 - Projected</p>
+<p><code><b>InputParameters: </b></code>(dictionary)</p>
+<p><code><b>MEPViewInfo: </b></code>(dictionary)</p>
+<p><code><b>.floorPlanRepresentationMode: </b></code>(integer) floor plan representation mode for MEP elements according to the MVO: 1 - Projected, 2 - Symbolic</p>
+<p><code><b>.floorPlanAndSection.symbolicLoD: </b></code>(integer - deprecated from Archicad 30) symbolic floor plan display representation's level of detail: 1 - Center line only, 2 - Center line + Outlines, 3 - Center line + Outlines + Insulation</p>
+<p><code><b>.floorPlanAndSection.ductRouteLoD: </b></code>(integer) floor plan display representation's level of detail for Duct Routes: 1 - Schematic, 2 - Simplified, 3 - Detailed, 4 - Projected</p>
+<p><code><b>.floorPlanAndSection.ductAcessoriesLoD: </b></code>(integer) floor plan display representation's level of detail for Duct Accessories: 1 - Schematic, 2 - Simplified, 3 - Detailed, 4 - Projected</p>
+<p><code><b>.floorPlanAndSection.pipeRouteLoD: </b></code>(integer) floor plan display representation's level of detail for Pipe Routes: 1 - Schematic, 2 - Simplified, 3 - Detailed, 4 - Projected</p>
+<p><code><b>.floorPlanAndSection.pipeAcessoriesLoD: </b></code>(integer) floor plan display representation's level of detail for Pipe Accessories: 1 - Schematic, 2 - Simplified, 3 - Detailed, 4 - Projected</p>
+<p><code><b>.floorPlanAndSection.cableCarrierLoD: </b></code>(integer) floor plan display representation's level of detail for Cable Carrier Routes: 1 - Schematic, 2 - Simplified, 3 - Detailed, 4 - Projected</p>
+<p><code><b>.floorPlanAndSection.equipmentLoD: </b></code>(integer) floor plan display representation's level of detail for Equipments: 1 - Schematic, 2 - Simplified, 3 - Detailed, 4 - Projected</p>
 <p><strong>Example:</strong></p>
 <pre><code>DICT InputParameters, MEPViewInfo
 n = REQUEST (&quot;MEP_VIEW_INFO&quot;, InputParameters, MEPViewInfo)
@@ -13183,12 +13183,12 @@ This preference can be found in Options &gt; Project Preferences &gt; Calculatio
 <li>0, if <code>req_name</code> is invalid.</li>
 <li>1, if the call succeeded.</li>
 </ul>
-<p><code>req_name:</code>the name of the formatting request specifying how the addends have to be rounded if "Calculate Totals by" is set to "Displayed values".</p>
+<p><code><b>req&#95;name: </b></code>the name of the formatting request specifying how the addends have to be rounded if "Calculate Totals by" is set to "Displayed values".</p>
 <p>For example if <code>req_name</code> = "<a href="#AREA_DIMENSION_gdlrequest"><code>AREA_DIMENSION</code></a>", and the Project Preferences &gt; Dimensions &gt; Area Calculations is set to "square centimeter" with 3 decimals, rounding to 0.025, then the addends will be rounded to the multiples of 0.025 cm², that is to 0.0000025 m².</p>
 <p><strong>Valid request names:</strong></p>
 <p><a href="#LINEAR_DIMENSION_gdlrequest"><code>LINEAR_DIMENSION</code></a>, <a href="#ANGULAR_DIMENSION_gdlrequest"><code>ANGULAR_DIMENSION</code></a>, <a href="#RADIAL_DIMENSION_gdlrequest"><code>RADIAL_DIMENSION</code></a>, <a href="#LEVEL_DIMENSION_gdlrequest"><code>LEVEL_DIMENSION</code></a>, <a href="#ELEVATION_DIMENSION_gdlrequest"><code>ELEVATION_DIMENSION</code></a>, <a href="#WINDOW_DOOR_DIMENSION_gdlrequest"><code>WINDOW_DOOR_DIMENSION</code></a>, <a href="#SILL_HEIGHT_DIMENSION_gdlrequest"><code>SILL_HEIGHT_DIMENSION</code></a>, <a href="#AREA_DIMENSION_gdlrequest"><code>AREA_DIMENSION</code></a>, <a href="#CALC_LENGTH_UNIT_gdlrequest"><code>CALC_LENGTH_UNIT</code></a>, <a href="#CALC_AREA_UNIT_gdlrequest"><code>CALC_AREA_UNIT</code></a>, <a href="#CALC_VOLUME_UNIT_gdlrequest"><code>CALC_VOLUME_UNIT</code></a>, <a href="#CALC_ANGLE_UNIT_gdlrequest"><code>CALC_ANGLE_UNIT</code></a>.</p>
-<p><code>addends_array:</code>the array of numbers to be added. Whether they have to be treated as m, m², m³ or degrees is determined by <code>req_name</code>.</p>
-<p><code>result:</code>a number, on return it will be set to the sum of the addends according to the "Calculate Totals by" preference. Note that <code>result</code> is in the same unit as the addends. It is not converted to the target unit specified by <code>req_name</code>.</p>
+<p><code><b>addends&#95;array: </b></code>the array of numbers to be added. Whether they have to be treated as m, m², m³ or degrees is determined by <code>req_name</code>.</p>
+<p><code><b>result: </b></code>a number, on return it will be set to the sum of the addends according to the "Calculate Totals by" preference. Note that <code>result</code> is in the same unit as the addends. It is not converted to the target unit specified by <code>req_name</code>.</p>
 <h2 id="working-unit-formatting-requests">Working unit formatting requests</h2>
 <p>With these requests, the user can get the working unit formats as set in the Options &gt; Project Preferences &gt; Working Units dialog box.
 These requests return a format string that can be used as the first parameter in the <a href="../functions/#STR2_gdlcommand"><code>STR{2}</code></a> function.</p>
@@ -13327,7 +13327,7 @@ A call of a request with index = 0 returns an empty string.</p>
 <pre><code>n = REQUEST(&quot;CLASS_OF_FILL&quot;, index, class)
 </code></pre>
 <p>Returns class of the fill identified by index in the class variable. Causes warning if used in parameter script.</p>
-<p><code>class:</code>Possible values:</p>
+<p><code><b>class: </b></code>Possible values:</p>
 <p><code>1:</code>vector fill</p>
 <p><code>2:</code>symbol fill</p>
 <p><code>3:</code>translucent fill</p>
@@ -13344,7 +13344,7 @@ file_name, width, height, mask, rotation_angle corresponding to the texture defi
 All other parameter information is returned in single variables.
 Expression returns 0 and contains dummy return values (empty string or 0) if used in parameter script, causing additional warning.
 Possible material parameter names corresponding to parameters of the material definition:</p>
-<p><code>param_name:</code></p>
+<p><code><b>param&#95;name: </b></code></p>
 <p><code>"gs_mat_surface_rgb":</code>surface R, G, B [0.0..1.0]</p>
 <p><code>"gs_mat_surface_r":</code>surface R [0.0..1.0]</p>
 <p><code>"gs_mat_surface_g":</code>surface G [0.0..1.0]</p>
@@ -13381,7 +13381,7 @@ n = REQUEST{2} (&quot;MATERIAL_INFO&quot;, &quot;My-Material&quot;, &quot;my_ext
 <p>Returns information in the given variable(s) on a parameter of the specified building material.
 Expression returns 0 and contains dummy return values (empty string or 0) if used in parameter script, causing additional warning.
 Possible building material parameter names corresponding to parameters of the building material definition:</p>
-<p><code>param_name:</code></p>
+<p><code><b>param&#95;name: </b></code></p>
 <p><code>"gs_bmat_id":</code>building material id</p>
 <p><code>"gs_bmat_surface":</code>building material surface index</p>
 <p><code>"gs_bmat_description":</code>building material description</p>
@@ -13400,13 +13400,13 @@ n = REQUEST{2} (&quot;BUILDING_MATERIAL_INFO&quot;, &quot;Brick&quot;, &quot;gs_
 <h3 id="height_of_style">HEIGHT_OF_STYLE</h3>
 <pre><code>n = REQUEST(&quot;HEIGHT_OF_STYLE&quot;, name, height [, descent, leading])
 </code></pre>
-<p><code>name:</code>
+<p><code><b>name: </b></code>
 Name of the style to query.</p>
-<p><code>height:</code>
+<p><code><b>height: </b></code>
 Returns the total height of the style measured in millimeters (height in meters is height / 1000 * GLOB_SCALE).</p>
-<p><code>descent:</code>
+<p><code><b>descent: </b></code>
 Returns the descent (the distance in millimeters from the text base line to the descent line).</p>
-<p><code>leading:</code>
+<p><code><b>leading: </b></code>
 Returns he leading (the distance in millimeters from the descent line to the ascent line).</p>
 <p><a id="STYLE_INFO_gdlrequest"></a></p>
 <h3 id="style_info">STYLE_INFO</h3>
@@ -13438,7 +13438,7 @@ Expression returns 0 and contains dummy return values (empty string or 0) if use
             compType1, compType2, ..., compTypen)
 </code></pre>
 <p>Returns the number (<code>nComponents</code>) and component types (<code>compTypen</code>) of the profile identified by name or index. Expression returns 0 and contains dummy return values (empty string or 0) if used in parameter script, causing additional warning.</p>
-<p><code>compTypei:</code>Possible values of profile component types:</p>
+<p><code><b>compTypei: </b></code>Possible values of profile component types:</p>
 <p><code>0:</code>core</p>
 <p><code>1:</code>finish</p>
 <p><code>2:</code>other</p>
@@ -13466,13 +13466,13 @@ n = REQUEST (&quot;PROFILE_COMPONENTS&quot;, myProfileIdx, _nComponents, _compon
             xmnm, ymnm, edgeVisiblemnm, vertEdgeVisiblemnm, additionalStatusmnm)
 </code></pre>
 <p>Returns the original geometric data of the profile identified by name or index. Expression returns 0 and contains dummy return values (empty string or 0) if used in parameter script, causing additional warning.</p>
-<p><code>n1...ni:</code>
+<p><code><b>n1...ni: </b></code>
 then number of contour nodes in each profile component. The total number of profile components (<code>m</code>) can be returned by <a href="#PROFILE_COMPONENTS_gdlrequest">the "PROFILE_COMPONENTS" REQUEST</a>.</p>
-<p><code>edgeVisiblei:</code>
+<p><code><b>edgeVisiblei: </b></code>
 contour starting from i node is visible.</p>
-<p><code>vertEdgeVisiblei:</code>
+<p><code><b>vertEdgeVisiblei: </b></code>
 vertical edge starting from i node is visible, usable in 3D (0 in case of segmented polygon).</p>
-<p><code>additionalStatusi:</code>
+<p><code><b>additionalStatusi: </b></code>
 used for segments and arcs of the polyline (set centerpoint = 900, arc using centerpoint and angle = 4000, etc.), or to mark the contour end control point (-1, this case the <code>vertEdgeVisiblei</code> and <code>edgeVisiblei</code> are set to 0 automatically).</p>
 <p>The status parameters returned in this structure support different status type definitions of poly2, cprism, tube. Each format can be calculated with the following method:</p>
 <p>Compatibility: introduced in Archicad 21.</p>
@@ -13497,7 +13497,7 @@ endif
 </code></pre>
 <p>Returns a requested attribute value of a dedicated component (by <code>component_ind</code>) of the profile identified by name or index. Expression returns 0 and contains dummy return values (empty string or 0) if used in parameter script, causing additional warning.</p>
 <p>The <code>component_ind</code> must be in the valid range of nComponents (defined by <a href="#PROFILE_COMPONENTS_gdlrequest">the "PROFILE_COMPONENTS" REQUEST</a>).</p>
-<p><code>param_name:</code>addresses attribute settings of Profile Manager, returned in <code>value</code></p>
+<p><code><b>param&#95;name: </b></code>addresses attribute settings of Profile Manager, returned in <code>value</code></p>
 <p><code>"gs_profile_bmat":</code>building material index of the component</p>
 <p><code>"gs_profile_surface":</code>override surface index of the component (in case of active override settings; returns the surface of the building material otherwise)</p>
 <p><code>"gs_profile_showoutline":</code>"Show Outline" setting of the component</p>
@@ -13510,7 +13510,7 @@ endif
 </code></pre>
 <p>Returns requested attributes of all edges in the dedicated component (by <code>component_ind</code>) of the profile identified by name or index. Expression returns 0 and contains dummy return values (empty string or 0) if used in parameter script, causing additional warning.</p>
 <p>The <code>component_ind</code> must be in the valid range of nComponents (defined by <a href="#PROFILE_COMPONENTS_gdlrequest">the "PROFILE_COMPONENTS" REQUEST</a>).</p>
-<p><code>param_name:</code>addresses attribute settings of Profile Manager, returned in <code>value</code></p>
+<p><code><b>param&#95;name: </b></code>addresses attribute settings of Profile Manager, returned in <code>value</code></p>
 <p><code>"gs_profile_comp_surfaces":</code>individual surface indexes of edges of the component</p>
 <p><code>"gs_profile_comp_pens":</code>individual pen indexes of edges of the component</p>
 <p><code>"gs_profile_comp_linetypes":</code>individual linetype indexes of edges of the component</p>
@@ -13528,10 +13528,10 @@ Causes warning if used in parameter script.</p>
 <h3 id="matching_properties">MATCHING_PROPERTIES</h3>
 <pre><code>n = REQUEST(&quot;MATCHING_PROPERTIES&quot;, type, name1, name2, ...)
 </code></pre>
-<p><code>type:</code>Selects which property library parts to request</p>
+<p><code><b>type: </b></code>Selects which property library parts to request</p>
 <p><code>1:</code>individually associated.</p>
 <p><code>otherwise:</code>associated by criteria.</p>
-<p><code>namei:</code>Returned library part names.</p>
+<p><code><b>namei: </b></code>Returned library part names.</p>
 <p>If used in an associative label, the function returns the properties of the element the label is associated with.
 Expression returns 0 and contains dummy return values (empty string or 0) if used in parameter script, causing additional warning.</p>
 <p><a id="ASSOCEL_PROPERTIES_gdlrequest"></a></p>
@@ -13543,7 +13543,7 @@ Expression returns 0 and contains dummy return values (empty string or 0) if use
 The function return value is the number of successfully retrieved values, 0 if no property data was found or an error occurred.
 The function does not work in property objects during the listing process.
 Expression returns 0 and contains dummy return values (empty string or 0) if used in parameter script, causing additional warning.</p>
-<p><code>parameter_string:</code>
+<p><code><b>parameter&#95;string: </b></code>
 a combination of keywords separated by commas representing the requested fields of the property data records.
 Records will be ordered accordingly. Possible values:</p>
 <p><code>"ISCOMP"</code></p>
@@ -13559,8 +13559,8 @@ Records will be ordered accordingly. Possible values:</p>
 <p><code>"UNITNAME"</code></p>
 <p><code>"UNITFORMATSTR"</code></p>
 <p><code>"PROPOBJNAME"</code></p>
-<p><code>nr_data:</code>returns the number of the data items.</p>
-<p><code>data:</code>
+<p><code><b>nr&#95;data: </b></code>returns the number of the data items.</p>
+<p><code><b>data: </b></code>
 returns the property data, records containing and being ordered by the fields specified in the parameter string.
 Values are returned as a one dimensional array which contains the requested record fields successively,
 independently of the dimensions of the variable specified to store it. If the variable is not a dynamic array,
@@ -13587,7 +13587,7 @@ ENDIF
 </code></pre>
 <p>Returns the projected area of the indexed skin. Available in property script only (other scripts return 0).
 Expression returns 0 and contains dummy return values (empty string or 0) if used in parameter script, causing additional warning.</p>
-<p><code>idxSkin:</code>Possible values:</p>
+<p><code><b>idxSkin: </b></code>Possible values:</p>
 <p><code>0:</code>for basic elements</p>
 <p><code>1- :</code>index of the skin in composites</p>
 <p><code>1- :</code>index of the component in profiles</p>
@@ -13602,7 +13602,7 @@ COMPONENT &quot;Projected Area&quot;, a, &quot;m2&quot;
 </code></pre>
 <p>Returns the volume of the indexed skin/component. Available in property script only (other scripts return 0).
 Expression returns 0 and contains dummy return values (empty string or 0) if used in parameter script, causing additional warning.</p>
-<p><code>idxSkin:</code>Possible values:</p>
+<p><code><b>idxSkin: </b></code>Possible values:</p>
 <p><code>0:</code>for basic elements</p>
 <p><code>1- :</code>index of the skin in composites</p>
 <p><code>1- :</code>index of the component in profiles</p>
@@ -13624,7 +13624,7 @@ IFC property:       [id,    &quot;IFC&quot;, &quot;GroupName&quot;,       Proper
 Classification:     [guid,  &quot;Classification&quot;, &quot;&quot;,     ClassificationSystemName]
 Profile parameter:  [guid,  &quot;&quot;, &quot;Profile Parameters&quot;, ParameterName]
 </code></pre>
-<p><code>propertyType:</code>keyword defining the type of the requested properties. Empty string retruns all types of properties. Possible values:</p>
+<p><code><b>propertyType: </b></code>keyword defining the type of the requested properties. Empty string retruns all types of properties. Possible values:</p>
 <p><code>"COREPROPERTY"</code></p>
 <p><code>"ACPROPERTY"</code></p>
 <p><code>"IFCPROPERTY"</code></p>
@@ -13645,8 +13645,8 @@ n = REQUEST (&quot;PROPERTIES_OF_PARENT&quot;, &quot;&quot;, parentProperties)
 </code></pre>
 <p>Returns the tree of available properties of the parent object with a grouping similar to the property selector trees in Archicad.
 Can be used only in the UI Script of labels and markers. Expression returns 0 and contains dummy return values (empty dictionary) if used in other situations, causing additional warning.</p>
-<p><code>propTreeInput:</code>(dictionary) defines the parameters for collecting properties of the parent object.</p>
-<p><code>propTreeInput.propertyType:</code>
+<p><code><b>propTreeInput: </b></code>(dictionary) defines the parameters for collecting properties of the parent object.</p>
+<p><code><b>propTreeInput.propertyType: </b></code>
 (string) keyword defining the type of the requested properties. This key is optional, if it does not exist, the request collects all property types. Possible values:</p>
 <p><code>"COREPROPERTY"</code></p>
 <p><code>"ACPROPERTY"</code></p>
@@ -13654,9 +13654,9 @@ Can be used only in the UI Script of labels and markers. Expression returns 0 an
 <p><code>"CLASSIFICATION"</code></p>
 <p><code>"PROFILEPARAMETER"</code></p>
 <p><code>"BUILTINPROPERTY"</code></p>
-<p><code>propTreeOutput:</code>(dictionary) the tree of available properties of the parent object</p>
-<p><code>propTreeOutput.treeDepth:</code>(integer) the depth of the property tree</p>
-<p><code>propTreeOutput.propertyTree:</code>(array) for each returned property, contains <code>treeDepth + 1</code> strings: the ID of the property, then its position in the tree in the form of <code>treeDepth</code> strings</p>
+<p><code><b>propTreeOutput: </b></code>(dictionary) the tree of available properties of the parent object</p>
+<p><code><b>propTreeOutput.treeDepth: </b></code>(integer) the depth of the property tree</p>
+<p><code><b>propTreeOutput.propertyTree: </b></code>(array) for each returned property, contains <code>treeDepth + 1</code> strings: the ID of the property, then its position in the tree in the form of <code>treeDepth</code> strings</p>
 <p><strong>Example 1:</strong></p>
 <pre><code>DICT propTreeInput, propTreeOutput
 n = REQUEST (&quot;PROPERTY_TREE_OF_PARENT&quot;, propTreeInput, propTreeOutput)
@@ -13683,9 +13683,9 @@ endif
 Can be used only in labels. Expression returns 0 and contains dummy return values (empty string or 0) if used in parameter script, causing additional warning.</p>
 <p>Compatibility: introduced in Archicad 20.</p>
 <p>Compatibility: length, area, volume and angle types are introduced in Archicad 22.</p>
-<p><code>id:</code>(string) the ID of the selected property.</p>
+<p><code><b>id: </b></code>(string) the ID of the selected property.</p>
 <p>For built-in property IDs see <a href="../built-in-property-guide/">the section called “Built-in Property Guide”</a>.</p>
-<p><code>type:</code>the type of the selected property value.</p>
+<p><code><b>type: </b></code>the type of the selected property value.</p>
 <p><code>1:</code>boolean</p>
 <p><code>2:</code>integer</p>
 <p><code>3:</code>real number</p>
@@ -13694,7 +13694,7 @@ Can be used only in labels. Expression returns 0 and contains dummy return value
 <p><code>6:</code>area</p>
 <p><code>7:</code>volume</p>
 <p><code>8:</code>angle</p>
-<p><code>dim1, dim2:</code>the dimensions of the <code>propertyValues</code> array.</p>
+<p><code><b>dim1, dim2: </b></code>the dimensions of the <code>propertyValues</code> array.</p>
 <p><code>dim1 = 0, dim2 = 0:</code>simple, scalar value.</p>
 <p><code>dim1 &gt; 0, dim2 &gt; 0:</code>list of values.</p>
 <p><strong>Example:</strong></p>
@@ -13708,18 +13708,18 @@ n = REQUEST (&quot;PROPERTY_VALUE_OF_PARENT&quot;, &quot;ExampleId&quot;, type, 
 <p>Returns a value dictionary for the given property ID dictionary.
 Can be used only in labels. Expression returns 0 and contains dummy return values (empty string or 0) if used in parameter script or used with unknown input dictionary key, causing additional warning.</p>
 <p>Compatibility: introduced in Archicad 23.</p>
-<p><code>propInputIds:</code>(dictionary) defining the selected property IDs.</p>
-<p><code>propInputIds.propertyIds[n]:</code>(array) contains a dictionary for each selected property ID.</p>
-<p><code>propInputIds.propertyIds[n].id:</code>(string) the ID of the selected property.</p>
+<p><code><b>propInputIds: </b></code>(dictionary) defining the selected property IDs.</p>
+<p><code><b>propInputIds.propertyIds[n]: </b></code>(array) contains a dictionary for each selected property ID.</p>
+<p><code><b>propInputIds.propertyIds[n].id: </b></code>(string) the ID of the selected property.</p>
 <p>For built-in property IDs see <a href="../built-in-property-guide/">the section called “Built-in Property Guide”</a>.</p>
-<p><code>propOutputVals:</code>(dictionary) the property value data for the selected property IDs.</p>
-<p><code>propOutputVals.propertyValues[n]:</code>(array) contains dictionaries for each property value.</p>
-<p><code>propOutputVals.propertyValues[n].value_status:</code>the status of the selected property value</p>
+<p><code><b>propOutputVals: </b></code>(dictionary) the property value data for the selected property IDs.</p>
+<p><code><b>propOutputVals.propertyValues[n]: </b></code>(array) contains dictionaries for each property value.</p>
+<p><code><b>propOutputVals.propertyValues[n].value&#95;status: </b></code>the status of the selected property value</p>
 <p><code>1:</code>the selected property is available and has value</p>
 <p><code>2:</code>the selected property is available but no value has been defined for it</p>
 <p><code>3:</code>the property is unavailable, or the selected ID is not valid</p>
 <p><code>4:</code>the property value cannot be evaluated</p>
-<p><code>propOutputVals.propertyValues[n].type:</code>the type of the selected property value. This key only exists in case the propOutputVals.propertyValues[n].value_status is 1 or 2.</p>
+<p><code><b>propOutputVals.propertyValues[n].type: </b></code>the type of the selected property value. This key only exists in case the propOutputVals.propertyValues[n].value_status is 1 or 2.</p>
 <p><code>1:</code>boolean</p>
 <p><code>2:</code>integer</p>
 <p><code>3:</code>real number</p>
@@ -13728,7 +13728,7 @@ Can be used only in labels. Expression returns 0 and contains dummy return value
 <p><code>6:</code>area</p>
 <p><code>7:</code>volume</p>
 <p><code>8:</code>angle</p>
-<p><code>propOutputVals.propertyValues[n].value[]:</code>(array) contains the list of the selected property values.</p>
+<p><code><b>propOutputVals.propertyValues[n].value[]: </b></code>(array) contains the list of the selected property values.</p>
 <p><strong>Example:</strong></p>
 <pre><code>dict propInputIds
      propInputIds.propertyIds[1].id = &quot;ExampleId1&quot;
@@ -13758,7 +13758,7 @@ Can be used only in labels. Expression returns 0 and contains dummy return value
 <pre><code>AC property:    [guid,  &quot;&quot;,               &quot;GroupName&quot;, PropertyName]
 Classification: [guid,  &quot;Classification&quot;, &quot;&quot;,          ClassificationSystemName]
 </code></pre>
-<p><code>propertyType:</code>keyword defining the type of the requested properties. Empty string returns all available types of properties. Possible values:</p>
+<p><code><b>propertyType: </b></code>keyword defining the type of the requested properties. Empty string returns all available types of properties. Possible values:</p>
 <p><code>"ACPROPERTY"</code></p>
 <p><code>"CLASSIFICATION"</code></p>
 <p>Compatibility: the request is introduced in Archicad 23.</p>
@@ -13776,15 +13776,15 @@ n = REQUEST (&quot;COMPONENT_PROPERTIES_OF_PARENT&quot;, &quot;&quot;, parentCom
 </code></pre>
 <p>Returns the tree of component properties, which are available for at least one of the building material components of the parent object with a grouping similar to the property selector trees in Archicad.
 Can be used only in the UI Script of labels and markers. Expression returns 0 and contains dummy return values (empty dictionary) if used in other situations, causing additional warning.</p>
-<p><code>propTreeInput:</code>(dictionary) defines the parameters for collecting properties of the parent object's components.</p>
-<p><code>propTreeInput.propertyType:</code>
+<p><code><b>propTreeInput: </b></code>(dictionary) defines the parameters for collecting properties of the parent object's components.</p>
+<p><code><b>propTreeInput.propertyType: </b></code>
 (string) keyword defining the type of the requested properties. This key is optional, if it does not exist, the request collects all property types. Possible values:</p>
 <p><code>"ACPROPERTY"</code></p>
 <p><code>"CLASSIFICATION"</code></p>
 <p><code>"BUILTINPROPERTY"</code></p>
-<p><code>propTreeOutput:</code>(dictionary) the tree of available properties of the parent object</p>
-<p><code>propTreeOutput.treeDepth:</code>(integer) the depth of the property tree</p>
-<p><code>propTreeOutput.propertyTree:</code>(array) for each returned property, contains <code>treeDepth + 1</code> strings: the ID of the property, then its position in the tree in the form of <code>treeDepth</code> strings</p>
+<p><code><b>propTreeOutput: </b></code>(dictionary) the tree of available properties of the parent object</p>
+<p><code><b>propTreeOutput.treeDepth: </b></code>(integer) the depth of the property tree</p>
+<p><code><b>propTreeOutput.propertyTree: </b></code>(array) for each returned property, contains <code>treeDepth + 1</code> strings: the ID of the property, then its position in the tree in the form of <code>treeDepth</code> strings</p>
 <p><strong>Example 1:</strong></p>
 <pre><code>DICT propTreeInput, propTreeOutput
 n = REQUEST (&quot;COMPONENT_PROPERTY_TREE_OF_PARENT&quot;, propTreeInput, propTreeOutput)
@@ -13810,13 +13810,13 @@ endif
 <p>Returns the building material component IDs of the parent object in a dictionary form.
 Can be used only in labels. Expression returns 0 and contains dummy return values (empty string or 0) if used in parameter script, causing additional warning.</p>
 <p>Compatibility: introduced in Archicad 23.</p>
-<p><code>collectComponents:</code>(dictionary) defining the method of collecting the building material components of the parent object.</p>
-<p><code>collectComponents.collectMode:</code>(integer) the method of collecting the building material components. This key is optional, if it does not exist, the request uses a default collectMode of 1.</p>
+<p><code><b>collectComponents: </b></code>(dictionary) defining the method of collecting the building material components of the parent object.</p>
+<p><code><b>collectComponents.collectMode: </b></code>(integer) the method of collecting the building material components. This key is optional, if it does not exist, the request uses a default collectMode of 1.</p>
 <p><code>1:</code>(default) returns all the building material component IDs of the parent</p>
 <p><code>2:</code>returns the same building material component IDs in the same order as in WALL_SKINS_PARAMS, SHELLBASE_SKINS_PARAMS, SLAB_SKINS_PARAMS or ROOF_SKINS_PARAMS - depending on the element type of the parent.</p>
-<p><code>outputCompIds:</code>(dictionary) the building material component IDs of the parent object.</p>
-<p><code>outputCompIds.componentIds[n]:</code>(array) contains dictionaries for each building material component ID.</p>
-<p><code>outputCompIds.componentIds[n].id:</code>(integer) the building material component ID of the parent element.</p>
+<p><code><b>outputCompIds: </b></code>(dictionary) the building material component IDs of the parent object.</p>
+<p><code><b>outputCompIds.componentIds[n]: </b></code>(array) contains dictionaries for each building material component ID.</p>
+<p><code><b>outputCompIds.componentIds[n].id: </b></code>(integer) the building material component ID of the parent element.</p>
 <p><strong>Example:</strong></p>
 <pre><code>dict collectComponents
      collectComponents.collectMode = 1
@@ -13835,20 +13835,20 @@ n = REQUEST (&quot;COMPONENT_IDS_OF_PARENT&quot;, collectComponents, outputCompI
 <p>Returns a value dictionary for the given component ID and property IDs.
 Can be used only in labels. Expression returns 0 and contains dummy return values (empty string or 0) if used in parameter script or used with unknown input dictionary key, causing additional warning.</p>
 <p>Compatibility: introduced in Archicad 23.</p>
-<p><code>compPropInput:</code>(dictionary) defining the selected building material component and property IDs.</p>
-<p><code>compPropInput.componentId:</code>(dictionary) contains a dictionary for the selected building material component ID.</p>
-<p><code>compPropInput.componentId.id:</code>(integer) the selected building material component ID, available via <a href="#COMPONENT_IDS_OF_PARENT_gdlrequest">the "COMPONENT_IDS_OF_PARENT" REQUEST</a>.</p>
-<p><code>compPropInput.propertyIds[n]:</code>(array) contains a dictionary for each selected property ID.</p>
-<p><code>compPropInput.propertyIds[n].id:</code>(string) the ID of the selected property.</p>
+<p><code><b>compPropInput: </b></code>(dictionary) defining the selected building material component and property IDs.</p>
+<p><code><b>compPropInput.componentId: </b></code>(dictionary) contains a dictionary for the selected building material component ID.</p>
+<p><code><b>compPropInput.componentId.id: </b></code>(integer) the selected building material component ID, available via <a href="#COMPONENT_IDS_OF_PARENT_gdlrequest">the "COMPONENT_IDS_OF_PARENT" REQUEST</a>.</p>
+<p><code><b>compPropInput.propertyIds[n]: </b></code>(array) contains a dictionary for each selected property ID.</p>
+<p><code><b>compPropInput.propertyIds[n].id: </b></code>(string) the ID of the selected property.</p>
 <p>For built-in property IDs see <a href="../built-in-property-guide/">the section called “Built-in Property Guide”</a>.</p>
-<p><code>compPropVals:</code>(dictionary) the building material component property value data for the selected property IDs.</p>
-<p><code>compPropVals.propertyValues[n]:</code>(array) contains a dictionary for each property value.</p>
-<p><code>compPropVals.propertyValues[n].value_status:</code>the status of the selected property value</p>
+<p><code><b>compPropVals: </b></code>(dictionary) the building material component property value data for the selected property IDs.</p>
+<p><code><b>compPropVals.propertyValues[n]: </b></code>(array) contains a dictionary for each property value.</p>
+<p><code><b>compPropVals.propertyValues[n].value&#95;status: </b></code>the status of the selected property value</p>
 <p><code>1:</code>the selected property is available and has value</p>
 <p><code>2:</code>the selected property is available but no value has been defined for it</p>
 <p><code>3:</code>the property is unavailable, or the selected ID is not valid</p>
 <p><code>4:</code>the property value cannot be evaluated</p>
-<p><code>compPropVals.propertyValues[n].type:</code>the type of the selected property value. This key only exists in case the compPropVals.propertyValues[n].value_status is 1 or 2.</p>
+<p><code><b>compPropVals.propertyValues[n].type: </b></code>the type of the selected property value. This key only exists in case the compPropVals.propertyValues[n].value_status is 1 or 2.</p>
 <p><code>1:</code>boolean</p>
 <p><code>2:</code>integer</p>
 <p><code>3:</code>real number</p>
@@ -13857,7 +13857,7 @@ Can be used only in labels. Expression returns 0 and contains dummy return value
 <p><code>6:</code>area</p>
 <p><code>7:</code>volume</p>
 <p><code>8:</code>angle</p>
-<p><code>compPropVals.propertyValues[n].value[]:</code>(array) contains the list of the selected property values.</p>
+<p><code><b>compPropVals.propertyValues[n].value[]: </b></code>(array) contains the list of the selected property values.</p>
 <p><strong>Example:</strong></p>
 <pre><code>dict compPropInput
      compPropInput.componentId.id = iActualID       ! From &quot;COMPONENT_IDS_OF_PARENT&quot; request
@@ -13886,13 +13886,13 @@ n = REQUEST (&quot;COMPONENT_PROPERTY_VALUES_OF_PARENT&quot;, compPropInput, com
 <p>Returns the <code>type, group and name</code> of the selected property.
 Can be used only in labels. Expression returns 0 and contains dummy return values (empty string or 0) if used in parameter script, causing additional warning.</p>
 <p>Compatibility: introduced in Archicad 20.</p>
-<p><code>id:</code>the ID of the selected property (string). See available built-in propery IDs at <a href="../built-in-property-guide/">the section called “Built-in Property Guide”</a></p>
-<p><code>typeName:</code>the Type of the selected property (string).</p>
+<p><code><b>id: </b></code>the ID of the selected property (string). See available built-in propery IDs at <a href="../built-in-property-guide/">the section called “Built-in Property Guide”</a></p>
+<p><code><b>typeName: </b></code>the Type of the selected property (string).</p>
 <p><code>"IFC":</code>for IFC properties</p>
 <p><code>"":</code>other properties</p>
-<p><code>groupName:</code>the Group of the selected property (string).</p>
+<p><code><b>groupName: </b></code>the Group of the selected property (string).</p>
 <p>empty string ("") for Core properties.</p>
-<p><code>propertyName:</code>the Name of the selected property (string).</p>
+<p><code><b>propertyName: </b></code>the Name of the selected property (string).</p>
 <h2 id="keynote-requests">Keynote requests</h2>
 <p><a id="KEYNOTE_FOLDER_TREE_gdlrequest"></a></p>
 <h3 id="keynote_folder_tree">KEYNOTE_FOLDER_TREE</h3>
@@ -13901,10 +13901,10 @@ Can be used only in labels. Expression returns 0 and contains dummy return value
 <p>Returns the Keynote folders tree of the project. Can be used only in UI Scripts of Keynote Legends.
 Expression returns 0 and contains dummy return values (empty dictionary) if used in other situations, triggering a warning.</p>
 <p>Compatibility: introduced in Archicad 28.</p>
-<p><code>keynoteFolderTreeInput:</code>(dictionary) should be an empty, predefined dictionary.</p>
-<p><code>keynoteFolderTreeOutput:</code>(dictionary) the tree of Keynote folders</p>
-<p><code>keynoteFolderTreeOutput.treeDepth:</code>(integer) the depth of the property tree</p>
-<p><code>keynoteFolderTreeOutput.keynoteFolderTree:</code>(array) for each returned folder, contains <code>treeDepth + 1</code> strings: the ID of the folder, then the path to it in the tree in the form of <code>treeDepth</code> strings</p>
+<p><code><b>keynoteFolderTreeInput: </b></code>(dictionary) should be an empty, predefined dictionary.</p>
+<p><code><b>keynoteFolderTreeOutput: </b></code>(dictionary) the tree of Keynote folders</p>
+<p><code><b>keynoteFolderTreeOutput.treeDepth: </b></code>(integer) the depth of the property tree</p>
+<p><code><b>keynoteFolderTreeOutput.keynoteFolderTree: </b></code>(array) for each returned folder, contains <code>treeDepth + 1</code> strings: the ID of the folder, then the path to it in the tree in the form of <code>treeDepth</code> strings</p>
 <p><strong>Example:</strong></p>
 <pre><code>DICT keynoteFolderTreeInput, keynoteFolderTreeOutput
 n = REQUEST (&quot;KEYNOTE_FOLDER_TREE&quot;, keynoteFolderTreeInput, keynoteFolderTreeOutput)
@@ -13920,57 +13920,57 @@ if n &gt; 0 then
 <p>Returns requested information about Keynotes as defined by the input parameter.
 Can be used only in 2D Scripts of Keynote Legends placed on layouts. Expression returns 0 and contains dummy return values (empty dictionary) if used in other situations, triggering a warning.</p>
 <p>Compatibility: introduced in Archicad 28.</p>
-<p><code>keynoteInfoInput:</code>(dictionary) defines the parameters for collecting Keynote information.</p>
-<p><code>keynoteInfoInput.source:</code>(string) keyword defining the source of the requested Keynotes. This key is optional. If it does not exist, the request collects the visible Keynotes. Possible values:</p>
+<p><code><b>keynoteInfoInput: </b></code>(dictionary) defines the parameters for collecting Keynote information.</p>
+<p><code><b>keynoteInfoInput.source: </b></code>(string) keyword defining the source of the requested Keynotes. This key is optional. If it does not exist, the request collects the visible Keynotes. Possible values:</p>
 <p><code>"ALLKEYNOTES"</code></p>
 <p><code>"VISIBLEKEYNOTES"</code></p>
-<p><code>keynoteInfoInput.filterToFolders:</code>(array) contains a dictionary for each folder. It may contain at most one element. This key is optional. If it does not exist, the request collects Keynote folders and items in all folders of the source.</p>
-<p><code>keynoteInfoInput.filterToFolders[n].folderId:</code>(string) id of the folder to filter to, as returned by <a href="#KEYNOTE_FOLDER_TREE_gdlrequest"><code>KEYNOTE_FOLDER_TREE</code></a></p>
-<p><code>keynoteInfoInput.dataTypeToGet:</code>(dictionary) defines the data type of the keynote items and folders which the request should return.</p>
-<p><code>keynoteInfoInput.dataTypeToGet.folderKey:</code>(boolean) defines if Keynote folder keys are required.</p>
-<p><code>keynoteInfoInput.dataTypeToGet.folderTitle:</code>(boolean) defines if Keynote folder titles are required.</p>
-<p><code>keynoteInfoInput.dataTypeToGet.folderReference:</code>(boolean) defines if Keynote folder references are required.</p>
-<p><code>keynoteInfoInput.dataTypeToGet.itemKey:</code>(boolean) defines if Keynote item keys are required.</p>
-<p><code>keynoteInfoInput.dataTypeToGet.itemTitle:</code>(boolean) defines if Keynote item titles are required.</p>
-<p><code>keynoteInfoInput.dataTypeToGet.itemDescription:</code>(boolean) defines if Keynote item descriptions are required.</p>
-<p><code>keynoteInfoInput.dataTypeToGet.itemReference:</code>(boolean) defines if Keynote item references are required.</p>
-<p><code>keynoteInfoInput.includeAncestry:</code>(string) keyword defining the part of ancestry to be returned. This key is optional. If it does not exist, ParentOnly option is the default value. Possible values:</p>
+<p><code><b>keynoteInfoInput.filterToFolders: </b></code>(array) contains a dictionary for each folder. It may contain at most one element. This key is optional. If it does not exist, the request collects Keynote folders and items in all folders of the source.</p>
+<p><code><b>keynoteInfoInput.filterToFolders[n].folderId: </b></code>(string) id of the folder to filter to, as returned by <a href="#KEYNOTE_FOLDER_TREE_gdlrequest"><code>KEYNOTE_FOLDER_TREE</code></a></p>
+<p><code><b>keynoteInfoInput.dataTypeToGet: </b></code>(dictionary) defines the data type of the keynote items and folders which the request should return.</p>
+<p><code><b>keynoteInfoInput.dataTypeToGet.folderKey: </b></code>(boolean) defines if Keynote folder keys are required.</p>
+<p><code><b>keynoteInfoInput.dataTypeToGet.folderTitle: </b></code>(boolean) defines if Keynote folder titles are required.</p>
+<p><code><b>keynoteInfoInput.dataTypeToGet.folderReference: </b></code>(boolean) defines if Keynote folder references are required.</p>
+<p><code><b>keynoteInfoInput.dataTypeToGet.itemKey: </b></code>(boolean) defines if Keynote item keys are required.</p>
+<p><code><b>keynoteInfoInput.dataTypeToGet.itemTitle: </b></code>(boolean) defines if Keynote item titles are required.</p>
+<p><code><b>keynoteInfoInput.dataTypeToGet.itemDescription: </b></code>(boolean) defines if Keynote item descriptions are required.</p>
+<p><code><b>keynoteInfoInput.dataTypeToGet.itemReference: </b></code>(boolean) defines if Keynote item references are required.</p>
+<p><code><b>keynoteInfoInput.includeAncestry: </b></code>(string) keyword defining the part of ancestry to be returned. This key is optional. If it does not exist, ParentOnly option is the default value. Possible values:</p>
 <p><code>"PARENTONLY"</code></p>
 <p><code>"FILTEREDANCESTRY":</code>Filters ancestry based on the value of filterToFolders.</p>
 <p><code>"FULLANCESTRY"</code></p>
-<p><code>keynoteInfoInput.omitConflict:</code>(boolean) defines if conflicting Keynote item or folder fields should be omitted, or a placeholder text returned instead. This key is optional. If it does not exist, placeholder text is returned.</p>
-<p><code>keynoteInfoInput.sortingType:</code>(string) defines the sorting type used on Keynote items and folders in the Keynote Legend. This key is optional. If it does not exist, the Keynote items and folders will be sorted alphabetically.</p>
+<p><code><b>keynoteInfoInput.omitConflict: </b></code>(boolean) defines if conflicting Keynote item or folder fields should be omitted, or a placeholder text returned instead. This key is optional. If it does not exist, placeholder text is returned.</p>
+<p><code><b>keynoteInfoInput.sortingType: </b></code>(string) defines the sorting type used on Keynote items and folders in the Keynote Legend. This key is optional. If it does not exist, the Keynote items and folders will be sorted alphabetically.</p>
 <p><code>"ALPHABETICAL":</code>Alphabetical sorting is based on the selected column order.</p>
 <p><code>"HIERARCHICAL":</code>Hierarchical sorting gives back the Keynotes palette order, except that Keynote items without folders always appear at the top of the list.</p>
-<p><code>keynoteInfoInput.activeKeynoteColumns:</code>(array) contains dictionaries corresponding to each selected Keynote item column. It may contain at least one and at most four elements. This key is optional. If it does not exist, the request sorts items based on the default [KEYNOTE_KEY, KEYNOTE_TITLE] active column order.</p>
-<p><code>keynoteInfoInput.activeKeynoteColumns[n].keynoteField:</code>(string) selected field of the nth active Keynote item column.</p>
+<p><code><b>keynoteInfoInput.activeKeynoteColumns: </b></code>(array) contains dictionaries corresponding to each selected Keynote item column. It may contain at least one and at most four elements. This key is optional. If it does not exist, the request sorts items based on the default [KEYNOTE_KEY, KEYNOTE_TITLE] active column order.</p>
+<p><code><b>keynoteInfoInput.activeKeynoteColumns[n].keynoteField: </b></code>(string) selected field of the nth active Keynote item column.</p>
 <p><code>"NONE"</code></p>
 <p><code>"KEYNOTE_KEY"</code></p>
 <p><code>"KEYNOTE_TITLE"</code></p>
 <p><code>"KEYNOTE_DESCRIPTION"</code></p>
 <p><code>"KEYNOTE_REFERENCE"</code></p>
-<p><code>keynoteInfoInput.activeKeynoteColumns[n].keynoteMerge:</code>(bool) defines if nth active Keynote item column is merged with the next column.</p>
-<p><code>keynoteInfoInput.activeFolderColumns:</code>(array) contains an array of dictionaries corresponding to each selected Keynote folder column. It may contain at least one and at most four element. This key is optional. If it does not exist, the request sorts items based on the default [FOLDER_KEY (merged with), FOLDER_TITLE] active column order.</p>
-<p><code>keynoteInfoInput.activeFolderColumns[n].folderField:</code>(string) selected field of the nth active Keynote folder column.</p>
+<p><code><b>keynoteInfoInput.activeKeynoteColumns[n].keynoteMerge: </b></code>(bool) defines if nth active Keynote item column is merged with the next column.</p>
+<p><code><b>keynoteInfoInput.activeFolderColumns: </b></code>(array) contains an array of dictionaries corresponding to each selected Keynote folder column. It may contain at least one and at most four element. This key is optional. If it does not exist, the request sorts items based on the default [FOLDER_KEY (merged with), FOLDER_TITLE] active column order.</p>
+<p><code><b>keynoteInfoInput.activeFolderColumns[n].folderField: </b></code>(string) selected field of the nth active Keynote folder column.</p>
 <p><code>"NONE"</code></p>
 <p><code>"FOLDER_KEY"</code></p>
 <p><code>"FOLDER_TITLE"</code></p>
 <p><code>"FOLDER_REFERENCE"</code></p>
-<p><code>keynoteInfoInput.activeFolderColumns[n].folderMerge:</code>(bool) defines if nth active Keynote folder column is merged with the next column.</p>
-<p><code>keynoteInfoOutput:</code>(dictionary) requested Keynote information</p>
-<p><code>keynoteInfoOutput.subFolders[n]:</code>(dictionary) information about Keynote folder</p>
-<p><code>keynoteInfoOutput.subFolders[n].key:</code>(string) the key field of the Keynote folder. This key is optional.</p>
-<p><code>keynoteInfoOutput.subFolders[n].title:</code>(string) the title field of the Keynote folder. This key is optional.</p>
-<p><code>keynoteInfoOutput.subFolders[n].reference:</code>(string) the reference field of the Keynote folder. This key is optional.</p>
-<p><code>keynoteInfoOutput.subFolders[n].items:</code>(array) list of the Keynote items in the folder. This key is optional.</p>
-<p><code>keynoteInfoOutput.subFolders[n].subfolders:</code>(array) list of the subfolders in the folder. This key is optional.</p>
-<p><code>keynoteInfoOutput.subFolders[n].subfolders[m]:</code>(dictionary) information about Keynote subfolder. Its fields are similar to those of subFolders[n].</p>
-<p><code>keynoteInfoOutput.items:</code>(array) list of items</p>
-<p><code>keynoteInfoOutput.items[n]:</code>(dictionary) information about Keynote item</p>
-<p><code>keynoteInfoOutput.items[n].key:</code>(string) the key field of the Keynote item. This key is optional.</p>
-<p><code>keynoteInfoOutput.items[n].title:</code>(string) the title field of the Keynote item. This key is optional.</p>
-<p><code>keynoteInfoOutput.items[n].description:</code>(string) the description field of the Keynote item. This key is optional.</p>
-<p><code>keynoteInfoOutput.items[n].reference:</code>(string) the reference field of the Keynote item. This key is optional.</p>
+<p><code><b>keynoteInfoInput.activeFolderColumns[n].folderMerge: </b></code>(bool) defines if nth active Keynote folder column is merged with the next column.</p>
+<p><code><b>keynoteInfoOutput: </b></code>(dictionary) requested Keynote information</p>
+<p><code><b>keynoteInfoOutput.subFolders[n]: </b></code>(dictionary) information about Keynote folder</p>
+<p><code><b>keynoteInfoOutput.subFolders[n].key: </b></code>(string) the key field of the Keynote folder. This key is optional.</p>
+<p><code><b>keynoteInfoOutput.subFolders[n].title: </b></code>(string) the title field of the Keynote folder. This key is optional.</p>
+<p><code><b>keynoteInfoOutput.subFolders[n].reference: </b></code>(string) the reference field of the Keynote folder. This key is optional.</p>
+<p><code><b>keynoteInfoOutput.subFolders[n].items: </b></code>(array) list of the Keynote items in the folder. This key is optional.</p>
+<p><code><b>keynoteInfoOutput.subFolders[n].subfolders: </b></code>(array) list of the subfolders in the folder. This key is optional.</p>
+<p><code><b>keynoteInfoOutput.subFolders[n].subfolders[m]: </b></code>(dictionary) information about Keynote subfolder. Its fields are similar to those of subFolders[n].</p>
+<p><code><b>keynoteInfoOutput.items: </b></code>(array) list of items</p>
+<p><code><b>keynoteInfoOutput.items[n]: </b></code>(dictionary) information about Keynote item</p>
+<p><code><b>keynoteInfoOutput.items[n].key: </b></code>(string) the key field of the Keynote item. This key is optional.</p>
+<p><code><b>keynoteInfoOutput.items[n].title: </b></code>(string) the title field of the Keynote item. This key is optional.</p>
+<p><code><b>keynoteInfoOutput.items[n].description: </b></code>(string) the description field of the Keynote item. This key is optional.</p>
+<p><code><b>keynoteInfoOutput.items[n].reference: </b></code>(string) the reference field of the Keynote item. This key is optional.</p>
 <h2 id="extension-requests">Extension requests</h2>
 <h3 id="_1"><EXTENSION_NAME></h3>
 <pre><code>n = REQUEST (&quot;&lt;EXTENSION_NAME&gt;&quot;, parameter_string, variable1, variable2, ...)
@@ -13983,8 +13983,8 @@ The <code>parameter_string</code> is interpreted by the extension.</p>
 <pre><code>n = REQUEST(&quot;DATETIME&quot;, format_string, datetimestring)
 </code></pre>
 <p>Returns the current date and time as a formatted string in <code>datetimestring</code>. Uses the DateTime Add-On, opening and closing the required channel.</p>
-<p><code>format_string:</code>Format string, described at paramString parameter of <a href="../gdl-datetime-add-on/#GDLDatetimeAdd-OnOpen_section">the section called “Opening Channel”</a> .</p>
-<p><code>datetimestring:</code>the formatted string is returned in this variable</p>
+<p><code><b>format&#95;string: </b></code>Format string, described at paramString parameter of <a href="../gdl-datetime-add-on/#GDLDatetimeAdd-OnOpen_section">the section called “Opening Channel”</a> .</p>
+<p><code><b>datetimestring: </b></code>the formatted string is returned in this variable</p>
 <p>The requests cause warning if used in parameter script.</p>
 <h2 id="deprecated-requests">Deprecated requests</h2>
 <p><a id="CONSTR_FILLS_DISPLAY_gdlrequest"></a></p>
@@ -13995,7 +13995,7 @@ The <code>parameter_string</code> is interpreted by the extension.</p>
 <p>Compatibility up till Archicad 19: returns in the given variable the value of the Cut Fills Display option as set in the Document &gt; Set Model View &gt; Model View Options.
 (previous Construction Fills).</p>
 <p>Compatibility starting from Archicad 20: the returned value is always 6 by default (Cut fill patterns: as in Settings).</p>
-<p><code>optionVal:</code>cut fill display code.</p>
+<p><code><b>optionVal: </b></code>cut fill display code.</p>
 <p><code>1:</code>Show cut fill contours only (previous Empty)</p>
 <p><code>2:</code>Show cut fill contours only with separator lines (previous No Fills)</p>
 <p><code>4:</code>Cut fill patterns: Solid (previous Solid)</p>

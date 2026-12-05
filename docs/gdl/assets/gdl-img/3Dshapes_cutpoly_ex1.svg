@@ -1,10 +1,21 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<?xml-stylesheet href="img_common.css" type="text/css"?>
 <svg
    xmlns="http://www.w3.org/2000/svg"
    version="1.1"
    width="205"
-   height="106">
+   height="106"><style>text { font-size:9px;fill:black;stroke:none;font-family:Arial }
+text.center { text-align:center;text-anchor:middle }
+text.right { text-align:end;text-anchor:end }
+tspan.sub { font-size:65%; baseline-shift:sub; }
+text.big,tspan.big { font-size:15px; }
+path,circle,rect,ellipse { fill:none;stroke:black;stroke-width:0.4; }
+.bold,.bold * { stroke-width:1.75 }
+.hair,.hair * { stroke-width:.1 }
+.hiddenline { stroke-dasharray:5,5 }
+.imaginary { stroke-dasharray:.8,1.5 }
+.axis { stroke-dasharray:14,2,1.5,2 }
+marker { overflow:visible }
+</style>
 	<path d="m2,14 0,86 a700,700 0,0,0 198,-5 l0,-86 a700,700 0,0,1 -198,5 l10,-8.5 a620,620 0,0,0 175,-4 l13,7.5" />
 	<path d="m112,75.5 -27,-28 a500,500, 0,0,1 -31,28 a700,700, 0,0,0 58,0 l-22,-9 -12.3,-12.3 m12.3,12.3 -25.5,0" />
 </svg>

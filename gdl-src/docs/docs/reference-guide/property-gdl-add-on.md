@@ -22,9 +22,9 @@ Return value: channel number
 Opens a communication channel to the given database files. The content of the database files are read into memory for faster access.
 As long as it is open modifications to the property database will not be accessible from this add-on. This is usually not a problem though.
 
-`database set name:`an arbitrary name that will identify a set of database files in subsequent OPEN calls.
+<code><b>database set name: </b></code>an arbitrary name that will identify a set of database files in subsequent OPEN calls.
 
-`database files:`a list of text files that are part of the property database.
+<code><b>database files: </b></code>a list of text files that are part of the property database.
 This parameter is optional, if you have previously assigned `database set name` to the files you would like to read.
 The order of the files is fixed: `key file`, `component file`, `descriptor file`,
 `unit file`.
@@ -67,9 +67,9 @@ Closes the previously opened communication channel.
 INPUT (channel_number, "query type", "field list", variable1 [, ...])
 ```
 
-`channel_number:`a valid communication channel number given by a previous OPEN command.
+<code><b>channel&#95;number: </b></code>a valid communication channel number given by a previous OPEN command.
 
-`query type:`specifies the query you would like to execute. The add-on understands the following keywords:
+<code><b>query type: </b></code>specifies the query you would like to execute. The add-on understands the following keywords:
 
 - Single-record queries:
 
@@ -100,7 +100,7 @@ INPUT (channel_number, "query type", "field list", variable1 [, ...])
     Use this query with care! If either field is not valid in a database (e.g. FULLNAME in the component database)
     it will be simply left out from the resulting list (you should be aware of that)
 
-`field list:`lists the database attributes whose values you would like to see in the output.
+<code><b>field list: </b></code>lists the database attributes whose values you would like to see in the output.
 If the output is a list, it will be sorted in the order of the fields listed here.
 
 The following fields can be used:
@@ -121,7 +121,7 @@ The following fields can be used:
 - ISCOMP - tells you whether the next record is a component or a descriptor. Type: number (1 if component, 0 if descriptor).
   Usable in queries: COMPDESCLIST
 
-`variables:`will hold the result of the query upon completion.
+<code><b>variables: </b></code>will hold the result of the query upon completion.
 You can list several variables if you know exactly how many you need (e.g. with single queries) or you can specify a dynamic array.
 The records are listed sequentially.
 

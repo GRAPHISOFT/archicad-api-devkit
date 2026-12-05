@@ -10718,7 +10718,7 @@ These type of queries are restricted from the parameter script and cause GDL war
 </code></pre>
 <p>This command returns the viewing direction of the current document type in which the object is being visualized.
 This command has no additional parameters.</p>
-<p><code>type:</code>Returned type values:</p>
+<p><code><b>type: </b></code>Returned type values:</p>
 <p><code>"vertical_only":</code>for floor plan</p>
 <p><code>"horizontal_only":</code>for section and elevation generated from 3D (not when the object is placed into a S/E)</p>
 <p><code>"free":</code>for 3D and 3D document</p>
@@ -10732,16 +10732,16 @@ It has more functions which can be addressed via the <code>parameter_string</cod
 </code></pre>
 <pre><code>n = APPLICATION_QUERY (&quot;MEPSYSTEM&quot;, &quot;GetMEPSystems(domain)&quot;, d)
 </code></pre>
-<p><code>domain:</code>MEP classification index (DuctWork – 1, PipeWork – 2) (GDL defines the MEP classifications based on connector class)</p>
-<p><code>d:</code>Array of values:</p>
+<p><code><b>domain: </b></code>MEP classification index (DuctWork – 1, PipeWork – 2) (GDL defines the MEP classifications based on connector class)</p>
+<p><code><b>d: </b></code>Array of values:</p>
 <p><code>[2*k-1]:</code>MEP system index</p>
 <p><code>[2*k]:</code>MEP system name</p>
-<p><code>n:</code>Number of MEP systems multiplied by 2.</p>
+<p><code><b>n: </b></code>Number of MEP systems multiplied by 2.</p>
 <h4 id="get-domain">Get Domain</h4>
 <pre><code>n = APPLICATION_QUERY (&quot;MEPSYSTEM&quot;, &quot;GetDomain(idx)&quot;, d)
 </code></pre>
-<p><code>idx:</code>MEP system index</p>
-<p><code>d:</code>domains (integer)</p>
+<p><code><b>idx: </b></code>MEP system index</p>
+<p><code><b>d: </b></code>domains (integer)</p>
 <p><code>1:</code>DuctWork</p>
 <p><code>2:</code>PipeWork</p>
 <p><code>3:</code>Duct- and PipeWork</p>
@@ -10749,63 +10749,63 @@ It has more functions which can be addressed via the <code>parameter_string</cod
 <p><code>5:</code>DuctWork and Cabling</p>
 <p><code>6:</code>PipeWork and Cabling</p>
 <p><code>7:</code>DuctWork, PipeWork and Cabling</p>
-<p><code>n:</code>1 if successful, 0 otherwise</p>
+<p><code><b>n: </b></code>1 if successful, 0 otherwise</p>
 <h4 id="get-contour-pen">Get Contour Pen</h4>
 <pre><code>n = APPLICATION_QUERY (&quot;MEPSYSTEM&quot;, &quot;GetContourPen(idx)&quot;, pen)
 </code></pre>
-<p><code>idx:</code>MEP system index</p>
-<p><code>pen:</code>contour pen index (integer)</p>
-<p><code>n:</code>1 if successful, 0 otherwise</p>
+<p><code><b>idx: </b></code>MEP system index</p>
+<p><code><b>pen: </b></code>contour pen index (integer)</p>
+<p><code><b>n: </b></code>1 if successful, 0 otherwise</p>
 <h4 id="get-fill-pen">Get Fill Pen</h4>
 <pre><code>n = APPLICATION_QUERY (&quot;MEPSYSTEM&quot;, &quot;GetFillPen(idx)&quot;, pen)
 </code></pre>
-<p><code>idx:</code>MEP system index</p>
-<p><code>pen:</code>fill pen index (integer)</p>
-<p><code>n:</code>1 if successful, 0 otherwise</p>
+<p><code><b>idx: </b></code>MEP system index</p>
+<p><code><b>pen: </b></code>fill pen index (integer)</p>
+<p><code><b>n: </b></code>1 if successful, 0 otherwise</p>
 <h4 id="get-background-pen">Get Background Pen</h4>
 <pre><code>n = APPLICATION_QUERY (&quot;MEPSYSTEM&quot;, &quot;GetBgPen(idx)&quot;, pen)
 </code></pre>
-<p><code>idx:</code>MEP system index</p>
-<p><code>pen:</code>background pen index (integer)</p>
-<p><code>n:</code>1 if successful, 0 otherwise</p>
+<p><code><b>idx: </b></code>MEP system index</p>
+<p><code><b>pen: </b></code>background pen index (integer)</p>
+<p><code><b>n: </b></code>1 if successful, 0 otherwise</p>
 <h4 id="get-fill-type">Get Fill Type</h4>
 <pre><code>n = APPLICATION_QUERY (&quot;MEPSYSTEM&quot;, &quot;GetFillType(idx)&quot;, filltype)
 </code></pre>
-<p><code>idx:</code>MEP system index</p>
-<p><code>filltype:</code>fill type index (integer)</p>
-<p><code>n:</code>1 if successful, 0 otherwise</p>
+<p><code><b>idx: </b></code>MEP system index</p>
+<p><code><b>filltype: </b></code>fill type index (integer)</p>
+<p><code><b>n: </b></code>1 if successful, 0 otherwise</p>
 <h4 id="get-center-line-type">Get Center Line Type</h4>
 <pre><code>n = APPLICATION_QUERY (&quot;MEPSYSTEM&quot;, &quot;GetCenterLineType(idx)&quot;, line)
 </code></pre>
-<p><code>idx:</code>MEP system index</p>
-<p><code>line:</code>center line type index (integer)</p>
-<p><code>n:</code>1 if successful, 0 otherwise</p>
+<p><code><b>idx: </b></code>MEP system index</p>
+<p><code><b>line: </b></code>center line type index (integer)</p>
+<p><code><b>n: </b></code>1 if successful, 0 otherwise</p>
 <h4 id="get-center-line-pen">Get Center Line Pen</h4>
 <pre><code>n = APPLICATION_QUERY (&quot;MEPSYSTEM&quot;, &quot;GetCenterLinePen(idx)&quot;, pen)
 </code></pre>
-<p><code>idx:</code>MEP system index</p>
-<p><code>pen:</code>center line pen index (integer)</p>
-<p><code>n:</code>1 if successful, 0 otherwise</p>
+<p><code><b>idx: </b></code>MEP system index</p>
+<p><code><b>pen: </b></code>center line pen index (integer)</p>
+<p><code><b>n: </b></code>1 if successful, 0 otherwise</p>
 <h4 id="get-system-material">Get System Material</h4>
 <pre><code>n = APPLICATION_QUERY (&quot;MEPSYSTEM&quot;, &quot;GetSystemMaterial(idx)&quot;, material)
 </code></pre>
-<p><code>idx:</code>MEP system index</p>
-<p><code>material:</code>system material index (integer)</p>
-<p><code>n:</code>1 if successful, 0 otherwise</p>
+<p><code><b>idx: </b></code>MEP system index</p>
+<p><code><b>material: </b></code>system material index (integer)</p>
+<p><code><b>n: </b></code>1 if successful, 0 otherwise</p>
 <h4 id="get-insulation-material">Get Insulation Material</h4>
 <pre><code>n = APPLICATION_QUERY (&quot;MEPSYSTEM&quot;, &quot;GetInsulationMaterial(idx)&quot;, material)
 </code></pre>
-<p><code>idx:</code>MEP system index</p>
-<p><code>material:</code>insulation material index (integer)</p>
-<p><code>n:</code>1 if successful, 0 otherwise</p>
+<p><code><b>idx: </b></code>MEP system index</p>
+<p><code><b>material: </b></code>insulation material index (integer)</p>
+<p><code><b>n: </b></code>1 if successful, 0 otherwise</p>
 <h2 id="mep-modeler">MEP Modeler</h2>
 <p>This command returns whether MEP modeler is active.
 It has one function which can be addressed via the <code>parameter_string</code> parameter:</p>
 <h4 id="is-available">Is Available</h4>
 <pre><code>n = APPLICATION_QUERY (&quot;MEPMODELER&quot;, &quot;IsAvailable()&quot;, isavailable)
 </code></pre>
-<p><code>isavailable:</code>MEP Modeler is present (integer)</p>
-<p><code>n:</code>1 if successful, 0 otherwise</p>
+<p><code><b>isavailable: </b></code>MEP Modeler is present (integer)</p>
+<p><code><b>n: </b></code>1 if successful, 0 otherwise</p>
 <h2 id="mep-connection-type">MEP Connection Type</h2>
 <p>This command returns the connection types and the styles of connection types.
 It has two functions which can be addressed via the <code>parameter_string</code> parameter:</p>
@@ -10814,20 +10814,20 @@ It has two functions which can be addressed via the <code>parameter_string</code
 </code></pre>
 <pre><code>n = APPLICATION_QUERY (&quot;MEPCONNECTIONTYPE&quot;, &quot;GetConnectionTypes(connectorClass)&quot;, d)
 </code></pre>
-<p><code>connectorClass:</code>connector class (Duct – 1, Pipe – 2, Cable carrier – 3)</p>
-<p><code>d:</code>Array of values:</p>
+<p><code><b>connectorClass: </b></code>connector class (Duct – 1, Pipe – 2, Cable carrier – 3)</p>
+<p><code><b>d: </b></code>Array of values:</p>
 <p><code>[2*k-1]:</code>connection type GUID</p>
 <p><code>[2*k]:</code>connection type name</p>
-<p><code>n:</code>Number of connection types multiplied by 2.</p>
+<p><code><b>n: </b></code>Number of connection types multiplied by 2.</p>
 <h4 id="get-connection-type-style">Get Connection Type Style</h4>
 <pre><code>DIM d[]
 </code></pre>
 <pre><code>n = APPLICATION_QUERY (&quot;MEPCONNECTIONTYPE&quot;, &quot;GetConnectionTypeStyle(connectorClass)&quot;, d)
 </code></pre>
-<p><code>connectorClass:</code>connector class (Duct – 1, Pipe – 2, Cable carrier – 3)</p>
-<p><code>d:</code>Array of values:</p>
+<p><code><b>connectorClass: </b></code>connector class (Duct – 1, Pipe – 2, Cable carrier – 3)</p>
+<p><code><b>d: </b></code>Array of values:</p>
 <p><code>[]:</code>connection type styles</p>
-<p><code>n:</code>Number of connection types.</p>
+<p><code><b>n: </b></code>Number of connection types.</p>
 <h2 id="mep-flexible-segment">MEP Flexible Segment</h2>
 <p>This command returns the geometry of flexible segments.
 It has four functions which can be addressed via the <code>parameter_string</code> parameter:</p>
@@ -10835,24 +10835,24 @@ It has four functions which can be addressed via the <code>parameter_string</cod
 <pre><code>n = APPLICATION_QUERY (&quot;MEPFLEXIBLESEGMENT&quot;, &quot;StartSectioning()&quot;, r)
 </code></pre>
 <p>Indicates that sectioning has begun.</p>
-<p><code>r:</code>not used</p>
-<p><code>n:</code>1 if successful, 0 otherwise</p>
+<p><code><b>r: </b></code>not used</p>
+<p><code><b>n: </b></code>1 if successful, 0 otherwise</p>
 <h4 id="add-control-point">Add Control Point</h4>
 <pre><code>n = APPLICATION_QUERY (&quot;MEPFLEXIBLESEGMENT&quot;, &quot;AddControlPoint(x; y; z)&quot;, r)
 </code></pre>
 <p>Provides a control point to the add-on.</p>
-<p><code>AddControlPoint:</code></p>
+<p><code><b>AddControlPoint: </b></code></p>
 <p><code>x:</code>X coordinate of the control point</p>
 <p><code>y:</code>Y coordinate of the control point</p>
 <p><code>z:</code>Z coordinate of the control point</p>
-<p><code>r:</code>not used</p>
-<p><code>n:</code>1 if successful, 0 otherwise</p>
+<p><code><b>r: </b></code>not used</p>
+<p><code><b>n: </b></code>1 if successful, 0 otherwise</p>
 <h4 id="add-direction-and-width-vector">Add Direction and Width Vector</h4>
 <pre><code>n = APPLICATION_QUERY (&quot;MEPFLEXIBLESEGMENT&quot;,
                  &quot;AddDirectionAndWidthVector(i; dx; dy; dz; wx; wy; wz)&quot;, r)
 </code></pre>
 <p>Provides the direction and side vectors of the ends of spline to add-on. It is called twice.</p>
-<p><code>AddDirectionAndWidthVector:</code></p>
+<p><code><b>AddDirectionAndWidthVector: </b></code></p>
 <p><code>i:</code>id of port (1: 0. port, 2: 1. port etc.)</p>
 <p><code>dx:</code>X component of direction vector of the port</p>
 <p><code>dy:</code>Y component of direction vector of the port</p>
@@ -10860,16 +10860,16 @@ It has four functions which can be addressed via the <code>parameter_string</cod
 <p><code>wx:</code>X component of side vector of the port</p>
 <p><code>wy:</code>Y component of side vector of the port</p>
 <p><code>wz:</code>Z component of side vector of the port</p>
-<p><code>r:</code>not used</p>
-<p><code>n:</code>1 if successful, 0 otherwise</p>
+<p><code><b>r: </b></code>not used</p>
+<p><code><b>n: </b></code>1 if successful, 0 otherwise</p>
 <h4 id="end-sectioning">End Sectioning</h4>
 <pre><code>DIM d[]
 </code></pre>
 <pre><code>n = APPLICATION_QUERY (&quot;MEPFLEXIBLESEGMENT&quot;, &quot;EndSectioning(res)&quot;, d)
 </code></pre>
 <p>Getting of the result of sectioning.</p>
-<p><code>res:</code>resolution of sectioning</p>
-<p><code>d:</code>Array of values:</p>
+<p><code><b>res: </b></code>resolution of sectioning</p>
+<p><code><b>d: </b></code>Array of values:</p>
 <p><code>[9*k-8]:</code>X position of k segment</p>
 <p><code>[9*k-7]:</code>Y position of k segment</p>
 <p><code>[9*k-6]:</code>Z position of k segment</p>
@@ -10879,14 +10879,14 @@ It has four functions which can be addressed via the <code>parameter_string</cod
 <p><code>[9*k-2]:</code>X component of normal vector k segment</p>
 <p><code>[9*k-1]:</code>Y component of normal vector k segment</p>
 <p><code>[9*k]:</code>Z component of normal vector k segment</p>
-<p><code>n:</code>Number of segments</p>
+<p><code><b>n: </b></code>Number of segments</p>
 <h2 id="mep-bend">MEP Bend</h2>
 <p>This command returns the geometry of flexible segment.
 It has four functions which can be addressed via the <code>parameter_string</code> parameter:</p>
 <h4 id="start-sectioning_1">Start Sectioning</h4>
 <pre><code>n = APPLICATION_QUERY (&quot;MEPBEND&quot;, &quot;GetBendTypeNames()&quot;, d)
 </code></pre>
-<p><code>d:</code>Bend Type Names (examples of INT version)</p>
+<p><code><b>d: </b></code>Bend Type Names (examples of INT version)</p>
 <p><code>"Radius"</code></p>
 <p><code>"Square Throat"</code></p>
 <p><code>"Mitered"</code></p>
@@ -10898,7 +10898,7 @@ It has four functions which can be addressed via the <code>parameter_string</cod
 <p><code>"Stamped"</code></p>
 <p><code>"Segmented"</code></p>
 <p><code>"Segmented Standing Seam"</code></p>
-<p><code>n:</code>1 if successful, 0 otherwise</p>
+<p><code><b>n: </b></code>1 if successful, 0 otherwise</p>
 <h2 id="parameter-script">Parameter Script</h2>
 <p>This command can return various conditions of the parameter script.
 Currently there is only one feature it can return - the distinction of the first run.</p>
@@ -10910,7 +10910,7 @@ or a consequence of a previous execution of the parameter script which changed s
 This command has no additional parameters.</p>
 <p>The distinction may be important when a part of the parameter script executes a triggered event
 - e.g. it handles the pushing of a function button.</p>
-<p><code>isFirstRun:</code>The returned value shows whether the current run is the first run</p>
+<p><code><b>isFirstRun: </b></code>The returned value shows whether the current run is the first run</p>
 <h2 id="core-ifc-properties">Core &amp; IFC Properties</h2>
 <p>These commands return the folder names, parameter names and parameter values of core &amp; IFC properties on the "Classification and Properties" tabpage (ID and Categories, Renovation, IFC Properties). No data is returned from 3d script and the expression result is 0.</p>
 <p>Compatibility: up to Archicad 19 the tabpage was called "Tags and Categories". It was renamed "Categories and Properties" in Archicad 20 with adding user-defined properties. These queries do not return user-defined properties.</p>
@@ -10929,8 +10929,8 @@ There are two possible <code>extension_names</code> in these commands:</p>
 n = APPLICATION_QUERY (extension_name, &quot;GetParameterFolderNames()&quot;, folderNamesArray)
 </code></pre>
 <p>Returns the folder names of core &amp; IFC properties.</p>
-<p><code>folderNamesArray:</code>String array which contains the foldernames of the properties</p>
-<p><code>n / 3:</code>Number of folders</p>
+<p><code><b>folderNamesArray: </b></code>String array which contains the foldernames of the properties</p>
+<p><code><b>n / 3: </b></code>Number of folders</p>
 <h4 id="get-parameter-names">Get Parameter Names</h4>
 <pre><code>DIM parNamesArray[] ! idString1, shortNameString1, longNameString1,
                     ! ...
@@ -10939,18 +10939,18 @@ n = APPLICATION_QUERY (extension_name, &quot;GetParameterFolderNames()&quot;, fo
 n = APPLICATION_QUERY (extension_name, &quot;GetParameterNames(folderID)&quot;, parNamesArray)
 </code></pre>
 <p>Returns the names of core &amp; IFC properties.</p>
-<p><code>GetParameterNames:</code></p>
+<p><code><b>GetParameterNames: </b></code></p>
 <p><code>folderID:</code>The ID string of the folder returned from "GetParameterFolderNames".</p>
-<p><code>parNamesArray:</code>String array which contains the names of the properties</p>
-<p><code>n / 3:</code>Number of parameters</p>
+<p><code><b>parNamesArray: </b></code>String array which contains the names of the properties</p>
+<p><code><b>n / 3: </b></code>Number of parameters</p>
 <h4 id="get-parameter">Get Parameter</h4>
 <pre><code>n = APPLICATION_QUERY (extension_name, &quot;GetParameter(parID)&quot;, parValue)
 </code></pre>
 <p>Returns the value of a core or IFC property.</p>
-<p><code>GetParameter:</code></p>
+<p><code><b>GetParameter: </b></code></p>
 <p><code>parID:</code>The ID string of the parameter returned from "GetParameterNames".</p>
-<p><code>parValue:</code>String which contains the value of the property</p>
-<p><code>n:</code>1 if successful, 0 otherwise</p>
+<p><code><b>parValue: </b></code>String which contains the value of the property</p>
+<p><code><b>n: </b></code>1 if successful, 0 otherwise</p>
 <p><strong>Example:
 Querying all core &amp; IFC property values</strong></p>
 <pre><code>DIM folderNamesArray[]

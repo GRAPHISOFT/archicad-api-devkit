@@ -9917,9 +9917,9 @@
 </code></pre>
 <p>This means that the string provided between _(‘ and ‘)* will appear in the dictionary file, called symbolStrings.po, and it can be given a translated version for selected languages.</p>
 <p>*Other quotation marks work, too; the only requirement is the format _(<quotation mark> and <quotation mark>). So the following versions are acceptable as well:</p>
-<p><code>_("string")  
-_(´string´)  
-_(`string`)</code></p>
+<p><code>&#95;("string")<br/>
+&#95;(´string´)<br/>
+&#95;(&#96;string&#96;)</code></p>
 <p>Ensure you only mark strings that need to be translated (e.g., when displaying numbers or units on the interface, they are not translated).</p>
 <p>Also, try not to cut strings into smaller parts, as the order of words may differ between languages.</p>
 <h2 id="generating-raw-symbolstringspo">Generating raw symbolStrings.po</h2>

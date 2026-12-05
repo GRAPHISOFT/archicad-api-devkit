@@ -11077,7 +11077,7 @@ Request calls can also be used to communicate with GDL extensions.</p>
 </code></pre>
 <p>Asks the current state of the program. Its parameter - the question - is a string. The GDL interpreter answers with a numeric value.
 If it does not understand the question, the answer is negative.</p>
-<p><code>parameter_string:</code>question string, one of the following:</p>
+<p><code><b>parameter&#95;string: </b></code>question string, one of the following:</p>
 <p><code>"GDL_version":</code>version number of the GDL compiler/interpreter. Warning: it is not the same as the Archicad version.</p>
 <p><code>"Program":</code>code of the program (e.g., 1: Archicad),</p>
 <p><code>"Serial_number":</code>the serial number of the keyplug,</p>
@@ -11149,11 +11149,11 @@ or was loaded earlier and its setting was saved in the current model view option
 <p>Visible placed objects whose 2d or 3d scripts contain LIBRARYGLOBAL commands are refreshed when the library global object's parameters change at Model View Options.
 Parameter and migration scripts should not use LIBRARYGLOBAL values, the current view should not have any effect on other views.</p>
 <p>Returns 1 if successful, 0 otherwise.</p>
-<p><code>object_name:</code>name of library global object. Must be a string constant.
+<p><code><b>object&#95;name: </b></code>name of library global object. Must be a string constant.
 Warning: If string variables or parameters are used as object names, then the 2d and 3d view of objects querying
 this library global object will not refresh automatically.</p>
-<p><code>parameter:</code>name of requested parameter.</p>
-<p><code>value:</code>filled with the requested parameter value.</p>
+<p><code><b>parameter: </b></code>name of requested parameter.</p>
+<p><code><b>value: </b></code>filled with the requested parameter value.</p>
 <p><strong>Example:</strong></p>
 <pre><code>success = LIBRARYGLOBAL (&quot;MyGlobalOptions&quot;, &quot;detLevel2D&quot;, det)
 if success &gt; 0 then
@@ -11195,8 +11195,8 @@ Using extra accuracy flags can give incorrect results.</p>
 Formatting is specified by format_string which can either be a variable or a string literal.
 If the format is empty, the output is formatted as meters, with an accuracy of three decimals (displaying 0s).
 If the extra accuracy flags are set in the format_string, the STR{2} function will return the corresponding extra accuracy string in the 3rd parameter.</p>
-<p><code>format_string:</code>"%[0 or more flags][field_width][.precision] conv_spec"</p>
-<p><code>flags:</code>(for m, mm, cm, dm, e, df, di, sqm, sqcm, sqf, sqi, dd, gr, rad, cum, l, cucm, cumm, cuf, cui, cuy, gal):</p>
+<p><code><b>format&#95;string: </b></code>"%[0 or more flags][field_width][.precision] conv_spec"</p>
+<p><code><b>flags: </b></code>(for m, mm, cm, dm, e, df, di, sqm, sqcm, sqf, sqi, dd, gr, rad, cum, l, cucm, cumm, cuf, cui, cuy, gal):</p>
 <p><code>(none):</code>right justify (default),</p>
 <p><code>-:</code>left justify,</p>
 <p><code>+:</code>explicit plus sign,</p>
@@ -11220,9 +11220,9 @@ display 0 inches before fractions, effective if the '0' flag is not specified (f
 <p><code>j1:</code>display 0 inches before fractions (0 3/4"), effective when value is smaller than 1 foot and not displaying 0 foot (the '#' flag is specified)</p>
 <p><code>j2:</code>display 0 whole inches after feet (1'-0"), effective when value is at least 1 foot</p>
 <p><code>j3:</code>display 0 inches before fractions (1'-0 3/4"), effective when value is at least 1 foot</p>
-<p><code>field_width:</code>unsigned decimal integer, the minimum number of characters to generate.</p>
-<p><code>precision:</code>unsigned decimal integer, the number of fraction digits to generate.</p>
-<p><code>conv_spec:</code>(conversion specifier):</p>
+<p><code><b>field&#95;width: </b></code>unsigned decimal integer, the minimum number of characters to generate.</p>
+<p><code><b>precision: </b></code>unsigned decimal integer, the number of fraction digits to generate.</p>
+<p><code><b>conv&#95;spec: </b></code>(conversion specifier):</p>
 <p><code>e:</code>exponential format (meter),</p>
 <p><code>m:</code>meters,</p>
 <p><code>mm:</code>millimeters,</p>
@@ -11316,13 +11316,13 @@ TEXT2 0, -10, extra_accuracy_string                         !5
 </code></pre>
 <p>Splits the string parameter according to the format in one or more numeric or string parts.
 The split process stops when the first non-matching part is encountered. Returns the number of successfully read values (integer).</p>
-<p><code>string:</code>the string to be split.</p>
-<p><code>format:</code>
+<p><code><b>string: </b></code>the string to be split.</p>
+<p><code><b>format: </b></code>
 any combination of constant strings, %s, %n and %^n -s.
 Parts in the string must fit the constant strings, %s denotes any string value delimited by spaces or tabs,
 while %n or %^n denotes any numeric value. If the '^' flag is present, current system settings for decimal separator and
 digit grouping characters are taken into consideration when matching the actual numerical value.</p>
-<p><code>variablei:</code>names of the variables to store the split string parts.</p>
+<p><code><b>variablei: </b></code>names of the variables to store the split string parts.</p>
 <p><strong>Example:</strong></p>
 <pre><code>ss = &quot;3 pieces 2x5 beam&quot;
 n = SPLIT (ss, &quot;%n pieces %nx%n %s&quot;, num, ss1, size1, ss2, size2, name)
@@ -11361,7 +11361,7 @@ RECT2 0,0, width, -height
 <p>Returns the (integer) position of the first appearance of the second string in the first string.
 If the first string doesn’t contain the second one, the function returns 0.</p>
 <p>Note: In case <code>string_expression2</code> is an empty string, the function returns 1.</p>
-<p><code>case_insensitivity:</code></p>
+<p><code><b>case&#95;insensitivity: </b></code></p>
 <p><code>0 or not set:</code>Case sensitive</p>
 <p><code>1:</code>Case insensitive</p>
 <p><strong>Example 1:</strong></p>

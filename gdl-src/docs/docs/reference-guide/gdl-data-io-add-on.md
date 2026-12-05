@@ -37,11 +37,11 @@ This value will be the database’s future reference number.
 
 If the database is opened before open command, it will generate a channel number only.
 
-`filter:`the internal name of the Add-On, in this case "DATA"
+<code><b>filter: </b></code>the internal name of the Add-On, in this case "DATA"
 
-`filename:`the name of the database file to be opened
+<code><b>filename: </b></code>the name of the database file to be opened
 
-`paramstring:`add-on specific parameter, contains separator characters and file opening mode parameters
+<code><b>paramstring: </b></code>add-on specific parameter, contains separator characters and file opening mode parameters
 
 The paramstring may contain the following:
 
@@ -106,15 +106,15 @@ In case of empty columns (i.e. if there is nothing between the separator charact
 
 If it finds no record it returns (-1).
 
-`channel:`channel value, used to identify the connection.
+<code><b>channel: </b></code>channel value, used to identify the connection.
 
-`recordID:`key value (numeric or string).
+<code><b>recordID: </b></code>key value (numeric or string).
 
-`fieldID:`
+<code><b>fieldID: </b></code>
 the column number in the given record (the smallest number,
 1 refers to the item after the key value).
 
-`vari:`variables to receive the read record items.
+<code><b>vari: </b></code>variables to receive the read record items.
 
 **Example:**
 
@@ -140,11 +140,11 @@ The expression values are ignored, however at least one should be specified.
 
 Modifying data files loaded with the library is only enabled in the parameter, user interface and property scripts.
 
-`recordID:`key value (numeric or string)
+<code><b>recordID: </b></code>key value (numeric or string)
 
-`fieldID:`flag: specify 0 (or <= 0) to delete a record, specify 1 (or > 0) to create or modify a record
+<code><b>fieldID: </b></code>flag: specify 0 (or <= 0) to delete a record, specify 1 (or > 0) to create or modify a record
 
-`expri:`new item values of the found or new record. In case of deletion these values are ignored
+<code><b>expri: </b></code>new item values of the found or new record. In case of deletion these values are ignored
 
 **Example:**
 
@@ -163,6 +163,6 @@ OUTPUT ch2, "keyB", 1, a, string
 CLOSE channel
 ```
 
-`channel:`channel value
+<code><b>channel: </b></code>channel value
 
 Closes the database identified by the channel value.

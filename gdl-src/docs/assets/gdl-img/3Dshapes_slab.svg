@@ -1,12 +1,62 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<?xml-stylesheet href="img_common.css" type="text/css"?>
 <svg
    xmlns="http://www.w3.org/2000/svg"
    xmlns:xlink="http://www.w3.org/1999/xlink"
    version="1.1"
    width="150"
-   height="165">
-	<use xlink:href="defs_coord_sys.svg#_3D" transform="translate(52,94)" />
+   height="165"><style>text { font-size:9px;fill:black;stroke:none;font-family:Arial }
+text.center { text-align:center;text-anchor:middle }
+text.right { text-align:end;text-anchor:end }
+tspan.sub { font-size:65%; baseline-shift:sub; }
+text.big,tspan.big { font-size:15px; }
+path,circle,rect,ellipse { fill:none;stroke:black;stroke-width:0.4; }
+.bold,.bold * { stroke-width:1.75 }
+.hair,.hair * { stroke-width:.1 }
+.hiddenline { stroke-dasharray:5,5 }
+.imaginary { stroke-dasharray:.8,1.5 }
+.axis { stroke-dasharray:14,2,1.5,2 }
+marker { overflow:visible }
+</style><defs>
+		<path id="cs_arr"
+		  d="M 0,0 L 2,-2 L -5,0 L 2,2 z"
+		  style="stroke-width:.4"
+		  transform="translate(4,0)" />
+		<g id="_2D">
+			<text x="87" y="8">x</text>
+			<text x="3" y="-85">y</text>
+			<path d="m0,0 h90 m-2,0 -2,-2 7,2 -7,2 2,-2" id="x" />
+			<use xlink:href="#x" transform="rotate(-90)" />
+		</g>
+		<g id="_3D">
+			<text x="-43" y="53">x</text>
+			<text x="87" y="8">y</text>
+			<text x="3" y="-85">z</text>
+			<path d="m0,0 h90 m-2,0 -2,-2 7,2 -7,2 2,-2" id="y" />
+			<path d="m0,0 h62 m-2,0 -2,-2 7,2 -7,2 2,-2" transform="rotate(135)" />
+			<use xlink:href="#y" transform="rotate(-90)" />
+		</g>
+		<g id="_3D_cone">
+			<text x="43" y="-53">y</text>
+			<text x="87" y="8">x</text>
+			<text x="3" y="-85">z</text>
+			<path d="m0,0 h62 m-2,0 -2,-2 7,2 -7,2 2,-2" transform="rotate(-45)" />
+			<use xlink:href="#y" />
+			<use xlink:href="#y" transform="rotate(-90)" />
+		</g>
+		<g id="_2D_Y_Z">
+			<text x="87" y="8">y</text>
+			<text x="3" y="-85">z</text>
+			<use xlink:href="#x" />
+			<use xlink:href="#x" transform="rotate(-90)" />
+		</g>
+		<g id="_2D_X_Z">
+			<text x="87" y="8">x</text>
+			<text x="3" y="-85">z</text>
+			<use xlink:href="#x" />
+			<use xlink:href="#x" transform="rotate(-90)" />
+		</g>
+	</defs>
+	<use xlink:href="#_3D" transform="translate(52,94)" />
 	<path d="m40,61 22,-27 41,7 31,36" id="bfl" class="bold" />
 	<use xlink:href="#bfl" transform="translate(0,-8)" />
 	<path d="m40,61 v-8 m22,-27 v8 m41,7 v-8 m31,36 v8" class="bold" />

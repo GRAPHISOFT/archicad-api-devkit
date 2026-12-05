@@ -10,7 +10,7 @@ This section contains a fly-through of the new GDL features in ARCHICAD 27.
 
 ### New MEP tools
 
-Some of the MEP tools got united under MEP Routing tools. Duct Routing, Pipe Routing, Cable Carrier Routing each have a straight, elbow and transition subelement, with some common attribute settings. These are returned by the `"MEP_ROUTE_ATTRIBUTES"` request. Corresponding `"MEPSYSTEM"`application_querys can be used only with non-routing MEP tools’ elements.
+Some of the MEP tools got united under MEP Routing tools. Duct Routing, Pipe Routing, Cable Carrier Routing each have a straight, elbow and transition subelement, with some common attribute settings. These are returned by the <code><a href="../reference-guide/request-options.md#MEP&#95;ROUTE&#95;ATTRIBUTES&#95;request" rel="noopener" target="&#95;blank">"MEP&#95;ROUTE&#95;ATTRIBUTES"</a></code> request. Corresponding <code><a href="../reference-guide/application-query-options.md#APPQUERY&#95;MEPSYSTEM&#95;section" rel="noopener" target="&#95;blank">"MEPSYSTEM"</a></code>application_querys can be used only with non-routing MEP tools’ elements.
 
 ### New built-in properties
 

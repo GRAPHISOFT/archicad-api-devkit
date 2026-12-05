@@ -28,9 +28,9 @@ This means that the string provided between _(‘ and ‘)* will appear in the d
 
 *Other quotation marks work, too; the only requirement is the format _(<quotation mark> and <quotation mark>). So the following versions are acceptable as well:
 
-`` _("string")  
-_(´string´)  
-_(`string`) ``
+<code>&#95;("string")<br/>
+&#95;(´string´)<br/>
+&#95;(&#96;string&#96;)</code>
 
 Ensure you only mark strings that need to be translated (e.g., when displaying numbers or units on the interface, they are not translated).
 

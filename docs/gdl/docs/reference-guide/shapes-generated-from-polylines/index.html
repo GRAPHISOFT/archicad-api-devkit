@@ -10650,17 +10650,17 @@ The second polyline (for RULED, SWEEP, TUBE and TUBEA) is a space curve. Apices 
 <p><strong>Masking</strong></p>
 <p>Mask values are used to show or hide characteristic surfaces and/or edges of the 3D shape.
 The mask values are specific to each element and you can find a more detailed description in their corresponding sections/chapters.</p>
-<p><code>mask:</code></p>
-<p><code>mask = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt; + 4*j&lt;sub&gt;3&lt;/sub&gt; + 8*j&lt;sub&gt;4&lt;/sub&gt; + 16*j&lt;sub&gt;5&lt;/sub&gt; + 32*j&lt;sub&gt;6&lt;/sub&gt; + 64*j&lt;sub&gt;7&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
+<p><code><b>mask: </b></code></p>
+<p><code>mask = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 8&#42;j<sub>4</sub> + 16&#42;j<sub>5</sub> + 32&#42;j<sub>6</sub> + 64&#42;j<sub>7</sub></code>, where each j can be 0 or 1.</p>
 <p>j1, j2, j3, j4 represent whether the surfaces are present (1) or omitted (0).</p>
 <p>j5, j6, j7 represent whether the edges are visible (1) or invisible (0).</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>base surface.</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>top surface.</p>
-<p><code>j&lt;sub&gt;3&lt;/sub&gt;:</code>side surface.</p>
-<p><code>j&lt;sub&gt;4&lt;/sub&gt;:</code>other side surface.</p>
-<p><code>j&lt;sub&gt;5&lt;/sub&gt;:</code>base edges.</p>
-<p><code>j&lt;sub&gt;6&lt;/sub&gt;:</code>top edges.</p>
-<p><code>j&lt;sub&gt;7&lt;/sub&gt;:</code>cross-section/surface edges are visible, surface is not smooth.</p>
+<p><code>j<sub>1</sub>: </code>base surface.</p>
+<p><code>j<sub>2</sub>: </code>top surface.</p>
+<p><code>j<sub>3</sub>: </code>side surface.</p>
+<p><code>j<sub>4</sub>: </code>other side surface.</p>
+<p><code>j<sub>5</sub>: </code>base edges.</p>
+<p><code>j<sub>6</sub>: </code>top edges.</p>
+<p><code>j<sub>7</sub>: </code>cross-section/surface edges are visible, surface is not smooth.</p>
 <p>To enable all faces and edges, set mask value to 127.</p>
 <p><strong>Status</strong></p>
 <p>Status values are used to state whether a given point of the polyline will leave a sharp trace of its rotation path behind.</p>
@@ -10685,18 +10685,18 @@ and means that the next node will be the first node of another hole.</p>
 This is a generalization of <a href="../basic-shapes/#PRISM_gdlcommand">the PRISM command</a> and <a href="../basic-shapes/#SLAB_gdlcommand">the SLAB command</a>.
 The base polyline is not necessarily closed, as the lateral edges are not always perpendicular to the x-y plane.
 The base polyline may include holes, just like PRISM_. It is possible to control the visibility of the contour edges.</p>
-<p><code>n:</code>the number of polyline nodes.</p>
-<p><code>mask:</code>
+<p><code><b>n: </b></code>the number of polyline nodes.</p>
+<p><code><b>mask: </b></code>
 controls the existence of the bottom, top and (in case of an open polyline) side polygon.</p>
-<p><code>mask = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt; + 4*j&lt;sub&gt;3&lt;/sub&gt; + 16*j&lt;sub&gt;5&lt;/sub&gt; + 32*j&lt;sub&gt;6&lt;/sub&gt; + 64*j&lt;sub&gt;7&lt;/sub&gt; + 128*j&lt;sub&gt;8&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>base surface is present,</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>top surface is present,</p>
-<p><code>j&lt;sub&gt;3&lt;/sub&gt;:</code>side (closing) surface is present,</p>
-<p><code>j&lt;sub&gt;5&lt;/sub&gt;:</code>base edges are visible,</p>
-<p><code>j&lt;sub&gt;6&lt;/sub&gt;:</code>top edges are visible.</p>
-<p><code>j&lt;sub&gt;7&lt;/sub&gt;:</code>cross-section edges are visible, surface is articulated,</p>
-<p><code>j&lt;sub&gt;8&lt;/sub&gt;:</code>cross-section edges are sharp, the surface smoothing will stop here in OpenGL and rendering.</p>
-<p><code>si:</code>
+<p><code>mask = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 16&#42;j<sub>5</sub> + 32&#42;j<sub>6</sub> + 64&#42;j<sub>7</sub> + 128&#42;j<sub>8</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>1</sub>: </code>base surface is present,</p>
+<p><code>j<sub>2</sub>: </code>top surface is present,</p>
+<p><code>j<sub>3</sub>: </code>side (closing) surface is present,</p>
+<p><code>j<sub>5</sub>: </code>base edges are visible,</p>
+<p><code>j<sub>6</sub>: </code>top edges are visible.</p>
+<p><code>j<sub>7</sub>: </code>cross-section edges are visible, surface is articulated,</p>
+<p><code>j<sub>8</sub>: </code>cross-section edges are sharp, the surface smoothing will stop here in OpenGL and rendering.</p>
+<p><code><b>si: </b></code>
 status of the lateral edges or marks the end of the polygon or of a hole.
 You can also define arcs and segments in the polyline using additional status code values:</p>
 <p><code>0:</code>lateral edge starting from the node is visible,</p>
@@ -10769,14 +10769,14 @@ EXTRUDE 28, -1, 0, 4, 1+2+4+16+32,
 </code></pre>
 <p><img alt="" src="../../../assets/gdl-img/3Dshapes_pyramid.svg" /></p>
 <p>Pyramid based on a polyline in the x-y plane. The peak of the pyramid is located at (0, 0, h).</p>
-<p><code>n:</code>number of polyline nodes.</p>
-<p><code>mask:</code>
+<p><code><b>n: </b></code>number of polyline nodes.</p>
+<p><code><b>mask: </b></code>
 controls the existence of the bottom and (in the case of an open polyline) side polygon.</p>
-<p><code>mask = j&lt;sub&gt;1&lt;/sub&gt; + 4*j&lt;sub&gt;3&lt;/sub&gt; + 16*j&lt;sub&gt;5&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>base surface is present,</p>
-<p><code>j&lt;sub&gt;3&lt;/sub&gt;:</code>side (closing) surface is present,</p>
-<p><code>j&lt;sub&gt;5&lt;/sub&gt;:</code>base edges are visible.</p>
-<p><code>si:</code>status of the lateral edges.</p>
+<p><code>mask = j<sub>1</sub> + 4&#42;j<sub>3</sub> + 16&#42;j<sub>5</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>1</sub>: </code>base surface is present,</p>
+<p><code>j<sub>3</sub>: </code>side (closing) surface is present,</p>
+<p><code>j<sub>5</sub>: </code>base edges are visible.</p>
+<p><code><b>si: </b></code>status of the lateral edges.</p>
 <p><code>0:</code>lateral edges starting from the node are all visible,</p>
 <p><code>1:</code>lateral edges starting from the node are used for showing the contour.</p>
 <p>Additional status codes allow you to create segments and arcs in the planar polyline using special constraints.</p>
@@ -10816,21 +10816,21 @@ del 4</pre>
 </code></pre>
 <p><img alt="" src="../../../assets/gdl-img/3Dshapes_revolve.svg" /></p>
 <p>Surface generated by rotating a polyline defined in the x-y plane around the x axis. The profile polyline cannot contain holes.</p>
-<p><code>n:</code>number of polyline nodes.</p>
-<p><code>alpha:</code>rotation angle in degrees</p>
-<p><code>mask:</code>
+<p><code><b>n: </b></code>number of polyline nodes.</p>
+<p><code><b>alpha: </b></code>rotation angle in degrees</p>
+<p><code><b>mask: </b></code>
 controls the existence of the bottom, top and (in the case of alpha &lt; 360°) side polygons.</p>
-<p><code>mask = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt; + 4*j&lt;sub&gt;3&lt;/sub&gt; + 8*j&lt;sub&gt;4&lt;/sub&gt; + 16*j&lt;sub&gt;5&lt;/sub&gt; + 32*j&lt;sub&gt;6&lt;/sub&gt; + 64*j&lt;sub&gt;7&lt;/sub&gt; + 128*j&lt;sub&gt;8&lt;/sub&gt; + 256*j&lt;sub&gt;9&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>closing disc at first point is present,</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>closing disc at last point is present,</p>
-<p><code>j&lt;sub&gt;3&lt;/sub&gt;:</code>base closing side (in profile plane) is present,</p>
-<p><code>j&lt;sub&gt;4&lt;/sub&gt;:</code>end closing side (in revolved plane) is present,</p>
-<p><code>j&lt;sub&gt;5&lt;/sub&gt;:</code>base edges (in profile plane) are visible,</p>
-<p><code>j&lt;sub&gt;6&lt;/sub&gt;:</code>end edges (in revolved plane) are visible,</p>
-<p><code>j&lt;sub&gt;7&lt;/sub&gt;:</code>cross-section edges are visible, surface is articulated,</p>
-<p><code>j&lt;sub&gt;8&lt;/sub&gt;:</code>horizontal edge in line elimination,</p>
-<p><code>j&lt;sub&gt;9&lt;/sub&gt;:</code>vertical edge in line elimination.</p>
-<p><code>si:</code>status of the latitudinal arcs.</p>
+<p><code>mask = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 8&#42;j<sub>4</sub> + 16&#42;j<sub>5</sub> + 32&#42;j<sub>6</sub> + 64&#42;j<sub>7</sub> + 128&#42;j<sub>8</sub> + 256&#42;j<sub>9</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>1</sub>: </code>closing disc at first point is present,</p>
+<p><code>j<sub>2</sub>: </code>closing disc at last point is present,</p>
+<p><code>j<sub>3</sub>: </code>base closing side (in profile plane) is present,</p>
+<p><code>j<sub>4</sub>: </code>end closing side (in revolved plane) is present,</p>
+<p><code>j<sub>5</sub>: </code>base edges (in profile plane) are visible,</p>
+<p><code>j<sub>6</sub>: </code>end edges (in revolved plane) are visible,</p>
+<p><code>j<sub>7</sub>: </code>cross-section edges are visible, surface is articulated,</p>
+<p><code>j<sub>8</sub>: </code>horizontal edge in line elimination,</p>
+<p><code>j<sub>9</sub>: </code>vertical edge in line elimination.</p>
+<p><code><b>si: </b></code>status of the latitudinal arcs.</p>
 <p><code>0:</code>latitudinal arcs starting from the node are all visible,</p>
 <p><code>1:</code>latitudinal arcs starting from the node are used for showing the contour,</p>
 <p><code>2:</code>
@@ -10943,20 +10943,20 @@ REVOLVE 18, 180, 48,
 </code></pre>
 <p>Advanced version of REVOLVE. The profile polygon will always be closed and may have holes.
 The start angle and the face materials are controllable.</p>
-<p><code>alphaOffset:</code>rotation start angle.</p>
-<p><code>alpha:</code>rotation angle length in degrees, may be negative.</p>
-<p><code>mask:</code>
+<p><code><b>alphaOffset: </b></code>rotation start angle.</p>
+<p><code><b>alpha: </b></code>rotation angle length in degrees, may be negative.</p>
+<p><code><b>mask: </b></code>
 controls the existence of the bottom, top and (in the case of alpha &lt; 360°) side polygons.</p>
-<p><code>mask = 4*j&lt;sub&gt;3&lt;/sub&gt; + 8*j&lt;sub&gt;4&lt;/sub&gt; + 16*j&lt;sub&gt;5&lt;/sub&gt; + 32*j&lt;sub&gt;6&lt;/sub&gt; + 64*j&lt;sub&gt;7&lt;/sub&gt; + 128*j&lt;sub&gt;8&lt;/sub&gt; + 256*j&lt;sub&gt;9&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;3&lt;/sub&gt;:</code>base closing side (in profile plane) is present,</p>
-<p><code>j&lt;sub&gt;4&lt;/sub&gt;:</code>end closing side (in revolved plane) is present,</p>
-<p><code>j&lt;sub&gt;5&lt;/sub&gt;:</code>base edges (in profile plane) are visible,</p>
-<p><code>j&lt;sub&gt;6&lt;/sub&gt;:</code>end edges (in revolved plane) are visible,</p>
-<p><code>j&lt;sub&gt;7&lt;/sub&gt;:</code>cross-section edges are visible, surface is articulated,</p>
-<p><code>j&lt;sub&gt;8&lt;/sub&gt;:</code>horizontal edge in line elimination,</p>
-<p><code>j&lt;sub&gt;9&lt;/sub&gt;:</code>vertical edge in line elimination.</p>
-<p><code>sideMat:</code>material of the closing faces.</p>
-<p><code>mati:</code>material of the face generated from the i-th edge.</p>
+<p><code>mask = 4&#42;j<sub>3</sub> + 8&#42;j<sub>4</sub> + 16&#42;j<sub>5</sub> + 32&#42;j<sub>6</sub> + 64&#42;j<sub>7</sub> + 128&#42;j<sub>8</sub> + 256&#42;j<sub>9</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>3</sub>: </code>base closing side (in profile plane) is present,</p>
+<p><code>j<sub>4</sub>: </code>end closing side (in revolved plane) is present,</p>
+<p><code>j<sub>5</sub>: </code>base edges (in profile plane) are visible,</p>
+<p><code>j<sub>6</sub>: </code>end edges (in revolved plane) are visible,</p>
+<p><code>j<sub>7</sub>: </code>cross-section edges are visible, surface is articulated,</p>
+<p><code>j<sub>8</sub>: </code>horizontal edge in line elimination,</p>
+<p><code>j<sub>9</sub>: </code>vertical edge in line elimination.</p>
+<p><code><b>sideMat: </b></code>material of the closing faces.</p>
+<p><code><b>mati: </b></code>material of the face generated from the i-th edge.</p>
 <p><a id="REVOLVE3_gdlcommand"></a></p>
 <h2 id="revolve3">REVOLVE{3}</h2>
 <pre><code>REVOLVE{3} n, alphaOffset, alpha, betaOffset, beta, mask, sideMat,
@@ -10967,8 +10967,8 @@ During the revolution the path of each point of the base polyline is a circular 
 With REVOLVE{3} two snap location can be defined where polyline exactly fits the circle.
 With REVOLVE{2} this two snap locations are at the beginning and the end of the revolution.
 With REVOLVE{3} the end points are not necessarily on the circle but simply cut at end planes.</p>
-<p><code>betaOffset:</code>Angle defining the first snap location. The defined angle need not be in the range of revolution.</p>
-<p><code>beta:</code>Angle defining the second snap location relative to the first snap location. May be negative. The defined angle need not be in the range of revolution.</p>
+<p><code><b>betaOffset: </b></code>Angle defining the first snap location. The defined angle need not be in the range of revolution.</p>
+<p><code><b>beta: </b></code>Angle defining the second snap location relative to the first snap location. May be negative. The defined angle need not be in the range of revolution.</p>
 <p><strong>Example:</strong></p>
 <table><colgroup><col/><col/></colgroup><tbody><tr><td>
 <p>revolve{2} snap positions at ends</p>
@@ -11023,18 +11023,18 @@ revolve{2} 4,
         x1, y1, s1, mat1, ..., xn, yn, sn, matn
 </code></pre>
 <p>REVOLVE{4} is an extension of the REVOLVE{3} command with the possibility of hiding all edges.</p>
-<p><code>mask:</code>
+<p><code><b>mask: </b></code>
 controls the existence of the bottom, top and (in the case of alpha &lt; 360°) side polygons.</p>
-<p><code>mask = 4*j&lt;sub&gt;3&lt;/sub&gt; + 8*j&lt;sub&gt;4&lt;/sub&gt; + 16*j&lt;sub&gt;5&lt;/sub&gt; + 32*j&lt;sub&gt;6&lt;/sub&gt; + 64*j&lt;sub&gt;7&lt;/sub&gt; + 128*j&lt;sub&gt;8&lt;/sub&gt; + 256*j&lt;sub&gt;9&lt;/sub&gt; + 512*j&lt;sub&gt;10&lt;/sub&gt; + 1024*j&lt;sub&gt;11&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;3&lt;/sub&gt;:</code>base closing side (in profile plane) is present,</p>
-<p><code>j&lt;sub&gt;4&lt;/sub&gt;:</code>end closing side (in revolved plane) is present,</p>
-<p><code>j&lt;sub&gt;5&lt;/sub&gt;:</code>base edges (in profile plane) are visible,</p>
-<p><code>j&lt;sub&gt;6&lt;/sub&gt;:</code>end edges (in revolved plane) are visible,</p>
-<p><code>j&lt;sub&gt;7&lt;/sub&gt;:</code>cross-section edges are visible, surface is articulated,</p>
-<p><code>j&lt;sub&gt;8&lt;/sub&gt;:</code>horizontal edge in line elimination,</p>
-<p><code>j&lt;sub&gt;9&lt;/sub&gt;:</code>vertical edge in line elimination,</p>
-<p><code>j&lt;sub&gt;10&lt;/sub&gt;:</code>hide all edges of revolve,</p>
-<p><code>j&lt;sub&gt;11&lt;/sub&gt;:</code>side edge and surface is smooth in curved sections of the profile. Compatibility: introduced in Archicad 21.</p>
+<p><code>mask = 4&#42;j<sub>3</sub> + 8&#42;j<sub>4</sub> + 16&#42;j<sub>5</sub> + 32&#42;j<sub>6</sub> + 64&#42;j<sub>7</sub> + 128&#42;j<sub>8</sub> + 256&#42;j<sub>9</sub> + 512&#42;j<sub>10</sub> + 1024&#42;j<sub>11</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>3</sub>: </code>base closing side (in profile plane) is present,</p>
+<p><code>j<sub>4</sub>: </code>end closing side (in revolved plane) is present,</p>
+<p><code>j<sub>5</sub>: </code>base edges (in profile plane) are visible,</p>
+<p><code>j<sub>6</sub>: </code>end edges (in revolved plane) are visible,</p>
+<p><code>j<sub>7</sub>: </code>cross-section edges are visible, surface is articulated,</p>
+<p><code>j<sub>8</sub>: </code>horizontal edge in line elimination,</p>
+<p><code>j<sub>9</sub>: </code>vertical edge in line elimination,</p>
+<p><code>j<sub>10</sub>: </code>hide all edges of revolve,</p>
+<p><code>j<sub>11</sub>: </code>side edge and surface is smooth in curved sections of the profile. Compatibility: introduced in Archicad 21.</p>
 <p><a id="REVOLVE5_gdlcommand"></a></p>
 <h2 id="revolve5">REVOLVE{5}</h2>
 <pre><code>REVOLVE{5}n, alphaOffset, alpha, betaOffset, beta, mask, sideMat,
@@ -11063,20 +11063,20 @@ overlap.</p>
 <p>The second version, RULED{2}, checks the direction (clockwise or counterclockwise) in which the points of both the top polygon and
 base polygon were defined, and reverses the direction if necessary.
 (The original RULED command takes only the base polygon into account, which can lead to errors.)</p>
-<p><code>n:</code>number of polyline nodes in each curve.</p>
-<p><code>ui, vi:</code>coordinates of the planar curve nodes.</p>
-<p><code>xi, yi, zi:</code>coordinates of the space curve nodes.</p>
-<p><code>mask:</code>
+<p><code><b>n: </b></code>number of polyline nodes in each curve.</p>
+<p><code><b>ui, vi: </b></code>coordinates of the planar curve nodes.</p>
+<p><code><b>xi, yi, zi: </b></code>coordinates of the space curve nodes.</p>
+<p><code><b>mask: </b></code>
 controls the existence of the bottom, top and side polygon and the visibility of the edges on the generator polylines.
 The side polygon connects the first and last nodes of the curves, if any of them are not closed.</p>
-<p><code>mask = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt; + 4*j&lt;sub&gt;3&lt;/sub&gt; + 16*j&lt;sub&gt;5&lt;/sub&gt; + 32*j&lt;sub&gt;6&lt;/sub&gt; + 64*j&lt;sub&gt;7&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>base surface is present,</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>top surface is present (not effective if the top surface is not planar),</p>
-<p><code>j&lt;sub&gt;3&lt;/sub&gt;:</code>side surface is present (a planar quadrangle or two triangles),</p>
-<p><code>j&lt;sub&gt;5&lt;/sub&gt;:</code>edges on the planar curve are visible,</p>
-<p><code>j&lt;sub&gt;6&lt;/sub&gt;:</code>edges on the space curve are visible,</p>
-<p><code>j&lt;sub&gt;7&lt;/sub&gt;:</code>edges on the surface are visible, surface is not smooth.</p>
-<p><code>si:</code>status of the lateral edges.</p>
+<p><code>mask = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 16&#42;j<sub>5</sub> + 32&#42;j<sub>6</sub> + 64&#42;j<sub>7</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>1</sub>: </code>base surface is present,</p>
+<p><code>j<sub>2</sub>: </code>top surface is present (not effective if the top surface is not planar),</p>
+<p><code>j<sub>3</sub>: </code>side surface is present (a planar quadrangle or two triangles),</p>
+<p><code>j<sub>5</sub>: </code>edges on the planar curve are visible,</p>
+<p><code>j<sub>6</sub>: </code>edges on the space curve are visible,</p>
+<p><code>j<sub>7</sub>: </code>edges on the surface are visible, surface is not smooth.</p>
+<p><code><b>si: </b></code>status of the lateral edges.</p>
 <p><code>0:</code>lateral edges starting from the node are all visible,</p>
 <p><code>1:</code>lateral edges starting from the node are used for showing the contour.</p>
 <pre><code>n &gt; 1
@@ -11139,20 +11139,20 @@ It generates a sequence of doubly ruled surfaces, like RULED, but with less rest
 <li>each may contain identical vertices, even multiple consecutive ones resulting in fan-shaped surface</li>
 <li>if a profile polyline is closed and coplanar, closing polygon can be generated</li>
 </ul>
-<p><code>n:</code>number of polyline nodes in each curve.</p>
-<p><code>x1i, y1i, z1i:</code>3D positions of vertices on first profile polyline.</p>
-<p><code>x2i, y2i, z2i:</code>3D positions of vertices on second profile polyline.</p>
-<p><code>mask:</code>
+<p><code><b>n: </b></code>number of polyline nodes in each curve.</p>
+<p><code><b>x1i, y1i, z1i: </b></code>3D positions of vertices on first profile polyline.</p>
+<p><code><b>x2i, y2i, z2i: </b></code>3D positions of vertices on second profile polyline.</p>
+<p><code><b>mask: </b></code>
 controls the existence of the bottom, top and side polygon and the visibility of the edges on the generator polylines.
 The side polygon connects the first and last nodes of the curves, if any of them are not closed.</p>
-<p><code>mask = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt; + 4*j&lt;sub&gt;3&lt;/sub&gt; + 16*j&lt;sub&gt;5&lt;/sub&gt; + 32*j&lt;sub&gt;6&lt;/sub&gt; + 64*j&lt;sub&gt;7&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>base surface is present (not effective if the first polyline is not coplanar and j3 is not set),</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>top surface is present (not effective if the second polyline is not coplanar and j3 is not set),</p>
-<p><code>j&lt;sub&gt;3&lt;/sub&gt;:</code>closing side surface is present (surface on additional segments between the last and first nodes),</p>
-<p><code>j&lt;sub&gt;5&lt;/sub&gt;:</code>edges on the first profile polyline are visible,</p>
-<p><code>j&lt;sub&gt;6&lt;/sub&gt;:</code>edges on the second profile polyline are visible,</p>
-<p><code>j&lt;sub&gt;7&lt;/sub&gt;:</code>edges on the surface are visible, surface is not smooth.</p>
-<p><code>si:</code>status of the generatrices (lateral edges between one node on first profile polyline and corresponding node on second polyline).</p>
+<p><code>mask = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 16&#42;j<sub>5</sub> + 32&#42;j<sub>6</sub> + 64&#42;j<sub>7</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>1</sub>: </code>base surface is present (not effective if the first polyline is not coplanar and j3 is not set),</p>
+<p><code>j<sub>2</sub>: </code>top surface is present (not effective if the second polyline is not coplanar and j3 is not set),</p>
+<p><code>j<sub>3</sub>: </code>closing side surface is present (surface on additional segments between the last and first nodes),</p>
+<p><code>j<sub>5</sub>: </code>edges on the first profile polyline are visible,</p>
+<p><code>j<sub>6</sub>: </code>edges on the second profile polyline are visible,</p>
+<p><code>j<sub>7</sub>: </code>edges on the surface are visible, surface is not smooth.</p>
+<p><code><b>si: </b></code>status of the generatrices (lateral edges between one node on first profile polyline and corresponding node on second polyline).</p>
 <p><code>0:</code>generatrix is visible,</p>
 <p><code>1:</code>generatrix is used for showing the contour,</p>
 <p><code>2:</code>generatrix visible and defines a break in rendering.</p>
@@ -11179,12 +11179,12 @@ The side polygon connects the first and last nodes of the curves, if any of them
 <p>Compatibility: introduced in Archicad 23.</p>
 <p>RULEDSEGMENTED{2} is an extension of <a href="#RULEDSEGMENTED_gdlcommand">the RULEDSEGMENTED command</a> with the possibility of controlling the surface attributes of the generated surfaces in segment detail and applying custom texture projection.</p>
 <p>Additional parameters:</p>
-<p><code>top_material:</code>surface attribute index of the base surface (if the first polyline is coplanar and j1+j3 are set).</p>
-<p><code>bottom_material:</code>surface attribute index of the top surface (if the second polyline is coplanar and j2+j3 are set).</p>
-<p><code>textureMode:</code>texture projection mode</p>
+<p><code><b>top&#95;material: </b></code>surface attribute index of the base surface (if the first polyline is coplanar and j1+j3 are set).</p>
+<p><code><b>bottom&#95;material: </b></code>surface attribute index of the top surface (if the second polyline is coplanar and j2+j3 are set).</p>
+<p><code><b>textureMode: </b></code>texture projection mode</p>
 <p><code>0:</code>automatic, optimized for curved surfaces, the same as with <a href="#RULEDSEGMENTED_gdlcommand">the RULEDSEGMENTED command</a>.</p>
 <p><code>1:</code>custom, defined by <a href="../primitive-elements/#COOR_gdlcommand">the COOR command</a>.</p>
-<p><code>mati:</code>surface attribute index of generated surface segment i.</p>
+<p><code><b>mati: </b></code>surface attribute index of generated surface segment i.</p>
 <p><strong>Example:</strong></p>
 <pre><code>_topMatIndex = 22
 _bottomMatIndex = 34
@@ -11213,22 +11213,22 @@ RULEDSEGMENTED{2} _topMatIndex, _bottomMatIndex,
 If this condition is not met, it is moved along the z axis to start on the x-y plane.</p>
 <p>The cross-section at point (xi, yi, zi) is perpendicular to the space curve segment between points (xi-1, yi-1, zi-1) and (xi, yi, zi).</p>
 <p>SWEEP can be used to model the spout of a teapot and other complex shapes.</p>
-<p><code>n:</code>number of polyline nodes.</p>
-<p><code>m:</code>number of path nodes.</p>
-<p><code>alpha:</code>incremental polyline rotation on its own plane, from one path node to the next one.</p>
-<p><code>scale:</code>incremental polyline scale factor, from one path node to the next one.</p>
-<p><code>ui, vi:</code>coordinates of the base polyline nodes.</p>
-<p><code>xi, yi, zi:</code>coordinates of the path curve nodes.</p>
-<p><code>mask:</code>controls the existence of the bottom and top polygons’ surfaces and edges.</p>
-<p><code>mask = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt; + 4*j&lt;sub&gt;3&lt;/sub&gt; + 16*j&lt;sub&gt;5&lt;/sub&gt; + 32*j&lt;sub&gt;6&lt;/sub&gt; + 64*j&lt;sub&gt;7&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>base surface is present,</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>top surface is present,</p>
-<p><code>j&lt;sub&gt;3&lt;/sub&gt;:</code>side surface is present,</p>
-<p><code>j&lt;sub&gt;5&lt;/sub&gt;:</code>base edges are visible,</p>
-<p><code>j&lt;sub&gt;6&lt;/sub&gt;:</code>top edges are visible,</p>
-<p><code>j&lt;sub&gt;7&lt;/sub&gt;:</code>cross-section edges are visible, surface is articulated.</p>
+<p><code><b>n: </b></code>number of polyline nodes.</p>
+<p><code><b>m: </b></code>number of path nodes.</p>
+<p><code><b>alpha: </b></code>incremental polyline rotation on its own plane, from one path node to the next one.</p>
+<p><code><b>scale: </b></code>incremental polyline scale factor, from one path node to the next one.</p>
+<p><code><b>ui, vi: </b></code>coordinates of the base polyline nodes.</p>
+<p><code><b>xi, yi, zi: </b></code>coordinates of the path curve nodes.</p>
+<p><code><b>mask: </b></code>controls the existence of the bottom and top polygons’ surfaces and edges.</p>
+<p><code>mask = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 16&#42;j<sub>5</sub> + 32&#42;j<sub>6</sub> + 64&#42;j<sub>7</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>1</sub>: </code>base surface is present,</p>
+<p><code>j<sub>2</sub>: </code>top surface is present,</p>
+<p><code>j<sub>3</sub>: </code>side surface is present,</p>
+<p><code>j<sub>5</sub>: </code>base edges are visible,</p>
+<p><code>j<sub>6</sub>: </code>top edges are visible,</p>
+<p><code>j<sub>7</sub>: </code>cross-section edges are visible, surface is articulated.</p>
 <p><img alt="" src="../../../assets/gdl-img/3Dshapes_sweep_mask.svg" /></p>
-<p><code>si:</code>status of the lateral edges.</p>
+<p><code><b>si: </b></code>status of the lateral edges.</p>
 <p><code>0:</code>lateral edges starting from the node are all visible,</p>
 <p><code>1:</code>lateral edges starting from the node are used for showing the contour.</p>
 <p>Additional status codes allow you to create segments and arcs in the planar polyline using special constraints.</p>
@@ -11274,32 +11274,32 @@ z1 &lt; z2
 <p>Surface generated by a polyline sweeping along a space curve path without distortion of the generating cross-section.
 The internal connection surfaces are rotatable in the U-W plane of the
 instantaneous U-V-W coordinate system.</p>
-<p><code>V axis:</code>approximates the tangent of the generator curve at the corresponding point.</p>
-<p><code>W axis:</code>perpendicular to the V axis and pointing upward with respect to the local z axis.</p>
-<p><code>U axis:</code>perpendicular to the V and W axes and forms with them a right-hand sided Cartesian coordinate system.</p>
+<p><code><b>V axis: </b></code>approximates the tangent of the generator curve at the corresponding point.</p>
+<p><code><b>W axis: </b></code>perpendicular to the V axis and pointing upward with respect to the local z axis.</p>
+<p><code><b>U axis: </b></code>perpendicular to the V and W axes and forms with them a right-hand sided Cartesian coordinate system.</p>
 <p>If the V axis is vertical, then the W direction is not correctly defined. The W axis in the previous path node is used for
 determining a horizontal direction.</p>
 <p>The cross-section polygon of the tube measured at the middle of the path segments is always equal to the base polygon (u1, w1, ..., un, wn).</p>
 <p>Section polygons in joints are situated in the bisector plane of the joint segments. The base polygon must be closed.</p>
-<p><code>n:</code>number of the polyline nodes.</p>
-<p><code>m:</code>number of the path nodes.</p>
-<p><code>ui, wi:</code>coordinates of the base polyline nodes.</p>
-<p><code>xi, yi, zi:</code>coordinates of the path curve nodes.</p>
-<p><code>anglei:</code>rotation angle of the cross-section.</p>
-<p><code>mask:</code>controls the existence of the bottom and top polygons’ surfaces and edges.</p>
-<p><code>mask = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt; + 16*j&lt;sub&gt;5&lt;/sub&gt; + 32*j&lt;sub&gt;6&lt;/sub&gt; + 64*j&lt;sub&gt;7&lt;/sub&gt; + 128*j&lt;sub&gt;8&lt;/sub&gt; + 512*j&lt;sub&gt;10&lt;/sub&gt; + 1024*j&lt;sub&gt;11&lt;/sub&gt; + 2048*j&lt;sub&gt;12&lt;/sub&gt; + 4096*j&lt;sub&gt;13&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>base surface is present,</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>end surface is present,</p>
-<p><code>j&lt;sub&gt;5&lt;/sub&gt;:</code>base edges (at x2, y2, z2) are visible,</p>
-<p><code>j&lt;sub&gt;6&lt;/sub&gt;:</code>end edges (at xm-1, ym-1, zm-1) are visible,</p>
-<p><code>j&lt;sub&gt;7&lt;/sub&gt;:</code>cross-section edges are visible, surface is articulated,</p>
-<p><code>j&lt;sub&gt;8&lt;/sub&gt;:</code>cross-section edges are sharp, the surface smoothing will stop here in OpenGL and rendering,</p>
-<p><code>j&lt;sub&gt;10&lt;/sub&gt;:</code>base edges participate in line elimination (Compatibility: introduced in Archicad 23.),</p>
-<p><code>j&lt;sub&gt;11&lt;/sub&gt;:</code>end edges participate in line elimination (Compatibility: introduced in Archicad 23.),</p>
-<p><code>j&lt;sub&gt;12&lt;/sub&gt;:</code>longitudinal edges (which connect cross sections) participate in line elimination (Compatibility: introduced in Archicad 23.),</p>
-<p><code>j&lt;sub&gt;13&lt;/sub&gt;:</code>edges of cross sections participate in line elimination (Compatibility: introduced in Archicad 23.).</p>
+<p><code><b>n: </b></code>number of the polyline nodes.</p>
+<p><code><b>m: </b></code>number of the path nodes.</p>
+<p><code><b>ui, wi: </b></code>coordinates of the base polyline nodes.</p>
+<p><code><b>xi, yi, zi: </b></code>coordinates of the path curve nodes.</p>
+<p><code><b>anglei: </b></code>rotation angle of the cross-section.</p>
+<p><code><b>mask: </b></code>controls the existence of the bottom and top polygons’ surfaces and edges.</p>
+<p><code>mask = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 16&#42;j<sub>5</sub> + 32&#42;j<sub>6</sub> + 64&#42;j<sub>7</sub> + 128&#42;j<sub>8</sub> + 512&#42;j<sub>10</sub> + 1024&#42;j<sub>11</sub> + 2048&#42;j<sub>12</sub> + 4096&#42;j<sub>13</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>1</sub>: </code>base surface is present,</p>
+<p><code>j<sub>2</sub>: </code>end surface is present,</p>
+<p><code>j<sub>5</sub>: </code>base edges (at x2, y2, z2) are visible,</p>
+<p><code>j<sub>6</sub>: </code>end edges (at xm-1, ym-1, zm-1) are visible,</p>
+<p><code>j<sub>7</sub>: </code>cross-section edges are visible, surface is articulated,</p>
+<p><code>j<sub>8</sub>: </code>cross-section edges are sharp, the surface smoothing will stop here in OpenGL and rendering,</p>
+<p><code>j<sub>10</sub>: </code>base edges participate in line elimination (Compatibility: introduced in Archicad 23.),</p>
+<p><code>j<sub>11</sub>: </code>end edges participate in line elimination (Compatibility: introduced in Archicad 23.),</p>
+<p><code>j<sub>12</sub>: </code>longitudinal edges (which connect cross sections) participate in line elimination (Compatibility: introduced in Archicad 23.),</p>
+<p><code>j<sub>13</sub>: </code>edges of cross sections participate in line elimination (Compatibility: introduced in Archicad 23.).</p>
 <p><img alt="" src="../../../assets/gdl-img/3Dshapes_tube_mask.svg" /></p>
-<p><code>si:</code>status of the lateral edges.</p>
+<p><code><b>si: </b></code>status of the lateral edges.</p>
 <p><code>0:</code>lateral edges starting from the node are all visible,</p>
 <p><code>1:</code>lateral edges starting from the node are used for showing the contour.</p>
 <p><code>2:</code>
@@ -11410,27 +11410,27 @@ Extended version of <a href="#TUBE_gdlcommand">the TUBE command</a>:</p>
 <li>individual surfaces attribute for top, bottom polygons and cut areas</li>
 <li>individual surface attribute for side polygons belonging to the same base polygon edge</li>
 </ul>
-<p><code>V axis, W axis, U axis:</code>same meaning as in <a href="#TUBE_gdlcommand">the TUBE command</a>.</p>
-<p><code>top_material:</code>surface of the closing polygon.</p>
-<p><code>bottom_material:</code>surface of the starting polygon.</p>
-<p><code>cut_material:</code>surface of the cut areas.</p>
-<p><code>n, m, ui, wi:</code>same meaning as in <a href="#TUBE_gdlcommand">the TUBE command</a>.</p>
-<p><code>xi, yi, zi, anglei:</code>same meaning as in <a href="#TUBE_gdlcommand">the TUBE command</a>. Path can not contain arcs (segmentation is manual).</p>
-<p><code>mask:</code>controls the existence of the bottom and top polygons’ surfaces and edges.</p>
-<p><code>mask = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt; + 16*j&lt;sub&gt;5&lt;/sub&gt; + 32*j&lt;sub&gt;6&lt;/sub&gt; + 256*j&lt;sub&gt;9&lt;/sub&gt; + 512*j&lt;sub&gt;10&lt;/sub&gt; + 1024*j&lt;sub&gt;11&lt;/sub&gt; + 2048*j&lt;sub&gt;12&lt;/sub&gt; + 4096*j&lt;sub&gt;13&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>base surface is present,</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>end surface is present,</p>
-<p><code>j&lt;sub&gt;5&lt;/sub&gt;:</code>base edges (at x2, y2, z2) are visible,</p>
-<p><code>j&lt;sub&gt;6&lt;/sub&gt;:</code>end edges (at xm-1, ym-1, zm-1) are visible,</p>
-<p><code>j&lt;sub&gt;9&lt;/sub&gt;:</code>side edge and surface is smooth in curved sections of the profile,</p>
-<p><code>j&lt;sub&gt;10&lt;/sub&gt;:</code>base edges participate in line elimination (Compatibility: introduced in Archicad 23.),</p>
-<p><code>j&lt;sub&gt;11&lt;/sub&gt;:</code>end edges participate in line elimination (Compatibility: introduced in Archicad 23.),</p>
-<p><code>j&lt;sub&gt;12&lt;/sub&gt;:</code>longitudinal edges (which connect cross sections) participate in line elimination (Compatibility: introduced in Archicad 23.),</p>
-<p><code>j&lt;sub&gt;13&lt;/sub&gt;:</code>edges of cross sections participate in line elimination (Compatibility: introduced in Archicad 23.).</p>
-<p><code>si:</code>status of the lateral edges.</p>
+<p><code><b>V axis, W axis, U axis: </b></code>same meaning as in <a href="#TUBE_gdlcommand">the TUBE command</a>.</p>
+<p><code><b>top&#95;material: </b></code>surface of the closing polygon.</p>
+<p><code><b>bottom&#95;material: </b></code>surface of the starting polygon.</p>
+<p><code><b>cut&#95;material: </b></code>surface of the cut areas.</p>
+<p><code><b>n, m, ui, wi: </b></code>same meaning as in <a href="#TUBE_gdlcommand">the TUBE command</a>.</p>
+<p><code><b>xi, yi, zi, anglei: </b></code>same meaning as in <a href="#TUBE_gdlcommand">the TUBE command</a>. Path can not contain arcs (segmentation is manual).</p>
+<p><code><b>mask: </b></code>controls the existence of the bottom and top polygons’ surfaces and edges.</p>
+<p><code>mask = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 16&#42;j<sub>5</sub> + 32&#42;j<sub>6</sub> + 256&#42;j<sub>9</sub> + 512&#42;j<sub>10</sub> + 1024&#42;j<sub>11</sub> + 2048&#42;j<sub>12</sub> + 4096&#42;j<sub>13</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>1</sub>: </code>base surface is present,</p>
+<p><code>j<sub>2</sub>: </code>end surface is present,</p>
+<p><code>j<sub>5</sub>: </code>base edges (at x2, y2, z2) are visible,</p>
+<p><code>j<sub>6</sub>: </code>end edges (at xm-1, ym-1, zm-1) are visible,</p>
+<p><code>j<sub>9</sub>: </code>side edge and surface is smooth in curved sections of the profile,</p>
+<p><code>j<sub>10</sub>: </code>base edges participate in line elimination (Compatibility: introduced in Archicad 23.),</p>
+<p><code>j<sub>11</sub>: </code>end edges participate in line elimination (Compatibility: introduced in Archicad 23.),</p>
+<p><code>j<sub>12</sub>: </code>longitudinal edges (which connect cross sections) participate in line elimination (Compatibility: introduced in Archicad 23.),</p>
+<p><code>j<sub>13</sub>: </code>edges of cross sections participate in line elimination (Compatibility: introduced in Archicad 23.).</p>
+<p><code><b>si: </b></code>status of the lateral edges.</p>
 <p><code>-1:</code>indicates the last node of a hole within the base polygon (duplicated first node of the hole), or the closing node of the outside polygon in case of a base polygon containing holes. The matn parameter is ignored in these duplicated nodes with status -1,</p>
 <p><code>0, 1, 2:</code>same meaning as in <a href="#TUBE_gdlcommand">the TUBE command</a>.</p>
-<p><code>mati:</code>individual surface of the side polygons belonging to the edge starting from ui, wi node of the base polygon.</p>
+<p><code><b>mati: </b></code>individual surface of the side polygons belonging to the edge starting from ui, wi node of the base polygon.</p>
 <p>Additional status codes allow you to create segments and arcs in the planar polyline using special constraints. Such polygon edges are automatically segmented during processing.</p>
 <p><strong>Example:</strong></p>
 <pre><code>matEnds1 = 12
@@ -11511,13 +11511,13 @@ The base polygon can be opened: in this case the section polygons will be genera
         x41, y41, z41, ..., x4m, y4m, z4m
 </code></pre>
 <p>A Coons patch generated from four boundary curves.</p>
-<p><code>mask:</code></p>
-<p><code>mask = 4*j&lt;sub&gt;3&lt;/sub&gt; + 8*j&lt;sub&gt;4&lt;/sub&gt; + 16*j&lt;sub&gt;5&lt;/sub&gt; + 32*j&lt;sub&gt;6&lt;/sub&gt; + 64*j&lt;sub&gt;7&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;3&lt;/sub&gt;:</code>edges of the 1st boundary (x1, y1, z1) are visible (effective only if j7 is set),</p>
-<p><code>j&lt;sub&gt;4&lt;/sub&gt;:</code>edges of the 2nd boundary (x2, y2, z2) are visible (effective only if j7 is set),</p>
-<p><code>j&lt;sub&gt;5&lt;/sub&gt;:</code>edges of the 3rd boundary (x3, y3, z3) are visible (effective only if j7 is set),</p>
-<p><code>j&lt;sub&gt;6&lt;/sub&gt;:</code>edges of the 4th boundary (x4, y4, z4) are visible (effective only if j7 is set),</p>
-<p><code>j&lt;sub&gt;7&lt;/sub&gt;:</code>edges on surface are visible, surface is not smooth.</p>
+<p><code><b>mask: </b></code></p>
+<p><code>mask = 4&#42;j<sub>3</sub> + 8&#42;j<sub>4</sub> + 16&#42;j<sub>5</sub> + 32&#42;j<sub>6</sub> + 64&#42;j<sub>7</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>3</sub>: </code>edges of the 1st boundary (x1, y1, z1) are visible (effective only if j7 is set),</p>
+<p><code>j<sub>4</sub>: </code>edges of the 2nd boundary (x2, y2, z2) are visible (effective only if j7 is set),</p>
+<p><code>j<sub>5</sub>: </code>edges of the 3rd boundary (x3, y3, z3) are visible (effective only if j7 is set),</p>
+<p><code>j<sub>6</sub>: </code>edges of the 4th boundary (x4, y4, z4) are visible (effective only if j7 is set),</p>
+<p><code>j<sub>7</sub>: </code>edges on surface are visible, surface is not smooth.</p>
 <p>In case the edges on the surface are invisible (bit j7 is set to zero),
 all boundary edges become visible, with the bits j3-j6 becoming ineffective.
 To define boundary edge visibility independent of surface edge visibility, use <a href="#COONS2_gdlcommand">the COONS{2} command</a>.</p>
@@ -11606,13 +11606,13 @@ To define boundary edge visibility independent of surface edge visibility, use <
         x41, y41, z41, ..., x4m, y4m, z4m
 </code></pre>
 <p>COONS{2} is an extension of the <a href="#COONS_gdlcommand">the COONS command</a> with the possibility of setting the visibility of surface and boundary edges independently.</p>
-<p><code>mask:</code></p>
-<p><code>mask = 4*j&lt;sub&gt;3&lt;/sub&gt; + 8*j&lt;sub&gt;4&lt;/sub&gt; + 16*j&lt;sub&gt;5&lt;/sub&gt; + 32*j&lt;sub&gt;6&lt;/sub&gt; + 64*j&lt;sub&gt;7&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;3&lt;/sub&gt;:</code>edges of the 1st boundary (x1, y1, z1) are visible,</p>
-<p><code>j&lt;sub&gt;4&lt;/sub&gt;:</code>edges of the 2nd boundary (x2, y2, z2) are visible,</p>
-<p><code>j&lt;sub&gt;5&lt;/sub&gt;:</code>edges of the 3rd boundary (x3, y3, z3) are visible,</p>
-<p><code>j&lt;sub&gt;6&lt;/sub&gt;:</code>edges of the 4th boundary (x4, y4, z4) are visible,</p>
-<p><code>j&lt;sub&gt;7&lt;/sub&gt;:</code>edges on surface are visible, surface is not smooth.</p>
+<p><code><b>mask: </b></code></p>
+<p><code>mask = 4&#42;j<sub>3</sub> + 8&#42;j<sub>4</sub> + 16&#42;j<sub>5</sub> + 32&#42;j<sub>6</sub> + 64&#42;j<sub>7</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>3</sub>: </code>edges of the 1st boundary (x1, y1, z1) are visible,</p>
+<p><code>j<sub>4</sub>: </code>edges of the 2nd boundary (x2, y2, z2) are visible,</p>
+<p><code>j<sub>5</sub>: </code>edges of the 3rd boundary (x3, y3, z3) are visible,</p>
+<p><code>j<sub>6</sub>: </code>edges of the 4th boundary (x4, y4, z4) are visible,</p>
+<p><code>j<sub>7</sub>: </code>edges on surface are visible, surface is not smooth.</p>
 <p><a id="MASS_gdlcommand"></a></p>
 <h2 id="mass">MASS</h2>
 <pre><code>MASS top_material, bottom_material, side_material,
@@ -11625,21 +11625,21 @@ To define boundary edge visibility independent of surface edge visibility, use <
         xn+m, yn+m, zn+m, sn+m
 </code></pre>
 <p>The equivalent of the shape generated by the Mesh tool in Archicad.</p>
-<p><code>top_material, bottom_material, side_material:</code>name/index of the top, bottom and side materials.</p>
-<p><code>n:</code>the number of nodes in the mass polygon.</p>
-<p><code>m:</code>the number of nodes on the ridges.</p>
-<p><code>h:</code>the height of the skirt (can be negative).</p>
-<p><code>xi, yi, zi:</code>the coordinates of the nodes.</p>
-<p><code>mask:</code></p>
-<p><code>mask = j&lt;sub&gt;1&lt;/sub&gt; + 4*j&lt;sub&gt;3&lt;/sub&gt; + 16*j&lt;sub&gt;5&lt;/sub&gt; + 32*j&lt;sub&gt;6&lt;/sub&gt; + 64*j&lt;sub&gt;7&lt;/sub&gt; + 128*j&lt;sub&gt;8&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>base surface is present,</p>
-<p><code>j&lt;sub&gt;3&lt;/sub&gt;:</code>side surfaces are present,</p>
-<p><code>j&lt;sub&gt;5&lt;/sub&gt;:</code>base and side edges are visible,</p>
-<p><code>j&lt;sub&gt;6&lt;/sub&gt;:</code>triangulation edges are visible,</p>
-<p><code>j&lt;sub&gt;7&lt;/sub&gt;:</code>triangulation edges are visible, top surface is not smooth,</p>
-<p><code>j&lt;sub&gt;8&lt;/sub&gt;:</code>all ridges will be sharp, but the surface is smooth.</p>
+<p><code><b>top&#95;material, bottom&#95;material, side&#95;material: </b></code>name/index of the top, bottom and side materials.</p>
+<p><code><b>n: </b></code>the number of nodes in the mass polygon.</p>
+<p><code><b>m: </b></code>the number of nodes on the ridges.</p>
+<p><code><b>h: </b></code>the height of the skirt (can be negative).</p>
+<p><code><b>xi, yi, zi: </b></code>the coordinates of the nodes.</p>
+<p><code><b>mask: </b></code></p>
+<p><code>mask = j<sub>1</sub> + 4&#42;j<sub>3</sub> + 16&#42;j<sub>5</sub> + 32&#42;j<sub>6</sub> + 64&#42;j<sub>7</sub> + 128&#42;j<sub>8</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>1</sub>: </code>base surface is present,</p>
+<p><code>j<sub>3</sub>: </code>side surfaces are present,</p>
+<p><code>j<sub>5</sub>: </code>base and side edges are visible,</p>
+<p><code>j<sub>6</sub>: </code>triangulation edges are visible,</p>
+<p><code>j<sub>7</sub>: </code>triangulation edges are visible, top surface is not smooth,</p>
+<p><code>j<sub>8</sub>: </code>all ridges will be sharp, but the surface is smooth.</p>
 <p><img alt="" src="../../../assets/gdl-img/3Dshapes_masking.svg" /></p>
-<p><code>si:</code>similar to <a href="../basic-shapes/#PRISM__gdlcommand">the PRISM_ command</a>.
+<p><code><b>si: </b></code>similar to <a href="../basic-shapes/#PRISM__gdlcommand">the PRISM_ command</a>.
 Additional status codes allow you to create segments and arcs in the planar polyline using special constraints.</p>
 <p>See <a href="../additional-status-codes/">the section called “Additional Status Codes”</a> for details.</p>
 <pre><code>n &gt;= 3, m &gt;= 0
@@ -11691,16 +11691,16 @@ Additional status codes allow you to create segments and arcs in the planar poly
           xn+m, yn+m, zn+m, sn+m
 </code></pre>
 <p>Extension of <a href="#MASS_gdlcommand">the MASS command</a> with an additional mask bit and the possibility of hiding all top edges of the mass.</p>
-<p><code>mask:</code></p>
-<p><code>mask = j&lt;sub&gt;1&lt;/sub&gt; + 4*j&lt;sub&gt;3&lt;/sub&gt; + 16*j&lt;sub&gt;5&lt;/sub&gt; + 32*j&lt;sub&gt;6&lt;/sub&gt; + 64*j&lt;sub&gt;7&lt;/sub&gt; + 128*j&lt;sub&gt;8&lt;/sub&gt; + 256*j&lt;sub&gt;9&lt;/sub&gt; + 512*j&lt;sub&gt;10&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>base surface is present,</p>
-<p><code>j&lt;sub&gt;3&lt;/sub&gt;:</code>side surfaces are present,</p>
-<p><code>j&lt;sub&gt;5&lt;/sub&gt;:</code>base and side edges are visible,</p>
-<p><code>j&lt;sub&gt;6&lt;/sub&gt;:</code>top edges are visible,</p>
-<p><code>j&lt;sub&gt;7&lt;/sub&gt;:</code>top edges are visible, top surface is not smooth,</p>
-<p><code>j&lt;sub&gt;8&lt;/sub&gt;:</code>all ridges will be sharp, but the surface is smooth.</p>
-<p><code>j&lt;sub&gt;9&lt;/sub&gt;:</code>edges participate in line elimination.</p>
-<p><code>j&lt;sub&gt;10&lt;/sub&gt;:</code>all top edges will be hidden.</p>
+<p><code><b>mask: </b></code></p>
+<p><code>mask = j<sub>1</sub> + 4&#42;j<sub>3</sub> + 16&#42;j<sub>5</sub> + 32&#42;j<sub>6</sub> + 64&#42;j<sub>7</sub> + 128&#42;j<sub>8</sub> + 256&#42;j<sub>9</sub> + 512&#42;j<sub>10</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>1</sub>: </code>base surface is present,</p>
+<p><code>j<sub>3</sub>: </code>side surfaces are present,</p>
+<p><code>j<sub>5</sub>: </code>base and side edges are visible,</p>
+<p><code>j<sub>6</sub>: </code>top edges are visible,</p>
+<p><code>j<sub>7</sub>: </code>top edges are visible, top surface is not smooth,</p>
+<p><code>j<sub>8</sub>: </code>all ridges will be sharp, but the surface is smooth.</p>
+<p><code>j<sub>9</sub>: </code>edges participate in line elimination.</p>
+<p><code>j<sub>10</sub>: </code>all top edges will be hidden.</p>
 <p><strong>Example:</strong></p>
 <table><colgroup><col/><col/></colgroup><tbody><tr><td>
 <pre>PEN 1
@@ -11743,46 +11743,46 @@ most importantly the roof angles and two polygons: a pivot polygon and a contour
 It ascends until it either reaches the height of the next level or until it is eliminated by its sides encountering one another.
 It also descends downwards, until it reaches the contour polygon, which cuts off parts of the roof outside of it.
 The contour polygon can also be used to cut holes in the roof.</p>
-<p><code>defaultMat:</code>
+<p><code><b>defaultMat: </b></code>
 the numeric index of the "inner" material of the roof.
 This material becomes visible at gables and at cut surfaces, e.g., if the roof is cut by a plane.</p>
-<p><code>k:</code>the number of levels.</p>
-<p><code>m:</code>the number of pivot polygon vertices.</p>
-<p><code>n:</code>the number of contour polygon vertices.</p>
-<p><code>offset:</code>an offset for the thickness of the roof.</p>
-<p><code>thickness:</code>the thickness of the roof.</p>
-<p><code>applyContourInsidePivot:</code>
+<p><code><b>k: </b></code>the number of levels.</p>
+<p><code><b>m: </b></code>the number of pivot polygon vertices.</p>
+<p><code><b>n: </b></code>the number of contour polygon vertices.</p>
+<p><code><b>offset: </b></code>an offset for the thickness of the roof.</p>
+<p><code><b>thickness: </b></code>the thickness of the roof.</p>
+<p><code><b>applyContourInsidePivot: </b></code>
 if set to 0, the outer contour polygon is only applied below the pivot polygon plane.
 If set to 1, the outer contour polygon is applied both above and below the pivot polygon plane.
 The 0 setting may be used to prevent the contour polygon from cutting off gables that lean outwards.</p>
-<p><code>z_i:</code>the Z coordinate of a level.</p>
-<p><code>pivotX_i, pivotY_i:</code>coordinates of the pivot polygon vertices.</p>
-<p><code>pivotMask_i:</code></p>
+<p><code><b>z&#95;i: </b></code>the Z coordinate of a level.</p>
+<p><code><b>pivotX&#95;i, pivotY&#95;i: </b></code>coordinates of the pivot polygon vertices.</p>
+<p><code><b>pivotMask&#95;i: </b></code></p>
 <p><code>0:</code>marks a normal vertex,</p>
 <p><code>-1:</code>
 marks the end of the current pivot subpolygon (outer contour or hole).
 Data for such a vertex must be a copy of the data for the first vertex of the subpolygon.
 A polygon must always be closed with a mask value of -1, even if there are no holes inside it.</p>
-<p><code>roofAngle_i:</code>angle of slant for a pivot edge on a given level. If the angle &gt;= 90, that part of the roof becomes a gable.</p>
-<p><code>gableOverhang_i:</code>
+<p><code><b>roofAngle&#95;i: </b></code>angle of slant for a pivot edge on a given level. If the angle &gt;= 90, that part of the roof becomes a gable.</p>
+<p><code><b>gableOverhang&#95;i: </b></code>
 at the sides of a gable, the roof can extend over a lower level of itself.
 The amount of this can be controlled by this parameter,
 which has effect only on gables (roofAngle &gt;= 90) that are at least on the second level of the roof.</p>
-<p><code>topMat_i, bottomMat_i:</code>the numeric index of the materials for the top and bottom of the roof.</p>
-<p><code>contourX_i, contourY_i:</code>coordinates of the contour polygon vertices.</p>
-<p><code>contourMask_i:</code></p>
+<p><code><b>topMat&#95;i, bottomMat&#95;i: </b></code>the numeric index of the materials for the top and bottom of the roof.</p>
+<p><code><b>contourX&#95;i, contourY&#95;i: </b></code>coordinates of the contour polygon vertices.</p>
+<p><code><b>contourMask&#95;i: </b></code></p>
 <p><code>0:</code>marks a normal vertex,</p>
 <p><code>-1:</code>
 marks the end of the current contour subpolygon (outer contour or hole).
 Data for such a vertex must be a copy of the data for the first vertex of the subpolygon.
 A polygon must always be closed with a mask value of -1, even if there are no holes inside it.</p>
-<p><code>edgeTrim_i:</code>specifies the way the edge is trimmed by the contour polygon. Possible values are:</p>
+<p><code><b>edgeTrim&#95;i: </b></code>specifies the way the edge is trimmed by the contour polygon. Possible values are:</p>
 <p><code>0:</code>Vertical,</p>
 <p><code>1:</code>Perpendicular to roof plane,</p>
 <p><code>2:</code>Horizontal,</p>
 <p><code>3:</code>Custom angle to roof plane.</p>
-<p><code>edgeAngle_i:</code>the custom angle of the edge to the roof plane. It has effect only if edgeTrim is set to 3 (custom angle to roof plane).</p>
-<p><code>edgeMat_i:</code>numeric index of the material at the edge the roof, where the contour cuts it</p>
+<p><code><b>edgeAngle&#95;i: </b></code>the custom angle of the edge to the roof plane. It has effect only if edgeTrim is set to 3 (custom angle to roof plane).</p>
+<p><code><b>edgeMat&#95;i: </b></code>numeric index of the material at the edge the roof, where the contour cuts it</p>
 <table><colgroup><col/></colgroup><tbody><tr><td>
 <div><img alt="" src="../../../assets/gdl-img/3Dshapes_polyroofMaterials.svg"/></div>
 </td></tr><tr><td>
@@ -11848,7 +11848,7 @@ A polygon must always be closed with a mask value of -1, even if there are no ho
 This parameter should be considered together with offset and thickness, when the generation of a slice of the roof is desirable.
 In this case the thickness and the offset should be set to the thickness of the slice and to the distance between the top planes of the slice
 and the complete roof respectively.</p>
-<p><code>totalThickness:</code>
+<p><code><b>totalThickness: </b></code>
 the total thickness of the roof.</p>
 <p><a id="POLYROOF3_gdlcommand"></a></p>
 <h2 id="polyroof3">POLYROOF{3}</h2>
@@ -11869,10 +11869,10 @@ the total thickness of the roof.</p>
           contourX_n, contourY_n, contourMask_n, edgeTrim_n, edgeAngle_n, edgeMat_n
 </code></pre>
 <p>POLYROOF{3} is an extension of <a href="#POLYROOF2_gdlcommand">the POLYROOF{2} command</a> with the possibility of controlling the global behavior of the generated roof.</p>
-<p><code>mask:</code>controls the global behavior of the generated roof.</p>
-<p><code>mask = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>edges participate in line elimination.</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>Make all edges invisible.</p>
+<p><code><b>mask: </b></code>controls the global behavior of the generated roof.</p>
+<p><code>mask = j<sub>1</sub> + 2&#42;j<sub>2</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>1</sub>: </code>edges participate in line elimination.</p>
+<p><code>j<sub>2</sub>: </code>Make all edges invisible.</p>
 <p><strong>Example:</strong></p>
 <table><colgroup><col/><col/></colgroup><tbody><tr><td>
 <pre>pen 1
@@ -11947,27 +11947,27 @@ also can be used next to materials defined in global material definitions.</p>
         x_n, y_n, s_n
 </code></pre>
 <p>Surface created by first extruding a polyline, then adding thickness to it.</p>
-<p><code>topMat, bottomMat, sideMat_1, sideMat_2, sideMat_3, sideMat_4:</code>Materials on the top, bottom and four sides of the object.</p>
-<p><code>defaultMat:</code>
+<p><code><b>topMat, bottomMat, sideMat&#95;1, sideMat&#95;2, sideMat&#95;3, sideMat&#95;4: </b></code>Materials on the top, bottom and four sides of the object.</p>
+<p><code><b>defaultMat: </b></code>
 the numeric index of the "inner" material of the object.
 This material becomes visible at cut surfaces, e.g., if the object is cut by a plane.</p>
-<p><code>n:</code>number of profile base polyline vertices.</p>
-<p><code>offset:</code>an offset for the thickness of the shell. Cannot be negative.</p>
-<p><code>thickness:</code>the thickness of the shell.</p>
-<p><code>flipped:</code></p>
+<p><code><b>n: </b></code>number of profile base polyline vertices.</p>
+<p><code><b>offset: </b></code>an offset for the thickness of the shell. Cannot be negative.</p>
+<p><code><b>thickness: </b></code>the thickness of the shell.</p>
+<p><code><b>flipped: </b></code></p>
 <p><code>1:</code>if the shell should be flipped,</p>
 <p><code>0:</code>otherwise.</p>
-<p><code>trimmingBody:</code></p>
+<p><code><b>trimmingBody: </b></code></p>
 <p><code>1:</code>if the shell is to be closed for trimming purposes,</p>
 <p><code>0:</code>otherwise.</p>
-<p><code>x_tb, y_tb, x_te, y_te, topz, tangle:</code>
+<p><code><b>x&#95;tb, y&#95;tb, x&#95;te, y&#95;te, topz, tangle: </b></code>
 Specify the top plane of the extrusion.
 The meaning of the parameters is the same as for <a href="../basic-shapes/#SPRISM_2_gdlcommand">the SPRISM_{2} command</a>.</p>
-<p><code>x_bb, y_bb, x_be, y_be, bottomz, bangle:</code>
+<p><code><b>x&#95;bb, y&#95;bb, x&#95;be, y&#95;be, bottomz, bangle: </b></code>
 Specify the bottom plane of the extrusion.
 The meaning of the parameters is the same as for <a href="../basic-shapes/#SPRISM_2_gdlcommand">the SPRISM_{2} command</a>.</p>
-<p><code>preThickenTran_i:</code>a transformation executed before thickening. See <a href="../3d-transformations/#XFORM_gdlcommand">the XFORM command</a> for the meaning of parameters.</p>
-<p><code>x_i, y_i, s_i:</code>
+<p><code><b>preThickenTran&#95;i: </b></code>a transformation executed before thickening. See <a href="../3d-transformations/#XFORM_gdlcommand">the XFORM command</a> for the meaning of parameters.</p>
+<p><code><b>x&#95;i, y&#95;i, s&#95;i: </b></code>
 X and Y coordinates and status values for the base profile polyline. See <a href="#EXTRUDE_gdlcommand">the EXTRUDE command</a> for details.
 The visibility of the sides cannot be controlled with the status.</p>
 <p><a id="EXTRUDEDSHELL2_gdlcommand"></a></p>
@@ -11985,9 +11985,9 @@ The visibility of the sides cannot be controlled with the status.</p>
         x_n, y_n, s_n
 </code></pre>
 <p>EXTRUDEDSHELL{2} is an extension of <a href="#EXTRUDEDSHELL_gdlcommand">the EXTRUDEDSHELL command</a> with the possibility of hiding edges between original and thickened surface.</p>
-<p><code>status:</code>Status bits:</p>
-<p><code>status = j&lt;sub&gt;1&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>Make edges invisible between original and thickened surface.</p>
+<p><code><b>status: </b></code>Status bits:</p>
+<p><code>status = j<sub>1</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>1</sub>: </code>Make edges invisible between original and thickened surface.</p>
 <p><strong>Example:</strong></p>
 <p><img alt="" src="../../../assets/gdl-img/3Dshapes_extrudeshell_ex.svg" /></p>
 <pre><code>EXTRUDEDSHELL &quot;Paint-02&quot;, &quot;Surf-Stucco Yellow&quot;,
@@ -12036,23 +12036,23 @@ also can be used next to materials defined in global material definitions.</p>
         x_n, y_n, s_n
 </code></pre>
 <p>Surface created by rotating a polyline defined in the x-y plane around the x axis, then adding thickness to it.</p>
-<p><code>topMat, bottomMat, sideMat_1, sideMat_2, sideMat_3, sideMat_4:</code>Materials on the top, bottom and four sides of the object.</p>
-<p><code>defaultMat:</code>
+<p><code><b>topMat, bottomMat, sideMat&#95;1, sideMat&#95;2, sideMat&#95;3, sideMat&#95;4: </b></code>Materials on the top, bottom and four sides of the object.</p>
+<p><code><b>defaultMat: </b></code>
 the numeric index of the "inner" material of the object.
 This material becomes visible at cut surfaces, e.g., if the object is cut by a plane.</p>
-<p><code>n:</code>number of profile base polyline vertices.</p>
-<p><code>offset:</code>an offset for the thickness of the shell. Cannot be negative.</p>
-<p><code>thickness:</code>the thickness of the shell.</p>
-<p><code>flipped:</code></p>
+<p><code><b>n: </b></code>number of profile base polyline vertices.</p>
+<p><code><b>offset: </b></code>an offset for the thickness of the shell. Cannot be negative.</p>
+<p><code><b>thickness: </b></code>the thickness of the shell.</p>
+<p><code><b>flipped: </b></code></p>
 <p><code>1:</code>if the shell should be flipped,</p>
 <p><code>0:</code>otherwise.</p>
-<p><code>trimmingBody:</code></p>
+<p><code><b>trimmingBody: </b></code></p>
 <p><code>1:</code>if the shell is to be closed for trimming purposes,</p>
 <p><code>0:</code>otherwise.</p>
-<p><code>alphaOffset:</code>the sweep start angle.</p>
-<p><code>alpha:</code>the sweep angle length in degrees, may be negative.</p>
-<p><code>preThickenTran_i:</code>a transformation executed before thickening. See <a href="../3d-transformations/#XFORM_gdlcommand">the XFORM command</a> for the meaning of parameters.</p>
-<p><code>x_i, y_i, s_i:</code>
+<p><code><b>alphaOffset: </b></code>the sweep start angle.</p>
+<p><code><b>alpha: </b></code>the sweep angle length in degrees, may be negative.</p>
+<p><code><b>preThickenTran&#95;i: </b></code>a transformation executed before thickening. See <a href="../3d-transformations/#XFORM_gdlcommand">the XFORM command</a> for the meaning of parameters.</p>
+<p><code><b>x&#95;i, y&#95;i, s&#95;i: </b></code>
 X and Y coordinates and status values for the base profile polyline. See <a href="#EXTRUDE_gdlcommand">the EXTRUDE command</a> for details.
 The visibility of the sides cannot be controlled with the status.</p>
 <p><a id="REVOLVEDSHELL2_gdlcommand"></a></p>
@@ -12068,10 +12068,10 @@ The visibility of the sides cannot be controlled with the status.</p>
         x_n, y_n, s_n
 </code></pre>
 <p>REVOLVEDSHELL{2} is an extension of <a href="#REVOLVEDSHELL_gdlcommand">the REVOLVEDSHELL command</a> with the possibility of hiding edges of surfaces, and edges between original and thickened surface.</p>
-<p><code>status:</code>Status bits:</p>
-<p><code>status = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>Make edges invisible between original and thickened surface.</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>Make edges invisible on surfaces.</p>
+<p><code><b>status: </b></code>Status bits:</p>
+<p><code>status = j<sub>1</sub> + 2&#42;j<sub>2</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>1</sub>: </code>Make edges invisible between original and thickened surface.</p>
+<p><code>j<sub>2</sub>: </code>Make edges invisible on surfaces.</p>
 <p><strong>Example:</strong></p>
 <pre><code>REVOLVEDSHELL &quot;Paint-02&quot;, &quot;Surf-Stucco Yellow&quot;,
         &quot;Surf-Stucco Yellow&quot;, &quot;Surf-Stucco Yellow&quot;, &quot;Surf-Stucco Yellow&quot;,
@@ -12118,10 +12118,10 @@ also can be used next to materials defined in global material definitions.</p>
         x_n, y_n, s_n
 </code></pre>
 <p>An angular variant of <a href="#REVOLVEDSHELL_gdlcommand">the REVOLVEDSHELL command</a>. Parameters are the same with the addition of the following extra parameters:</p>
-<p><code>segmentationType:</code>Must be either 1 or 2.</p>
+<p><code><b>segmentationType: </b></code>Must be either 1 or 2.</p>
 <p><code>1:</code>means that 360 degrees of revolution is split into nOfSegments segments,</p>
 <p><code>2:</code>means that the actual revolution angle (given by the alpha parameter) is split into nOfSegments segments.</p>
-<p><code>nOfSegments:</code>Number of segments, see segmentationType parameter above.</p>
+<p><code><b>nOfSegments: </b></code>Number of segments, see segmentationType parameter above.</p>
 <p><a id="REVOLVEDSHELLANGULAR2_gdlcommand"></a></p>
 <h2 id="revolvedshellangular2">REVOLVEDSHELLANGULAR{2}</h2>
 <pre><code>REVOLVEDSHELLANGULAR{2} topMat, bottomMat,
@@ -12139,10 +12139,10 @@ also can be used next to materials defined in global material definitions.</p>
         x_n, y_n, s_n
 </code></pre>
 <p>REVOLVEDSHELLANGULAR{2} is an extension of <a href="#REVOLVEDSHELLANGULAR_gdlcommand">the REVOLVEDSHELLANGULAR command</a> with the possibility of hiding edges of surfaces, and edges between original and thickened surface.</p>
-<p><code>status:</code>Status bits:</p>
-<p><code>status = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>Make edges invisible between original and thickened surface.</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>Make edges invisible on surfaces.</p>
+<p><code><b>status: </b></code>Status bits:</p>
+<p><code>status = j<sub>1</sub> + 2&#42;j<sub>2</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>1</sub>: </code>Make edges invisible between original and thickened surface.</p>
+<p><code>j<sub>2</sub>: </code>Make edges invisible on surfaces.</p>
 <p><a id="REVOLVEDSHELLANGULAR3_gdlcommand"></a></p>
 <h2 id="revolvedshellangular3">REVOLVEDSHELLANGULAR{3}</h2>
 <pre><code>REVOLVEDSHELLANGULAR{3} topMat, bottomMat,
@@ -12185,31 +12185,31 @@ also can be used next to materials defined in global material definitions.</p>
         generatrixFirstIndex_g, generatrixSecondIndex_g
 </code></pre>
 <p>Surface created by connecting two polylines.</p>
-<p><code>topMat, bottomMat, sideMat_1, sideMat_2, sideMat_3, sideMat_4:</code>Materials on the top, bottom and four sides of the object.</p>
-<p><code>defaultMat:</code>
+<p><code><b>topMat, bottomMat, sideMat&#95;1, sideMat&#95;2, sideMat&#95;3, sideMat&#95;4: </b></code>Materials on the top, bottom and four sides of the object.</p>
+<p><code><b>defaultMat: </b></code>
 the numeric index of the "inner" material of the object.
 This material becomes visible at cut surfaces, e.g., if the object is cut by a plane.</p>
-<p><code>n:</code>number of vertices for first profile base polyline.</p>
-<p><code>m:</code>number of vertices for second profile base polyline.</p>
-<p><code>g:</code>number of generatrices.</p>
-<p><code>offset:</code>an offset for the thickness of the shell. Cannot be negative.</p>
-<p><code>thickness:</code>thickness of the shell.</p>
-<p><code>flipped:</code></p>
+<p><code><b>n: </b></code>number of vertices for first profile base polyline.</p>
+<p><code><b>m: </b></code>number of vertices for second profile base polyline.</p>
+<p><code><b>g: </b></code>number of generatrices.</p>
+<p><code><b>offset: </b></code>an offset for the thickness of the shell. Cannot be negative.</p>
+<p><code><b>thickness: </b></code>thickness of the shell.</p>
+<p><code><b>flipped: </b></code></p>
 <p><code>1:</code>if the shell should be flipped,</p>
 <p><code>0:</code>otherwise</p>
-<p><code>preThickenTran:</code>a transformation executed before thickening. See <a href="../3d-transformations/#XFORM_gdlcommand">the XFORM command</a> for the meaning of parameters.</p>
-<p><code>trimmingBody:</code></p>
+<p><code><b>preThickenTran: </b></code>a transformation executed before thickening. See <a href="../3d-transformations/#XFORM_gdlcommand">the XFORM command</a> for the meaning of parameters.</p>
+<p><code><b>trimmingBody: </b></code></p>
 <p><code>1:</code>if the shell is to be closed for trimming purposes,</p>
 <p><code>0:</code>otherwise</p>
-<p><code>firstpolyX, firstpolyY, firstpolyS:</code>
+<p><code><b>firstpolyX, firstpolyY, firstpolyS: </b></code>
 X and Y coordinates and status values for the first base profile polyline.
 See <a href="#REVOLVE_gdlcommand">the REVOLVE command</a> for details.</p>
-<p><code>secondpolyX, secondpolyY, secondpolyS:</code>
+<p><code><b>secondpolyX, secondpolyY, secondpolyS: </b></code>
 X and Y coordinates and status values for the second base profile polyline. See <a href="#REVOLVE_gdlcommand">the REVOLVE command</a> for details.</p>
-<p><code>profile2Tran:</code>
+<p><code><b>profile2Tran: </b></code>
 a transformation executed on the second profile.
 Use this transformation to position the second profile relative to the first one. See <a href="../3d-transformations/#XFORM_gdlcommand">the XFORM command</a> for the meaning of parameters.</p>
-<p><code>generatrixFirstIndex, generatrixSecondIndex:</code>
+<p><code><b>generatrixFirstIndex, generatrixSecondIndex: </b></code>
 pairs of indexes, one from the first polyline and one from the second polyline.
 The vertexes with the given indexes will be connected with a line.</p>
 <p><a id="RULEDSHELL2_gdlcommand"></a></p>
@@ -12235,10 +12235,10 @@ The vertexes with the given indexes will be connected with a line.</p>
         generatrixFirstIndex_g, generatrixSecondIndex_g
 </code></pre>
 <p>RULEDSHELL{2} is an extension of <a href="#RULEDSHELL_gdlcommand">the RULEDSHELL command</a> with the possibility of hiding edges of surfaces, and edges between original and thickened surface.</p>
-<p><code>status:</code>Status bits:</p>
-<p><code>status = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>Make edges invisible between original and thickened surface.</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>Make edges invisible on surfaces.</p>
+<p><code><b>status: </b></code>Status bits:</p>
+<p><code>status = j<sub>1</sub> + 2&#42;j<sub>2</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>1</sub>: </code>Make edges invisible between original and thickened surface.</p>
+<p><code>j<sub>2</sub>: </code>Make edges invisible on surfaces.</p>
 <p><strong>Example:</strong></p>
 <p><img alt="" src="../../../assets/gdl-img/3Dshapes_ruledshell_ex.svg" /></p>
 <pre><code>RULEDSHELL &quot;Paint-14&quot;, &quot;Paint-14&quot;,

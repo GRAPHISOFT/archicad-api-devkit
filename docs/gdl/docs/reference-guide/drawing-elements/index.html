@@ -10287,12 +10287,12 @@
 <pre><code>HOTSPOT2 x, y [, unID [, paramReference [, flags [, displayParam [, &quot;customDescription&quot;]]]]]
 </code></pre>
 <p><img alt="" src="../../../assets/gdl-img/2Dshapes_hotspot2.svg" /></p>
-<p><code>unID:</code>the unique identifier of the hotspot in the 2D Script. Useful if you have a variable number of hotspots.</p>
-<p><code>paramReference:</code>parameter that can be edited by this hotspot using the graphical hotspot based parameter editing method.</p>
-<p><code>displayParam:</code>
+<p><code><b>unID: </b></code>the unique identifier of the hotspot in the 2D Script. Useful if you have a variable number of hotspots.</p>
+<p><code><b>paramReference: </b></code>parameter that can be edited by this hotspot using the graphical hotspot based parameter editing method.</p>
+<p><code><b>displayParam: </b></code>
 parameter to display in the information palette when editing the paramRefrence parameter.
 Members of arrays can be passed as well.</p>
-<p><code>customDescription:</code>
+<p><code><b>customDescription: </b></code>
 custom description string of the displayed parameter in the information palette.
 When using this option, displayParam must be set as well (use paramReference for default).</p>
 <p>See <a href="../graphical-editing-using-hotspots/">Chapter 6, <em>Graphical Editing Using Hotspots</em></a> for information on using HOTSPOT2.</p>
@@ -10329,13 +10329,13 @@ Can have a unique ID for associative dimensioning purpose.</p>
 <p><img alt="" src="../../../assets/gdl-img/2Dshapes_poly2.svg" /></p>
 <pre><code>n &gt;= 2
 </code></pre>
-<p><code>n:</code>number of nodes.</p>
-<p><code>x1, y1, ..., xn, yn:</code>coordinates of each nodes.</p>
-<p><code>frame_fill:</code></p>
-<p><code>frame_fill = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt; + 4*j&lt;sub&gt;3&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>draw contour</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>draw fill</p>
-<p><code>j&lt;sub&gt;3&lt;/sub&gt;:</code>close an open polygon</p>
+<p><code><b>n: </b></code>number of nodes.</p>
+<p><code><b>x1, y1, ..., xn, yn: </b></code>coordinates of each nodes.</p>
+<p><code><b>frame&#95;fill: </b></code></p>
+<p><code>frame&#95;fill = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>1</sub>: </code>draw contour</p>
+<p><code>j<sub>2</sub>: </code>draw fill</p>
+<p><code>j<sub>3</sub>: </code>close an open polygon</p>
 <p><a id="POLY2__gdlcommand"></a></p>
 <h2 id="poly2_">POLY2_</h2>
 <pre><code>POLY2_ n, frame_fill, x1, y1, s1, ..., xn, yn, sn
@@ -10348,21 +10348,21 @@ If <code>si = 1</code>, the vertex should be shown.
 You can also define arcs and segments in the polyline using additional status code values.</p>
 <pre><code>n &gt;= 2
 </code></pre>
-<p><code>n:</code>number of nodes.</p>
-<p><code>x1, y1, ..., xn, yn:</code>coordinates of each nodes.</p>
-<p><code>frame_fill:</code></p>
-<p><code>frame_fill = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt; + 4*j&lt;sub&gt;3&lt;/sub&gt; + 8*j&lt;sub&gt;4&lt;/sub&gt; + 32*j&lt;sub&gt;6&lt;/sub&gt; + 64*j&lt;sub&gt;7&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>draw contour,</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>draw fill,</p>
-<p><code>j&lt;sub&gt;3&lt;/sub&gt;:</code>close an open polygon,</p>
-<p><code>j&lt;sub&gt;4&lt;/sub&gt;:</code>local fill orientation,</p>
-<p><code>j&lt;sub&gt;6&lt;/sub&gt;:</code>fill is cut fill (default is drafting fill),</p>
-<p><code>j&lt;sub&gt;7&lt;/sub&gt;:</code>fill is cover fill (only if j6 = 0, default is drafting fill).</p>
-<p><code>si:</code>Status values:</p>
-<p><code>si = j&lt;sub&gt;1&lt;/sub&gt; + 16*j&lt;sub&gt;5&lt;/sub&gt; + 32*j&lt;sub&gt;6&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>next segment is visible,</p>
-<p><code>j&lt;sub&gt;5&lt;/sub&gt;:</code>next segment is inner line (if 0, generic line),</p>
-<p><code>j&lt;sub&gt;6&lt;/sub&gt;:</code>next segment is contour line (effective only if j5 is not set),</p>
+<p><code><b>n: </b></code>number of nodes.</p>
+<p><code><b>x1, y1, ..., xn, yn: </b></code>coordinates of each nodes.</p>
+<p><code><b>frame&#95;fill: </b></code></p>
+<p><code>frame&#95;fill = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 8&#42;j<sub>4</sub> + 32&#42;j<sub>6</sub> + 64&#42;j<sub>7</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>1</sub>: </code>draw contour,</p>
+<p><code>j<sub>2</sub>: </code>draw fill,</p>
+<p><code>j<sub>3</sub>: </code>close an open polygon,</p>
+<p><code>j<sub>4</sub>: </code>local fill orientation,</p>
+<p><code>j<sub>6</sub>: </code>fill is cut fill (default is drafting fill),</p>
+<p><code>j<sub>7</sub>: </code>fill is cover fill (only if j6 = 0, default is drafting fill).</p>
+<p><code><b>si: </b></code>Status values:</p>
+<p><code>si = j<sub>1</sub> + 16&#42;j<sub>5</sub> + 32&#42;j<sub>6</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>1</sub>: </code>next segment is visible,</p>
+<p><code>j<sub>5</sub>: </code>next segment is inner line (if 0, generic line),</p>
+<p><code>j<sub>6</sub>: </code>next segment is contour line (effective only if j5 is not set),</p>
 <p><code>-1:</code>end of a contour.</p>
 <p>Default line property for POLY2_ lines is 0 (generic line), <a href="../directives/#LINE_PROPERTY_gdlcommand">the LINE_PROPERTY command</a> has no effect on POLY2_ edges.
 Additional status codes allow you to create segments and arcs in the planar polyline using special constraints.</p>
@@ -10380,8 +10380,8 @@ Additional status codes allow you to create segments and arcs in the planar poly
 </code></pre>
 <p>Advanced versions of <a href="#POLY2__gdlcommand">the POLY2_ command</a>, with additional parameters: the fill pen and the fill background pen.
 All other parameters are similar to those described at <a href="#POLY2__gdlcommand">the POLY2_ command</a>.</p>
-<p><code>fill_pen:</code>fill pencolor number.</p>
-<p><code>fill_background_pen:</code>fill background pencolor number.</p>
+<p><code><b>fill&#95;pen: </b></code>fill pencolor number.</p>
+<p><code><b>fill&#95;background&#95;pen: </b></code>fill background pencolor number.</p>
 <p>Additional status codes allow you to create segments and arcs in the planar polyline using special constraints.</p>
 <p>See <a href="../additional-status-codes/">the section called “Additional Status Codes”</a> for details.</p>
 <p><a id="POLY2_B2_gdlcommand"></a></p>
@@ -10392,18 +10392,18 @@ All other parameters are similar to those described at <a href="#POLY2__gdlcomma
         x1, y1, s1, ..., xn, yn, sn
 </code></pre>
 <p>Advanced version of <a href="#POLY2_B_gdlcommand">the POLY2_B command</a> where the hatching origin and direction can be defined.</p>
-<p><code>frame_fill:</code></p>
-<p><code>frame_fill = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt; + 4*j&lt;sub&gt;3&lt;/sub&gt; + 8*j&lt;sub&gt;4&lt;/sub&gt; + 16*j&lt;sub&gt;5&lt;/sub&gt; + 32*j&lt;sub&gt;6&lt;/sub&gt; + 64*j&lt;sub&gt;7&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>draw contour</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>draw fill</p>
-<p><code>j&lt;sub&gt;3&lt;/sub&gt;:</code>close an open polygon</p>
-<p><code>j&lt;sub&gt;4&lt;/sub&gt;:</code>local fill orientation</p>
-<p><code>j&lt;sub&gt;5&lt;/sub&gt;:</code>global fill origin (effective only if j4 is set)</p>
-<p><code>j&lt;sub&gt;6&lt;/sub&gt;:</code>fill in cut category (distinctive with j7, drafting category if none is set)</p>
-<p><code>j&lt;sub&gt;7&lt;/sub&gt;:</code>fill in cover category (distinctive with j6, drafting category if none is set).</p>
-<p><code>fillOrigoX:</code>X coordinate of the fill origin.</p>
-<p><code>fillOrigoY:</code>Y coordinate of the fill origin.</p>
-<p><code>fillAngle:</code>direction angle of fill.</p>
+<p><code><b>frame&#95;fill: </b></code></p>
+<p><code>frame&#95;fill = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 8&#42;j<sub>4</sub> + 16&#42;j<sub>5</sub> + 32&#42;j<sub>6</sub> + 64&#42;j<sub>7</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>1</sub>: </code>draw contour</p>
+<p><code>j<sub>2</sub>: </code>draw fill</p>
+<p><code>j<sub>3</sub>: </code>close an open polygon</p>
+<p><code>j<sub>4</sub>: </code>local fill orientation</p>
+<p><code>j<sub>5</sub>: </code>global fill origin (effective only if j4 is set)</p>
+<p><code>j<sub>6</sub>: </code>fill in cut category (distinctive with j7, drafting category if none is set)</p>
+<p><code>j<sub>7</sub>: </code>fill in cover category (distinctive with j6, drafting category if none is set).</p>
+<p><code><b>fillOrigoX: </b></code>X coordinate of the fill origin.</p>
+<p><code><b>fillOrigoY: </b></code>Y coordinate of the fill origin.</p>
+<p><code><b>fillAngle: </b></code>direction angle of fill.</p>
 <p>Additional status codes allow you to create segments and arcs in the planar polyline using special constraints.</p>
 <p>See <a href="../additional-status-codes/">the section called “Additional Status Codes”</a> for details.</p>
 <p><a id="POLY2_B3_gdlcommand"></a></p>
@@ -10414,11 +10414,11 @@ All other parameters are similar to those described at <a href="#POLY2__gdlcomma
         mxx, mxy, myx, myy, x1, y1, s1, ..., xn, yn, sn
 </code></pre>
 <p>Advanced version of <a href="#POLY2_B_gdlcommand">the POLY2_B command</a>, where the orientation of the fill can be defined using a matrix.</p>
-<p><code>frame_fill:</code></p>
-<p><code>frame_fill = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt; + 4*j&lt;sub&gt;3&lt;/sub&gt; + 8*j&lt;sub&gt;4&lt;/sub&gt; + 16*j&lt;sub&gt;5&lt;/sub&gt; + 32*j&lt;sub&gt;6&lt;/sub&gt; + 64*j&lt;sub&gt;7&lt;/sub&gt; + 128*j&lt;sub&gt;8&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;-j&lt;sub&gt;7&lt;/sub&gt;:</code> similar as for previous POLY2_ commands,</p>
-<p><code>j&lt;sub&gt;8&lt;/sub&gt;:</code>use sloped fill.</p>
-<p><code>mxx, mxy, myx, myy:</code>if j8 is set, this matrix defines the orientation of the fill.</p>
+<p><code><b>frame&#95;fill: </b></code></p>
+<p><code>frame&#95;fill = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 8&#42;j<sub>4</sub> + 16&#42;j<sub>5</sub> + 32&#42;j<sub>6</sub> + 64&#42;j<sub>7</sub> + 128&#42;j<sub>8</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>1</sub>-j<sub>7</sub>:</code> similar as for previous POLY2_ commands,</p>
+<p><code>j<sub>8</sub>: </code>use sloped fill.</p>
+<p><code><b>mxx, mxy, myx, myy: </b></code>if j8 is set, this matrix defines the orientation of the fill.</p>
 <p>Additional status codes allow you to create segments and arcs in the planar polyline using special constraints.</p>
 <p>See <a href="../additional-status-codes/">the section called “Additional Status Codes”</a> for details.</p>
 <p><a id="POLY2_B4_gdlcommand"></a></p>
@@ -10431,7 +10431,7 @@ All other parameters are similar to those described at <a href="#POLY2__gdlcomma
         x1, y1, s1, ..., xn, yn, sn
 </code></pre>
 <p>Advanced version of POLY2_ B{3}, where the inner radius of radial gradient fill can be set.</p>
-<p><code>gradientInnerRadius:</code>inner radius of the gradient in case radial gradient fill is selected for the polygon.</p>
+<p><code><b>gradientInnerRadius: </b></code>inner radius of the gradient in case radial gradient fill is selected for the polygon.</p>
 <p><a id="POLY2_B5_gdlcommand"></a></p>
 <h2 id="poly2_b5">POLY2_B{5}</h2>
 <pre><code>POLY2_B{5} n, frame_fill, fillcategory, distortion_flags,
@@ -10442,28 +10442,28 @@ All other parameters are similar to those described at <a href="#POLY2__gdlcomma
         x1, y1, s1, ..., xn, yn, sn
 </code></pre>
 <p>Advanced version of POLY2_ B{4}, where fill distortion can be controlled in an enhanced way.</p>
-<p><code>frame_fill:</code></p>
-<p><code>frame_fill = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt; + 4*j&lt;sub&gt;3&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>draw contour</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>draw fill</p>
-<p><code>j&lt;sub&gt;3&lt;/sub&gt;:</code>close an open polygon.</p>
-<p><code>fillcategory:</code></p>
+<p><code><b>frame&#95;fill: </b></code></p>
+<p><code>frame&#95;fill = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub></code>, where each j can be 0 or 1.</p>
+<p><code>j<sub>1</sub>: </code>draw contour</p>
+<p><code>j<sub>2</sub>: </code>draw fill</p>
+<p><code>j<sub>3</sub>: </code>close an open polygon.</p>
+<p><code><b>fillcategory: </b></code></p>
 <p><code>0:</code>Draft,</p>
 <p><code>1:</code>Cut,</p>
 <p><code>2:</code>Cover.</p>
-<p><code>distortion_flags:</code></p>
-<p><code>distortion_flags = j&lt;sub&gt;1&lt;/sub&gt; + 2*j&lt;sub&gt;2&lt;/sub&gt; + 4*j&lt;sub&gt;3&lt;/sub&gt; + 8*j&lt;sub&gt;4&lt;/sub&gt; + 16*j&lt;sub&gt;5&lt;/sub&gt; + 32*j&lt;sub&gt;6&lt;/sub&gt; + 64*j&lt;sub&gt;7&lt;/sub&gt;</code>, where each j can be 0 or 1.</p>
+<p><code><b>distortion&#95;flags: </b></code></p>
+<p><code>distortion&#95;flags = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 8&#42;j<sub>4</sub> + 16&#42;j<sub>5</sub> + 32&#42;j<sub>6</sub> + 64&#42;j<sub>7</sub></code>, where each j can be 0 or 1.</p>
 <p>The valid value for distortion_flags is between 0 and 127. Don’t use value out of this range.</p>
-<p><code>j&lt;sub&gt;1&lt;/sub&gt;:</code>
+<p><code>j<sub>1</sub>: </code>
 the fill origin’s X coordinate is the global origin’s X coordinate, meaningful only when j4 is set.
 The fillOrigo is the origin (0,0) projected on the line of the (mxx, mxy) vector,</p>
-<p><code>j&lt;sub&gt;2&lt;/sub&gt;:</code>the fill origin’s Y coordinate is the global origin’s Y coordinate, meaningful only when j4 is set,</p>
-<p><code>j&lt;sub&gt;3&lt;/sub&gt;:</code>create circular distortion using the innerRadius parameter,</p>
-<p><code>j&lt;sub&gt;4&lt;/sub&gt;:</code>use local orientation, use the distortion matrix (mij parameters),</p>
-<p><code>j&lt;sub&gt;5&lt;/sub&gt;:</code>(effective for symbol fills only) reset the pattern’s X size to the defined X vector’s length (mxx, mxy),</p>
-<p><code>j&lt;sub&gt;6&lt;/sub&gt;:</code>(effective for symbol fills only) reset the pattern’s Y size to the defined Y vector’s length (myx, myy),</p>
-<p><code>j&lt;sub&gt;7&lt;/sub&gt;:</code>(effective for symbol fills only) keep proportion of symbol fill pattern; effective only if one of j5 and j6 is set.</p>
-<p><code>innerRadius:</code>
+<p><code>j<sub>2</sub>: </code>the fill origin’s Y coordinate is the global origin’s Y coordinate, meaningful only when j4 is set,</p>
+<p><code>j<sub>3</sub>: </code>create circular distortion using the innerRadius parameter,</p>
+<p><code>j<sub>4</sub>: </code>use local orientation, use the distortion matrix (mij parameters),</p>
+<p><code>j<sub>5</sub>: </code>(effective for symbol fills only) reset the pattern’s X size to the defined X vector’s length (mxx, mxy),</p>
+<p><code>j<sub>6</sub>: </code>(effective for symbol fills only) reset the pattern’s Y size to the defined Y vector’s length (myx, myy),</p>
+<p><code>j<sub>7</sub>: </code>(effective for symbol fills only) keep proportion of symbol fill pattern; effective only if one of j5 and j6 is set.</p>
+<p><code><b>innerRadius: </b></code>
 radius for circular fill distortion;
 the origin of the base circle will be placed on the Y fill axis in the (0, -innerRadius) position.</p>
 <p><a id="POLY2_B6_gdlcommand"></a></p>
@@ -10476,8 +10476,8 @@ the origin of the base circle will be placed on the Y fill axis in the (0, -inne
                     x1, y1, s1, pen1, linetype1, ..., xn, yn, sn, penn, linetypen
 </code></pre>
 <p>Advanced version of POLY2_B{5}, where contour attributes (pen and linetype) can be controlled individually for each contour segment.</p>
-<p><code>peni:</code>pen index of the contour line starting from control point i.</p>
-<p><code>linetypei:</code>line type index of the contour line starting from control point i.</p>
+<p><code><b>peni: </b></code>pen index of the contour line starting from control point i.</p>
+<p><code><b>linetypei: </b></code>line type index of the contour line starting from control point i.</p>
 <p>Compatibility: introduced in Archicad 21.</p>
 <p><a id="ARC2_gdlcommand"></a></p>
 <h2 id="arc2">ARC2</h2>
@@ -10501,7 +10501,7 @@ the origin of the base circle will be placed on the Y fill axis in the (0, -inne
 <p>Spline, with n control points. The tangent of the spline in the control point (xi, yi) is defined by anglei, the angle with the x axis in degrees.</p>
 <pre><code>n &gt;= 2
 </code></pre>
-<p><code>si:</code>Status values:</p>
+<p><code><b>si: </b></code>Status values:</p>
 <p><code>0:</code>default,</p>
 <p><code>1:</code>closed spline; the last and first nodes of the spline will become connected, thus closing the spline,</p>
 <p><code>2:</code>
@@ -10557,16 +10557,16 @@ NEXT i</pre>
 <p><img alt="" src="../../../assets/gdl-img/2Dshapes_spline2A.svg" /></p>
 <p>Extension of <a href="#SPLINE2_gdlcommand">the SPLINE2 command</a> (Bézier spline), used mainly in automatic 2D script generation because of its complexity.</p>
 <p>For more details, see “Lines / Drawing Splines” in the Documentation chapter of the Archicad Help.</p>
-<p><code>si:</code>Status values:</p>
+<p><code><b>si: </b></code>Status values:</p>
 <p><code>0:</code>default,</p>
 <p><code>1:</code>closed spline; the last and first nodes of the spline will become connected, thus closing the spline,</p>
 <p><code>2:</code>
 automatically smoothed spline;
 the angle, length_previous<sub>i</sub> and length_next<sub>i</sub> parameter values of the nodes
 between the first and the last node are not used when generating the spline. An internal autosmoothing algorithm is used.</p>
-<p><code>xi, yi:</code>control point coordinates.</p>
-<p><code>length_previousi, length_nexti:</code>tangent lengths for the previous and the next control points.</p>
-<p><code>anglei:</code>tangent direction angle.</p>
+<p><code><b>xi, yi: </b></code>control point coordinates.</p>
+<p><code><b>length&#95;previousi, length&#95;nexti: </b></code>tangent lengths for the previous and the next control points.</p>
+<p><code><b>anglei: </b></code>tangent direction angle.</p>
 <p><strong>Example:</strong></p>
 <table><colgroup><col/><col/></colgroup><tbody><tr><td>
 <pre>SPLINE2A 9, 2,

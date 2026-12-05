@@ -20,7 +20,7 @@ FRAGMENT2 ALL, use_current_attributes_flag
 The fragment with the given index is inserted into the 2D Full View with the current transformations.
 If `ALL` is specified, all fragments are inserted.
 
-`use_current_attributes_flag:`defines whether or not the current attributes will be used.
+<code><b>use&#95;current&#95;attributes&#95;flag: </b></code>defines whether or not the current attributes will be used.
 
 `0:`the fragment appears with the color, line type and fill type defined for it,
 

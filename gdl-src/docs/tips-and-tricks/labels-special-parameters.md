@@ -22,17 +22,17 @@ An overview of this panel, with the connecting global variable names:
 
 #### Parameters for defining style
 
-`LABEL_FONT_NAME`: Contains the selected font type and the font script on windows.  
-`LABEL_TEXT_SIZE`: always stores the font size in “mm”, even if the infield set to points. This calculation is done by ARCHICAD in the background. 72 points = 25.4 mm  
-`LABEL_FONT_STYLE2`: this variable is an integer, holding information of the bold/italic/underline/strikethrough checkboxes, and can be simply used in [DEFINE STYLE{2}](../docs/reference-guide/inline-attribute-definition.md#DEFINESTYLE2_gdlcommand) commands. There is an old variable, called LABEL_FONT_STYLE: it contains informations from the first 3 checkboxes, and can be used in [DEFINE STYLE](../docs/reference-guide/inline-attribute-definition.md#DEFINESTYLE_gdlcommand) commands.
+<code><strong>LABEL&#95;FONT&#95;NAME</strong></code>: Contains the selected font type and the font script on windows.  
+<code><strong>LABEL&#95;TEXT&#95;SIZE</strong></code>: always stores the font size in “mm”, even if the infield set to points. This calculation is done by ARCHICAD in the background. 72 points = 25.4 mm  
+<code><strong>LABEL&#95;FONT&#95;STYLE2</strong></code>: this variable is an integer, holding information of the bold/italic/underline/strikethrough checkboxes, and can be simply used in [DEFINE STYLE{2}](../docs/reference-guide/inline-attribute-definition.md#DEFINESTYLE2_gdlcommand) commands. There is an old variable, called LABEL_FONT_STYLE: it contains informations from the first 3 checkboxes, and can be used in [DEFINE STYLE](../docs/reference-guide/inline-attribute-definition.md#DEFINESTYLE_gdlcommand) commands.
 
 #### Parameters for paragraphs and textblocks
 
-`LABEL_TEXT_PEN`: Label’s text pen.  
-`LABEL_TEXT_ALIGN`: Integer parameter for storing the text alignment information. Can be used as a parameter of [PARAGRAPH](../docs/reference-guide/inline-attribute-definition.md#PARAGRAPH_gdlcommand) command.  
-`LABEL_TEXT_LEADING`: The leading or line spacing value is a multiplier for the vertical space between lines, measured from the baseline of one text line to the baseline of the previous line. The percent value is converted to a real number (100% equals 1). Can be used as a parameter of [TEXTBLOCK](../docs/reference-guide/inline-attribute-definition.md#TEXTBLOCK_gdlcommand) command.  
-`LABEL_TEXT_WRAP`: The Wrap Text checkbox “locks” the width of a placed text block (including those placed as non‐breaking text blocks), so when you add text which would extend beyond the text block margin, it will be wrapped to the next line. If this box is unchecked, the text block size is determined by the length of the text it contains.  
-`LABEL_TEXT_WIDTH_FACT`, `LABEL_TEXT_CHARSPACE_FACT`: The text width factor and charspace factor percentage values are converted to a real number where 100% equals 1. Can be used as a parameter of [TEXTBLOCK](../docs/reference-guide/inline-attribute-definition.md#TEXTBLOCK_gdlcommand) command.
+<code><strong>LABEL&#95;TEXT&#95;PEN</strong></code>: Label’s text pen.  
+<code><strong>LABEL&#95;TEXT&#95;ALIGN</strong></code>: Integer parameter for storing the text alignment information. Can be used as a parameter of [PARAGRAPH](../docs/reference-guide/inline-attribute-definition.md#PARAGRAPH_gdlcommand) command.  
+<code><strong>LABEL&#95;TEXT&#95;LEADING</strong></code>: The leading or line spacing value is a multiplier for the vertical space between lines, measured from the baseline of one text line to the baseline of the previous line. The percent value is converted to a real number (100% equals 1). Can be used as a parameter of [TEXTBLOCK](../docs/reference-guide/inline-attribute-definition.md#TEXTBLOCK_gdlcommand) command.  
+<code><strong>LABEL&#95;TEXT&#95;WRAP</strong></code>: The Wrap Text checkbox “locks” the width of a placed text block (including those placed as non‐breaking text blocks), so when you add text which would extend beyond the text block margin, it will be wrapped to the next line. If this box is unchecked, the text block size is determined by the length of the text it contains.  
+<code><strong>LABEL&#95;TEXT&#95;WIDTH&#95;FACT</strong></code>, <code><strong>LABEL&#95;TEXT&#95;CHARSPACE&#95;FACT</strong></code>: The text width factor and charspace factor percentage values are converted to a real number where 100% equals 1. Can be used as a parameter of [TEXTBLOCK](../docs/reference-guide/inline-attribute-definition.md#TEXTBLOCK_gdlcommand) command.
 
 #### Example for text formatting in labels
 
@@ -82,10 +82,10 @@ richtext2 0, 0, "mySampleBlock"
 
 In addition to control the text style, further style settings can be set with the ARCHICAD Global Variables. With the Frame, Frame Offset and Opaque globals a fill can be created for the Label text box.
 
-`LABEL_FRAME_ON`: New global from AC19. Checking the Frame checkbox creates an automatic solid line frame for the Label text box, if the Pointer is checked in (LABEL_CUSTOM_ARROW = 0). If you want to create a frame in case of the Pointer is unchecked, this global is recommended.  
-`LABEL_CUSTOM_ARROW`: Checking the Pointer button creates an automatic pointer line for the Label text box. This button also controls the automatic frame.  
-`LABEL_FRAME_OFFSET`: New global from AC19. If desired, offset the Frame from the text by entering an offset value in the field at right.  
-`LABEL_TEXT_BG_PEN`: Checking the Opaque checkbox allows you to set a background color for your label that differs from the screen’s background color. Checking the box activates the pencolor selection settings at right: open the pop‐up palette to choose a color. If the opaque is OFF then LABEL_TEXT_BG_PEN global gives back zero which is the transparent pen number.
+<code><strong>LABEL&#95;FRAME&#95;ON</strong></code>: New global from AC19. Checking the Frame checkbox creates an automatic solid line frame for the Label text box, if the Pointer is checked in (LABEL_CUSTOM_ARROW = 0). If you want to create a frame in case of the Pointer is unchecked, this global is recommended.  
+<code><strong>LABEL&#95;CUSTOM&#95;ARROW</strong></code>: Checking the Pointer button creates an automatic pointer line for the Label text box. This button also controls the automatic frame.  
+<code><strong>LABEL&#95;FRAME&#95;OFFSET</strong></code>: New global from AC19. If desired, offset the Frame from the text by entering an offset value in the field at right.  
+<code><strong>LABEL&#95;TEXT&#95;BG&#95;PEN</strong></code>: Checking the Opaque checkbox allows you to set a background color for your label that differs from the screen’s background color. Checking the box activates the pencolor selection settings at right: open the pop‐up palette to choose a color. If the opaque is OFF then LABEL_TEXT_BG_PEN global gives back zero which is the transparent pen number.
 
 #### Example for text box fill formatting in labels
 

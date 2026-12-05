@@ -24,11 +24,11 @@ If a file to be read doesn’t exist, an error message is displayed.
 
 Its return value is a positive integer that will identify the specific file. This value will be the file’s future reference number.
 
-`filter:`the internal name of the Add-On, in this case "TEXT"
+<code><b>filter: </b></code>the internal name of the Add-On, in this case "TEXT"
 
-`filename:`the name of the file to be opened
+<code><b>filename: </b></code>the name of the file to be opened
 
-`paramstring:`add-on specific parameter, contains separator characters and file opening mode parameters
+<code><b>paramstring: </b></code>add-on specific parameter, contains separator characters and file opening mode parameters
 
 The paramstring may contain the following:
 
@@ -100,13 +100,13 @@ or if there are more parameters than values, the parameters without correspondin
 
 In case of empty columns (i.e. if there is nothing between the separator characters) the parameters will be set to zero.
 
-`channel:`channel value, used to identify the connection.
+<code><b>channel: </b></code>channel value, used to identify the connection.
 
-`recordID:`the row number (numeric or string)
+<code><b>recordID: </b></code>the row number (numeric or string)
 
-`fieldID:`the column number in the given row
+<code><b>fieldID: </b></code>the column number in the given row
 
-`var1, ...:`variables to receive the read record items
+<code><b>var1, ...: </b></code>variables to receive the read record items
 
 **Example:**
 
@@ -131,16 +131,16 @@ In this case, the given position is not interpreted.
 
 Modifying data files loaded with the library is only enabled in the parameter, user interface and property scripts.
 
-`channel:`channel value
+<code><b>channel: </b></code>channel value
 
-`recordID:`The recordID is used to direct the new rows in the output
+<code><b>recordID: </b></code>The recordID is used to direct the new rows in the output
 
 If the recordID is positive, the output values will be followed by a new row,
 otherwise the last value will be followed by a separator character.
 
-`fieldID:`no role, its value is not used
+<code><b>fieldID: </b></code>no role, its value is not used
 
-`expr1:`values to output
+<code><b>expr1: </b></code>values to output
 
 **Example:**
 
@@ -159,7 +159,7 @@ CLOSE channel
 
 Closes the text file identified by the channel value.
 
-`channel:`channel value
+<code><b>channel: </b></code>channel value
 
 **Example:**
 

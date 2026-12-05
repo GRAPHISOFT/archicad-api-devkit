@@ -62,9 +62,9 @@ Adds a new parameter to the parameters of a library part in the Backward Migrati
 The parameter creation happens only after the full interpretation of the script.
 If a parameter with the given name already exists in the parameters list, an error occurs.
 
-`name:`string expression, name of the parameter to be created.
+<code><b>name: </b></code>string expression, name of the parameter to be created.
 
-`type:`string expression, type of the parameter. Possible values are:
+<code><b>type: </b></code>string expression, type of the parameter. Possible values are:
 
 `Integer`
 
@@ -98,7 +98,7 @@ If a parameter with the given name already exists in the parameters list, an err
 
 `Dictionary`(Compatibility: introduced in Archicad 24.)
 
-`dim1, dim2:`
+<code><b>dim1, dim2: </b></code>
 dim1 is the first dimension of the parameter, 0 if not set. dim2 is the second dimension of the parameter, 0 if not set.
 
 `dim1 = 0, dim2 = 0:`the parameter is a scalar parameter,

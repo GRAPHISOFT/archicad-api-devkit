@@ -9912,7 +9912,7 @@ In all building elements of ARCHICAD, the <em>Categories and Properties</em> lis
 <li>REQUEST for “Properties_Of_Parent”</li>
 <li>REQUEST for “Property_Value_Of_Parent”</li>
 </ul>
-<p>Using a combination of these and the new <code>ui_custom_popup_infield</code> command, a label can handle the task.</p>
+<p>Using a combination of these and the new <code><strong><a href="../docs/reference-guide/the-user-interface-script.md#UI&#95;CUSTOM&#95;POPUP&#95;INFIELD&#95;gdlcommand" style="color: #529be5;" target="&#95;blank">ui&#95;custom&#95;popup&#95;infield</a></strong></code> command, a label can handle the task.</p>
 <p>This label is capable of the following features:</p>
 <ul>
 <li>option for selecting a property of the parent object, using the interface script only, storing the ID of the selected property in <strong><code>"myProperty"</code></strong> string parameter</li>
@@ -9929,7 +9929,7 @@ n = REQUEST (&quot;Properties_Of_Parent&quot;, &quot;&quot;, _parentProperties)
 </code></pre>
 <p><code>_parentProperties</code> is a single array, a successful request fills all the id/type/group/name information into it, in the following structure: <code>[Id1, TypeName1, GroupName1, PropertyName1, Id2, TypeName2, GroupName2, PropertyName2, ... Idn, TypeNamen, GroupNamen, PropertyNamen]</code></p>
 <p>Before creating the infield, we should create a “display string” which will be shown as a value on the ui_custom_popup_infield. You can read more about the possible usages of this infield <a href="../new-custom-popup-infield/">here</a>. This can be done with the “Property_Name” request – as it returns the name, type and group of a property. With the results you can create any display strings you want.</p>
-<p>Finally, we need to use the <code>ui_custom_popup_infield</code>. It is quite easy, as we can simply use the <code>_parentProperties</code> array as the possible value list:</p>
+<p>Finally, we need to use the <code><strong><a href="../docs/reference-guide/the-user-interface-script.md#UI&#95;CUSTOM&#95;POPUP&#95;INFIELD&#95;gdlcommand" style="color: #529be5;" target="&#95;blank">ui&#95;custom&#95;popup&#95;infield</a></strong></code>. It is quite easy, as we can simply use the <code>_parentProperties</code> array as the possible value list:</p>
 <pre><code>ui_custom_popup_infield &quot;myProperty&quot;, 
     70, 30, 370, 20,    ! X Position, Y Position, Width, Height
     1,          ! Store Hidden ID

@@ -24,14 +24,14 @@ Libraries can provide UI images to support [dark appearance](../style-guide/wind
   Allow to quickly edit MEP connection parameters from pet palette using fixed named parameters: see the section called [“Connection parameters”](../reference-guide/fix-named-optional-parameters.md#MEPConnectionFixNamedParams_section)
 - Route geometry
 
-  New REQUESTs are available to query MEP route geometry, allowing to bypass parameter script run after changes, thus faster rebuild. Allowed by parameter `MEP_RequestBased`, returned by `MEP_ROUTE_INFO`.
+  New REQUESTs are available to query MEP route geometry, allowing to bypass parameter script run after changes, thus faster rebuild. Allowed by parameter <code><a href="../reference-guide/mep-related-parameters.md#MEP&#95;RequestBased&#95;gdlglobal" target="&#95;blank">MEP&#95;RequestBased</a></code>, returned by <code><a href="../reference-guide/request-options.md#MEP&#95;ROUTE&#95;INFO&#95;request" rel="noopener" target="&#95;blank">MEP&#95;ROUTE&#95;INFO</a></code>.
 - Route attributes
 
-  Additional attributes in `MEP_ROUTE_ATTRIBUTES` that define the apperance of a MEP route: `penContour` and `surface`.
+  Additional attributes in <code><a href="../reference-guide/request-options.md#MEP&#95;ROUTE&#95;ATTRIBUTES&#95;request" rel="noopener" target="&#95;blank">MEP&#95;ROUTE&#95;ATTRIBUTES</a></code> that define the apperance of a MEP route: `penContour` and `surface`.
 - Floor plan representation settings
 
-  There are new settings and MVO options that determine how MEP elements should appear. Available in `MEP_VIEW_INFO` for non-route elements, and new key `floorPlanAndSection.symbolicLoD` in result of `MEP_ROUTE_ATTRIBUTES` for route elements.
+  There are new settings and MVO options that determine how MEP elements should appear. Available in <code><a href="../reference-guide/request-options.md#MEP&#95;VIEW&#95;INFO&#95;request" rel="noopener" target="&#95;blank">MEP&#95;VIEW&#95;INFO</a></code> for non-route elements, and new key `floorPlanAndSection.symbolicLoD` in result of <code><a href="../reference-guide/request-options.md#MEP&#95;ROUTE&#95;ATTRIBUTES&#95;request" rel="noopener" target="&#95;blank">MEP&#95;ROUTE&#95;ATTRIBUTES</a></code> for route elements.
 
 ### Layout / Master layout viewpoint
 
-`VIEW_SUBTYPE` gives information about whether an object is viewed on a layout or a master layout.
+<code><a href="../reference-guide/request-options.md#VIEW&#95;SUBTYPE&#95;request" rel="noopener" target="&#95;blank">VIEW&#95;SUBTYPE</a></code> gives information about whether an object is viewed on a layout or a master layout.

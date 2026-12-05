@@ -31,6 +31,6 @@ Place a previously defined TEXTBLOCK.
 
 For more details, see [the TEXTBLOCK command](inline-attribute-definition.md#TEXTBLOCK_gdlcommand).
 
-`x, y:`X-Y coordinates of the richtext location.
+<code><b>x, y: </b></code>X-Y coordinates of the richtext location.
 
-`textblock_name:`the name of a previously defined TEXTBLOCK
+<code><b>textblock&#95;name: </b></code>the name of a previously defined TEXTBLOCK

@@ -1,15 +1,59 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<?xml-stylesheet href="img_common.css" type="text/css"?>
 <svg
    xmlns="http://www.w3.org/2000/svg"
    version="1.1"
    width="148"
-   height="115">
+   height="115"><style>text { font-size:9px;fill:black;stroke:none;font-family:Arial }
+text.center { text-align:center;text-anchor:middle }
+text.right { text-align:end;text-anchor:end }
+tspan.sub { font-size:65%; baseline-shift:sub; }
+text.big,tspan.big { font-size:15px; }
+path,circle,rect,ellipse { fill:none;stroke:black;stroke-width:0.4; }
+.bold,.bold * { stroke-width:1.75 }
+.hair,.hair * { stroke-width:.1 }
+.hiddenline { stroke-dasharray:5,5 }
+.imaginary { stroke-dasharray:.8,1.5 }
+.axis { stroke-dasharray:14,2,1.5,2 }
+marker { overflow:visible }
+</style><defs>
+		<pattern
+		   patternUnits="userSpaceOnUse"
+		   width="100"
+		   height="3.5"
+		   patternTransform="rotate(-45)"
+		   id="Strips45_h_3">
+			<path d="m-1,1 h102" style="fill:none;stroke:black;stroke-width:.5" />
+		</pattern>
+		<pattern
+		   patternUnits="userSpaceOnUse"
+		   width="100"
+		   height="3.5"
+		   patternTransform="rotate(45)"
+		   id="Strips-45_h_3">
+			<path d="m-1,1 h102" style="fill:none;stroke:black;stroke-width:.5" />
+		</pattern>
+		<pattern
+		   patternUnits="userSpaceOnUse"
+		   width="100"
+		   height="3.5"
+		   patternTransform="rotate(0)"
+		   id="Strips0_h_3">
+			<path d="m-1,1 h102" style="fill:none;stroke:black;stroke-width:.5" />
+		</pattern>
+		<pattern
+		   patternUnits="userSpaceOnUse"
+		   width="100"
+		   height="3.5"
+		   patternTransform="rotate(90)"
+		   id="Strips90_h_3">
+			<path d="m-1,1 h102" style="fill:none;stroke:black;stroke-width:.5" />
+		</pattern>
+	</defs>
 	<path d="m38,45 0,27.5 -10.3,9 -27,-3.5 0,-27.5 10.3,-9 z" />
 	<path d="m38,45 -10.3,9 -27,-3.5 m 27,3.5 0,27.5" />
 	<path d="m92,24.5 0,55 -10.3,9 -27,-3.5 0,-55 10.3,-9 z" />
 	<path d="m92,24.5 -10.3,9 -27,-3.5 m 27,3.5 0,55" />
 	<path d="m146.5,4 0,82 -10.3,9 -27,-3.5 0,-82 10.3,-9 z" />
 	<path d="m146.5,4 -10.3,9 -27,-3.5 m 27,3.5 0,82" />
-	<path d="m92,79.5 27.5,26 -10.3,9 -27,-3.5 -27.5,-26 27,3.5 z" style="fill:url(defs_patterns.svg#Strips45_h_3)" />
+	<path d="m92,79.5 27.5,26 -10.3,9 -27,-3.5 -27.5,-26 27,3.5 z" style="fill:url(#Strips45_h_3)" />
 </svg>

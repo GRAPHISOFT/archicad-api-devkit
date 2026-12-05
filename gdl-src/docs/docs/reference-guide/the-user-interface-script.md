@@ -53,13 +53,13 @@ Moving between pages can be defined in different ways:
 - In case the new hierarchical page setup is not required, to create dynamic page handling, use the [the UI_INFIELD{3} command](#UI_INFIELD3_gdlcommand).
   Set a value list for "gs_ui_current_page" parameter, and place a popup using its values on every page.
 
-`page_number:`the page number, a positive integer. Following interface elements are placed on this page.
+<code><b>page&#95;number: </b></code>the page number, a positive integer. Following interface elements are placed on this page.
 
-`parent_id:`positive integer, the parent id of the page. The special value -1 value means root parent. Only evaluated if "Hierarchical Pages" is set.
+<code><b>parent&#95;id: </b></code>positive integer, the parent id of the page. The special value -1 value means root parent. Only evaluated if "Hierarchical Pages" is set.
 
-`page_title:`title string of the page, appears on the top of the page and the tree view popup of the pages. Only evaluated if "Hierarchical Pages" is set.
+<code><b>page&#95;title: </b></code>title string of the page, appears on the top of the page and the tree view popup of the pages. Only evaluated if "Hierarchical Pages" is set.
 
-`image:`file name or index number of a picture stored in the library part. If specified and not empty or 0, this icon associated
+<code><b>image: </b></code>file name or index number of a picture stored in the library part. If specified and not empty or 0, this icon associated
 to the page is displayed on the top of the page and in tree view popup of the pages, next to the title. Only evaluated if "Hierarchical Pages" is set.
 
 Warning: In the simple way of paging, any break of continuity in the page numbering forces the insertion of a new page without buttons,
@@ -79,7 +79,7 @@ Definition of the current tabpage to display.
 Warning: Jumping to a non-existent page forces the insertion of a new page without buttons and controls,
 and therefore there is no possibility to go to any other page from there.
 
-`index:`valid index of the UI_PAGE to display.
+<code><b>index: </b></code>valid index of the UI_PAGE to display.
 
 <a id="UI_BUTTON_gdlcommand"></a>
 
@@ -93,7 +93,7 @@ Button definition on current page. Buttons can be used for various purposes:
 moving from page to page, opening a web page or performing some parameter-script defined action.
 Buttons can contain text.
 
-`type:`type of the button as follows:
+<code><b>type: </b></code>type of the button as follows:
 
 `UI_PREV:`if pressed, the previous page is displayed,
 
@@ -103,16 +103,16 @@ Buttons can contain text.
 
 `UI_LINK:`if pressed, the URL in expression is opened in the default web browser,
 
-`text:`the text that should appear on the button.
+<code><b>text: </b></code>the text that should appear on the button.
 
-`x, y:`the position of the button.
+<code><b>x, y: </b></code>the position of the button.
 
-`width, height:`width and height of the button in pixels.
+<code><b>width, height: </b></code>width and height of the button in pixels.
 If not specified (for compatibility reasons) the default values are 60 pixels for width and 20 pixels for height.
 
-`id:`an integer unique identifier.
+<code><b>id: </b></code>an integer unique identifier.
 
-`url:`a string containing a URL.
+<code><b>url: </b></code>a string containing a URL.
 
 UI_PREV and UI_NEXT buttons are disabled if the previous/next page is not present.
 If these buttons are pushed, the gs_ui_current_page parameter of the library part is set
@@ -143,12 +143,12 @@ UI_PICT_BUTTON type, text, picture_reference,
 
 Similar to [the UI_BUTTON command](#UI_BUTTON_gdlcommand). But this type of buttons can contain pictures.
 
-`picture_reference:`
+<code><b>picture&#95;reference: </b></code>
 file name or index number of the picture stored in the library part.
 The index 0 refers to the preview picture of the library part.
 Pixel transparency is allowed in the picture.
 
-`text:`
+<code><b>text: </b></code>
 has no effect for picture buttons.
 
 <a id="UI_SEPARATOR_gdlcommand"></a>
@@ -161,9 +161,9 @@ UI_SEPARATOR x1, y1, x2, y2
 
 Generates a separator rectangle. The rectangle becomes a single (vertical or horizontal) separator line if x1 = x2 or y1 = y2
 
-`x1, y1:`upper left node coordinates (starting point coordinates of the line).
+<code><b>x1, y1: </b></code>upper left node coordinates (starting point coordinates of the line).
 
-`x2, y2:`lower right node coordinates (endpoint coordinates of the line).
+<code><b>x2, y2: </b></code>lower right node coordinates (endpoint coordinates of the line).
 
 <a id="UI_GROUPBOX_gdlcommand"></a>
 
@@ -175,11 +175,11 @@ UI_GROUPBOX text, x, y, width, height
 
 A groupbox is a rectangular separator with caption text. It can be used to visually group logically related parameters.
 
-`text:`the title of the groupbox.
+<code><b>text: </b></code>the title of the groupbox.
 
-`x, y:`the position of upper left corner.
+<code><b>x, y: </b></code>the position of upper left corner.
 
-`width, height:`width and height in pixels.
+<code><b>width, height: </b></code>width and height in pixels.
 
 <a id="UI_PICT_gdlcommand"></a>
 
@@ -191,15 +191,15 @@ UI_PICT picture_reference, x, y [, width, height [, mask]]
 
 Picture element in the dialog box. The picture file must be located in one of the loaded libraries.
 
-`picture_reference:`
+<code><b>picture&#95;reference: </b></code>
 file name or index number of the picture stored in the library part.
 The index 0 refers to the preview picture of the library part.
 
-`x, y:`position of the top left corner of the picture.
+<code><b>x, y: </b></code>position of the top left corner of the picture.
 
-`width, height:`optional width and height in pixels; by default, the picture’s original width and height values will be used.
+<code><b>width, height: </b></code>optional width and height in pixels; by default, the picture’s original width and height values will be used.
 
-`mask:`alpha + distortion.
+<code><b>mask: </b></code>alpha + distortion.
 
 See [the PICTURE command](elements-for-visualization.md#PICTURE_gdlcommand) for full explanation.
 
@@ -213,7 +213,7 @@ UI_STYLE fontsize, face_code
 
 All the UI_OUTFIELDs and UI_INFIELDs generated after this keyword will represent this style until the next UI_STYLE statement.
 
-`fontsize:`one of the following font size values:
+<code><b>fontsize: </b></code>one of the following font size values:
 
 `0:`small,
 
@@ -221,7 +221,7 @@ All the UI_OUTFIELDs and UI_INFIELDs generated after this keyword will represent
 
 `2:`large.
 
-`face_code:`similar to [the DEFINE STYLE command](inline-attribute-definition.md#DEFINESTYLE_gdlcommand), but the values cannot be used in combination.
+<code><b>face&#95;code: </b></code>similar to [the DEFINE STYLE command](inline-attribute-definition.md#DEFINESTYLE_gdlcommand), but the values cannot be used in combination.
 
 `0:`normal,
 
@@ -241,20 +241,20 @@ UI_OUTFIELD expression, x, y [, width, height [, flags]]
 
 Generates a static text.
 
-`expression:`numerical or string expression.
+<code><b>expression: </b></code>numerical or string expression.
 
-`x, y:`position of the text block’s top left corner.
+<code><b>x, y: </b></code>position of the text block’s top left corner.
 
-`width, height:`width and height of the text box.
+<code><b>width, height: </b></code>width and height of the text box.
 If omitted, the text box will wrap around the text as tight as possible for the given font.
 
-`flags:`
+<code><b>flags: </b></code>
 
-`flags = j<sub>1</sub> + 2*j<sub>2</sub> + 4*j<sub>3</sub>`, where each j can be 0 or 1.
+<code>flags = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub></code>, where each j can be 0 or 1.
 
-`j<sub>1</sub>:`horizontal alignment (with j2),
+<code>j<sub>1</sub>: </code>horizontal alignment (with j2),
 
-`j<sub>2</sub>:`horizontal alignment (with j1):
+<code>j<sub>2</sub>: </code>horizontal alignment (with j1):
 
 `j1 = 0, j2 = 0:` Aligns to the left edge (default),
 
@@ -264,7 +264,7 @@ If omitted, the text box will wrap around the text as tight as possible for the 
 
 `j1 = 1, j2 = 1:` Not used,
 
-`j<sub>3</sub>:`grayed text.
+<code>j<sub>3</sub>: </code>grayed text.
 
 <a id="UI_INFIELD_gdlcommand"></a>
 
@@ -345,16 +345,16 @@ Identical sized arrays can be used for lines of definition as well.
 
 The Interface Script is rebuilt with the new value after any parameter is modified.
 
-`name:`
+<code><b>name: </b></code>
 parameter name as string expression (all 4 command versions),
 with parameter name option for UI_INFIELD{2} and UI_INFIELD{3},
 and parameter name as text array value option for UI_INFIELD{4}.
 
-`x, y:`the position of the edit text, pop-up or control.
+<code><b>x, y: </b></code>the position of the edit text, pop-up or control.
 
-`width, height:`width and height in pixels.
+<code><b>width, height: </b></code>width and height in pixels.
 
-`method:`the type of the control.
+<code><b>method: </b></code>the type of the control.
 
 `1:`List view control.
 
@@ -392,34 +392,34 @@ and parameter name as text array value option for UI_INFIELD{4}.
 
 ![](../../assets/gdl-img/NonGeom_infield3_method9_popupIconRadioControl_ArrowNextToPic.png)
 
-`picture_name:`name of the common image file containing a matrix of concatenated images, or empty string.
+<code><b>picture&#95;name: </b></code>name of the common image file containing a matrix of concatenated images, or empty string.
 
-`images_number:`number of images in the matrix, for boolean parameters it can be 0 or 2.
+<code><b>images&#95;number: </b></code>number of images in the matrix, for boolean parameters it can be 0 or 2.
 
-`rows_number:`number of rows of the matrix.
+<code><b>rows&#95;number: </b></code>number of rows of the matrix.
 
-`cell_x, cell_y:`width and height of a cell within the thumbnail view field, including image and text.
+<code><b>cell&#95;x, cell&#95;y: </b></code>width and height of a cell within the thumbnail view field, including image and text.
 
-`image_x, image_y:`width and height of the image in the cell.
+<code><b>image&#95;x, image&#95;y: </b></code>width and height of the image in the cell.
 
-`expression_imagei:`
+<code><b>expression&#95;imagei: </b></code>
 index of image number i in the matrix, or individual file name.
 If a common image file name was specified, indices must be used here.
 Combination of indices and individual file names does not work.
 
-`texti:`text in cell number i.
+<code><b>texti: </b></code>text in cell number i.
 
-`value_definitioni:`value definition which matches the cell with a value list item by value:
+<code><b>value&#95;definitioni: </b></code>value definition which matches the cell with a value list item by value:
 
 `expression:`numerical or string expression, or
 
 `CUSTOM:`keyword, meaning that any custom value can be entered.
 
-`picIdxArray:`Dynamic array of picture names (strings) or indexes (integers) in cells. Do not use mixed types in array
+<code><b>picIdxArray: </b></code>Dynamic array of picture names (strings) or indexes (integers) in cells. Do not use mixed types in array
 
-`textArray:`Dynamic array of texts in cells
+<code><b>textArray: </b></code>Dynamic array of texts in cells
 
-`valueArray:`Dynamic array of parameter values in cells
+<code><b>valueArray: </b></code>Dynamic array of parameter values in cells
 
 **Example 1:**
 
@@ -596,15 +596,15 @@ Generates a popup for a value list of a parameter defined in the User Interface 
 Suitable for lists which can not be requested in Parameter script.
 *For the parameter script restrictions see [the section called “REQUEST Options”](request-options.md).*
 
-`name:`
+<code><b>name: </b></code>
 parameter name as string expression for UI_CUSTOM_POPUP_INFIELD or
 parameter name with optional actual index values if array for UI_CUSTOM_POPUP_INFIELD{2}.
 
-`x, y:`the position of the edit text, pop-up.
+<code><b>x, y: </b></code>the position of the edit text, pop-up.
 
-`width, height:`width and height in pixels.
+<code><b>width, height: </b></code>width and height in pixels.
 
-`storeHiddenId, treeDepth:`to set up automatic or manual trees.
+<code><b>storeHiddenId, treeDepth: </b></code>to set up automatic or manual trees.
 
 `storeHiddenId = 0, treeDepth = 0:`works only with array parameters.
 
@@ -615,7 +615,7 @@ The "treeDepth" parameter is set automatically by the second dimension (number o
 There must be **n * (1 + treeDepth)** values defined
 (first one for the stored ID and the rest for defining the custom tree).
 
-`groupingMethod:`grouping method for sorting the tree.
+<code><b>groupingMethod: </b></code>grouping method for sorting the tree.
 
 `1:`does not sort the groups and values under the same parent.
 
@@ -625,9 +625,9 @@ There must be **n * (1 + treeDepth)** values defined
 
 ![](../../assets/gdl-img/NonGeom_uiCustomPopupMethod2.png)
 
-`selectedValDescription:`the text written in the field, if empty string the text will be the stored ID of the selected item.
+<code><b>selectedValDescription: </b></code>the text written in the field, if empty string the text will be the stored ID of the selected item.
 
-`valuei, valuesArrayi:`define tree values one-by-one and/or with a one dimension array.
+<code><b>valuei, valuesArrayi: </b></code>define tree values one-by-one and/or with a one dimension array.
 
 **Example:**
 
@@ -667,15 +667,15 @@ Version {2} compatibility: introduced in Archicad 20.
 Generates a radio button of a radio button group. Radio button groups are defined by the parameter name.
 Items in the same group are mutually exclusive.
 
-`name:`parameter name or name as string expression for UI_RADIOBUTTON and parameter name as string expression (or text array indexed value) for UI_RADIOBUTTON{2}.
+<code><b>name: </b></code>parameter name or name as string expression for UI_RADIOBUTTON and parameter name as string expression (or text array indexed value) for UI_RADIOBUTTON{2}.
 
-`value:`parameter is set to this value if this radio button is set.
+<code><b>value: </b></code>parameter is set to this value if this radio button is set.
 
-`text:`this text is displayed beside the radio button.
+<code><b>text: </b></code>this text is displayed beside the radio button.
 
-`x, y:`the position of the radio control.
+<code><b>x, y: </b></code>the position of the radio control.
 
-`width, height:`width and height in pixels.
+<code><b>width, height: </b></code>width and height in pixels.
 
 **Example:**
 
@@ -709,19 +709,19 @@ Compatibility: introduced in Archicad 22.
 Generates one radio button with icon of a radio button group. Radio button groups are defined by the parameter name.
 Items in the same group are mutually exclusive.
 
-`name:`parameter name or name as string expression for UI_PICT_RADIOBUTTON and parameter name as string expression (or text array indexed value) for UI_PICT_RADIOBUTTON{2}.
+<code><b>name: </b></code>parameter name or name as string expression for UI_PICT_RADIOBUTTON and parameter name as string expression (or text array indexed value) for UI_PICT_RADIOBUTTON{2}.
 
-`value:`parameter is set to this value if this radio button is set.
+<code><b>value: </b></code>parameter is set to this value if this radio button is set.
 
-`text:`this text is displayed on the button if no image is declared.
+<code><b>text: </b></code>this text is displayed on the button if no image is declared.
 
-`picture_reference:`file name or index number of the picture stored in the library part.
+<code><b>picture&#95;reference: </b></code>file name or index number of the picture stored in the library part.
 The index 0 refers to the preview picture of the library part.
 Pixel transparency is allowed in the picture.
 
-`x, y:`the position of the radio control (top left anchor).
+<code><b>x, y: </b></code>the position of the radio control (top left anchor).
 
-`width, height:`width and height of the button in pixels. Image size is not declared individually: it should fit the button, as image is not stretched automatically to fit, and is centered on the button.
+<code><b>width, height: </b></code>width and height of the button in pixels. Image size is not declared individually: it should fit the button, as image is not stretched automatically to fit, and is centered on the button.
 
 <a id="UI_PICT_PUSHCHECKBUTTON_gdlcommand"></a>
 
@@ -746,19 +746,19 @@ Compatibility: introduced in Archicad 22.
 Generates one pushcheck button with icon for a boolean parameter.
 Similar to [the UI_INFIELD{3} command](#UI_INFIELD3_gdlcommand) with method 6, with additional option to control the visibility of the button frame.
 
-`name:`parameter name or name as string expression for UI_PICT_PUSHCHECKBUTTON and parameter name as string expression (or text array indexed value) for UI_PICT_PUSHCHECKBUTTON{2}.
+<code><b>name: </b></code>parameter name or name as string expression for UI_PICT_PUSHCHECKBUTTON and parameter name as string expression (or text array indexed value) for UI_PICT_PUSHCHECKBUTTON{2}.
 
-`text:`this text is displayed on the button if no image is declared.
+<code><b>text: </b></code>this text is displayed on the button if no image is declared.
 
-`picture_reference:`file name or index number of the picture stored in the library part.
+<code><b>picture&#95;reference: </b></code>file name or index number of the picture stored in the library part.
 The index 0 refers to the preview picture of the library part.
 Pixel transparency is allowed in the picture.
 
-`frameFlag:`1 - frame is displayed, 0 - frame is not visible. Use this option to match the control to other User Interface items in style.
+<code><b>frameFlag: </b></code>1 - frame is displayed, 0 - frame is not visible. Use this option to match the control to other User Interface items in style.
 
-`x, y:`the position of the button (top left anchor).
+<code><b>x, y: </b></code>the position of the button (top left anchor).
 
-`width, height:`width and height of the button in pixels. Image size is not declared individually: it should fit the button, as image is not stretched automatically to fit, and is centered on the button.
+<code><b>width, height: </b></code>width and height of the button in pixels. Image size is not declared individually: it should fit the button, as image is not stretched automatically to fit, and is centered on the button.
 
 <a id="UI_TEXTSTYLE_INFIELD_gdlcommand"></a>
 
@@ -785,31 +785,31 @@ The format of the set value matches the input parameter of [the DEFINE STYLE{2} 
 Both icons and tooltips are referenced from Archicad itself, according to the localized version.
 The enabled buttons are displayed in a single-row arrangement.
 
-`name:`parameter name or name as string expression for UI_TEXTSTYLE_INFIELD and parameter name as string expression (or text array indexed value) for UI_TEXTSTYLE_INFIELD{2}.
+<code><b>name: </b></code>parameter name or name as string expression for UI_TEXTSTYLE_INFIELD and parameter name as string expression (or text array indexed value) for UI_TEXTSTYLE_INFIELD{2}.
 
-`faceCodeMask:`used bits add the matching font style option to the control:
+<code><b>faceCodeMask: </b></code>used bits add the matching font style option to the control:
 
-`faceCodeMask = j<sub>1</sub> + 2*j<sub>2</sub> + 4*j<sub>3</sub> + 32*j<sub>6</sub> + 64*j<sub>7</sub> + 128*j<sub>8</sub>`, where each j can be 0 or 1.
+<code>faceCodeMask = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 32&#42;j<sub>6</sub> + 64&#42;j<sub>7</sub> + 128&#42;j<sub>8</sub></code>, where each j can be 0 or 1.
 
-`j<sub>1</sub>:`bold,
+<code>j<sub>1</sub>: </code>bold,
 
-`j<sub>2</sub>:`italic,
+<code>j<sub>2</sub>: </code>italic,
 
-`j<sub>3</sub>:`underline,
+<code>j<sub>3</sub>: </code>underline,
 
-`j<sub>6</sub>:`superscript,
+<code>j<sub>6</sub>: </code>superscript,
 
-`j<sub>7</sub>:`subscript,
+<code>j<sub>7</sub>: </code>subscript,
 
-`j<sub>8</sub>:`strikethrough.
+<code>j<sub>8</sub>: </code>strikethrough.
 
 If faceCodeMask = 0, then all possible font style buttons are displayed. In case of an invalid `faceCodeMask`, "Check Script" returns with warning ("Invalid mask value used").
 
-`x, y:`the position of the first button (top left anchor).
+<code><b>x, y: </b></code>the position of the first button (top left anchor).
 
-`buttonWidth, buttonHeight:`width and height of one button in pixels. Full width can be calculated by using the `faceCodeMask`, the `buttonWidth` and the `buttonOffsetX` values, if necessary.
+<code><b>buttonWidth, buttonHeight: </b></code>width and height of one button in pixels. Full width can be calculated by using the `faceCodeMask`, the `buttonWidth` and the `buttonOffsetX` values, if necessary.
 
-`buttonOffsetX:`distance between neighboring buttons in the row, in pixels. Automatic, if not set.
+<code><b>buttonOffsetX: </b></code>distance between neighboring buttons in the row, in pixels. Automatic, if not set.
 
 <a id="UI_LISTFIELD_gdlcommand"></a>
 
@@ -824,17 +824,17 @@ icon, description and input field for the parameter value.
 Lines of the list can be defined with the UI_LISTITEM command. UI_LISTFIELD and UI_LISTITEM definitions can be scripted in an arbitrary order.
 Empty listfields (with no list items) are not displayed.
 
-`fieldID:`
+<code><b>fieldID: </b></code>
 the unique identifier of the listfield. This ID also used in the UI_LISTITEM commands specifies the listfield the listitems belong to.
 Duplicates within a user interface script are not allowed.
 
-`x, y:`
+<code><b>x, y: </b></code>
 position of the listfield's top left corner.
 
-`width, height:`
+<code><b>width, height: </b></code>
 width and height in pixels.
 
-`iconFlag:`
+<code><b>iconFlag: </b></code>
 
 `iconFlag = 0:` icon column is not generated for this listfield.
 
@@ -843,10 +843,10 @@ width and height in pixels.
 If the Custom Settings panel has only one control and this control is a listfield, the x, y, width, height parameters have no effect.
 In this case the width of the listfield equals to the width of the Custom Settings panel.
 
-`description_header:`
+<code><b>description&#95;header: </b></code>
 the title of the Description column.
 
-`value_header:`
+<code><b>value&#95;header: </b></code>
 the title of the Value column.
 
 If both description_header and value_header are empty strings or not specified, the listfield is generated without a header.
@@ -870,27 +870,27 @@ UI_LISTITEM{2} itemID, fieldID, name [, childFlag [, image [, paramDesc]]]
 
 Appends a listitem to the listfield defined by the fieldID parameter.
 
-`itemID:`
+<code><b>itemID: </b></code>
 the unique identifier of the listitem. Listitems can be scripted in an arbitrary order and are sorted by itemID.
 Duplicate listitem IDs within a listfield are not allowed.
 
-`fieldID:`
+<code><b>fieldID: </b></code>
 the unique identifier of the listfield containing this listitem.
 
-`name:`
+<code><b>name: </b></code>
 parameter name as string expression for UI_LISTITEM or parameter name with optional actual index values if array for UI_LISTITEM{2}.
 
-`childFlag:`
+<code><b>childFlag: </b></code>
 
 `childFlag = 0:` the listitem is a groupitem (default value if not specified).
 
 `childFlag = 1:` the listitem is a childitem. The parent item is the first groupitem above.
 
-`image:`
+<code><b>image: </b></code>
 file name or index number of the picture stored in the library part.
 If valid, it is displayed as an icon in the first column of the listfield in the associated listitem's row.
 
-`paramDesc:`
+<code><b>paramDesc: </b></code>
 the visible name of the listitem in the Description column.
 If left empty, the description is automatically filled up from the parameter list description of the Library Part.
 If there is no description there, the name of the parameter is displayed instead.
@@ -956,33 +956,33 @@ Generates a listitem with popup for a value list of a parameter defined in the U
 Suitable for lists which can not be requested in Parameter script.
 *For the parameter script restrictions see [the section called “REQUEST Options”](request-options.md).*
 
-`itemID:`
+<code><b>itemID: </b></code>
 the unique identifier of the listitem. Listitems can be scripted in an arbitrary order and are sorted by itemID.
 Duplicate listitem IDs within a listfield are not allowed.
 
-`fieldID:`
+<code><b>fieldID: </b></code>
 the unique identifier of the listfield containing this listitem.
 
-`name:`
+<code><b>name: </b></code>
 parameter name as string expression for UI_CUSTOM_POPUP_LISTITEM or
 parameter name with optional actual index values if array for UI_CUSTOM_POPUP_LISTITEM{2}.
 
-`childFlag:`
+<code><b>childFlag: </b></code>
 
 `childFlag = 0:` the listitem is a groupitem (default value if not specified).
 
 `childFlag = 1:` the listitem is a childitem. The parent item is the first groupitem above.
 
-`image:`
+<code><b>image: </b></code>
 file name or index number of the picture stored in the library part.
 If valid, it is displayed as an icon in the first column of the listfield in the associated listitem's row.
 
-`paramDesc:`
+<code><b>paramDesc: </b></code>
 the visible name of the listitem in the Description column.
 If left empty, the description is automatically filled up from the parameter list description of the Library Part.
 If there is no description there, the name of the parameter is displayed instead.
 
-`storeHiddenId, treeDepth:`to set up automatic or manual trees.
+<code><b>storeHiddenId, treeDepth: </b></code>to set up automatic or manual trees.
 
 `storeHiddenId = 0, treeDepth = 0:`works only with array parameters.
 
@@ -993,7 +993,7 @@ The "treeDepth" parameter is set automatically by the second dimension (number o
 There must be **n * (1 + treeDepth)** values defined
 (first one for the stored ID and the rest for defining the custom tree).
 
-`groupingMethod:`grouping method for sorting the tree.
+<code><b>groupingMethod: </b></code>grouping method for sorting the tree.
 
 `1:`does not sort the groups and values under the same parent.
 
@@ -1003,9 +1003,9 @@ There must be **n * (1 + treeDepth)** values defined
 
 ![](../../assets/gdl-img/NonGeom_uiCustomPopupMethod2.png)
 
-`selectedValDescription:`the text written in the field, if empty string the text will be the stored ID of the selected item.
+<code><b>selectedValDescription: </b></code>the text written in the field, if empty string the text will be the stored ID of the selected item.
 
-`valuei, valuesArrayi:`define tree values one-by-one and/or with a one dimension array.
+<code><b>valuei, valuesArrayi: </b></code>define tree values one-by-one and/or with a one dimension array.
 
 **Example:**
 
@@ -1113,7 +1113,7 @@ if they are not disabled by the user in the running context (e.g., in the Help m
 The listfield's tooltip appears in all included listitems if an item has none declared.
 The own tooltip of the listitem will take effect over the tooltip of the listfield (if existing) inline.
 
-`tooltiptext:`the text to display as tooltip for the control.
+<code><b>tooltiptext: </b></code>the text to display as tooltip for the control.
 
 <a id="UI_COLORPICKER_gdlcommand"></a>
 
@@ -1133,13 +1133,13 @@ UI_COLORPICKER{2} redParamName, greenParamName, blueParamName, x0, y0 [, width [
 
 Color picker dialog to set the r, g, b components of a color and store them into the given parameters. These values can later be used in the LIGHT command.
 
-`redParamName, greenParamName, blueParamName:`
+<code><b>redParamName, greenParamName, blueParamName: </b></code>
 parameter names as string expression for UI_COLORPICKER or parameter names with optional actual index values if array for UI_COLORPICKER{2}
 
-`x0, y0:`
+<code><b>x0, y0: </b></code>
 position of the color picker's top left corner.
 
-`width, height:`
+<code><b>width, height: </b></code>
 width and height in pixels.
 
 <a id="UI_SLIDER_gdlcommand"></a>
@@ -1161,17 +1161,17 @@ UI_SLIDER{2} name, x0, y0, width, height [, nSegments [, sliderStyle]]
 Generates a slider control for an integer parameter defined with a range.
 For integer parameters with undefined range lower and upper limit values are -32768 (minimum signed short) and 32767 (maximum signed short).
 
-`name:`parameter name as string expression parameter or name with optional actual index values for UI_SLIDER{2}.
+<code><b>name: </b></code>parameter name as string expression parameter or name with optional actual index values for UI_SLIDER{2}.
 
-`x0, y0:`position of the slider.
+<code><b>x0, y0: </b></code>position of the slider.
 
-`width, height:`slider width and height in pixels. If the width > height the slider is horizontal, in the opposite case
+<code><b>width, height: </b></code>slider width and height in pixels. If the width > height the slider is horizontal, in the opposite case
 it is vertical.
 
-`nSegments:`optional number of segments on the slider. If 0, no segments are displayed, if omitted or negative, the number
+<code><b>nSegments: </b></code>optional number of segments on the slider. If 0, no segments are displayed, if omitted or negative, the number
 of segments are calculated from the range upper and lower limit values and the step defined for the parameter.
 
-`sliderStyle:`optional slider style (default is 0)
+<code><b>sliderStyle: </b></code>optional slider style (default is 0)
 
 `0:`slider points to the bottom (horizontal sliders) or to the right (vertical sliders).
 

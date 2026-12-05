@@ -5,21 +5,21 @@ docbook_id: StatusCodeSyntax_section
 
 # Status Code Syntax
 
-`si:`The si number is a binary integer (between 0 and 127) or -1.
+<code><b>si: </b></code>The si number is a binary integer (between 0 and 127) or -1.
 
-`si = j<sub>1</sub> + 2*j<sub>2</sub> + 4*j<sub>3</sub> + 8*j<sub>4</sub> + 64*j<sub>7</sub>[+ a_code]`, where each j can be 0 or 1.
+<code>si = j<sub>1</sub> + 2&#42;j<sub>2</sub> + 4&#42;j<sub>3</sub> + 8&#42;j<sub>4</sub> + 64&#42;j<sub>7</sub>[+ a&#95;code]</code>, where each j can be 0 or 1.
 
 The j1, j2, j3, j4 numbers represent whether the vertices and the sides are present (1) or omitted (0):
 
-`j<sub>1</sub>:`lower horizontal edge,
+<code>j<sub>1</sub>: </code>lower horizontal edge,
 
-`j<sub>2</sub>:`vertical edge,
+<code>j<sub>2</sub>: </code>vertical edge,
 
-`j<sub>3</sub>:`upper horizontal edge,
+<code>j<sub>3</sub>: </code>upper horizontal edge,
 
-`j<sub>4</sub>:`side face,
+<code>j<sub>4</sub>: </code>side face,
 
-`j<sub>7</sub>:`special additional status value effective only when j2=1 and
+<code>j<sub>7</sub>: </code>special additional status value effective only when j2=1 and
 controls the viewpoint dependent visibility of the current vertical edge,
 
 `a_code:`additional status code (optional), which allows you to create segments and arcs in the polyline,
