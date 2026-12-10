@@ -96,12 +96,12 @@ plugins:
       gdl-basics/simple-doors-and-windows.md: learning/basics/simple-doors-and-windows.md
       gdl-basics/advanced-doorwindow-functions.md: learning/basics/advanced-doorwindow-functions.md
       reference-guide/interpreting-and-analyzing-scripts.md: docs/reference-guide/scripting.md
-      reference-guide/nurbs-face-trimming.md: docs/reference-guide/nurbs-primitive-elements.md#NurbsFaceTrim_section
-      reference-guide/nurbs-geometry-commands.md: docs/reference-guide/nurbs-primitive-elements.md#NurbsGeometryCommand_section
-      reference-guide/nurbs-topology-commands.md: docs/reference-guide/nurbs-primitive-elements.md#NurbsTopologyCommand_section
+      reference-guide/nurbs-face-trimming.md: docs/reference-guide/nurbs-primitive-elements.md#nurbs-face-trimming
+      reference-guide/nurbs-geometry-commands.md: docs/reference-guide/nurbs-primitive-elements.md#nurbs-geometry-commands
+      reference-guide/nurbs-topology-commands.md: docs/reference-guide/nurbs-primitive-elements.md#nurbs-topology-commands
       reference-guide/general-object-parameters.md: docs/reference-guide/fix-named-optional-parameters.md
       reference-guide/column-beam-and-slab-parameters.md: docs/reference-guide/column-parameters-available-for-listing-and-labels-only.md
-      reference-guide/fly-through-information.md: docs/reference-guide/global-variables.md#Fly-throughinformation_section
+      reference-guide/fly-through-information.md: docs/reference-guide/global-variables.md#fly-through-information
       reference-guide/opening-parameters.md: docs/reference-guide/opening-parameters-available-for-listing-and-labels-only.md
       reference-guide/marker-parameters.md: docs/reference-guide/marker-parameters-detail-worksheet-and-change-markers.md
       reference-guide/revisioning-parameters.md: docs/reference-guide/label-parameters.md
@@ -116,13 +116,13 @@ plugins:
       reference-guide/doorwindow-parameters-for-markers.md: docs/reference-guide/parameters-for-markers.md
       reference-guide/detailworksheet-marker-attributes.md: docs/reference-guide/marker-parameters-detail-worksheet-and-change-markers.md
       reference-guide/room-parameters.md: docs/reference-guide/general-environment-information.md
-      reference-guide/drawing-title-attributes.md: docs/reference-guide/parameters-set-by-archicad.md#DrawingTitleAttributes_section
+      reference-guide/drawing-title-attributes.md: docs/reference-guide/parameters-set-by-archicad.md#drawing-title-attributes
       reference-guide/parameters-for-stair.md: docs/reference-guide/stair-component-parameters.md
-      reference-guide/mep-related-parameters.md: docs/reference-guide/fix-named-optional-parameters.md#MEPFixNamedParams_section
-      reference-guide/parameters-for-curtain-wall.md: docs/reference-guide/fix-named-optional-parameters.md#CurtainWallParameters_section
+      reference-guide/mep-related-parameters.md: docs/reference-guide/fix-named-optional-parameters.md#mep-related-parameters
+      reference-guide/parameters-for-curtain-wall.md: docs/reference-guide/fix-named-optional-parameters.md#parameters-for-curtain-wall
       reference-guide/parameters-for-text-handling.md: docs/reference-guide/fix-named-optional-parameters.md#TextHandlingACParameters_section
       reference-guide/parameters-for-labels.md: docs/reference-guide/fix-named-optional-parameters.md#LabelACParameters_section
-      reference-guide/deprecated-parameters.md: docs/reference-guide/fix-named-optional-parameters.md#DeprecatedACParameters_section
+      reference-guide/deprecated-parameters.md: docs/reference-guide/fix-named-optional-parameters.md#deprecated-parameters
       reference-guide/index.md: docs/reference-guide/list-of-all-gdl-commands-and-keywords.md
       reference-guide/wall-door-window-and-wall-end-parameters.md: docs/reference-guide/window-door-and-wall-end-parameters.md
       reference-guide/stair-parameters.md: docs/reference-guide/stair-component-parameters.md
