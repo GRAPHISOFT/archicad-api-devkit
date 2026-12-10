@@ -120,8 +120,8 @@ plugins:
       reference-guide/parameters-for-stair.md: docs/reference-guide/stair-component-parameters.md
       reference-guide/mep-related-parameters.md: docs/reference-guide/fix-named-optional-parameters.md#mep-related-parameters
       reference-guide/parameters-for-curtain-wall.md: docs/reference-guide/fix-named-optional-parameters.md#parameters-for-curtain-wall
-      reference-guide/parameters-for-text-handling.md: docs/reference-guide/fix-named-optional-parameters.md#TextHandlingACParameters_section
-      reference-guide/parameters-for-labels.md: docs/reference-guide/fix-named-optional-parameters.md#LabelACParameters_section
+      reference-guide/parameters-for-text-handling.md: docs/reference-guide/fix-named-optional-parameters.md#parameters-for-text-handling
+      reference-guide/parameters-for-labels.md: docs/reference-guide/fix-named-optional-parameters.md#parameters-for-labels
       reference-guide/deprecated-parameters.md: docs/reference-guide/fix-named-optional-parameters.md#deprecated-parameters
       reference-guide/index.md: docs/reference-guide/list-of-all-gdl-commands-and-keywords.md
       reference-guide/wall-door-window-and-wall-end-parameters.md: docs/reference-guide/window-door-and-wall-end-parameters.md
