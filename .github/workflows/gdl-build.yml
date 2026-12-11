@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: gdl-build
@@ -18,6 +18,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GDL_PUBLISH_TOKEN }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -34,5 +36,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A docs/gdl
-          git diff --cached --quiet || git commit -m "Rebuild GDL Center site [skip ci]"
+          git diff --cached --quiet || git commit -m "Rebuild GDL Center site"
           git push

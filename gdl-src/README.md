@@ -8,6 +8,11 @@ https://graphisoft.github.io/archicad-api-devkit/gdl/
 - Local build: `pip install -r requirements.txt && mkdocs build` (run in this folder; output goes to `../docs/gdl`).
 - Do not edit `docs/gdl/` by hand: it is generated.
 
+The workflow requires the repository Actions secret `GDL_PUBLISH_TOKEN`: a fine-grained personal
+access token with Contents read and write access to this repository and permission to push to
+`main`. Its generated-site commit triggers the existing branch-based GitHub Pages deployment.
+Keep the token valid and renew the secret before it expires.
+
 ## For whoever publishes the API (Doxygen) documentation
 
 `docs/gdl/` and `docs/.nojekyll` must survive publishing. Replace the old "wipe `docs/` and copy" step with:
