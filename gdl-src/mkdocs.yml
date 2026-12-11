@@ -9,6 +9,8 @@ hooks:
 - fix_anchors.py
 extra_css:
 - assets/extra.css
+extra_javascript:
+- assets/darkmode-sync.js
 theme:
   name: material
   palette:
