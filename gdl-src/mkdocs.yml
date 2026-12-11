@@ -345,6 +345,7 @@ nav:
     - 18. Advanced door/window functions: learning/basics/advanced-doorwindow-functions.md
   - GDL Basics: learning/basics/gdl-basics.md
 - Tips & Tricks:
+  - Topics: tips-and-tricks/tips-tricks.md
   - Library Package Technology:
     - Create a New .libpack from Scratch/Upgrade .lcf to .libpack: tips-and-tricks/create-a-new-libpack-from-scratch-upgrade-lcf-to-libpack.md
     - Library File Format Changes for Library Packages: tips-and-tricks/library-file-format-changes-for-library-packages.md
@@ -412,7 +413,6 @@ nav:
     - How to make a MEP Equipment object?: tips-and-tricks/how-to-make-a-mep-equipment-object.md
     - How to create a custom Surface Catalog?: tips-and-tricks/how-to-create-a-custom-surface-catalog.md
     - How to use Custom Components in your library?: tips-and-tricks/how-to-use-custom-components-cs-in-your-library.md
-  - Tips & Tricks: tips-and-tricks/tips-tricks.md
 validation:
   links:
     anchors: ignore
