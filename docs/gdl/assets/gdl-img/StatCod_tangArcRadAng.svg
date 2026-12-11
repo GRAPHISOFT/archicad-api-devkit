@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   version="1.1"
+   width="165"
+   height="135"><style>text { font-size:9px;fill:black;stroke:none;font-family:Arial }
+text.center { text-align:center;text-anchor:middle }
+text.right { text-align:end;text-anchor:end }
+tspan.sub { font-size:65%; baseline-shift:sub; }
+text.big,tspan.big { font-size:15px; }
+path,circle,rect,ellipse { fill:none;stroke:black;stroke-width:0.4; }
+.bold,.bold * { stroke-width:1.75 }
+.hair,.hair * { stroke-width:.1 }
+.hiddenline { stroke-dasharray:5,5 }
+.imaginary { stroke-dasharray:.8,1.5 }
+.axis { stroke-dasharray:14,2,1.5,2 }
+marker { overflow:visible }
+</style><defs>
+		<rect id="par"
+		   x="-1.5" y="-1.5" width="3" height="3" />
+		<path id="o"
+		   d="m-1.5,0 h3 m-1.5,-1.5 v3" />
+		<circle id="pt"
+		   r="1.5" />
+		<path id="poly"
+		   d="m 0.89,102.69 0,-60.43 34.19,-34.19 a24,24 0,0,1 34.18,0 l 15.92,18.19" />
+		<marker id="ptrEnd"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<path d="m -12,3 12,-3 -12,-3"
+			  style="fill:none;stroke-width:1px;stroke-linecap:butt" />
+		</marker>
+	</defs>
+	<use xlink:href="#poly" transform="translate(0,31.5)" />
+	<path d="m 85.07,57.44 a34.8,34.8 0,0,0 61,-20" class="bold" />
+	<path d="m 93.5,50.5 a23.7,23.7 0,0,0 41.5,-14" />
+	<path d="m 85.07,57.44 26.4,-23 34.6,3" />
+	<use xlink:href="#par" transform="translate(117,58)" />
+	<use xlink:href="#par" transform="translate(102,43)" />
+	<use xlink:href="#pt" transform="translate(146.07,37.44)" />
+	<text x="128" y="34" class="center">r</text>
+	<text x="117" y="54" class="center">a</text>
+	<text x="32" y="90" class="big">2000</text>
+	<path d="m 146.07,37.44 3,-37" style="marker-end:url(#ptrEnd)" />
+</svg>

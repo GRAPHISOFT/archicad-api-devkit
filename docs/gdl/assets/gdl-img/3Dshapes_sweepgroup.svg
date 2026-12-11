@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   version="1.1"
+   width="67"
+   height="78"><style>text { font-size:9px;fill:black;stroke:none;font-family:Arial }
+text.center { text-align:center;text-anchor:middle }
+text.right { text-align:end;text-anchor:end }
+tspan.sub { font-size:65%; baseline-shift:sub; }
+text.big,tspan.big { font-size:15px; }
+path,circle,rect,ellipse { fill:none;stroke:black;stroke-width:0.4; }
+.bold,.bold * { stroke-width:1.75 }
+.hair,.hair * { stroke-width:.1 }
+.hiddenline { stroke-dasharray:5,5 }
+.imaginary { stroke-dasharray:.8,1.5 }
+.axis { stroke-dasharray:14,2,1.5,2 }
+marker { overflow:visible }
+</style>
+	<defs>
+		<clipPath id="rgt">
+			<rect width="20" height="20" y="7.8" x="56" />
+		</clipPath>
+		<clipPath id="lft">
+			<rect width="56.3" height="30" y="4.5" x="0"/>
+		</clipPath>
+		<clipPath id="lfb">
+			<rect width="65" height="30" y="7.8" x="0" />
+		</clipPath>
+	</defs>
+	<style type="text/css">
+		#old path {stroke-width:0.03}
+	</style>
+	<ellipse cx="49" cy="7.8" rx="17.2" ry="7.8" id="ell" />
+	<use xlink:href="#ell" transform="translate(0,27.6)" clip-path="url(#rgt)" />
+	<use xlink:href="#ell" transform="translate(-31.4,34)" clip-path="url(#lft)" />
+	<use xlink:href="#ell" transform="translate(-31.4,61.5)" clip-path="url(#lfb)" />
+	<path d="m 66.2,7.8 v27.6" id="vc" />
+	<use xlink:href="#vc" transform="translate(-65.8,34)" />
+	<path d="m 56.225,14.883 -31.4385,34.036" />
+	<path d="m 33.495,4.403 -31.4385,34.036" />
+	<path d="m 64.657,38.69 -31.4385,34.036" />
+	<path d="m 56.225,42.433 -31.4385,34.036" />
+	<path d="m 56.225,14.883 v27.6" class="hair" />
+	<path d="m 24.7865,48.9192 v27.6" class="hair" />
+	<g id="old"
+	   transform="translate(-450,-303) scale(3.2545)">
+
+		<path d="m 148.237,94.8469 -9.66,10.458" />
+		<path d="m 154.674,97.8145 -9.66,10.458" />
+		<path d="m 148.068,95.2585 -9.66,10.458" />
+		<path d="m 148.059,95.6772 -9.66,10.458" />
+		<path d="m 148.211,96.0901 -9.66,10.458" />
+		<path d="m 148.519,96.4848 -9.66,10.458" />
+		<path d="m 148.974,96.8492 -9.66,10.458" />
+		<path d="m 149.562,97.1723 -9.66,10.458" />
+		<path d="m 150.265,97.4442 -9.66,10.458" />
+		<path d="m 151.062,97.6568 -9.66,10.458" />
+		<path d="m 151.928,97.8034 -9.66,10.458" />
+		<path d="m 152.837,97.8798 -9.66,10.458" />
+		<path d="m 153.762,97.8835 -9.66,10.458" />
+		<path d="m 157.667,105.351 -9.66,10.458" />
+		<path d="m 157.066,105.669 -9.66,10.458" />
+		<path d="m 156.352,105.935 -9.66,10.458" />
+	</g>
+</svg>

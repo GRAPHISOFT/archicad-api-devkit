@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   width="258"
+   height="219"
+   version="1.1"><style>text { font-size:9px;fill:black;stroke:none;font-family:Arial }
+text.center { text-align:center;text-anchor:middle }
+text.right { text-align:end;text-anchor:end }
+tspan.sub { font-size:65%; baseline-shift:sub; }
+text.big,tspan.big { font-size:15px; }
+path,circle,rect,ellipse { fill:none;stroke:black;stroke-width:0.4; }
+.bold,.bold * { stroke-width:1.75 }
+.hair,.hair * { stroke-width:.1 }
+.hiddenline { stroke-dasharray:5,5 }
+.imaginary { stroke-dasharray:.8,1.5 }
+.axis { stroke-dasharray:14,2,1.5,2 }
+marker { overflow:visible }
+</style><defs>
+		<path id="arrow_18_5_solid"
+		  d="m 0,0 -18,5 0,-10 z"
+		  style="fill:black;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:2" />
+
+		<path id="arrow_12_5_carved"
+		  d="M 0,0 L 5,-5 L -12.5,0 L 5,5 z"
+		  style="stroke-width:1.0pt"
+		  transform="translate(10,0)" />
+
+		<use id="arrow_5_2_carved"
+			xlink:href="#arrow_12_5_carved"
+			transform="scale(0.4)" />
+
+		<use id="arrow_9_3_carved"
+			xlink:href="#arrow_18_5_solid"
+			transform="scale(0.5)" />
+
+		<marker id="pointerStart"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_12_5_carved"
+			   style="fill:#00001f;stroke:black;" />
+		</marker>
+		<marker id="pointerEnd"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_12_5_carved"
+			   style="fill:#00001f;stroke:black;" transform="scale(-1)" />
+		</marker>
+		<marker id="coordSysStart"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_12_5_carved"
+			   style="fill:none;stroke:black;" />
+		</marker>
+		<marker id="coordSysEnd"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_12_5_carved"
+			   style="fill:none;stroke:black;" transform="scale(-1)" />
+		</marker>
+		<marker id="dimEnd"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_9_3_carved"
+			   style="fill:#0000ff;stroke:#0000ff;" />
+		</marker>
+		<marker id="dimStart"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_9_3_carved"
+			   style="fill:#0000ff;stroke:#0000ff;" transform="scale(-1)" />
+		</marker>
+		<marker id="moveEnd"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_18_5_solid"
+			   style="fill:#0000ff;stroke:#0000ff;" />
+		</marker>
+	</defs>
+	<style type="text/css">
+		path.pointer { stroke:#0000e0;marker-end:url(#pointerEnd); }
+		.exponent { font-size:65%;baseline-shift:super }
+	</style>
+	<g transform="translate(19,-296)">
+		<path d="M 105,319 0,460 h140" />
+		<path d="m 34,392.5 h100 l-58,79" />
+		<circle cx="0" cy="460" r="3.5" class="bold" />
+		<circle cx="84.5" cy="460" r="4" class="bold" />
+		<circle cx="98.2" cy="370" r="4" class="bold" />
+		<circle cx="50" cy="392.5" r="4" class="bold" />
+		<circle cx="34" cy="392.5" r="4" class="bold" />
+		<circle cx="134" cy="392.5" r="4" class="bold" />
+		<circle cx="76" cy="471" r="4" class="bold" />
+		<path d="M40,460 a40,40 0 0,0 -16,-32"
+			style="marker-start:url(#dimStart);marker-end:url(#dimEnd);stroke:#0000fe"
+			stroke-width="1" />
+	</g>
+	<text
+		x="62" y="145">54<tspan class="exponent">o</tspan></text>
+	<text
+		x="10" y="180">origin</text>
+	<text
+		x="10" y="191">(C=0, D=0)</text>
+	<text
+		x="95" y="191">Ref<tspan class="sub">D</tspan></text>
+	<text
+		x="175" y="196">Base<tspan class="sub">D</tspan></text>
+	<text
+		x="165" y="107">Moving<tspan class="sub">D</tspan></text>
+	<text
+		x="165" y="92">Moving<tspan class="sub">C</tspan></text>
+	<text
+		x="78" y="40.2">Base<tspan class="sub">C</tspan></text>
+	<text
+		x="38" y="88.2">Ref<tspan class="sub">C</tspan></text>
+	<text
+		x="120" y="57">user drags the hotspot here</text>
+	<text
+		x="105" y="94"><tspan style="font-size:15px;">C</tspan></text>
+	<text
+		x="136" y="140"><tspan style="font-size:15px;">D</tspan></text>
+	<path d="m80,43.2 s -6 7.8 -4.2 18 s 6 7.8 -7.2 27" class="pointer" />
+	<path d="m155,95 s -16 -.4 -14 -13 s 0 -20 -14 -16" class="pointer" />
+	<path d="m170,192 s -12 1.2 -30 -12 s -12 -12 -30 -12" class="pointer" />
+</svg>

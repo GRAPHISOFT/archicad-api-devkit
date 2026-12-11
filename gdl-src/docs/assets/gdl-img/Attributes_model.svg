@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   version="1.1"
+   width="224"
+   height="58"><style>text { font-size:9px;fill:black;stroke:none;font-family:Arial }
+text.center { text-align:center;text-anchor:middle }
+text.right { text-align:end;text-anchor:end }
+tspan.sub { font-size:65%; baseline-shift:sub; }
+text.big,tspan.big { font-size:15px; }
+path,circle,rect,ellipse { fill:none;stroke:black;stroke-width:0.4; }
+.bold,.bold * { stroke-width:1.75 }
+.hair,.hair * { stroke-width:.1 }
+.hiddenline { stroke-dasharray:5,5 }
+.imaginary { stroke-dasharray:.8,1.5 }
+.axis { stroke-dasharray:14,2,1.5,2 }
+marker { overflow:visible }
+</style><defs>
+		<pattern
+		   patternUnits="userSpaceOnUse"
+		   width="100"
+		   height="3.5"
+		   patternTransform="rotate(-45)"
+		   id="Strips45_h_3">
+			<path d="m-1,1 h102" style="fill:none;stroke:black;stroke-width:.5" />
+		</pattern>
+		<pattern
+		   patternUnits="userSpaceOnUse"
+		   width="100"
+		   height="3.5"
+		   patternTransform="rotate(45)"
+		   id="Strips-45_h_3">
+			<path d="m-1,1 h102" style="fill:none;stroke:black;stroke-width:.5" />
+		</pattern>
+		<pattern
+		   patternUnits="userSpaceOnUse"
+		   width="100"
+		   height="3.5"
+		   patternTransform="rotate(0)"
+		   id="Strips0_h_3">
+			<path d="m-1,1 h102" style="fill:none;stroke:black;stroke-width:.5" />
+		</pattern>
+		<pattern
+		   patternUnits="userSpaceOnUse"
+		   width="100"
+		   height="3.5"
+		   patternTransform="rotate(90)"
+		   id="Strips90_h_3">
+			<path d="m-1,1 h102" style="fill:none;stroke:black;stroke-width:.5" />
+		</pattern>
+	</defs>
+	<defs>
+		<pattern
+		   patternUnits="userSpaceOnUse"
+		   width="100"
+		   height="3.5"
+		   patternTransform="rotate(45)"
+		   id="Strips45_q_3">
+			<path d="m-1,1 h102" style="fill:none;stroke:black;stroke-width:.25" />
+		</pattern>
+		<pattern
+		   patternUnits="userSpaceOnUse"
+		   width="100"
+		   height="1.4"
+		   patternTransform="rotate(-80)"
+		   id="Strips80_q_2">
+			<path d="m-1,1 h102" style="fill:none;stroke:black;stroke-width:.2" />
+		</pattern>
+		<pattern
+		   patternUnits="userSpaceOnUse"
+		   width="100"
+		   height="2.85"
+		   patternTransform="rotate(-45)"
+		   id="Strips-45_q_3">
+			<path d="m-1,1 h102" style="fill:none;stroke:black;stroke-width:.2" />
+		</pattern>
+	</defs>
+	<path d="m 11,12.7 12.5,-12.4 39.5,0 0,34 -23,23 m-39.5,0 23,-23 39.5,0 m-39.5,0 0,-34 m39.5,0 -12.5,12.4" />
+	<path d="m 90.5,12.7 12.5,-12.4 39.5,0 -12.5,12.4 z" id="top" style="fill:url(#Strips45_q_3)" />
+	<path d="m 90.5,12.7 39.5,0 -10.5,44.6 -39.5,0 z" id="front" />
+	<path d="m 130,12.7 12.5,-12.4 0,34 -23,23" id="side" style="fill:url(#Strips80_q_2)" />
+	<path d="m 103,12.7 v21.6 h21.9 m-21.9,0 -23,23" />
+	<path d="m 103,12.7 27,0 -5.1,21.6 -21.9,0 z" style="stroke:none;fill:url(#Strips45_h_3)" />
+	<path d="m 103,12.7 0,21.6 -23,23 10.5,-44.6 z" style="stroke:none;fill:url(#Strips80_q_2)" />
+	<path d="m 103,34.3 -23,23 39.5,0 5.4,-23 z" style="stroke:none;fill:url(#Strips45_q_3)" />
+	<use xlink:href="#top" transform="translate(80,0)" />
+	<use xlink:href="#side" transform="translate(80,0)" />
+	<path d="m 170.5,12.7 39.5,0 -10.5,44.6 -39.5,0 z" style="fill:url(#Strips-45_q_3)" />
+</svg>

@@ -1,0 +1,29 @@
+<?xml version="1.0" ?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   version="1.1"
+   width="280"
+   height="64"><style>text { font-size:9px;fill:black;stroke:none;font-family:Arial }
+text.center { text-align:center;text-anchor:middle }
+text.right { text-align:end;text-anchor:end }
+tspan.sub { font-size:65%; baseline-shift:sub; }
+text.big,tspan.big { font-size:15px; }
+path,circle,rect,ellipse { fill:none;stroke:black;stroke-width:0.4; }
+.bold,.bold * { stroke-width:1.75 }
+.hair,.hair * { stroke-width:.1 }
+.hiddenline { stroke-dasharray:5,5 }
+.imaginary { stroke-dasharray:.8,1.5 }
+.axis { stroke-dasharray:14,2,1.5,2 }
+marker { overflow:visible }
+</style>
+	<g transform="matrix(.91 0 0 .91 2.3 5.5)" id="apple">
+		<path id="rgt" d="m26.3,59 c13,13 19,-10 25,-25 c4,-10 4,-11 0,-20 c-6,-10 -15,-14 -25,-5" />
+		<use xlink:href="#rgt" transform="scale(-1,1)translate(-52.5,0)" />
+		<path d="m26.3,-3.3 c-5,1 -2,3 0,12.5 c1,4 -.5,-7 0,-10 c1,-3 1,-2.5 0,-2.5" />
+	</g>
+	<use xlink:href="#apple" transform="translate(56.7,0)" />
+	<use xlink:href="#apple" transform="translate(113.4,0)" />
+	<use xlink:href="#apple" transform="translate(170.1,0)" />
+	<use xlink:href="#apple" transform="translate(226.8,0)" />
+</svg>

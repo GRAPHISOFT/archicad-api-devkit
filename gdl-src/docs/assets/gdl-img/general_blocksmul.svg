@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   version="1.1"
+   width="150"
+   height="95"><style>text { font-size:9px;fill:black;stroke:none;font-family:Arial }
+text.center { text-align:center;text-anchor:middle }
+text.right { text-align:end;text-anchor:end }
+tspan.sub { font-size:65%; baseline-shift:sub; }
+text.big,tspan.big { font-size:15px; }
+path,circle,rect,ellipse { fill:none;stroke:black;stroke-width:0.4; }
+.bold,.bold * { stroke-width:1.75 }
+.hair,.hair * { stroke-width:.1 }
+.hiddenline { stroke-dasharray:5,5 }
+.imaginary { stroke-dasharray:.8,1.5 }
+.axis { stroke-dasharray:14,2,1.5,2 }
+marker { overflow:visible }
+</style>
+	<g transform="matrix(1,0,0,-1,0,0)">
+		<path
+		   d="m 24.04,-56 -22.4,19.6 118.13,14.76 22.4,-19.6 -19.69,-2.46 m -93.69,-11.71 -4.75,-0.59 m -22.4,39.44 118.13,14.77 22.4,-19.6 m -140.53,-15.01 0,19.84 m 118.13,-5.08 0,19.85 m 22.4,-39.45 0,19.85 m -98.44,-51.99 -14.94,13.06 78.76,9.85 14.93,-13.07 -13.12,-1.64 m -62.46,-7.81 -3.17,-0.39 m -14.94,32.9 78.76,9.85 14.93,-13.07 m -93.69,-16.62 0,19.84 m 78.76,-9.99 0,19.84 m 14.93,-32.91 0,19.84 m -65.63,-47.89 -9.95,8.72 52.5,6.56 9.96,-8.71 -52.51,-6.57 m -9.95,28.56 52.5,6.56 9.96,-8.71 m -62.46,-17.69 0,19.84 m 52.5,-13.28 0,19.84 m 9.96,-28.55 0,19.84" />
+	</g>
+</svg>
