@@ -4,6 +4,8 @@ repo_url: https://github.com/GRAPHISOFT/archicad-api-devkit
 edit_uri: edit/main/gdl-src/docs/
 docs_dir: docs
 site_dir: ../docs/gdl
+hooks:
+- redirect_fragments.py
 theme:
   name: material
   features:
