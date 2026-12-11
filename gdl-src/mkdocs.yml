@@ -6,6 +6,7 @@ docs_dir: docs
 site_dir: ../docs/gdl
 hooks:
 - redirect_fragments.py
+- fix_anchors.py
 extra_css:
 - assets/extra.css
 theme:
