@@ -19,6 +19,11 @@ Keep the token valid and renew the secret before it expires.
 
     rsync -a --delete --exclude='gdl/' --exclude='.nojekyll' <doxygen_output>/ docs/
 
-To link to the GDL Center from the Doxygen landing page, add a "GDL" entry (`gdl/index.html`) through
-`HTML_HEADER`, `HTML_EXTRA_FILES` or the layout file, so it survives regeneration.
+The sidebar entry "GDL Center" (with GDL Docs, Learning, Tips & Tricks) is added by `docs/gdl/assets/gdl-nav.js`,
+which extends Doxygen's `NAVTREE`. Doxygen regenerates `navtreedata.js` on every run, so add this line to the
+`HTML_HEADER` template, directly after the `navtreedata.js` script tag (the script is idempotent):
+
+    <script type="text/javascript" src="gdl/assets/gdl-nav.js"></script>
+
+(The currently committed `docs/navtreedata.js` has the same code appended as a stop-gap; the header line makes it permanent.)
 If `docs/gdl/` is ever lost, restore it by running the *Build GDL Center* workflow.
