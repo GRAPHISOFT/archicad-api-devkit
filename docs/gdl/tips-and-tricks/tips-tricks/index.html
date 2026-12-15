@@ -11,8 +11,10 @@
         <link rel="canonical" href="https://graphisoft.github.io/archicad-api-devkit/gdl/tips-and-tricks/tips-tricks/">
       
       
-        <link rel="prev" href="../how-to-use-custom-components-cs-in-your-library/">
+        <link rel="prev" href="../../learning/basics/gdl-basics/">
       
+      
+        <link rel="next" href="../create-a-new-libpack-from-scratch-upgrade-lcf-to-libpack/">
       
       
         
@@ -28,6 +30,9 @@
     
     
       <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -46,6 +51,8 @@
       
     
     
+      <link rel="stylesheet" href="../../assets/extra.css">
+    
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -55,7 +62,14 @@
   </head>
   
   
-    <body dir="ltr">
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
@@ -104,6 +118,32 @@
         </div>
       </div>
     </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
     
     
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
@@ -267,17 +307,8 @@
   
     
     
-      
-  
-  
-  
-    
-  
-  
-    
-    
       <li class="md-tabs__item md-tabs__item--active">
-        <a href="../create-a-new-libpack-from-scratch-upgrade-lcf-to-libpack/" class="md-tabs__link">
+        <a href="./" class="md-tabs__link">
           
   
   
@@ -285,9 +316,6 @@
 
         </a>
       </li>
-    
-  
-
     
   
 
@@ -7503,6 +7531,191 @@
                 
   
   
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topics
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#library-package-technology" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Library Package Technology
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#doors-and-windows" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Doors and windows
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tools-and-scripting-techniques" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tools and scripting techniques
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#text-handling-and-annotations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Text Handling and Annotations
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#light-sources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Light sources
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ui" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        UI
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#gdl-command" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GDL command
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#gdl-addons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GDL Addons
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#polygon-handling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Polygon Handling
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#others" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Others
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
   
   
     
@@ -7522,10 +7735,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_1" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" >
         
           
-          <label class="md-nav__link" for="__nav_4_1" id="__nav_4_1_label" tabindex="">
+          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="">
             
   
   
@@ -7543,8 +7756,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_1_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_1">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_2">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -7865,10 +8078,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_3" >
         
           
-          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="">
+          <label class="md-nav__link" for="__nav_4_3" id="__nav_4_3_label" tabindex="">
             
   
   
@@ -7886,8 +8099,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_2">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -8068,10 +8281,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_4" >
         
           
-          <label class="md-nav__link" for="__nav_4_3" id="__nav_4_3_label" tabindex="">
+          <label class="md-nav__link" for="__nav_4_4" id="__nav_4_4_label" tabindex="">
             
   
   
@@ -8089,8 +8302,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_3">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -8327,10 +8540,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_4" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_5" >
         
           
-          <label class="md-nav__link" for="__nav_4_4" id="__nav_4_4_label" tabindex="">
+          <label class="md-nav__link" for="__nav_4_5" id="__nav_4_5_label" tabindex="">
             
   
   
@@ -8348,8 +8561,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_4">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_5">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -8670,10 +8883,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_5" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_6" >
         
           
-          <label class="md-nav__link" for="__nav_4_5" id="__nav_4_5_label" tabindex="">
+          <label class="md-nav__link" for="__nav_4_6" id="__nav_4_6_label" tabindex="">
             
   
   
@@ -8691,8 +8904,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_5">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_6">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -8873,10 +9086,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_6" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_7" >
         
           
-          <label class="md-nav__link" for="__nav_4_6" id="__nav_4_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_4_7" id="__nav_4_7_label" tabindex="">
             
   
   
@@ -8894,8 +9107,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_6">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_7">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -9132,10 +9345,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_7" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_8" >
         
           
-          <label class="md-nav__link" for="__nav_4_7" id="__nav_4_7_label" tabindex="">
+          <label class="md-nav__link" for="__nav_4_8" id="__nav_4_8_label" tabindex="">
             
   
   
@@ -9153,8 +9366,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_7">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_8">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -9251,10 +9464,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_8" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_9" >
         
           
-          <label class="md-nav__link" for="__nav_4_8" id="__nav_4_8_label" tabindex="">
+          <label class="md-nav__link" for="__nav_4_9" id="__nav_4_9_label" tabindex="">
             
   
   
@@ -9272,8 +9485,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_8">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_9">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -9370,10 +9583,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_9" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_10" >
         
           
-          <label class="md-nav__link" for="__nav_4_9" id="__nav_4_9_label" tabindex="">
+          <label class="md-nav__link" for="__nav_4_10" id="__nav_4_10_label" tabindex="">
             
   
   
@@ -9391,8 +9604,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_9">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_10">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -9489,10 +9702,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_10" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_11" >
         
           
-          <label class="md-nav__link" for="__nav_4_10" id="__nav_4_10_label" tabindex="">
+          <label class="md-nav__link" for="__nav_4_11" id="__nav_4_11_label" tabindex="">
             
   
   
@@ -9510,8 +9723,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_10_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_10">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_11">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -9725,44 +9938,6 @@
 
               
             
-              
-                
-  
-  
-    
-  
-  
-  
-    <li class="md-nav__item md-nav__item--active">
-      
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-      
-      
-        
-      
-      
-      <a href="./" class="md-nav__link md-nav__link--active">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Tips & Tricks
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-      
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
@@ -9790,6 +9965,124 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#library-package-technology" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Library Package Technology
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#doors-and-windows" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Doors and windows
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tools-and-scripting-techniques" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tools and scripting techniques
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#text-handling-and-annotations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Text Handling and Annotations
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#light-sources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Light sources
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ui" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        UI
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#gdl-command" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GDL command
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#gdl-addons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GDL Addons
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#polygon-handling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Polygon Handling
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#others" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Others
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -9810,6 +10103,93 @@
 
 <h1 id="tips-tricks">Tips &amp; Tricks</h1>
 <p>Solutions for frequently asked problems. Ask for new topics at <a href="https://gdl.graphisoft.comgdlcenter@graphisoft.com">gdlcenter@graphisoft.com</a></p>
+<h2 id="library-package-technology">Library Package Technology</h2>
+<ul>
+<li><a href="../create-a-new-libpack-from-scratch-upgrade-lcf-to-libpack/">Create a New .libpack from Scratch/Upgrade .lcf to .libpack</a></li>
+<li><a href="../library-file-format-changes-for-library-packages/">Library File Format Changes for Library Packages</a></li>
+<li><a href="../libpack-info-files-2/">Libpack info Files</a></li>
+<li><a href="../creating-parammapping-xml-and-mappingdefinitions-json/">Creating parammapping.xml and mappingDefinitions.json</a></li>
+<li><a href="../conversion-between-library-formats/">Conversion Between Library Formats</a></li>
+<li><a href="../creating-symbolstrings-po/">Creating symbolStrings.po</a></li>
+<li><a href="../creating-pathnametable-json/">Creating pathNameTable.json</a></li>
+<li><a href="../creating-filenames-po-and-foldernames-po/">Creating fileNames.po and folderNames.po</a></li>
+<li><a href="../creating-localizedpackagenames-json/">Creating localizedPackageNames.json</a></li>
+<li><a href="../how-editable-parameter-defaults-work/">How Editable Parameter Defaults Work</a></li>
+</ul>
+<h2 id="doors-and-windows">Doors and windows</h2>
+<ul>
+<li><a href="../how-to-make-a-corner-window/">How to make a Corner Window?</a></li>
+<li><a href="../reveal-options-automatic-or-scripted/">Reveal options: automatic or scripted</a></li>
+<li><a href="../linking-openings-to-zone/">Linking openings to zone</a></li>
+<li><a href="../door-window-orientation/">Door-Window orientation</a></li>
+<li><a href="../nominal-sizes-automatic-dimensioning/">Nominal sizes – Automatic dimensioning</a></li>
+</ul>
+<h2 id="tools-and-scripting-techniques">Tools and scripting techniques</h2>
+<ul>
+<li><a href="../evolution-of-string-parameters/">Evolution of string parameters</a></li>
+<li><a href="../how-to-summarize-values-as-set-in-project-preferences/">2 ways of summarizing values</a></li>
+<li><a href="../how-to-use-the-gdl-debugger/">How to use the GDL Debugger?</a></li>
+<li><a href="../own-subtype/">How to create your own subtype?</a></li>
+<li><a href="../how-to-use-the-lp_xmlconverter-tool/">How to use the LP_XMLConverter tool?</a></li>
+<li><a href="../hsf-source-format/">HSF source format</a></li>
+<li><a href="../how-to-replace-parameter-values-in-xml-format/">Replacing parameter default values in .xml format</a></li>
+</ul>
+<h2 id="text-handling-and-annotations">Text Handling and Annotations</h2>
+<ul>
+<li><a href="../how-to-replace-characters-in-strings/">How to replace characters in strings?</a></li>
+<li><a href="../marker-head-rotation/">Marker Head Rotation</a></li>
+<li><a href="../new-parametrization-of-labels-for-archicad22/">New parametrization of labels for ARCHICAD22</a></li>
+<li><a href="../creating-custom-label-frame/">Creating Custom Label Frame</a></li>
+<li><a href="../labels-special-parameters/">Creating a Label Text with AC Globals</a></li>
+<li><a href="../display-properties-with-labels/">Displaying Properties with Labels</a></li>
+<li><a href="../integer-alignment/">How to make integer alignment for texts?</a></li>
+<li><a href="../how-to-make-an-always-readable-text-cs/">How to make an always readable text?</a></li>
+<li><a href="../how-to-display-values-with-units-set-in-project-preferences/">How to display values with units set in Project Preferences?</a></li>
+<li><a href="../how-to-create-a-frame-for-texts/">How to create a frame for texts?</a></li>
+</ul>
+<h2 id="light-sources">Light sources</h2>
+<ul>
+<li><a href="../how-to-create-a-hanging-lamp/">How to create a Hanging lamp?</a></li>
+<li><a href="../how-to-make-a-light-object/">How to make a Light object?</a></li>
+<li><a href="../using-ies-file-in-gdl/">Using IES files in GDL</a></li>
+<li><a href="../light-sources-and-objects-in-archicad-library/">Light sources and objects in ARCHICAD Library</a></li>
+<li><a href="../how-to-create-light-controls-on-ui/">Special UI controls for Lights</a></li>
+</ul>
+<h2 id="ui">UI</h2>
+<ul>
+<li><a href="../new-method-for-popup-infields/">New method for popup infields</a></li>
+<li><a href="../font-names-list-handling-in-ui-script/">Font Names List handling in UI script</a></li>
+<li><a href="../new-custom-popup-infield/">New Custom Popup Infield</a></li>
+<li><a href="../how-to-use-ui_listfield-dinamically-in-ui/">How to use UI_LISTFIELD dinamically in UI?</a></li>
+<li><a href="../custom-made-model-view-options-object/">Custom-made Model View Options object</a></li>
+<li><a href="../model-view-options-in-general/">Model View Options in general</a></li>
+<li><a href="../how-to-set-up-tabpage-controlling-in-ui/">How to set up tabpage navigation in UI?</a></li>
+</ul>
+<h2 id="gdl-command">GDL command</h2>
+<ul>
+<li><a href="../explore-the-project23-command/">Exploring the project2{3} command</a></li>
+<li><a href="../using-project24-command/">Using project2{4} command</a></li>
+</ul>
+<h2 id="gdl-addons">GDL Addons</h2>
+<ul>
+<li><a href="../how-to-use-the-gdl-xml-add-on/">How to use the GDL XML Add-On?</a></li>
+<li><a href="../how-to-read-and-write-text-files/">How To Read and Write Text Files</a></li>
+</ul>
+<h2 id="polygon-handling">Polygon Handling</h2>
+<ul>
+<li><a href="../how-to-use-parameter-buffer-in-polygon-related-commands/">How to use parameter buffer for polygons?</a></li>
+<li><a href="../converting-to-status-coded-polygon-format/">Converting to status-coded polygon format</a></li>
+</ul>
+<h2 id="others">Others</h2>
+<ul>
+<li><a href="../using-basicgeometry-macro/">Using BasicGeometry macro</a></li>
+<li><a href="../calling-basicgeometriccalc-macro/">Using BasicGeometricCalc macro</a></li>
+<li><a href="../xform-the-transformation-matrix-and-applied-vector-geometry/">XFORM: the transformation matrix</a></li>
+<li><a href="../revision-data-in-gdl/">Revision data in GDL</a></li>
+<li><a href="../how-to-make-a-mep-equipment-object/">How to make a MEP Equipment object?</a></li>
+<li><a href="../how-to-create-a-custom-surface-catalog/">How to create a custom Surface Catalog?</a></li>
+<li><a href="../how-to-use-custom-components-cs-in-your-library/">How to use Custom Components in your library?</a></li>
+</ul>
 
 
 
@@ -9872,6 +10252,8 @@
     
     
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../assets/darkmode-sync.js"></script>
       
     
   </body>

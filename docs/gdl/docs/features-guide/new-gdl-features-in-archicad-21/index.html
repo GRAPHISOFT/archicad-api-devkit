@@ -31,6 +31,9 @@
     
       <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
       
 
 
@@ -48,6 +51,8 @@
       
     
     
+      <link rel="stylesheet" href="../../../assets/extra.css">
+    
     <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -57,7 +62,14 @@
   </head>
   
   
-    <body dir="ltr">
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
@@ -106,6 +118,32 @@
         </div>
       </div>
     </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
     
     
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
@@ -271,15 +309,8 @@
   
     
     
-      
-  
-  
-  
-  
-    
-    
       <li class="md-tabs__item">
-        <a href="../../../tips-and-tricks/create-a-new-libpack-from-scratch-upgrade-lcf-to-libpack/" class="md-tabs__link">
+        <a href="../../../tips-and-tricks/tips-tricks/" class="md-tabs__link">
           
   
   
@@ -287,9 +318,6 @@
 
         </a>
       </li>
-    
-  
-
     
   
 
@@ -7820,6 +7848,34 @@
   
   
   
+    <li class="md-nav__item">
+      <a href="../../../tips-and-tricks/tips-tricks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
     
     
     
@@ -7834,10 +7890,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_1" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" >
         
           
-          <label class="md-nav__link" for="__nav_4_1" id="__nav_4_1_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
             
   
   
@@ -7855,8 +7911,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_1_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_1">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_2">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -8174,10 +8230,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_3" >
         
           
-          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_3" id="__nav_4_3_label" tabindex="0">
             
   
   
@@ -8195,8 +8251,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_2">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -8374,10 +8430,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_4" >
         
           
-          <label class="md-nav__link" for="__nav_4_3" id="__nav_4_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_4" id="__nav_4_4_label" tabindex="0">
             
   
   
@@ -8395,8 +8451,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_3">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -8630,10 +8686,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_4" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_5" >
         
           
-          <label class="md-nav__link" for="__nav_4_4" id="__nav_4_4_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_5" id="__nav_4_5_label" tabindex="0">
             
   
   
@@ -8651,8 +8707,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_4">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_5">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -8970,10 +9026,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_5" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_6" >
         
           
-          <label class="md-nav__link" for="__nav_4_5" id="__nav_4_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_6" id="__nav_4_6_label" tabindex="0">
             
   
   
@@ -8991,8 +9047,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_5">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_6">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -9170,10 +9226,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_6" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_7" >
         
           
-          <label class="md-nav__link" for="__nav_4_6" id="__nav_4_6_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_7" id="__nav_4_7_label" tabindex="0">
             
   
   
@@ -9191,8 +9247,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_6">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_7">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -9426,10 +9482,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_7" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_8" >
         
           
-          <label class="md-nav__link" for="__nav_4_7" id="__nav_4_7_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_8" id="__nav_4_8_label" tabindex="0">
             
   
   
@@ -9447,8 +9503,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_7">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_8">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -9542,10 +9598,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_8" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_9" >
         
           
-          <label class="md-nav__link" for="__nav_4_8" id="__nav_4_8_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_9" id="__nav_4_9_label" tabindex="0">
             
   
   
@@ -9563,8 +9619,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_8">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_9">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -9658,10 +9714,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_9" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_10" >
         
           
-          <label class="md-nav__link" for="__nav_4_9" id="__nav_4_9_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_10" id="__nav_4_10_label" tabindex="0">
             
   
   
@@ -9679,8 +9735,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_9">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_10">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -9774,10 +9830,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_10" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_11" >
         
           
-          <label class="md-nav__link" for="__nav_4_10" id="__nav_4_10_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_11" id="__nav_4_11_label" tabindex="0">
             
   
   
@@ -9795,8 +9851,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_10_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_10">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_11">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -10005,34 +10061,6 @@
           </ul>
         </nav>
       
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../tips-and-tricks/tips-tricks/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Tips & Tricks
-  
-
-    
-  </span>
-  
-  
-
-      </a>
     </li>
   
 
@@ -10348,9 +10376,9 @@ You can find more detailed definition of the new options by following the links.
 <p>New parameter type available in GDL starting from ARCHICAD 21. In addition, general GDL function sets have been enhanced to support this new attribute type.</p>
 <h3 id="building-material-command-consequences">Building material – command consequences</h3>
 <p>Existing commands are extended and new ones are introduced to support this feature.</p>
-<p><code><b><a href="../reference-guide/directives.md#SETBUILDING&#95;MATERIAL&#95;gdlcommand">[SET] BUILDING&#95;MATERIAL</a></b></code>: new command for 3D use to set the building material parameter for bodies. Check out the command link for more explanation.</p>
-<p><code><b><a href="../reference-guide/directives.md#SECT&#95;ATTRS2&#95;gdlcommand">SECT&#95;ATTRS{2}</a></b></code>: new command to enhance control over all section attributes. Can be used in combination with BUILDING_MATERIAL.</p>
-<p><code><b><a href="../reference-guide/functions.md#IND&#95;gdlcommand">IND</a></b></code>: command extended with BUILDING_MATERIAL keyword to support then new building material attribute’s index accessibility.</p>
+<p><code><b><a href="../reference-guide/directives.md#SETBUILDING_MATERIAL_gdlcommand">[SET] BUILDING&#95;MATERIAL</a></b></code>: new command for 3D use to set the building material parameter for bodies. Check out the command link for more explanation.</p>
+<p><code><b><a href="../reference-guide/directives.md#SECT_ATTRS2_gdlcommand">SECT&#95;ATTRS{2}</a></b></code>: new command to enhance control over all section attributes. Can be used in combination with BUILDING_MATERIAL.</p>
+<p><code><b><a href="../reference-guide/functions.md#IND_gdlcommand">IND</a></b></code>: command extended with BUILDING_MATERIAL keyword to support then new building material attribute’s index accessibility.</p>
 <h3 id="building-material-global-variables">Building material – global variables</h3>
 <p>Global variables have been added or enhanced to support building material data.</p>
 <p><code><b>WALL&#95;BMAT</b></code>: building material index of the wall, see <a href="../../reference-guide/window-door-and-wall-end-parameters/">Wall Globals section</a></p>
@@ -10374,17 +10402,17 @@ You can find more detailed definition of the new options by following the links.
 <p>New parameter type available in GDL starting from ARCHICAD 21. In addition, general GDL function sets have been enhanced to support this new attribute type.</p>
 <h3 id="profile-command-consequences">Profile – command consequences</h3>
 <p>Existing commands are extended and new ones are introduced to support this feature.</p>
-<p><code><b><a href="../reference-guide/shapes-generated-from-polylines.md#RULEDSEGMENTED&#95;gdlcommand">RULEDSEGMENTED</a></b></code>: creates a surface based on two arbitrary-shaped polyline in 3D space. It generates a sequence of doubly ruled surfaces, like RULED, but with less restriction on input polylines and with a subdivision of better quality.</p>
-<p><code><b><a href="../reference-guide/shapes-generated-from-polylines.md#TUBE2&#95;gdlcommand">TUBE{2}</a></b></code>: TUBE just got better. The base polygon can contain holes, individual surface settings for all parts to support profiles</p>
-<p><code><b><a href="../reference-guide/drawing-elements.md#POLY2&#95;B6&#95;gdlcommand">POLY2&#95;B{6}</a></b></code>: contour attributes (pen and linetype) can be controlled individually for each contour segment. Works well together with profile requests.</p>
-<p><code><b><a href="../reference-guide/the-parameter-script.md#VALUES&#95;gdlcommand">VALUES</a></b></code>: PROFILETYPES_MASK added to support profile type categories.</p>
-<p><code><b><a href="../reference-guide/functions.md#IND&#95;gdlcommand">IND</a></b></code>: command extended with PROFILE_ATTR keyword to support then new profile attribute’s index accessibility.</p>
+<p><code><b><a href="../reference-guide/shapes-generated-from-polylines.md#RULEDSEGMENTED_gdlcommand">RULEDSEGMENTED</a></b></code>: creates a surface based on two arbitrary-shaped polyline in 3D space. It generates a sequence of doubly ruled surfaces, like RULED, but with less restriction on input polylines and with a subdivision of better quality.</p>
+<p><code><b><a href="../reference-guide/shapes-generated-from-polylines.md#TUBE2_gdlcommand">TUBE{2}</a></b></code>: TUBE just got better. The base polygon can contain holes, individual surface settings for all parts to support profiles</p>
+<p><code><b><a href="../reference-guide/drawing-elements.md#POLY2_B6_gdlcommand">POLY2&#95;B{6}</a></b></code>: contour attributes (pen and linetype) can be controlled individually for each contour segment. Works well together with profile requests.</p>
+<p><code><b><a href="../reference-guide/the-parameter-script.md#VALUES_gdlcommand">VALUES</a></b></code>: PROFILETYPES_MASK added to support profile type categories.</p>
+<p><code><b><a href="../reference-guide/functions.md#IND_gdlcommand">IND</a></b></code>: command extended with PROFILE_ATTR keyword to support then new profile attribute’s index accessibility.</p>
 <p>In CPRISM_, SPRISM_, CROOF, TUBE and REVOLVE commands (versions {3} and above), curved surface can be smooth, the curved segment edges no longer copy the masking settings of the first node of the curved section:</p>
-<p><code><b><a href="../reference-guide/basic-shapes.md#CPRISM&#95;3&#95;gdlcommand">CPRISM&#95;{3}</a></b></code>: mask value +8</p>
-<p><code><b><a href="../reference-guide/basic-shapes.md#SPRISM&#95;3&#95;gdlcommand">SPRISM&#95;{3}</a></b></code>: mask value +8</p>
-<p><code><b><a href="../reference-guide/basic-shapes.md#CROOF&#95;3&#95;gdlcommand">CROOF&#95;{3}</a></b></code>: mask value +8</p>
+<p><code><b><a href="../reference-guide/basic-shapes.md#CPRISM_3_gdlcommand">CPRISM&#95;{3}</a></b></code>: mask value +8</p>
+<p><code><b><a href="../reference-guide/basic-shapes.md#SPRISM_3_gdlcommand">SPRISM&#95;{3}</a></b></code>: mask value +8</p>
+<p><code><b><a href="../reference-guide/basic-shapes.md#CROOF_3_gdlcommand">CROOF&#95;{3}</a></b></code>: mask value +8</p>
 <p><code><b><a href="../reference-guide/shapes-generated-from-polylines.md">TUBE{2}</a></b></code>: mask value +256</p>
-<p><code><b><a href="../reference-guide/shapes-generated-from-polylines.md#REVOLVE4&#95;gdlcommand">REVOLVE{4}</a></b></code>: mask value +1024</p>
+<p><code><b><a href="../reference-guide/shapes-generated-from-polylines.md#REVOLVE4_gdlcommand">REVOLVE{4}</a></b></code>: mask value +1024</p>
 <h3 id="profile-request-options">Profile – request options</h3>
 <p>Request options have been added or enhanced to support profile data. See the <a href="../../reference-guide/request-options/#ProfileRequestOptions">Profile Requests</a> for more.</p>
 <p><code><b>Request("Name&#95;of&#95;Profile")</b></code>: returns the profile name identified by index.</p>
@@ -10518,6 +10546,8 @@ This technology requires the use of the LP_XMLConverter tool:</p>
     
     
       <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../../assets/darkmode-sync.js"></script>
       
     
   </body>

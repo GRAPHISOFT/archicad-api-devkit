@@ -49,3 +49,6 @@
     box-shadow: none;
   }
 }
+
+/* Landing page: make the cards use the full width nicely */
+.md-typeset .grid.cards > ul > li > p:first-child strong { font-size: 1.05em; }

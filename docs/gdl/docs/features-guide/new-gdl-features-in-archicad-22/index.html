@@ -31,6 +31,9 @@
     
       <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
       
 
 
@@ -48,6 +51,8 @@
       
     
     
+      <link rel="stylesheet" href="../../../assets/extra.css">
+    
     <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -57,7 +62,14 @@
   </head>
   
   
-    <body dir="ltr">
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
@@ -106,6 +118,32 @@
         </div>
       </div>
     </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
     
     
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
@@ -271,15 +309,8 @@
   
     
     
-      
-  
-  
-  
-  
-    
-    
       <li class="md-tabs__item">
-        <a href="../../../tips-and-tricks/create-a-new-libpack-from-scratch-upgrade-lcf-to-libpack/" class="md-tabs__link">
+        <a href="../../../tips-and-tricks/tips-tricks/" class="md-tabs__link">
           
   
   
@@ -287,9 +318,6 @@
 
         </a>
       </li>
-    
-  
-
     
   
 
@@ -7719,6 +7747,34 @@
   
   
   
+    <li class="md-nav__item">
+      <a href="../../../tips-and-tricks/tips-tricks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
     
     
     
@@ -7733,10 +7789,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_1" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" >
         
           
-          <label class="md-nav__link" for="__nav_4_1" id="__nav_4_1_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
             
   
   
@@ -7754,8 +7810,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_1_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_1">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_2">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -8073,10 +8129,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_3" >
         
           
-          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_3" id="__nav_4_3_label" tabindex="0">
             
   
   
@@ -8094,8 +8150,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_2">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -8273,10 +8329,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_4" >
         
           
-          <label class="md-nav__link" for="__nav_4_3" id="__nav_4_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_4" id="__nav_4_4_label" tabindex="0">
             
   
   
@@ -8294,8 +8350,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_3">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -8529,10 +8585,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_4" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_5" >
         
           
-          <label class="md-nav__link" for="__nav_4_4" id="__nav_4_4_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_5" id="__nav_4_5_label" tabindex="0">
             
   
   
@@ -8550,8 +8606,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_4">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_5">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -8869,10 +8925,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_5" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_6" >
         
           
-          <label class="md-nav__link" for="__nav_4_5" id="__nav_4_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_6" id="__nav_4_6_label" tabindex="0">
             
   
   
@@ -8890,8 +8946,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_5">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_6">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -9069,10 +9125,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_6" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_7" >
         
           
-          <label class="md-nav__link" for="__nav_4_6" id="__nav_4_6_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_7" id="__nav_4_7_label" tabindex="0">
             
   
   
@@ -9090,8 +9146,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_6">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_7">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -9325,10 +9381,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_7" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_8" >
         
           
-          <label class="md-nav__link" for="__nav_4_7" id="__nav_4_7_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_8" id="__nav_4_8_label" tabindex="0">
             
   
   
@@ -9346,8 +9402,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_7">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_8">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -9441,10 +9497,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_8" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_9" >
         
           
-          <label class="md-nav__link" for="__nav_4_8" id="__nav_4_8_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_9" id="__nav_4_9_label" tabindex="0">
             
   
   
@@ -9462,8 +9518,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_8">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_9">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -9557,10 +9613,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_9" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_10" >
         
           
-          <label class="md-nav__link" for="__nav_4_9" id="__nav_4_9_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_10" id="__nav_4_10_label" tabindex="0">
             
   
   
@@ -9578,8 +9634,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_9">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_10">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -9673,10 +9729,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_10" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_11" >
         
           
-          <label class="md-nav__link" for="__nav_4_10" id="__nav_4_10_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_11" id="__nav_4_11_label" tabindex="0">
             
   
   
@@ -9694,8 +9750,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_10_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_10">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_11">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -9904,34 +9960,6 @@
           </ul>
         </nav>
       
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../tips-and-tricks/tips-tricks/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Tips & Tricks
-  
-
-    
-  </span>
-  
-  
-
-      </a>
     </li>
   
 
@@ -10152,13 +10180,13 @@ We highly recommend taking a good look at the new information before creating a 
 <li><a href="../../reference-guide/curtain-wall-component-parameters/#GLOB_MVO_CWACC_DETLEVEL_gdlglobal">GLOB_MVO_CWACC_DETLEVEL</a>: detail level of accessories</li>
 </ul>
 <p><img alt="" src="../../../assets/img/CW_MVO_Detlevel_UI.png" /><br />
-To control whether the ARCHICAD creates the schematic model for curtain wall frames and panels, the new <a href="../../reference-guide/fix-named-optional-parameters/#AC_AutoSchematicModel_gdlglobal">AC_AutoSchematicModel</a> fix named optional parameter has been introduced. In order to create a schematic curtain wall panel bounded by the frame axes in GDL, new <a href="../../reference-guide/fix-named-optional-parameters/#ac_frameAxisCoords_gdlglobal">ac_frameAxisCoords[][2]</a> fix named optional parameter has been added.</p>
+To control whether the ARCHICAD creates the schematic model for curtain wall frames and panels, the new <a href="../../reference-guide/fix-named-optional-parameters/#AC_AUTOSCHEMATICMODEL_gdlglobal">AC_AutoSchematicModel</a> fix named optional parameter has been introduced. In order to create a schematic curtain wall panel bounded by the frame axes in GDL, new <a href="../../reference-guide/fix-named-optional-parameters/#AC_FRAMEAXISCOORDS_gdlglobal">ac_frameAxisCoords[][2]</a> fix named optional parameter has been added.</p>
 <h4 id="curtain-wall-frame-type-handling">Curtain Wall Frame Type handling</h4>
-<p>ARCHICAD provides different handling methods for curtain wall frames regarding the ARCHICAD Dialog User Interface and the symbolic representation of the frames. The <a href="../../reference-guide/fix-named-optional-parameters/#ac_iCWFrameType_gdlglobal">ac_iCWFrameType</a> and <a href="../../reference-guide/fix-named-optional-parameters/#ac_bButtGlazedFrame_gdlglobal">ac_bButtGlazedFrame</a> fix named optional parameters determine the type of the frame.<br />
-In profiled curtain wall frames the frame and cap bounding sizes can be handled by ARCHICAD. The existence of <a href="../../reference-guide/stair-component-parameters/#ac_beamProfileID_gdlglobal">ac_beamProfileID</a> and the new <a href="../../reference-guide/fix-named-optional-parameters/#ac_capProfileID_gdlglobal">ac_capProfileID</a> fix named optional parameters determines the calculation of the frame sizes.</p>
+<p>ARCHICAD provides different handling methods for curtain wall frames regarding the ARCHICAD Dialog User Interface and the symbolic representation of the frames. The <a href="../../reference-guide/fix-named-optional-parameters/#AC_ICWFRAMETYPE_gdlglobal">ac_iCWFrameType</a> and <a href="../../reference-guide/fix-named-optional-parameters/#AC_BBUTTGLAZEDFRAME_gdlglobal">ac_bButtGlazedFrame</a> fix named optional parameters determine the type of the frame.<br />
+In profiled curtain wall frames the frame and cap bounding sizes can be handled by ARCHICAD. The existence of <a href="../../reference-guide/parameters-read-by-archicad/#AC_BEAMPROFILEID_gdlglobal">ac_beamProfileID</a> and the new <a href="../../reference-guide/fix-named-optional-parameters/#AC_CAPPROFILEID_gdlglobal">ac_capProfileID</a> fix named optional parameters determines the calculation of the frame sizes.</p>
 <h4 id="new-curtain-wall-frame-size-handling-method">New Curtain Wall Frame size handling method</h4>
 <p>The curtain wall frame sizes can be defined in GDL and can be provided by ARCHICAD. A whole new set of fix named optional parameters has been introduced to support this method – <a href="../../reference-guide/fix-named-optional-parameters/#CWParamsSetAndRead_section">see Curtain Wall Parameters set and read by ARCHICAD section</a>.<br />
-The new <a href="../../reference-guide/fix-named-optional-parameters/#ac_frameOffsetSide_gdlglobal">ac_frameOffsetSide</a> fix named optional parameter affects the sizes of the curtain wall panels. It determines the position for ARCHICAD on the centerline of the curtain wall panels from where their clamp depth is calculated.</p>
+The new <a href="../../reference-guide/fix-named-optional-parameters/#AC_FRAMEOFFSETSIDE_gdlglobal">ac_frameOffsetSide</a> fix named optional parameter affects the sizes of the curtain wall panels. It determines the position for ARCHICAD on the centerline of the curtain wall panels from where their clamp depth is calculated.</p>
 <h4 id="new-curtain-wall-frame-attribute-handling">New Curtain Wall Frame attribute handling</h4>
 <p>The attributes of the symbolic representation of the curtain wall frames are defined by new fix named optional GDL parameters, <a href="../../reference-guide/fix-named-optional-parameters/#CWParamsFrameRead_section">see Curtain Wall Frame parameters read by ARCHICAD section</a>.</p>
 <h4 id="new-curtain-wall-frame-cutting-parameters">New Curtain Wall Frame cutting parameters</h4>
@@ -10166,18 +10194,18 @@ The new <a href="../../reference-guide/fix-named-optional-parameters/#ac_frameOf
 <h3 id="text-handling-in-annotation-elements">Text handling in Annotation elements</h3>
 <p>The unification of text handling options has been completed for ARCHICAD 22, so the following functions are now available for all annotation type GDL objects via fix named optional parameters:</p>
 <ul>
-<li>font type (<a href="../../reference-guide/fix-named-optional-parameters/#AC_TextFont_1_gdlglobal">AC_TextFont_1</a>)</li>
-<li>font size (<a href="../../reference-guide/fix-named-optional-parameters/#AC_TextSize_1_gdlglobal">AC_TextSize_1</a>)</li>
-<li>text style B/I/U/T (<a href="../../reference-guide/fix-named-optional-parameters/#AC_TextStyle_1_gdlglobal">AC_TextStyle_1</a>)</li>
+<li>font type (<a href="../../reference-guide/fix-named-optional-parameters/#AC_TEXTFONT_1_gdlglobal">AC_TextFont_1</a>)</li>
+<li>font size (<a href="../../reference-guide/fix-named-optional-parameters/#AC_TEXTSIZE_1_gdlglobal">AC_TextSize_1</a>)</li>
+<li>text style B/I/U/T (<a href="../../reference-guide/fix-named-optional-parameters/#AC_TEXTSTYLE_1_gdlglobal">AC_TextStyle_1</a>)</li>
 <li>text pen (<a href="../../reference-guide/fix-named-optional-parameters/#AC_TextPen1_gdlglobal">AC_TextPen_1</a>)</li>
-<li>alignment (<a href="../../reference-guide/fix-named-optional-parameters/#AC_TextAlignment_1_gdlglobal">AC_TextAlignment_1</a>)</li>
-<li>line spacing (<a href="../../reference-guide/fix-named-optional-parameters/#AC_TextLeading_1_gdlglobal">AC_TextLeading_1</a>)</li>
-<li>character width factor (<a href="../../reference-guide/fix-named-optional-parameters/#AC_TextCharWidthFactor_1_gdlglobal">AC_TextCharWidthFactor_1</a>)</li>
-<li>character space factor (<a href="../../reference-guide/fix-named-optional-parameters/#AC_TextCharSpaceFactor_1_gdlglobal">AC_TextCharSpaceFactor_1</a>)</li>
+<li>alignment (<a href="../../reference-guide/fix-named-optional-parameters/#AC_TEXTALIGNMENT_1_gdlglobal">AC_TextAlignment_1</a>)</li>
+<li>line spacing (<a href="../../reference-guide/fix-named-optional-parameters/#AC_TEXTLEADING_1_gdlglobal">AC_TextLeading_1</a>)</li>
+<li>character width factor (<a href="../../reference-guide/fix-named-optional-parameters/#AC_TEXTCHARWIDTHFACTOR_1_gdlglobal">AC_TextCharWidthFactor_1</a>)</li>
+<li>character space factor (<a href="../../reference-guide/fix-named-optional-parameters/#AC_TEXTCHARSPACEFACTOR_1_gdlglobal">AC_TextCharSpaceFactor_1</a>)</li>
 </ul>
 <p>These options are now collected on a separate default panel of the Settings Dialog in annotation tools (Section/Elevation/Interior Elevation/Story Level markers, Detail/Worksheet/Change markers, Zones, Labels, Grid element – limited set), with the possibility to lock or hide any of them via the GDL object’s parameter script, for unused functions.<br />
 For details such as compatibility and parameter values, visit the section called <a href="../../reference-guide/fix-named-optional-parameters/#TextHandlingACParameters_section">Parameters for Text Handling</a>.<br />
-From now on, <a href="../../reference-guide/fix-named-optional-parameters/#ROOM_LSIZE_gdlglobal">ROOM_LSIZE</a> is considered deprecated in zones: use <a href="../../reference-guide/fix-named-optional-parameters/#AC_TextStyle_1_gdlglobal">AC_TextStyle_1</a> instead. See <a href="../../reference-guide/fix-named-optional-parameters/#DeprecatedACParameters_section">Deprecated Zone Stamp parameters section</a> for more.</p>
+From now on, <a href="../../reference-guide/fix-named-optional-parameters/#ROOM_LSIZE_gdlglobal">ROOM_LSIZE</a> is considered deprecated in zones: use <a href="../../reference-guide/fix-named-optional-parameters/#AC_TEXTSTYLE_1_gdlglobal">AC_TextStyle_1</a> instead. See <a href="../../reference-guide/fix-named-optional-parameters/#DeprecatedACParameters_section">Deprecated Zone Stamp parameters section</a> for more.</p>
 <h3 id="label-globals-and-fix-named-optional-parameters">Label globals and fix named optional parameters</h3>
 <p>To support the unified Text handling throughout ARCHICAD, labels had to change as well.<br />
 The previously available text handling label global variables are considered deprecated from now on (and only kept for compatibility reasons), and the uniform fix named optional parameters have been introduced instead.<br />
@@ -10186,7 +10214,7 @@ Just a teaser:</p>
 <ul>
 <li>Text handling parameters</li>
 <li>Pointer parameters</li>
-<li>new Label Orientation for symbol labels, just like in Text/Autotext Labels (<a href="../../reference-guide/fix-named-optional-parameters/#AC_LabelOrientation_gdlglobal">AC_LabelOrientation</a>), supporting nominal rotation angles</li>
+<li>new Label Orientation for symbol labels, just like in Text/Autotext Labels (<a href="../../reference-guide/fix-named-optional-parameters/#AC_LABELORIENTATION_gdlglobal">AC_LabelOrientation</a>), supporting nominal rotation angles</li>
 <li>Fixed Angle and Optimize Position are also became available for symbol labels (not available for GDL, automatic ARCHICAD functions)</li>
 </ul>
 <p>See <a href="../../reference-guide/fix-named-optional-parameters/#LabelACParameters_section">Parameters for Labels section</a> for the whole feature set, and don’t forget to check out the <a href="../../reference-guide/deprecated-global-variables/#DepricatedLabelGlobals_section">Deprecated Label Global Variables section</a>.</p>
@@ -10212,10 +10240,10 @@ Just a teaser:</p>
 </ul>
 <p>New fix named optional parameters:</p>
 <ul>
-<li><a href="../../reference-guide/stair-component-parameters/#ac_RiserPosition_gdlglobal">ac_RiserPosition</a></li>
-<li><a href="../../reference-guide/stair-component-parameters/#ac_treadClassifications_gdlglobal">ac_treadClassifications</a></li>
-<li><a href="../../reference-guide/stair-component-parameters/#ac_stairStructureWidth_gdlglobal">ac_stairStructureWidth</a></li>
-<li><a href="../../reference-guide/stair-component-parameters/#ac_stairStructureThickness_gdlglobal">ac_stairStructureThickness</a></li>
+<li><a href="../../reference-guide/parameters-set-by-archicad/#AC_RISERPOSITION_gdlglobal">ac_RiserPosition</a></li>
+<li><a href="../../reference-guide/parameters-set-by-archicad/#AC_TREADCLASSIFICATIONS_gdlglobal">ac_treadClassifications</a></li>
+<li><a href="../../reference-guide/fix-named-optional-parameters/#AC_STAIRSTRUCTUREWIDTH_gdlglobal">ac_stairStructureWidth</a></li>
+<li><a href="../../reference-guide/fix-named-optional-parameters/#AC_STAIRSTRUCTURETHICKNESS_gdlglobal">ac_stairStructureThickness</a></li>
 </ul>
 <p>Check out <a href="../../reference-guide/stair-component-parameters/#StairParamsSetAndReadbyAC_section">Stair Parameters set/read by ARCHICAD section</a>, and <a href="../../reference-guide/stair-component-parameters/#StairParamsSetbyAC_section">Stair Parameters set by ARCHICAD</a> section for exact details.</p>
 <h3 id="command-updates-and-extended-versions">Command updates and extended versions</h3>
@@ -10314,6 +10342,8 @@ Please note the following:</p>
     
     
       <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../../assets/darkmode-sync.js"></script>
       
     
   </body>

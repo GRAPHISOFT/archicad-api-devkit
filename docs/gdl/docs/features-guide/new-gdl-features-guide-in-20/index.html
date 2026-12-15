@@ -31,6 +31,9 @@
     
       <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
       
 
 
@@ -48,6 +51,8 @@
       
     
     
+      <link rel="stylesheet" href="../../../assets/extra.css">
+    
     <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -57,7 +62,14 @@
   </head>
   
   
-    <body dir="ltr">
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
@@ -106,6 +118,32 @@
         </div>
       </div>
     </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
     
     
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
@@ -271,15 +309,8 @@
   
     
     
-      
-  
-  
-  
-  
-    
-    
       <li class="md-tabs__item">
-        <a href="../../../tips-and-tricks/create-a-new-libpack-from-scratch-upgrade-lcf-to-libpack/" class="md-tabs__link">
+        <a href="../../../tips-and-tricks/tips-tricks/" class="md-tabs__link">
           
   
   
@@ -287,9 +318,6 @@
 
         </a>
       </li>
-    
-  
-
     
   
 
@@ -7686,6 +7714,34 @@
   
   
   
+    <li class="md-nav__item">
+      <a href="../../../tips-and-tricks/tips-tricks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
     
     
     
@@ -7700,10 +7756,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_1" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" >
         
           
-          <label class="md-nav__link" for="__nav_4_1" id="__nav_4_1_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
             
   
   
@@ -7721,8 +7777,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_1_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_1">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_2">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -8040,10 +8096,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_3" >
         
           
-          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_3" id="__nav_4_3_label" tabindex="0">
             
   
   
@@ -8061,8 +8117,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_2">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -8240,10 +8296,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_4" >
         
           
-          <label class="md-nav__link" for="__nav_4_3" id="__nav_4_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_4" id="__nav_4_4_label" tabindex="0">
             
   
   
@@ -8261,8 +8317,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_3">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -8496,10 +8552,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_4" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_5" >
         
           
-          <label class="md-nav__link" for="__nav_4_4" id="__nav_4_4_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_5" id="__nav_4_5_label" tabindex="0">
             
   
   
@@ -8517,8 +8573,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_4">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_5">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -8836,10 +8892,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_5" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_6" >
         
           
-          <label class="md-nav__link" for="__nav_4_5" id="__nav_4_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_6" id="__nav_4_6_label" tabindex="0">
             
   
   
@@ -8857,8 +8913,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_5">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_6">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -9036,10 +9092,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_6" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_7" >
         
           
-          <label class="md-nav__link" for="__nav_4_6" id="__nav_4_6_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_7" id="__nav_4_7_label" tabindex="0">
             
   
   
@@ -9057,8 +9113,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_6">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_7">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -9292,10 +9348,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_7" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_8" >
         
           
-          <label class="md-nav__link" for="__nav_4_7" id="__nav_4_7_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_8" id="__nav_4_8_label" tabindex="0">
             
   
   
@@ -9313,8 +9369,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_7">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_8">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -9408,10 +9464,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_8" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_9" >
         
           
-          <label class="md-nav__link" for="__nav_4_8" id="__nav_4_8_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_9" id="__nav_4_9_label" tabindex="0">
             
   
   
@@ -9429,8 +9485,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_8">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_9">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -9524,10 +9580,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_9" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_10" >
         
           
-          <label class="md-nav__link" for="__nav_4_9" id="__nav_4_9_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_10" id="__nav_4_10_label" tabindex="0">
             
   
   
@@ -9545,8 +9601,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_9">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_10">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -9640,10 +9696,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_10" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_11" >
         
           
-          <label class="md-nav__link" for="__nav_4_10" id="__nav_4_10_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_4_11" id="__nav_4_11_label" tabindex="0">
             
   
   
@@ -9661,8 +9717,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_10_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4_10">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_11">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -9876,34 +9932,6 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../tips-and-tricks/tips-tricks/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Tips & Tricks
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
@@ -10080,8 +10108,8 @@
 <p>The biggest hit this year in GDL is the possibility to create and store exact NURBS geometries. A whole bunch of related commands will be available, see <a href="../../reference-guide/nurbs-primitive-elements/">here</a>. The main purpose of these commands is to enable the import of exact NURBS descriptions via the Rhino in add-on of ARCHICAD, without losing any of the geometric data in the process. The visualization still relies on tesselation, but the data will stay intact during the process. Of course, using these commands, it is possible to create NURBS geometries by direct coding as well.</p>
 <h3 id="new-versions-of-existing-commands-in-relations-with-nurbs">New versions of existing commands in relations with NURBS</h3>
 <ul>
-<li><strong><code><a href="../reference-guide/primitive-elements.md#COOR3&#95;gdlcommand" rel="noopener" style="color: #529be5;" target="&#95;blank">COOR{3}</a></code></strong>: The coordinate system of the projection body is included in the COOR{3} command itself, no need to define additional vertexes in the current BODY. Compatible with NURBS bodies (no non-NURBS primitives are needed to set up the texture coordinate system).</li>
-<li><strong><code><a href="../reference-guide/3d-projections-in-2d.md#PROJECT24&#95;gdlcommand" rel="noopener" style="color: #529be5;" target="&#95;blank">PROJECT2{4}</a></code></strong>: adds the possibility to define multiple cutting planes parallel to the X-Y plane, and to control the attributes of the cut and projected parts of the slices, including the line type, pens and fills, within one command.</li>
+<li><strong><code><a href="../reference-guide/primitive-elements.md#COOR3_gdlcommand" rel="noopener" style="color: #529be5;" target="&#95;blank">COOR{3}</a></code></strong>: The coordinate system of the projection body is included in the COOR{3} command itself, no need to define additional vertexes in the current BODY. Compatible with NURBS bodies (no non-NURBS primitives are needed to set up the texture coordinate system).</li>
+<li><strong><code><a href="../reference-guide/3d-projections-in-2d.md#PROJECT24_gdlcommand" rel="noopener" style="color: #529be5;" target="&#95;blank">PROJECT2{4}</a></code></strong>: adds the possibility to define multiple cutting planes parallel to the X-Y plane, and to control the attributes of the cut and projected parts of the slices, including the line type, pens and fills, within one command.</li>
 </ul>
 <p><em><strong>Note</strong>: the previous versions of <code>COOR</code> commands got deprecated.</em></p>
 <h3 id="new-global-variables">New Global Variables</h3>
@@ -10091,33 +10119,33 @@
 <h3 id="property-related-new-features">Property related new features</h3>
 <p>Instead of the existing Application Queries, a series of new <strong>Request Options</strong> are introduced in ARCHICAD 20:</p>
 <ul>
-<li><strong><code><a href="../reference-guide/request-options.md#PROPERTIES&#95;OF&#95;PARENT&#95;request" style="color: #529be5;">REQUEST "Properties&#95;Of&#95;Parent"</a></code></strong>: Returns the properties of the parent object. All properties are returned in one array with the following form: ID, type, group, name. Can be used only in labels. Causes warning if used in parameter script.</li>
-<li><strong><code><a href="../reference-guide/request-options.md#PROPERTY&#95;VALUE&#95;OF&#95;PARENT&#95;request" style="color: #529be5;">REQUEST "Property&#95;Value&#95;Of&#95;Parent"</a></code></strong>: Returns value array of the selected property. Can be used only in labels. Causes warning if used in parameter script.</li>
-<li><strong><code><a href="../reference-guide/request-options.md#PROPERTY&#95;NAME&#95;request" style="color: #529be5;">REQUEST "Property&#95;Name"</a></code></strong>: Returns the type, group and name of the selected property. Can be used only in labels. Causes warning if used in parameter script.</li>
+<li><strong><code><a href="../reference-guide/request-options.md#PROPERTIES_OF_PARENT_gdlrequest" style="color: #529be5;">REQUEST "Properties&#95;Of&#95;Parent"</a></code></strong>: Returns the properties of the parent object. All properties are returned in one array with the following form: ID, type, group, name. Can be used only in labels. Causes warning if used in parameter script.</li>
+<li><strong><code><a href="../reference-guide/request-options.md#PROPERTY_VALUE_OF_PARENT_gdlrequest" style="color: #529be5;">REQUEST "Property&#95;Value&#95;Of&#95;Parent"</a></code></strong>: Returns value array of the selected property. Can be used only in labels. Causes warning if used in parameter script.</li>
+<li><strong><code><a href="../reference-guide/request-options.md#PROPERTY_NAME_gdlrequest" style="color: #529be5;">REQUEST "Property&#95;Name"</a></code></strong>: Returns the type, group and name of the selected property. Can be used only in labels. Causes warning if used in parameter script.</li>
 </ul>
 <p>In addition, new <strong>User Interface commands</strong> were created to support the visualization of the above requests:</p>
 <ul>
-<li><code><strong><a href="../reference-guide/the-user-interface-script.md#UI&#95;CUSTOM&#95;POPUP&#95;INFIELD&#95;gdlcommand" style="color: #529be5;">UI&#95;CUSTOM&#95;POPUP&#95;INFIELD</a></strong></code> (and version {2} supporting string variable input): Generates a popup for a value list of a parameter defined in the User Interface script to avoid using the Parameter script. Suitable value lists which can not be requested in Parameter script.</li>
-<li><code><strong><a href="../reference-guide/the-user-interface-script.md#UI&#95;CUSTOM&#95;POPUP&#95;LISTITEM&#95;gdlcommand" style="color: #529be5;">UI&#95;CUSTOM&#95;POPUP&#95;LISTITEM</a></strong></code> (and version {2} supporting string variable input): Generates a listitem with popup for a value list of a parameter defined in the User Interface script to avoid using the Parameter script. Suitable for value lists which can not be requested in Parameter script.</li>
+<li><code><strong><a href="../reference-guide/the-user-interface-script.md#UI_CUSTOM_POPUP_INFIELD_gdlcommand" style="color: #529be5;">UI&#95;CUSTOM&#95;POPUP&#95;INFIELD</a></strong></code> (and version {2} supporting string variable input): Generates a popup for a value list of a parameter defined in the User Interface script to avoid using the Parameter script. Suitable value lists which can not be requested in Parameter script.</li>
+<li><code><strong><a href="../reference-guide/the-user-interface-script.md#UI_CUSTOM_POPUP_LISTITEM_gdlcommand" style="color: #529be5;">UI&#95;CUSTOM&#95;POPUP&#95;LISTITEM</a></strong></code> (and version {2} supporting string variable input): Generates a listitem with popup for a value list of a parameter defined in the User Interface script to avoid using the Parameter script. Suitable for value lists which can not be requested in Parameter script.</li>
 </ul>
 <h3 id="additional-new-request-options">Additional new REQUEST Options</h3>
 <p>In addition to the above, here is a list of some more new requests:</p>
 <ul>
-<li><strong><code><a href="../reference-guide/request-options.md#SUM&#95;WITH&#95;ROUNDING&#95;request" style="color: #529be5;">REQUEST{3} "Sum&#95;with&#95;rounding"</a></code></strong>: Returns the sum of the numbers in <code>addends_array</code>, with rounding according to the “Calculate Totals by” project preference. This preference can be found in Project Preferences / Calculation Units and Rules.</li>
-<li><strong><code><a href="../reference-guide/request-options.md#AUTOTEXT&#95;LIST&#95;request" style="color: #529be5;">REQUEST "AUTOTEXT&#95;LIST"</a></code></strong>: Returns one AUTOTEXT array of the autotexts used in the project with the following triplets [“ID”, “Category”, Name”]. Causes warning if used in parameter script. Can be used only in UI script.</li>
-<li><strong><code><a href="../reference-guide/request-options.md#CONFIGURATION&#95;NUMBER&#95;request" rel="noopener" style="color: #529be5;" target="&#95;blank">REQUEST "Configuration&#95;number"</a></code></strong>: Returns the configuration number of the current ARCHICAD license. Causes warning if used in parameter script.</li>
+<li><strong><code><a href="../reference-guide/request-options.md#SUM_WITH_ROUNDING_gdlrequest" style="color: #529be5;">REQUEST{3} "Sum&#95;with&#95;rounding"</a></code></strong>: Returns the sum of the numbers in <code>addends_array</code>, with rounding according to the “Calculate Totals by” project preference. This preference can be found in Project Preferences / Calculation Units and Rules.</li>
+<li><strong><code><a href="../reference-guide/request-options.md#AUTOTEXT_LIST_gdlrequest" style="color: #529be5;">REQUEST "AUTOTEXT&#95;LIST"</a></code></strong>: Returns one AUTOTEXT array of the autotexts used in the project with the following triplets [“ID”, “Category”, Name”]. Causes warning if used in parameter script. Can be used only in UI script.</li>
+<li><strong><code><a href="../reference-guide/request-options.md#CONFIGURATION_NUMBER_gdlrequest" rel="noopener" style="color: #529be5;" target="&#95;blank">REQUEST "Configuration&#95;number"</a></code></strong>: Returns the configuration number of the current ARCHICAD license. Causes warning if used in parameter script.</li>
 </ul>
 <h3 id="additional-new-fix-named-optional-parameters">Additional new Fix Named Optional Parameters</h3>
 <p>The following parameters can be used to customize label frame and pointer connection:</p>
 <ul>
-<li><strong><code><a href="../reference-guide/fix-named-optional-parameters.md#AC&#95;BDISABLELABELFRAMEDISPLAY&#95;gdlglobal" style="color: #529be5;">ac&#95;bDisableLabelFrameDisplay</a></code></strong>: enable/disable built-in rectangular frame display in connection with Pointer</li>
-<li><strong><code><a href="../reference-guide/fix-named-optional-parameters.md#AC&#95;BCUSTOMPOINTERCONNECTION&#95;gdlglobal" style="color: #529be5;">ac&#95;bCustomPointerConnection</a></code></strong>: set up custom connection points on a label head using special hotspots</li>
+<li><strong><code><a href="../reference-guide/fix-named-optional-parameters.md#AC_BDISABLELABELFRAMEDISPLAY_gdlglobal" style="color: #529be5;">ac&#95;bDisableLabelFrameDisplay</a></code></strong>: enable/disable built-in rectangular frame display in connection with Pointer</li>
+<li><strong><code><a href="../reference-guide/fix-named-optional-parameters.md#AC_BCUSTOMPOINTERCONNECTION_gdlglobal" style="color: #529be5;">ac&#95;bCustomPointerConnection</a></code></strong>: set up custom connection points on a label head using special hotspots</li>
 </ul>
 <h3 id="enhanced-gdl-commands">Enhanced GDL commands</h3>
 <ul>
-<li><strong><code><a href="../reference-guide/the-user-interface-script.md#UI&#95;RADIOBUTTON2&#95;gdlcommand" style="color: #529be5;">UI&#95;RADIOBUTTON{2}</a></code></strong>: option to use the command with string expressions as well.</li>
-<li><strong><code><a href="../reference-guide/the-user-interface-script.md#UI&#95;INFIELD4&#95;gdlcommand" style="color: #529be5;">UI&#95;INFIELD</a></code></strong>: new method <code>9</code> introduced to position popup arrow outside the drawing area (opposed to method 3).</li>
-<li><strong><code><a href="../reference-guide/functions.md#STR2&#95;gdlcommand" style="color: #529be5;">STR{2}</a></code></strong>: new flag <code>*7</code> to return fractional part in extra accuracy string for inch-type formats (fi, ffi)</li>
+<li><strong><code><a href="../reference-guide/the-user-interface-script.md#UI_RADIOBUTTON2_gdlcommand" style="color: #529be5;">UI&#95;RADIOBUTTON{2}</a></code></strong>: option to use the command with string expressions as well.</li>
+<li><strong><code><a href="../reference-guide/the-user-interface-script.md#UI_INFIELD4_gdlcommand" style="color: #529be5;">UI&#95;INFIELD</a></code></strong>: new method <code>9</code> introduced to position popup arrow outside the drawing area (opposed to method 3).</li>
+<li><strong><code><a href="../reference-guide/functions.md#STR2_gdlcommand" style="color: #529be5;">STR{2}</a></code></strong>: new flag <code>*7</code> to return fractional part in extra accuracy string for inch-type formats (fi, ffi)</li>
 </ul>
 <h3 id="deprecated-commands-and-functions">Deprecated commands and functions</h3>
 <p>Due to some of the new features of ARCHICAD 20, some of the existing commands got deprecated:</p>
@@ -10200,6 +10228,8 @@ The occurrence of these items in parameter script will cause additional GDL warn
     
     
       <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../../assets/darkmode-sync.js"></script>
       
     
   </body>
