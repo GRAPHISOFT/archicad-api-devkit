@@ -7,12 +7,16 @@ site_dir: ../docs/gdl
 hooks:
 - redirect_fragments.py
 - fix_anchors.py
+- gdl_search_data.py
 extra_css:
 - assets/extra.css
 extra_javascript:
 - assets/darkmode-sync.js
 theme:
   name: material
+  custom_dir: overrides
+  logo: assets/logo.svg
+  favicon: assets/logo.svg
   palette:
   - media: "(prefers-color-scheme: light)"
     scheme: default
@@ -25,7 +29,6 @@ theme:
       icon: material/brightness-4
       name: Switch to light mode
   features:
-  - navigation.tabs
   - navigation.sections
   - navigation.top
   - search.suggest
@@ -145,7 +148,7 @@ plugins:
       reference-guide/wall-door-window-and-wall-end-parameters.md: docs/reference-guide/window-door-and-wall-end-parameters.md
       reference-guide/stair-parameters.md: docs/reference-guide/stair-component-parameters.md
 nav:
-- Home: index.md
+- GDL Center: index.md
 - GDL Docs:
   - Reference Guide:
     - GDL Reference Guide: docs/reference-guide/gdl-guide.md
