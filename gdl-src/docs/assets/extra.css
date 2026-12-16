@@ -52,3 +52,12 @@
 
 /* Landing page: make the cards use the full width nicely */
 .md-typeset .grid.cards > ul > li > p:first-child strong { font-size: 1.05em; }
+
+/* Link back to the API docs, pinned under the sidebar title */
+.md-nav__title .gdl-back-to-api {
+  display: block;
+  margin-top: 0.4rem;
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: var(--md-typeset-a-color);
+}
