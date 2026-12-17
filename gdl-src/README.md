@@ -13,8 +13,9 @@ https://graphisoft.github.io/archicad-api-devkit/gdl/
 
 The workflow requires the repository Actions secret `GDL_PUBLISH_TOKEN`: a fine-grained personal
 access token with Contents read and write access to this repository and permission to push to
-`main`. Its generated-site commit triggers the existing branch-based GitHub Pages deployment.
-Keep the token valid and renew the secret before it expires.
+`main`. Configure it under Settings > Secrets and variables > Actions > New repository secret.
+Its generated-site commit triggers the existing branch-based GitHub Pages deployment. Keep the
+token valid and renew the secret before it expires.
 
 ## For whoever publishes the API (Doxygen) documentation
 
