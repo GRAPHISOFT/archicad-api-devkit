@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   version="1.1"
+   width="110"
+   height="115"><style>text { font-size:9px;fill:black;stroke:none;font-family:Arial }
+text.center { text-align:center;text-anchor:middle }
+text.right { text-align:end;text-anchor:end }
+tspan.sub { font-size:65%; baseline-shift:sub; }
+text.big,tspan.big { font-size:15px; }
+path,circle,rect,ellipse { fill:none;stroke:black;stroke-width:0.4; }
+.bold,.bold * { stroke-width:1.75 }
+.hair,.hair * { stroke-width:.1 }
+.hiddenline { stroke-dasharray:5,5 }
+.imaginary { stroke-dasharray:.8,1.5 }
+.axis { stroke-dasharray:14,2,1.5,2 }
+marker { overflow:visible }
+</style>
+	<g transform="matrix(.66,0,0,-.66,0,0)">
+		<path
+		   style="fill:none;stroke:#000000;stroke-width:0.50;stroke-linecap:round;stroke-linejoin:round"
+		   d="m 10,-155 112.51,-14.07 42.66,37.33 m -155.17,90.13 112.51,-14.08 42.66,37.34 -112.51,14.07 -42.66,-37.33 0,-113.39 m 112.51,-14.07 0,113.38 m 42.66,-76.05 0,113.39 m -26.85,-114.3 -11.54,1.45 m -15.52,1.94 -51.61,6.45 -22.8,-19.94 m 22.8,133.33 90,-11.26 -34.13,-29.87 -90,11.26 34.13,29.87 m 0,-113.39 0,11.34 m 0,90.71 0,11.34 m -38.4,-44.94 90.01,-11.26 0,-90.71 -90.01,11.26 0,90.71 m 42.66,-53.37 47.35,-5.93 m 15.52,-1.94 22.87,-2.86 m -85.74,97.17 0,-22.8 m 0,-15.61 0,-48.03 -4.26,-3.74 m -34.13,-29.87 -4.27,-3.73 m 105.53,-8.93 0,90.71 34.13,29.87 0,-90.71 -34.13,-29.87 m -78.38,43.94 0,52.3 m 0,15.61 0,11.55 m -22.88,-99.48 22.88,20.02 m -22.88,-31.28 85.74,-10.72 m 15.52,9.31 22.87,20.02 -22.87,2.87 m -15.52,1.94 -51.61,6.45 m 0,90.71 78.67,-9.84 m -78.67,-80.87 -34.13,-29.87 m 11.33,100.63 22.8,19.95 m 51.61,-131.3 -85.74,10.72 m 34.13,29.87 51.61,-6.45 m 15.52,-1.94 22.87,-2.87 0,79.46 m -11.33,12.67 -78.67,9.84 m -34.13,-120.58 0,86.45 m 34.13,34.13 0,-22.8 m 0,-15.6 0,-52.31 m 51.61,-40.59 -85.74,10.72 m 112.8,110.74 -78.67,9.84 m 101.26,-103.37 -34.13,4.27 m -15.52,1.94 -62.86,7.86" />
+		</g>
+	</svg>

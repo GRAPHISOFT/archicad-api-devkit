@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 19.1.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 16 16" style="enable-background:new 0 0 16 16;" xml:space="preserve"><style>text { font-size:9px;fill:black;stroke:none;font-family:Arial }
+text.center { text-align:center;text-anchor:middle }
+text.right { text-align:end;text-anchor:end }
+tspan.sub { font-size:65%; baseline-shift:sub; }
+text.big,tspan.big { font-size:15px; }
+path,circle,rect,ellipse { fill:none;stroke:black;stroke-width:0.4; }
+.bold,.bold * { stroke-width:1.75 }
+.hair,.hair * { stroke-width:.1 }
+.hiddenline { stroke-dasharray:5,5 }
+.imaginary { stroke-dasharray:.8,1.5 }
+.axis { stroke-dasharray:14,2,1.5,2 }
+marker { overflow:visible }
+</style>
+<style type="text/css">
+	.st0{fill:#FFE214;stroke:#FFE214;stroke-miterlimit:10;}
+	.st1{fill:none;stroke:#263238;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+</style>
+<path class="st0" d="M2.3,14.5c-0.5,0-0.9-0.7-0.7-1.2L7.4,1.7c0.2-0.3,1-0.3,1.2,0l5.8,11.6c0.2,0.3,0,1.2-0.6,1.2
+	C13.2,14.5,2.3,14.5,2.3,14.5z"/>
+<line class="st1" x1="8" y1="6" x2="8" y2="9"/>
+<line class="st1" x1="8" y1="12" x2="8" y2="12"/>
+</svg>

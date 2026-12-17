@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="171" height="90"><style>text { font-size:9px;fill:black;stroke:none;font-family:Arial }
+text.center { text-align:center;text-anchor:middle }
+text.right { text-align:end;text-anchor:end }
+tspan.sub { font-size:65%; baseline-shift:sub; }
+text.big,tspan.big { font-size:15px; }
+path,circle,rect,ellipse { fill:none;stroke:black;stroke-width:0.4; }
+.bold,.bold * { stroke-width:1.75 }
+.hair,.hair * { stroke-width:.1 }
+.hiddenline { stroke-dasharray:5,5 }
+.imaginary { stroke-dasharray:.8,1.5 }
+.axis { stroke-dasharray:14,2,1.5,2 }
+marker { overflow:visible }
+</style>
+	<defs>
+		<clipPath clipPathUnits="userSpaceOnUse" id="clipPath3364">
+			<path d="m 196.76,366.63 0,108.7399 201.4799,0 0,-108.7399 -201.4799,0 z"/>
+		</clipPath>
+	</defs>	
+	<g transform="matrix(.875,0,0,-.875,-176.284388,412.486242)">
+		<g>
+			<g clip-path="url(#clipPath3364)">
+				<path d="m 201.6099,457.2599 45.66,-78.69 m -45.66,78.69 3.88,-3.87 m -3.88,3.87 1.4301,-5.29 m 44.2299,17.57 0,-90.97 m 0,90.97 1.42,-5.2899 m -1.42,5.2899 -1.4199,-5.2899 m 1.4199,-85.6801 125.3901,72.76 -3.8601,-3.88 m 3.8601,3.88 -5.28,-1.43 m -120.1101,-71.33 144.97,0 -5.28,-1.42 m 5.28,1.42 -5.28,1.42 m -14.2999,71.34 -125.3901,-72.76 125.3901,72.76 -125.3901,-72.76 125.3901,72.76 m 19.5799,-72.76 -144.97,0 144.97,0 -144.97,0 144.97,0" style="fill:none;stroke:#000000;stroke-width:0.27990001;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10"/>
+				<path d="m 365.3599,378.5699 c 0,20.813 -5.5007,41.2563 -15.9449,59.2591" style="fill:none;stroke:#000000;stroke-width:1.41989994;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:8, 8"/>
+				<text transform="matrix(1,0,0,-1,392.2098,369.61)">
+					<tspan style="font-size:5.82959986px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial" x="0" y="0">X</tspan>
+				</text>
+				<text transform="matrix(1,0,0,-1,250.3299,467.2399)">
+					<tspan style="font-size:5.82959986px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial" x="0" y="0">Y</tspan>
+				</text>
+				<text transform="matrix(0.86500081,0.50177046,0.50177046,-0.86500081,377.13,443.5599)">
+					<tspan style="font-size:5.82935858px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial" x="0" y="0">X</tspan>
+				</text>
+				<text transform="matrix(0.86500081,0.50177046,0.50177046,-0.86500081,205.4099,456.7999)">
+					<tspan style="font-size:5.82935858px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial" x="0" y="0">Y</tspan>
+				</text>
+				<text transform="matrix(0.96594392,0.25875152,0.25875152,-0.96594392,369.9599,406.9799)">
+					<tspan style="font-size:11.65906239px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial" x="0 6.4824386 12.964877 16.206097" y="0">beta</tspan>
+				</text>
+				<path d="m 349.41,437.8399 7.4099,-8.07 m -7.4099,8.07 2.3799,-10.69" style="fill:none;stroke:#000000;stroke-width:1.41989994;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10"/>
+			</g>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,39 @@
+/* GDL Center landing page, rendered inside the Doxygen layout of the API docs. */
+.gdl-landing .gdl-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.2rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.gdl-landing .gdl-card {
+  background: var(--page-secondary-background-color);
+  border: 1px solid var(--separator-color);
+  border-radius: var(--border-radius-large);
+  padding: 0.2rem 1.2rem 1rem;
+}
+
+.gdl-landing .gdl-card h3 {
+  margin-top: 0.9rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--separator-color);
+}
+
+.gdl-landing .gdl-card ul {
+  padding-left: 1.2rem;
+}
+
+.gdl-landing a.gdl-button {
+  display: inline-block;
+  padding: 0.35rem 1rem;
+  border: 1px solid var(--primary-color);
+  border-radius: var(--border-radius-medium);
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+.gdl-landing a.gdl-button:hover {
+  background: var(--primary-color);
+  color: var(--page-background-color);
+  text-decoration: none;
+}

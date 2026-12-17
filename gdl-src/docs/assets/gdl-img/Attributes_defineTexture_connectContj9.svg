@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   version="1.1"
+   width="179"
+   height="90"><style>text { font-size:9px;fill:black;stroke:none;font-family:Arial }
+text.center { text-align:center;text-anchor:middle }
+text.right { text-align:end;text-anchor:end }
+tspan.sub { font-size:65%; baseline-shift:sub; }
+text.big,tspan.big { font-size:15px; }
+path,circle,rect,ellipse { fill:none;stroke:black;stroke-width:0.4; }
+.bold,.bold * { stroke-width:1.75 }
+.hair,.hair * { stroke-width:.1 }
+.hiddenline { stroke-dasharray:5,5 }
+.imaginary { stroke-dasharray:.8,1.5 }
+.axis { stroke-dasharray:14,2,1.5,2 }
+marker { overflow:visible }
+</style><defs>
+		<path id="arrow_18_5_solid"
+		  d="m 0,0 -18,5 0,-10 z"
+		  style="fill:black;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:2" />
+
+		<path id="arrow_12_5_carved"
+		  d="M 0,0 L 5,-5 L -12.5,0 L 5,5 z"
+		  style="stroke-width:1.0pt"
+		  transform="translate(10,0)" />
+
+		<use id="arrow_5_2_carved"
+			xlink:href="#arrow_12_5_carved"
+			transform="scale(0.4)" />
+
+		<use id="arrow_9_3_carved"
+			xlink:href="#arrow_18_5_solid"
+			transform="scale(0.5)" />
+
+		<marker id="pointerStart"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_12_5_carved"
+			   style="fill:#00001f;stroke:black;" />
+		</marker>
+		<marker id="pointerEnd"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_12_5_carved"
+			   style="fill:#00001f;stroke:black;" transform="scale(-1)" />
+		</marker>
+		<marker id="coordSysStart"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_12_5_carved"
+			   style="fill:none;stroke:black;" />
+		</marker>
+		<marker id="coordSysEnd"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_12_5_carved"
+			   style="fill:none;stroke:black;" transform="scale(-1)" />
+		</marker>
+		<marker id="dimEnd"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_9_3_carved"
+			   style="fill:#0000ff;stroke:#0000ff;" />
+		</marker>
+		<marker id="dimStart"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_9_3_carved"
+			   style="fill:#0000ff;stroke:#0000ff;" transform="scale(-1)" />
+		</marker>
+		<marker id="moveEnd"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_18_5_solid"
+			   style="fill:#0000ff;stroke:#0000ff;" />
+		</marker>
+	</defs>
+	<defs>
+		<pattern id="pat" patternUnits="userSpaceOnUse" x="0" y="0" width="70" height="58">
+			<path d="m0,14 h70 M17,0 v14 M53,15 v14" stroke="black" stroke-width="3.5" fill="none" id="lines" />
+			<use xlink:href="#lines" transform="scale(1,-1) translate(0,-58)"/>
+			<path d="m0,28 h69 v-29" style="stroke:black;stroke-width:0.9;stroke-dasharray:1.2,3;fill:none" id="d_sep" />
+			<use xlink:href="#d_sep" transform="translate(0,29)"/>
+		</pattern>
+	</defs>
+	<style type="text/css">
+		.dim { marker-end:url(#dimEnd);marker-start:url(#dimStart) }
+	</style>
+	<g transform="matrix(0.75,0,0,-0.75,-37.8,156)" style="fill:none;stroke:black;stroke-width:0.9;stroke-linecap:stroke-linejoin:miter;stroke-miterlimit:10;butt">
+		<g>
+			<path d="m 0,0 h202.5 v78 h-202.5z" style="fill:url(#pat);" transform="translate(79,123.5) skewY(-7.316)" />
+			<path d="m 79,201.5 5.4,4.5 202.5,-26 0,-78 -5.4,-4.5 m0,78 5.4,4.5" />
+		</g>
+		<g>
+			<path d="m 68,124 8.1,0 m -24,0 10.8,0 M 68,152 l 8.1,0 m -24,0 9,0" />
+			<path d="m 60.8,152 v-28" class="dim" />
+			<path d="m 78.3,118.02 -0.9,-7.2 m-0.9,-7.2 -0.9,-7.2" />
+			<path d="m 148.5,109.92 -0.9,-7.2 m-0.9,-7.2 -0.9,-7.2" />
+			<path d="m 77,107 70,-8.8" class="dim" />
+		</g>
+		<text transform="matrix(1,0,0,-1,109,93)"
+		  style="font-size:14px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#1c1c1c;stroke:none;font-family:Arial">
+			<tspan x="0" y="0">x</tspan>
+			<tspan x="-58" y="-40">y</tspan>
+		</text>
+	</g>
+</svg>

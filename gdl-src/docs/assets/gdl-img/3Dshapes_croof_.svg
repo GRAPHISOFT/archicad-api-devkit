@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   version="1.1"
+   width="226"
+   height="176"><style>text { font-size:9px;fill:black;stroke:none;font-family:Arial }
+text.center { text-align:center;text-anchor:middle }
+text.right { text-align:end;text-anchor:end }
+tspan.sub { font-size:65%; baseline-shift:sub; }
+text.big,tspan.big { font-size:15px; }
+path,circle,rect,ellipse { fill:none;stroke:black;stroke-width:0.4; }
+.bold,.bold * { stroke-width:1.75 }
+.hair,.hair * { stroke-width:.1 }
+.hiddenline { stroke-dasharray:5,5 }
+.imaginary { stroke-dasharray:.8,1.5 }
+.axis { stroke-dasharray:14,2,1.5,2 }
+marker { overflow:visible }
+</style><defs>
+		<path id="arrow_18_5_solid"
+		  d="m 0,0 -18,5 0,-10 z"
+		  style="fill:black;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:2" />
+
+		<path id="arrow_12_5_carved"
+		  d="M 0,0 L 5,-5 L -12.5,0 L 5,5 z"
+		  style="stroke-width:1.0pt"
+		  transform="translate(10,0)" />
+
+		<use id="arrow_5_2_carved"
+			xlink:href="#arrow_12_5_carved"
+			transform="scale(0.4)" />
+
+		<use id="arrow_9_3_carved"
+			xlink:href="#arrow_18_5_solid"
+			transform="scale(0.5)" />
+
+		<marker id="pointerStart"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_12_5_carved"
+			   style="fill:#00001f;stroke:black;" />
+		</marker>
+		<marker id="pointerEnd"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_12_5_carved"
+			   style="fill:#00001f;stroke:black;" transform="scale(-1)" />
+		</marker>
+		<marker id="coordSysStart"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_12_5_carved"
+			   style="fill:none;stroke:black;" />
+		</marker>
+		<marker id="coordSysEnd"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_12_5_carved"
+			   style="fill:none;stroke:black;" transform="scale(-1)" />
+		</marker>
+		<marker id="dimEnd"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_9_3_carved"
+			   style="fill:#0000ff;stroke:#0000ff;" />
+		</marker>
+		<marker id="dimStart"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_9_3_carved"
+			   style="fill:#0000ff;stroke:#0000ff;" transform="scale(-1)" />
+		</marker>
+		<marker id="moveEnd"
+		  orient="auto"
+		  refY="0" refX="0"
+		  style="overflow:visible">
+			<use xlink:href="#arrow_18_5_solid"
+			   style="fill:#0000ff;stroke:#0000ff;" />
+		</marker>
+	</defs><defs>
+		<path id="cs_arr"
+		  d="M 0,0 L 2,-2 L -5,0 L 2,2 z"
+		  style="stroke-width:.4"
+		  transform="translate(4,0)" />
+		<g id="_2D">
+			<text x="87" y="8">x</text>
+			<text x="3" y="-85">y</text>
+			<path d="m0,0 h90 m-2,0 -2,-2 7,2 -7,2 2,-2" id="x" />
+			<use xlink:href="#x" transform="rotate(-90)" />
+		</g>
+		<g id="_3D">
+			<text x="-43" y="53">x</text>
+			<text x="87" y="8">y</text>
+			<text x="3" y="-85">z</text>
+			<path d="m0,0 h90 m-2,0 -2,-2 7,2 -7,2 2,-2" id="y" />
+			<path d="m0,0 h62 m-2,0 -2,-2 7,2 -7,2 2,-2" transform="rotate(135)" />
+			<use xlink:href="#y" transform="rotate(-90)" />
+		</g>
+		<g id="_3D_cone">
+			<text x="43" y="-53">y</text>
+			<text x="87" y="8">x</text>
+			<text x="3" y="-85">z</text>
+			<path d="m0,0 h62 m-2,0 -2,-2 7,2 -7,2 2,-2" transform="rotate(-45)" />
+			<use xlink:href="#y" />
+			<use xlink:href="#y" transform="rotate(-90)" />
+		</g>
+		<g id="_2D_Y_Z">
+			<text x="87" y="8">y</text>
+			<text x="3" y="-85">z</text>
+			<use xlink:href="#x" />
+			<use xlink:href="#x" transform="rotate(-90)" />
+		</g>
+		<g id="_2D_X_Z">
+			<text x="87" y="8">x</text>
+			<text x="3" y="-85">z</text>
+			<use xlink:href="#x" />
+			<use xlink:href="#x" transform="rotate(-90)" />
+		</g>
+	</defs>
+	<style type="text/css">
+		path.dim { marker-start:url(#dimStart); marker-end:url(#dimEnd); }
+	</style>
+	<use xlink:href="#_3D" transform="translate(46,92)" />
+	<g transform="translate(-52.50897,298.35154) scale(1.25,-1.25)">
+		<path d="m 122.302,149.16 12.008,-2.259 55.348,35.128 16.669,34.047 -8.81,9.507 -69.46,11.937 -49.437,-51.555 43.682,-36.805 54.851,34.815 20.364,41.608 m -20.364,-41.608 12.505,-1.946" class="bold" />
+
+		<path d="m 128.057,237.52 2.345,-8.384 -1.08,3.879" class="hiddenline" />
+		<path d="m 206.327,216.076 -75.925,13.06 -41.864,-43.668 45.772,-38.567" class="hiddenline" />
+		<path d="m 78.62,185.965 9.918,-0.497 -9.918,0.497" class="hiddenline" />
+
+		<path d="M 174.525,122.744 92.986,190.1 m 96.999,20.093 19.383,-27.042" />
+		<path d="m 116.746,131.682 7.005,3.453 m 89.695,76.224 -46.424,-2.331" />
+		<path d="m 195.2,160.074 c 3,-5 4.505,-8 4.505,-15.361" class="dim" />
+		<path d="m 140.505,112.043 -47.519,39.263 m 81.496,27.199 26.644,54.439" />
+		<path d="m 167.277,128.726 33.622,16.569" />
+		<path d="m 167.277,128.726 29.06,32.627" />
+		<path d="m 140.505,112.043 0,38.794 " class="dim" />
+		<path d="m 197.5,178.5 c 4.186,0.959 8.14,2.74 11.632,5.24" class="dim" />
+		<path d="m 189.985,210.193 7.418,-32.399" />
+	</g>
+	<text transform="translate(120,145) rotate(-90)">height</text>
+	<text x="202" y="80">alpha<tspan class="sub">i</tspan></text>
+	<text x="199" y="107">angle</text>
+	<text x="39" y="106">(x<tspan class="sub">e</tspan>, y<tspan class="sub">e</tspan>)</text>
+	<text x="125" y="160">(x<tspan class="sub">b</tspan>, y<tspan class="sub">b</tspan>)</text>
+</svg>

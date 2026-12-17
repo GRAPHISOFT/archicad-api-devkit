@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   version="1.1"
+   width="217"
+   height="65"><style>text { font-size:9px;fill:black;stroke:none;font-family:Arial }
+text.center { text-align:center;text-anchor:middle }
+text.right { text-align:end;text-anchor:end }
+tspan.sub { font-size:65%; baseline-shift:sub; }
+text.big,tspan.big { font-size:15px; }
+path,circle,rect,ellipse { fill:none;stroke:black;stroke-width:0.4; }
+.bold,.bold * { stroke-width:1.75 }
+.hair,.hair * { stroke-width:.1 }
+.hiddenline { stroke-dasharray:5,5 }
+.imaginary { stroke-dasharray:.8,1.5 }
+.axis { stroke-dasharray:14,2,1.5,2 }
+marker { overflow:visible }
+</style>
+	<defs>
+		<path id="r" d="m25.3,0 h7.1" />
+	</defs>
+	<circle cx="32.5" cy="32.5" r="32" />
+	<path d="m32.5,64.5 v-7 h101.5 l-5,7 z" />
+	<path d="m37,64.5 v-7 m9.3,0 v7 m4.5,0 v-7 m11.5,0 v7 m4.7,0 v-7 m4.6,0 v7 m2.3,0 v-7 m2.3,0 v7 m2.3,0 v-7 m9.2,0 v7 m9.2,0 v-7 m9.2,0 v7 m9.2,0 v-7" />
+	<g transform="translate(184,32.5)">
+		<path d="m0,32 a32.17,32.17 0,0,0 5,-64 l-5,6.5 a25,25 0,0,1 0,50.7 z" />
+		<use xlink:href="#r" transform="rotate(82)" />
+		<use xlink:href="#r" transform="rotate(65.5)" />
+		<use xlink:href="#r" transform="rotate(57)" />
+		<use xlink:href="#r" transform="rotate(36.5)" />
+		<use xlink:href="#r" transform="rotate(28.5)" />
+		<use xlink:href="#r" transform="rotate(20)" />
+		<use xlink:href="#r" transform="rotate(16)" />
+		<use xlink:href="#r" transform="rotate(12)" />
+		<use xlink:href="#r" transform="rotate(7.8)" />
+		<use xlink:href="#r" transform="rotate(-8.8)" />
+		<use xlink:href="#r" transform="rotate(-25)" />
+		<use xlink:href="#r" transform="rotate(-41.5)" />
+		<use xlink:href="#r" transform="rotate(-57.5)" />
+	</g>
+</svg>

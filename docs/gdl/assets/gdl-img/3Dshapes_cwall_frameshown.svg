@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   id="svg3156"
+   version="1.1"
+   width="183.97218"
+   height="155.80399"
+   xml:space="preserve"
+><style>text { font-size:9px;fill:black;stroke:none;font-family:Arial }
+text.center { text-align:center;text-anchor:middle }
+text.right { text-align:end;text-anchor:end }
+tspan.sub { font-size:65%; baseline-shift:sub; }
+text.big,tspan.big { font-size:15px; }
+path,circle,rect,ellipse { fill:none;stroke:black;stroke-width:0.4; }
+.bold,.bold * { stroke-width:1.75 }
+.hair,.hair * { stroke-width:.1 }
+.hiddenline { stroke-dasharray:5,5 }
+.imaginary { stroke-dasharray:.8,1.5 }
+.axis { stroke-dasharray:14,2,1.5,2 }
+marker { overflow:visible }
+</style><metadata
+     id="metadata3162"><rdf:RDF><cc:Work
+         rdf:about=""><dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" /><dc:title></dc:title></cc:Work></rdf:RDF></metadata><defs
+     id="defs3160"><clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath3170"><path
+         d="m 336.6,116.88 148.98,0 0,129 -148.98,0 0,-129 z"
+         id="path3172"
+          /></clipPath><clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath3206"><path
+         d="m 336.6,116.88 148.98,0 0,129 -148.98,0 0,-129 z"
+         id="path3208"
+          /></clipPath></defs><sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     id="namedview3158"
+     showgrid="false"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+      /><g
+     id="g3164"
+     transform="matrix(1.25,0,0,-1.25,-421.40516,305.14141)"><g
+       id="g3166"
+       transform="translate(-91.9996,102.6663)"><g
+         id="g3168"
+         clip-path="url(#clipPath3170)"><path
+           d="m 327.601,254.88 167.977,0 0,-148 -167.977,0 0,148 z"
+           style="fill:none;stroke:#ffffff;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10"
+           id="path3174"
+            /></g></g><path
+       d="m 378.634,183.25 48.184,0 m -34.016,14.17 48.184,0 0,-28.34 m -48.184,0 0,28.34 m 48.184,-28.34 -48.184,0 m -14.168,-14.18 0,28.35 m 48.184,-28.35 -48.184,0 m 48.184,28.35 0,-28.35"
+       style="fill:none;stroke:#000000;stroke-width:1.41999996;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10"
+       id="path3176"
+        /><text
+       transform="matrix(0.99986278,0,0,-1,385.2635,174.75)"
+       id="text3178"><tspan
+         style="font-size:5.82999992px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial"
+         x="0 1.29426"
+         y="0"
+         id="tspan3180">j4</tspan><tspan
+         style="font-size:5.82999992px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial"
+         x="31.180006 32.474266"
+         y="-25.509748"
+         id="tspan3182">j3</tspan><tspan
+         style="font-size:5.82999992px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial"
+         x="28.350124 29.644384"
+         y="2.8403759"
+         id="tspan3184">j1</tspan><tspan
+         style="font-size:5.82999992px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial"
+         x="59.530128 60.82439"
+         y="-5.6696749"
+         id="tspan3186">j2</tspan><tspan
+         style="font-size:5.82999992px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial"
+         x="14.170398 15.464658"
+         y="17.010191"
+         id="tspan3188">j5</tspan><tspan
+         style="font-size:5.82999992px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial"
+         x="17.010191 18.304451"
+         y="-11.330022"
+         id="tspan3190">j7</tspan><tspan
+         style="font-size:5.82999992px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial"
+         x="45.350403 46.644665"
+         y="-5.1780801e-015"
+         id="tspan3192">j6</tspan><tspan
+         style="font-size:5.82999992px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial"
+         x="-14.169815 -12.875555"
+         y="11.339933"
+         id="tspan3194">j8</tspan><tspan
+         style="font-size:5.82999992px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial"
+         x="-18.179689"
+         y="22.679867"
+         id="tspan3196">Y</tspan><tspan
+         style="font-size:5.82999992px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial"
+         x="-43.689438"
+         y="-65.189896"
+         id="tspan3198">Z</tspan><tspan
+         style="font-size:5.82999992px;font-variant:normal;font-weight:normal;writing-mode:lr-tb;fill:#000000;stroke:none;font-family:Arial"
+         x="95.200401"
+         y="55.28006"
+         id="tspan3200">X</tspan></text>
+<g
+       id="g3202"><g
+         id="g3204"
+         clip-path="url(#clipPath3206)"><path
+           d="m 378.634,154.9 14.168,14.18 m 34.016,-14.18 14.168,14.18 m -88.078,-28.35 -14.168,-14.17 0,79.37 m 22.677,-58.77 2.829,4.91 -4.909,-2.84 m 4.909,2.84 -25.506,-25.51 m 127.543,14.17 -113.375,0 m -14.168,-14.17 113.374,0 M 352.908,220.1 338.74,205.93 m 14.168,14.17 0,-79.37 m 122.073,-15.64 5.47,1.47 -5.47,1.46 m -8.698,92.08 0,-79.37 m 0,79.37 -14.169,-14.17 -113.374,0 m 113.374,-79.37 0,79.37 m 28.337,-79.37 -141.711,0 m 127.543,14.17 -14.169,-14.17 m -99.206,93.54 113.375,0 m -87.649,-36.85 14.168,14.17 m 34.016,-14.17 14.168,14.17 m -102.246,42.52 0,-113.38 m 1.47,107.91 -1.47,5.47 -1.47,-5.47"
+           style="fill:none;stroke:#000000;stroke-width:0.28;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10"
+           id="path3210"
+            /></g></g></g></svg>

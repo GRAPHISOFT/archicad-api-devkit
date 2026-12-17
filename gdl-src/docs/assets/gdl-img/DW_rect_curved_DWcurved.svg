@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   version="1.1"
+   width="215"
+   height="26"><style>text { font-size:9px;fill:black;stroke:none;font-family:Arial }
+text.center { text-align:center;text-anchor:middle }
+text.right { text-align:end;text-anchor:end }
+tspan.sub { font-size:65%; baseline-shift:sub; }
+text.big,tspan.big { font-size:15px; }
+path,circle,rect,ellipse { fill:none;stroke:black;stroke-width:0.4; }
+.bold,.bold * { stroke-width:1.75 }
+.hair,.hair * { stroke-width:.1 }
+.hiddenline { stroke-dasharray:5,5 }
+.imaginary { stroke-dasharray:.8,1.5 }
+.axis { stroke-dasharray:14,2,1.5,2 }
+marker { overflow:visible }
+</style><defs>
+		<pattern
+		   patternUnits="userSpaceOnUse"
+		   width="100"
+		   height="3.5"
+		   patternTransform="rotate(-45)"
+		   id="Strips45_h_3">
+			<path d="m-1,1 h102" style="fill:none;stroke:black;stroke-width:.5" />
+		</pattern>
+		<pattern
+		   patternUnits="userSpaceOnUse"
+		   width="100"
+		   height="3.5"
+		   patternTransform="rotate(45)"
+		   id="Strips-45_h_3">
+			<path d="m-1,1 h102" style="fill:none;stroke:black;stroke-width:.5" />
+		</pattern>
+		<pattern
+		   patternUnits="userSpaceOnUse"
+		   width="100"
+		   height="3.5"
+		   patternTransform="rotate(0)"
+		   id="Strips0_h_3">
+			<path d="m-1,1 h102" style="fill:none;stroke:black;stroke-width:.5" />
+		</pattern>
+		<pattern
+		   patternUnits="userSpaceOnUse"
+		   width="100"
+		   height="3.5"
+		   patternTransform="rotate(90)"
+		   id="Strips90_h_3">
+			<path d="m-1,1 h102" style="fill:none;stroke:black;stroke-width:.5" />
+		</pattern>
+	</defs>
+	<style type="text/css">
+		.hatched { fill:url(#Strips-45_h_3); }
+	</style>
+	<g transform="matrix(1,0,0,-1,0,57)">
+		<g id="wall">
+			<path d="m 19.8,36.06 a113,113 0,0,1 63,0 l-3.78,13.07 a99,99 0,0,0 -55.44,0" />
+			<path d="m 23.58,49.13 a99,99 0,0,0 -15.11,5.74 l-5.85,-12.29 a113,113 0,0,1 17.18,-6.52 z"
+			  class="bold hatched" />
+			<path d="m 94.18,54.87 a99,99 0,0,0 -15.11,-5.74 l3.78,-13.07 a113,113 0,0,1 17.18,6.52 z"
+			  class="bold hatched" />
+		</g>
+		<use xlink:href="#wall" transform="translate(111.5,0)" />
+		<path d="m 27.8,44.2 v-5.67 m0,2.83 h46.91 m0,2.84 v-5.67 m -54.26,0 h61.61 m-1.6,5.67 h-58.33" />
+		<path d="m 140.59,42.46 -1.19,-5.52 m 45.43,5.52 1.18,-5.52" />
+		<path d="m 133.6,44.2 a 105,105 0,0,1 58.31,0 m -59.878,-5.418 a 109,109 0,0,1 61.5,0 m -53.5,1 a 106,106 0,0,1 45.41,0" />
+	</g>
+</svg>
