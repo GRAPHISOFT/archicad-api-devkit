@@ -4,7 +4,10 @@ Sources of the GDL Center section (GDL Docs, Learning, Tips & Tricks), published
 https://graphisoft.github.io/archicad-api-devkit/gdl/
 
 - Edit Markdown under `gdl-src/docs/` and open a PR. After merge, the *Build GDL Center* workflow
-  rebuilds `docs/gdl/`. It can also be run manually (Actions > Build GDL Center > Run workflow).
+  rebuilds `docs/gdl/`. Anyone with repository write access (including CODEOWNERS with that access)
+  can also run it manually from Actions > Build GDL Center > Run workflow; select `main`.
+  The workflow uses the repository's `GDL_PUBLISH_TOKEN` secret, so the person starting the run
+  does not need to provide the token.
 - Local build: `pip install -r requirements.txt && mkdocs build` (run in this folder; output goes to `../docs/gdl`).
 - Do not edit `docs/gdl/` by hand: it is generated.
 
